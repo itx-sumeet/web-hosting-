@@ -1,0 +1,62 @@
+{
+  "status": "success",
+  "data": {
+    "title": "Cyber Monday Web Hosting Deals | Save Big",
+    "lang": "en",
+    "description": "Get web hosting at $1.79/mo with 4 months free! Save 80% this Cyber Monday and enjoy LiteSpeed-powered hosting with expert support.",
+    "url": "https://www.bigcloudy.com/",
+    "section": "<div class=\"container mx-auto\"><div class=\"text-center mx-auto mb-10 md:mb-14 max-w-4xl\"><h2 id=\"home-hosting-tools-heading\" class=\"text-[28px] sm:text-[32px] md:text-[36px] font-semibold text-[#111827] tracking-tight leading-tight mb-3 md:mb-4\">More Than Just Web Hosting</h2><p class=\"text-[15px] sm:text-base md:text-lg font-normal text-[#212121] leading-relaxed \">Get access to the tools and flexibility you need to build, manage, and maintain your website with our comprehensive Web Hosting Services.</p></div><div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6\"><article class=\"bg-white rounded-2xl p-4 md:p-4 flex flex-col h-full\" style=\"box-shadow:0 8px 28px rgba(15, 23, 42, 0.06)\"><div class=\"mb-5 rounded-xl overflow-hidden bg-[#F3EEFF]\"><img src=\"https://www.bigcloudy.com/static/images/com/webhosting/one-click-app.png\" alt=\"One-Click App Installation\" title=\"One-Click App Installation\" width=\"320\" height=\"200\" loading=\"lazy\" decoding=\"async\" class=\"w-full h-auto object-cover\" fetchpriority=\"low\" data-lazy-ready=\"true\"></div><h3 class=\"text-[17px] md:text-[18px] font-bold text-[#111827] leading-snug mb-2.5\">One-Click App Installation</h3><p class=\"text-[13px] md:text-[14px] font-normal text-[#212121] leading-relaxed\">Install WordPress and popular apps easily. Explore our <a href=\"https://www.bigcloudy.com/wordpress-hosting\" class=\"underline underline-offset-2 text-[#8C5CFC] hover:text-[#7c4dff]\">WordPress Hosting</a> plans for a suitable website hosting environment.</p></article><article class=\"bg-white rounded-2xl p-4 md:p-4 flex flex-col h-full\" style=\"box-shadow:0 8px 28px rgba(15, 23, 42, 0.06)\"><div class=\"mb-5 rounded-xl overflow-hidden bg-[#F3EEFF]\"><img src=\"https://www.bigcloudy.com/static/images/com/webhosting/backup-and-restore.png\" alt=\"Built-In Backup and Restore\" title=\"Built-In Backup and Restore\" width=\"320\" height=\"200\" loading=\"lazy\" decoding=\"async\" class=\"w-full h-auto object-cover\" fetchpriority=\"low\" data-lazy-ready=\"true\"></div><h3 class=\"text-[17px] md:text-[18px] font-bold text-[#111827] leading-snug mb-2.5\">Built-In Backup and Restore</h3><p class=\"text-[13px] md:text-[14px] font-normal text-[#212121] leading-relaxed\">Use JetBackup to create, download, and restore website files, databases, emails, and other supported account data.</p></article><article class=\"bg-white rounded-2xl p-4 md:p-4 flex flex-col h-full\" style=\"box-shadow:0 8px 28px rgba(15, 23, 42, 0.06)\"><div class=\"mb-5 rounded-xl overflow-hidden bg-[#F3EEFF]\"><img src=\"https://www.bigcloudy.com/static/images/com/webhosting/developer.png\" alt=\"Developer-Friendly Tools\" title=\"Developer-Friendly Tools\" width=\"320\" height=\"200\" loading=\"lazy\" decoding=\"async\" class=\"w-full h-auto object-cover\" fetchpriority=\"low\" data-lazy-ready=\"true\"></div><h3 class=\"text-[17px] md:text-[18px] font-bold text-[#111827] leading-snug mb-2.5\">Developer-Friendly Tools</h3><p class=\"text-[13px] md:text-[14px] font-normal text-[#212121] leading-relaxed\">Get access to Terminal, and WP-CLI tools for easier website management, file transfers, and WordPress administration.</p></article><article class=\"bg-white rounded-2xl p-4 md:p-4 flex flex-col h-full\" style=\"box-shadow:0 8px 28px rgba(15, 23, 42, 0.06)\"><div class=\"mb-5 rounded-xl overflow-hidden bg-[#F3EEFF]\"><img src=\"https://www.bigcloudy.com/static/images/com/webhosting/cloudlinux.png\" alt=\"CloudLinux-Powered Hosting\" title=\"CloudLinux-Powered Hosting\" width=\"320\" height=\"200\" loading=\"lazy\" decoding=\"async\" class=\"w-full h-auto object-cover\" fetchpriority=\"low\" data-lazy-ready=\"true\"></div><h3 class=\"text-[17px] md:text-[18px] font-bold text-[#111827] leading-snug mb-2.5\">CloudLinux-Powered Hosting</h3><p class=\"text-[13px] md:text-[14px] font-normal text-[#212121] leading-relaxed\">CloudLinux helps isolate hosting accounts and manage resource usage, supporting a more stable shared hosting environment.</p></article></div></div>",
+    "author": "BigCloudy",
+    "publisher": "BigCloudy",
+    "date": null,
+    "image": {
+      "url": "https://www.bigcloudy.com/static/images/cyber-monday-deal.png",
+      "type": "png",
+      "size": 171029,
+      "height": 646,
+      "width": 775,
+      "size_pretty": "171 kB"
+    },
+    "logo": {
+      "url": "https://www.bigcloudy.com/static/images/home-page-logo.svg",
+      "type": "svg",
+      "size": 7958,
+      "height": null,
+      "width": null,
+      "size_pretty": "7.96 kB"
+    },
+    "screenshot": {
+      "size_pretty": "98.5 kB",
+      "size": 98527,
+      "type": "png",
+      "url": "https://iad.microlink.io/LM-gNcwYGAWQBMc3NK4W3GBVKPGTjW-8PU6j5a_E4Y7xiY7lkhGCUyZjA0ecGadrWc5-g5lRxfAcLOx1T5_b3w.png",
+      "width": 1440,
+      "height": 1100
+    }
+  },
+  "statusCode": 200,
+  "redirects": [],
+  "headers": {
+    "age": "716",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "max-age=14400",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a641a112bcc0726b-EWR",
+    "content-encoding": "br",
+    "content-security-policy": "default-src 'self' http: https: data: blob: 'unsafe-inline' 'unsafe-eval'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' http: https: https://embed.tawk.to https://*.tawk.to; connect-src 'self' http: https: ws: wss: https://*.tawk.to wss://*.tawk.to; frame-src 'self' http: https: https://*.tawk.to; style-src 'self' 'unsafe-inline' http: https: https://*.tawk.to; img-src 'self' data: blob: http: https: https://*.tawk.to; font-src 'self' data: http: https: https://*.tawk.to",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 03 Dec 2026 09:43:48 GMT",
+    "last-modified": "Thu, 03 Dec 2026 09:31:52 GMT",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), interest-cohort=()",
+    "priority": "u=0,i",
+    "referrer-policy": "strict-origin-when-cross-origin, no-referrer-when-downgrade",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NhXc019iA%2BFIp8qhoDEubYY3teQbxEzcisyNyab78%2BfFmeQkSWuWeCehtYIWvAdGFxmyeK8B8RVzit5iqNMs92qnPn8bC7FaduBhdfrzE6qdcmhjEQHJdXC42FQtNjY0ezF7BQ%3D%3D\"}]}",
+    "server": "cloudflare",
+    "server-timing": "cfCacheStatus;desc=\"HIT\", cfEdge;dur=16,cfOrigin;dur=0, cfExtPri",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff, nosniff",
+    "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
+    "x-xss-protection": "1; mode=block"
+  }
+}

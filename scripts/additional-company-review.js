@@ -1,0 +1,49 @@
+const money = require('../public/price-format').format;
+const directory = require('../data/directory-products');
+const faqContent = require('../data/faq-content.json');
+const escape = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const external = (url,label) => `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
+const date = value => `<time datetime="${escape(value)}">${new Date(value+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</time>`;
+const faqPanel = require('./faq-design')({escape, faq: (entries,group)=>entries.map(([question,answer])=>`<details class="pg-faq-item" name="${escape(group)}"><summary class="pg-faq-question"><span class="pg-faq-label">${escape(question)}</span><span class="pg-faq-indicator" aria-hidden="true"></span></summary><div class="pg-faq-answer"><p>${escape(answer)}</p></div></details>`).join('')});
+const categories = {shared:['Shared hosting','/hosting/shared'],'managed-wordpress':['Managed WordPress','/hosting/wordpress'],wordpress:['WordPress hosting','/hosting/wordpress'],vps:['VPS hosting','/hosting/vps'],cloud:['Cloud hosting','/hosting/cloud']};
+
+// Use the existing company-review hero, plan cards and editorial CSS. The
+// additional reviews retain their own dated offers and verification limits.
+module.exports = ({reviewHeader,planCards}) => p => {
+  const id='review-'+p.id;
+  const locationText=p.location||p.usLocation, locationSource=p.locationSource||p.usLocationSource;
+  const comparisonPath=p.comparisonPath||'/top-10-web-hosting-providers-in-usa', comparisonLabel=p.comparisonLabel||'USA hosting comparison';
+  const [category,guide]=categories[p.category];
+  const tradeoff=p.price?p.tradeoff:'Confirm the current introductory price, payment period and renewal bill before ordering. Email trials and backup services may carry separate charges.';
+  const entry={overview:p.summary,source:p.official,planSource:p.source,family:category,
+    plans:[{name:p.plan,intro:p.price||'Quote required',billing:p.term,renewal:p.renewal,firstPayment:p.firstPayment,
+      websites:'Websites: '+p.websites,storage:p.storage,email:p.email,backups:p.backups,extra:'Support: '+p.support}]};
+  const facts=`<div><dt>Selected plan</dt><dd>${escape(p.plan)}</dd><small>${escape(category)}</small></div><div><dt>Price and term</dt><dd>${money(p.price||'Quote required')}</dd><small>${escape(p.term)}</small></div><div><dt>Research scope</dt><dd>Official plan information</dd><small>Checked ${date(p.checked)} · No customer score assigned</small></div>`;
+  const header=reviewHeader({...p,trustpilot:{}},{catalogueEntry:entry,facts,planDate:date(p.checked),planAction:true,compact:true});
+  const sectionHead=(key,eyebrow,title)=>`<div class="pg-section-head"><div><p class="pg-eyebrow">${escape(eyebrow)}</p><h2 id="${id}-${key}" tabindex="-1">${escape(title)}</h2></div></div>`;
+  const features=[['Websites',p.websites],['Storage',p.storage],['Email',p.email],['Backups',p.backups]];
+  const relatedProduct=['managed-wordpress','wordpress'].includes(p.category)?'wordpress':['vps','cloud'].includes(p.category)?'vps':'all';
+  const alternatives=directory.order.filter(key=>key!==p.id&&directory.companies[key].products[relatedProduct]).slice(0,3).map(key=>({id:key,name:directory.companies[key].name,offer:directory.companies[key].products[relatedProduct]}));
+  const profile=`<section class="pg-shell pg-chunk pg-company-profile" aria-labelledby="${id}-about">${sectionHead('about','About the company','About '+p.name)}<div class="pg-company-profile-grid"><div class="pg-company-profile-copy"><p>${escape(p.sections[0].text)}</p><p class="pg-company-profile-source">${external(p.source,'Official product information')} <span>Reviewed ${date(p.checked)}</span></p></div><aside class="pg-company-facts" aria-label="${escape(p.name)} review facts"><h3>Company at a glance</h3><dl><div><dt>Service covered</dt><dd>${escape(category)}</dd></div><div><dt>Plan reviewed here</dt><dd>${escape(p.plan)}</dd></div><div><dt>Official website</dt><dd>${external(p.official,new URL(p.official).hostname.replace(/^www\./,''))}</dd></div></dl></aside></div></section>`;
+  const pricing=`<section class="pg-shell pg-chunk pg-additional-pricing" aria-labelledby="${id}-prices"><div id="us-${p.id}-pricing">${sectionHead('prices','Read the full offer','Plans and pricing')}</div><p class="pg-company-section-intro">The details below apply to ${escape(p.plan)}. Compare its payment period, included features and renewal before choosing another tier.</p><div class="pg-review-offer-layout">${planCards(p,{catalogueEntry:entry})}<div class="pg-card pg-card-copy pg-plan-family"><h3>What the price covers</h3><p>${escape(tradeoff)}</p><dl class="pg-feature-detail"><div><dt>Payment period</dt><dd>${escape(p.term)}</dd></div><div><dt>First payment</dt><dd>${money(p.firstPayment)}</dd></div><div><dt>Renewal</dt><dd>${money(p.renewal)}</dd></div></dl><p class="pg-meta">${external(p.source,'Official plan comparison and current offer')} · Checked ${date(p.checked)}.</p><p class="pg-meta">Confirm taxes, optional services and the complete invoice before paying. Other plans and billing periods have their own prices.</p><a href="/compare?first=${p.id}">Compare ${escape(p.name)} with another company</a></div></div></section>`;
+  const operations=`<section class="pg-shell pg-chunk pg-company-operations" aria-labelledby="${id}-operations">${sectionHead('operations','Looking after your website','Who handles support and backups?')}<div class="pg-company-operations-grid"><article class="pg-operation-card pg-operation-dark"><p class="pg-operation-label">Getting help</p><h3>Support and responsibilities</h3><p>${escape(p.support)}</p><p class="pg-operation-check"><strong>Before you choose</strong>Ask which problems the support team handles for ${escape(p.plan)} and which tasks remain yours.</p>${external(p.source,'Read the support details')}</article><article class="pg-operation-card"><p class="pg-operation-label">Recovering your site</p><h3>Backups and restores</h3><p>${escape(p.backups)}</p><p class="pg-operation-check"><strong>Before you choose</strong>Confirm retention, restore charges and whether email is included. Keep independent copies of important files.</p>${external(p.source,'Read the plan details')}</article></div></section>`;
+  const location=`<section class="pg-shell pg-chunk" aria-labelledby="${id}-location"><div id="us-${p.id}-location">${sectionHead('location','Where your website runs','Server locations and availability')}</div><div class="pg-card pg-card-copy"><p>${escape(locationText)}</p><p>Confirm the location available for your selected plan before ordering or moving your site.</p>${external(locationSource,'Read the location source')}</div></section>`;
+  const buying=`<section class="pg-shell pg-chunk" aria-labelledby="${id}-buying"><article class="pg-plan-analysis"><p class="pg-eyebrow">Choosing a plan</p><h2 id="${id}-buying">Before you choose ${escape(p.name)}</h2><div class="pg-analysis-columns">${p.sections.slice(1).map(section=>`<div><h3>${escape(section.title)}</h3><p>${escape(section.text)}</p></div>`).join('')}</div></article></section>`;
+  const sources=`<section class="pg-shell pg-chunk" aria-labelledby="${id}-evidence"><div id="us-${p.id}-sources" class="pg-card pg-card-copy pg-review-block"><h2 id="${id}-evidence">Sources and verification</h2><p>This review compares official published plan information checked on ${date(p.checked)}. It does not include an independent speed, uptime or support-response test. No customer-review score is assigned.</p><ul class="pg-note-list">${p.sources.map(source=>`<li>${external(source.url,source.label)}</li>`).join('')}</ul><p><a href="/how-we-review">How we research hosting</a> · <a href="${escape(comparisonPath)}">${escape(comparisonLabel)}</a></p></div></section>`;
+  const compactPlans=pricing.replace('pg-additional-pricing','pg-compact-pricing').replace('class="pg-review-offer-layout"','class="pg-review-media-row pg-review-media-row-plans pg-review-offer-layout"');
+  const featureNotes='<dl class="pg-compact-fact-notes">'+features.map(([title,text])=>'<div><dt>'+escape(title)+'</dt><dd><p>'+escape(text)+'</p><p class="pg-meta">'+escape(p.plan)+' · '+external(p.source,'Feature source')+'</p></dd></div>').join('')+'<div><dt>Included tools and features</dt><dd><ul>'+p.features.map(text=>'<li>'+escape(text)+'</li>').join('')+'</ul></dd></div></dl>'+operations;
+  const featureVisual='<div class="pg-compact-scope-panel"><p class="pg-eyebrow">'+(p.market==='India'?'Buying hosting from India':'Serving a U.S. audience')+'</p><h3>Start with location.</h3><p>'+escape(locationText)+'</p>'+external(locationSource,'Read the location source')+'</div>';
+  return require('./compact-company-review')({
+    p,description:p.summary,escape,header,verdict:p.fit,verdictAlias:'us-'+p.id+'-fit',
+    strengths:p.strengths,considerations:p.considerations,plans:compactPlans,
+    featureRows:[...features,['Support',p.support]],featureVisual,featureNotes,
+    featureIntro:'<p class="pg-meta">'+escape(p.plan)+' · Features checked '+date(p.checked)+' · '+external(p.source,'Official plan details')+'</p>',
+    faq:'<section class="pg-questions-section" aria-labelledby="'+id+'-faq"><div class="pg-shell pg-chunk pg-faq">'+faqPanel({id:id+'-faq',title:p.name+' questions',intro:'Practical questions about the selected offer and purchase terms.',questions:faqContent[id+'-faq']})+'</div></section>',
+    more:[
+      {key:'about',label:'About '+escape(p.name),body:profile},
+      {key:'buying',label:'Choosing a plan and billing details',body:buying},
+      {key:'location',label:'Server locations and availability',body:location},
+      {key:'sources',label:'Sources and research method',body:sources}
+    ],alternatives
+  });
+};

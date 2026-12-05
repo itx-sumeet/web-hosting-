@@ -1,0 +1,3386 @@
+{
+  "checked": "2026-11-20",
+  "scope": "Customer-facing service families and named specialist products. Plan tiers, locations, affiliate programmes and support channels are not counted as separate services. Listing checks do not recheck the dated shared-plan prices.",
+  "groups": {
+    "hosting": "Website hosting",
+    "servers": "Servers and infrastructure",
+    "apps": "Applications and automation",
+    "business": "Domains, email and website builders",
+    "security": "Security and performance",
+    "professional": "Website and marketing services"
+  },
+  "providers": {
+    "bigcloudy": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "shared-hosting-and-premium-cloud",
+          "name": "Shared hosting and Premium Cloud",
+          "text": "The website-hosting range includes a Premium Cloud tier; it is not a dedicated server.",
+          "url": "https://www.bigcloudy.com/",
+          "categories": [
+            "shared",
+            "cloud"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "cpanel-shared-hosting",
+          "name": "cPanel shared hosting",
+          "text": "Listed on the global website. Confirm the global product and terms.",
+          "url": "https://www.bigcloudy.com/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "confirm-global",
+          "source": "https://www.bigcloudy.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "managed-wordpress-hosting",
+          "name": "Managed WordPress hosting",
+          "text": "A WordPress-focused hosting service with its own plan choices.",
+          "url": "https://www.bigcloudy.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/wordpress-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "woocommerce-hosting",
+          "name": "WooCommerce hosting",
+          "text": "Hosting marketed for WooCommerce stores.",
+          "url": "https://www.bigcloudy.com/woocommerce-hosting",
+          "categories": [
+            "ecommerce",
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/woocommerce-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "magento-hosting",
+          "name": "Magento hosting",
+          "text": "BigCloudy advertises managed Magento hosting with a one-click installer, NVMe storage and store-development tools.",
+          "url": "https://www.bigcloudy.com/magento-hosting",
+          "categories": [
+            "ecommerce",
+            "applications",
+            "magento"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/magento-hosting",
+          "sourceType": "Official product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "ecommerce-hosting",
+          "name": "eCommerce hosting",
+          "text": "A store-hosting category separate from a generic shared-plan quote.",
+          "url": "https://www.bigcloudy.com/ecommerce-hosting",
+          "categories": [
+            "ecommerce"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ecommerce-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "reseller-and-agency-hosting",
+          "name": "Reseller and agency hosting",
+          "text": "Reseller accounts using WHM and cPanel.",
+          "url": "https://www.bigcloudy.com/reseller-hosting",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/reseller-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "vps-hosting",
+          "name": "VPS hosting",
+          "text": "Virtual servers with their own resource and management choices.",
+          "url": "https://www.bigcloudy.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "windows-vps-hosting",
+          "name": "Windows VPS hosting",
+          "text": "Windows virtual servers with remote desktop access.",
+          "url": "https://www.bigcloudy.com/windows-vps-hosting",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/windows-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Listed in the global catalogue; the current global offer needs confirmation.",
+          "url": "https://www.bigcloudy.com/",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "confirm-global",
+          "source": "https://www.bigcloudy.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "laravel-hosting",
+          "name": "Laravel hosting",
+          "text": "A hosting service for Laravel applications.",
+          "url": "https://www.bigcloudy.com/laravel-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/laravel-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "node-js-hosting",
+          "name": "Node.js hosting",
+          "text": "A hosting service for Node.js applications.",
+          "url": "https://www.bigcloudy.com/nodejs-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/nodejs-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "django-hosting",
+          "name": "Django hosting",
+          "text": "A hosting service for Python applications using Django.",
+          "url": "https://www.bigcloudy.com/django-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/django-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "envato-hosting",
+          "name": "Envato hosting",
+          "text": "Hosting and setup options for supported Envato themes and scripts.",
+          "url": "https://www.bigcloudy.com/envato-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/envato-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "offshore-vps-hosting",
+          "name": "Offshore VPS hosting",
+          "text": "A VPS product for projects that need a specified overseas server location and clear hosting responsibilities.",
+          "url": "https://www.bigcloudy.com/offshore-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/offshore-vps-hosting",
+          "sourceType": "Official product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "forex-vps-hosting",
+          "name": "Forex VPS hosting",
+          "text": "Keep MT4, MT5 and other supported trading terminals on a remote server with administrative access.",
+          "url": "https://www.bigcloudy.com/forex-vps-hosting",
+          "categories": [
+            "vps",
+            "applications",
+            "forex-vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/forex-vps-hosting",
+          "sourceType": "Official product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "seo-vps-hosting",
+          "name": "SEO VPS hosting",
+          "text": "A VPS for websites and SEO tools, with advertised C-Class Clean IP and configurable server resources.",
+          "url": "https://www.bigcloudy.com/seo-vps-hosting",
+          "categories": [
+            "vps",
+            "applications",
+            "seo-vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/seo-vps-hosting",
+          "sourceType": "Official product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "name": "n8n VPS hosting",
+          "text": "Self-host n8n workflows on a VPS with a one-click installation option and your own server access.",
+          "url": "https://www.bigcloudy.com/n8n-vps-hosting",
+          "categories": [
+            "applications",
+            "vps",
+            "n8n-vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/n8n-vps-hosting",
+          "sourceType": "Official product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "openclaw-vps-hosting",
+          "name": "OpenClaw VPS hosting",
+          "text": "Virtual-server hosting for OpenClaw agents.",
+          "url": "https://www.bigcloudy.com/openclaw-vps-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/openclaw-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "multiple-ip-hosting",
+          "name": "Multiple-IP hosting",
+          "text": "A specialist hosting range with multiple-IP options.",
+          "url": "https://www.bigcloudy.com/multiple-ip-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/multiple-ip-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dmca-ignored-vps-hosting",
+          "name": "DMCA-ignored VPS hosting",
+          "text": "BigCloudy markets this VPS range as DMCA ignored. Read its notice-handling claims alongside the written acceptable-use policy.",
+          "url": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+          "categories": [
+            "vps",
+            "dmca-ignored-vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+          "sourceType": "Official product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "plesk-vps-hosting",
+          "name": "Plesk VPS hosting",
+          "text": "Virtual servers offered with Plesk management tools.",
+          "url": "https://www.bigcloudy.com/plesk-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/plesk-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cpanel-vps-hosting",
+          "name": "cPanel VPS hosting",
+          "text": "Virtual servers with cPanel, a dashboard for managing hosting. Ask whether the panel licence is included and how many accounts it allows.",
+          "url": "https://www.bigcloudy.com/cpanel-vps-hosting",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/cpanel-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cyberpanel-vps-hosting",
+          "name": "CyberPanel VPS hosting",
+          "text": "Virtual-server hosting using CyberPanel.",
+          "url": "https://www.bigcloudy.com/cyberpanel-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/cyberpanel-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ispmanager-vps-hosting",
+          "name": "ISPmanager VPS hosting",
+          "text": "Virtual-server hosting using ISPmanager.",
+          "url": "https://www.bigcloudy.com/ispmanager-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ispmanager-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hestia-vps-hosting",
+          "name": "Hestia VPS hosting",
+          "text": "Virtual-server hosting using Hestia.",
+          "url": "https://www.bigcloudy.com/hestia-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/hestia-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "directadmin-vps-hosting",
+          "name": "DirectAdmin VPS hosting",
+          "text": "Virtual-server hosting using DirectAdmin.",
+          "url": "https://www.bigcloudy.com/directadmin-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/directadmin-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain registration services separate from hosting-plan inclusions.",
+          "url": "https://www.bigcloudy.com/domain",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/domain",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "Certificate products with their own terms and validation requirements.",
+          "url": "https://www.bigcloudy.com/ssl-certificate",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ssl-certificate",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-website-builder",
+          "name": "AI website builder",
+          "text": "An AI-assisted tool for creating websites.",
+          "url": "https://www.bigcloudy.com/ai-website-builder",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ai-website-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-migration",
+          "name": "Website migration",
+          "text": "Migration assistance; confirm the sites and data covered.",
+          "url": "https://www.bigcloudy.com/free-website-migration",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/free-website-migration",
+          "sourceType": "Official product page"
+        }
+      ]
+    },
+    "bigrock": {
+      "checked": "2026-11-20",
+      "status": "confirmation-required",
+      "note": "Current global .com product availability and specifications could not be fully confirmed. Listed services remain marked for confirmation.",
+      "services": [
+        {
+          "key": "linux-shared-hosting",
+          "name": "Linux shared hosting",
+          "text": "Documented Linux hosting; confirm current global plans and panel access.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "windows-shared-hosting",
+          "name": "Windows shared hosting",
+          "text": "Windows hosting is described in the linked source. Ask for the current global plan and any software-licence costs.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "windows",
+            "shared"
+          ],
+          "group": "servers",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "linux-reseller-hosting",
+          "name": "Linux reseller hosting",
+          "text": "Documented reseller accounts; global order details need confirmation.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "windows-reseller-hosting",
+          "name": "Windows reseller hosting",
+          "text": "Listed in the older official .com catalogue; confirm current global availability.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "reseller",
+            "windows"
+          ],
+          "group": "hosting",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "wordpress-hosting",
+          "name": "WordPress hosting",
+          "text": "Documented WordPress hosting; current global specifications need confirmation.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "vps-and-managed-vps",
+          "name": "VPS and managed VPS",
+          "text": "Documented virtual-server products; request a current global quote.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Documented dedicated-server category; current global availability needs confirmation.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "cloud-hosting",
+          "name": "Cloud hosting",
+          "text": "Documented in the reviewer catalogue; confirm the exact current global service.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "cloud"
+          ],
+          "group": "servers",
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "The official .com catalogue lists domain registration. Confirm the selected global order.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "business-email",
+          "name": "Business email",
+          "text": "Business email appears in the .com catalogue; confirm current global terms.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "Certificate services are documented; request current global details.",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "diy-website-builder",
+          "name": "DIY website builder",
+          "text": "An older official .com listing; confirm whether a current global order is available.",
+          "url": "https://www.bigrock.com/website-builder.php",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        },
+        {
+          "key": "website-design-services",
+          "name": "Website design services",
+          "text": "An older official .com design-service listing; confirm current availability.",
+          "url": "https://www.bigrock.com/website-design/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php",
+          "sourceType": "Documented service; global offer unconfirmed"
+        }
+      ]
+    },
+    "bluehost": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "shared-web-hosting",
+          "name": "Shared web hosting",
+          "text": "The standard website-hosting range compared in this review.",
+          "url": "https://www.bluehost.com/web-hosting",
+          "categories": [
+            "shared"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/web-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-wordpress-hosting",
+          "name": "Managed WordPress hosting",
+          "text": "A WordPress-focused service with its own plan features.",
+          "url": "https://www.bluehost.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/wordpress-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "woocommerce-hosting",
+          "name": "WooCommerce hosting",
+          "text": "Hosting and store tools for WooCommerce websites.",
+          "url": "https://www.bluehost.com/woocommerce-hosting",
+          "categories": [
+            "wordpress",
+            "ecommerce"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/woocommerce-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "wordpress-cloud-hosting",
+          "name": "WordPress cloud hosting",
+          "text": "A managed cloud-hosting range for WordPress websites.",
+          "url": "https://www.bluehost.com/cloud-hosting",
+          "categories": [
+            "cloud",
+            "wordpress"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/cloud-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "agency-hosting",
+          "name": "Agency hosting",
+          "text": "Client-site management for agencies; it is not automatically a WHM resale account.",
+          "url": "https://www.bluehost.com/agency-hosting",
+          "categories": [
+            "reseller",
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/agency-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "self-managed-vps",
+          "name": "Self-managed VPS",
+          "text": "Virtual servers where customers manage the server environment.",
+          "url": "https://www.bluehost.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-vps-with-cpanel",
+          "name": "Managed VPS with cPanel",
+          "text": "Managed virtual servers with cPanel and WHM listed.",
+          "url": "https://www.bluehost.com/vps-hosting/managed",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/managed",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "virtual-dedicated-servers-vds",
+          "name": "Virtual dedicated servers (VDS)",
+          "text": "Virtual dedicated servers, distinct from physical dedicated hardware.",
+          "url": "https://www.bluehost.com/vds-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Physical-server hosting with its own hardware and service options.",
+          "url": "https://www.bluehost.com/dedicated-hosting",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/dedicated-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-private-cloud",
+          "name": "Managed private cloud",
+          "text": "A managed private-cloud service separate from shared hosting.",
+          "url": "https://www.bluehost.com/private-cloud",
+          "categories": [
+            "cloud"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "docker-hosting",
+          "name": "Docker hosting",
+          "text": "VPS hosting marketed for Docker and container workloads.",
+          "url": "https://www.bluehost.com/vps-hosting/docker",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/docker",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "agent-hosting",
+          "name": "Agent hosting",
+          "text": "A service category for deploying and running AI agents.",
+          "url": "https://www.bluehost.com/agent-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/agent-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "name": "n8n VPS hosting",
+          "text": "Virtual-server hosting for self-hosted n8n workflows.",
+          "url": "https://www.bluehost.com/vps-hosting/n8n",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/n8n",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "openclaw-vps-hosting",
+          "name": "OpenClaw VPS hosting",
+          "text": "Virtual-server hosting for OpenClaw.",
+          "url": "https://www.bluehost.com/vps-hosting/openclaw",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/openclaw",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hermes-agent-vps-hosting",
+          "name": "Hermes Agent VPS hosting",
+          "text": "Virtual-server hosting for Hermes agents.",
+          "url": "https://www.bluehost.com/vps-hosting/hermes-agent",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/hermes-agent",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "claude-code-hosting",
+          "name": "Claude Code hosting",
+          "text": "A VPS offering marketed for running Claude Code.",
+          "url": "https://www.bluehost.com/vps-hosting/claude-code",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/claude-code",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "gatorclaw-hosting",
+          "name": "GatorClaw hosting",
+          "text": "A hosting offer for GatorClaw automation.",
+          "url": "https://www.bluehost.com/vps-hosting/gatorclaw",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/gatorclaw",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "enterprise-wordpress-hosting",
+          "name": "Enterprise WordPress hosting",
+          "text": "Enterprise hosting listed separately from standard WordPress plans.",
+          "url": "https://www.bluehost.com/enterprise",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/enterprise",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "professional-email",
+          "name": "Professional email",
+          "text": "Business mailbox plans with separate subscription terms.",
+          "url": "https://www.bluehost.com/professional-email",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/professional-email",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "google-workspace",
+          "name": "Google Workspace",
+          "text": "Google Workspace subscriptions offered through Bluehost.",
+          "url": "https://www.bluehost.com/google-workspace",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/google-workspace",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-website-and-app-builder",
+          "name": "AI website and app builder",
+          "text": "An AI-assisted builder for websites and applications.",
+          "url": "https://www.bluehost.com/ai-builder",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-store",
+          "name": "AI Store",
+          "text": "An AI-assisted online-store product.",
+          "url": "https://www.bluehost.com/ai-store",
+          "categories": [
+            "builders",
+            "ecommerce"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-store",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-all-access-pack",
+          "name": "AI All-Access Pack",
+          "text": "An AI subscription bundle, not a web-hosting capacity plan.",
+          "url": "https://www.bluehost.com/all-access",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/all-access",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-suite",
+          "name": "AI Suite",
+          "text": "A collection of AI business tools; check the selected subscription.",
+          "url": "https://www.bluehost.com/ai-suite",
+          "categories": [
+            "applications",
+            "professional"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-suite",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-gateway",
+          "name": "AI Gateway",
+          "text": "An API gateway for AI-model access.",
+          "url": "https://www.bluehost.com/ai-gateway",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-gateway",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "mcp-integration",
+          "name": "MCP integration",
+          "text": "Developer tools for working with hosting and domains from AI clients.",
+          "url": "https://www.bluehost.com/mcp",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/mcp",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-receptionist",
+          "name": "AI Receptionist",
+          "text": "An AI-assisted receptionist and lead-handling product.",
+          "url": "https://www.bluehost.com/ai-receptionist",
+          "categories": [
+            "applications",
+            "professional"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-receptionist",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "yoast-seo",
+          "name": "Yoast SEO",
+          "text": "WordPress SEO software offered separately from hosting capacity.",
+          "url": "https://www.bluehost.com/yoast-seo",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/yoast-seo",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-security",
+          "name": "Website security",
+          "text": "Website protection and malware-related tools.",
+          "url": "https://www.bluehost.com/website-security",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/website-security",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-backup",
+          "name": "Website backup",
+          "text": "A service for saving website copies. Check what it copies, how long copies are kept and how to get your site back.",
+          "url": "https://www.bluehost.com/website-backup",
+          "categories": [
+            "storage",
+            "security"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/website-backup",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "Certificate products separate from any included plan certificate.",
+          "url": "https://www.bluehost.com/ssl-certificates",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ssl-certificates",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-design",
+          "name": "Website design",
+          "text": "Professional website design services.",
+          "url": "https://www.bluehost.com/website-design-services",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/website-design-services",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-design-and-seo",
+          "name": "Website design and SEO",
+          "text": "A managed website and SEO service.",
+          "url": "https://www.bluehost.com/full-service-seo",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/full-service-seo",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "digital-marketing-services",
+          "name": "Digital marketing services",
+          "text": "Marketing services with a separate scope of work.",
+          "url": "https://www.bluehost.com/digital-marketing-services",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/digital-marketing-services",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-growth-with-ai-tools",
+          "name": "Managed growth with AI tools",
+          "text": "A managed growth service using AI-assisted tools.",
+          "url": "https://www.bluehost.com/managed-growth-with-ai-tools",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/managed-growth-with-ai-tools",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "wordpress-live-support",
+          "name": "WordPress Live support",
+          "text": "Additional WordPress support services.",
+          "url": "https://www.bluehost.com/wordpress-support-services",
+          "categories": [
+            "professional",
+            "wordpress"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/wordpress-support-services",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain-name registration and search services.",
+          "url": "https://www.bluehost.com/domains",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domains",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-transfer",
+          "name": "Domain transfer",
+          "text": "Transfer services for eligible domain names.",
+          "url": "https://www.bluehost.com/domain-transfer",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domain-transfer",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "premium-domains",
+          "name": "Premium domains",
+          "text": "Premium-domain purchasing options.",
+          "url": "https://www.bluehost.com/premium-domains",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/premium-domains",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-privacy",
+          "name": "Domain privacy",
+          "text": "Domain privacy and protection terms depend on the selected domain.",
+          "url": "https://www.bluehost.com/domain-privacy",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domain-privacy",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-expiration-protection",
+          "name": "Domain expiration protection",
+          "text": "An optional service for domain-expiration protection.",
+          "url": "https://www.bluehost.com/domain-protection",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domain-protection",
+          "sourceType": "Official product page"
+        }
+      ]
+    },
+    "dreamhost": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "shared-web-hosting",
+          "name": "Shared web hosting",
+          "text": "The Launch, Growth and Scale range compared in this review.",
+          "url": "https://www.dreamhost.com/hosting/web-hosting/",
+          "categories": [
+            "shared"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/web-hosting/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "wordpress-hosting",
+          "name": "WordPress hosting",
+          "text": "Hosting offered for WordPress websites.",
+          "url": "https://www.dreamhost.com/wordpress/",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/wordpress/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dreampress-managed-wordpress",
+          "name": "DreamPress managed WordPress",
+          "text": "A managed WordPress service running on DreamHost’s cloud systems.",
+          "url": "https://www.dreamhost.com/wordpress/managed/",
+          "categories": [
+            "wordpress",
+            "cloud"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/wordpress/managed/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "online-store-hosting",
+          "name": "Online store hosting",
+          "text": "An online-store service with its own tools and plan requirements.",
+          "url": "https://www.dreamhost.com/hosting/online-store/",
+          "categories": [
+            "ecommerce"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/online-store/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-vps",
+          "name": "Managed VPS",
+          "text": "Virtual servers with a defined management service.",
+          "url": "https://www.dreamhost.com/hosting/managed-vps/",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/managed-vps/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "self-managed-vps",
+          "name": "Self-managed VPS",
+          "text": "Virtual servers with greater customer administration responsibility.",
+          "url": "https://www.dreamhost.com/hosting/vps/",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Physical-server hosting with its own hardware options.",
+          "url": "https://www.dreamhost.com/hosting/dedicated/",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/dedicated/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dreamcompute-cloud-servers",
+          "name": "DreamCompute cloud servers",
+          "text": "Cloud computing with customer-managed virtual machines.",
+          "url": "https://help.dreamhost.com/hc/en-us/articles/115001728332-DreamCompute-FAQs",
+          "categories": [
+            "cloud",
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://help.dreamhost.com/hc/en-us/articles/115001728332-DreamCompute-FAQs",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dreamobjects-object-storage",
+          "name": "DreamObjects object storage",
+          "text": "Object storage; a backup workflow must be configured separately.",
+          "url": "https://help.dreamhost.com/hc/en-us/articles/360001331446-Cloud-FAQs",
+          "categories": [
+            "storage",
+            "cloud"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://help.dreamhost.com/hc/en-us/articles/360001331446-Cloud-FAQs",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "name": "n8n VPS hosting",
+          "text": "Virtual-server hosting for n8n automation.",
+          "url": "https://www.dreamhost.com/hosting/vps/n8n/",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/n8n/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "openclaw-vps-hosting",
+          "name": "OpenClaw VPS hosting",
+          "text": "Virtual-server hosting for OpenClaw agents.",
+          "url": "https://www.dreamhost.com/hosting/vps/openclaw/",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/openclaw/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hermes-agent-hosting",
+          "name": "Hermes Agent hosting",
+          "text": "Virtual-server hosting for Hermes agents.",
+          "url": "https://www.dreamhost.com/hosting/vps/hermes-agent/",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/hermes-agent/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "remixer-website-and-app-builder",
+          "name": "Remixer website and app builder",
+          "text": "A website and app builder with its own hosting subscription.",
+          "url": "https://www.dreamhost.com/remixer-website-builder/",
+          "categories": [
+            "builders",
+            "applications",
+            "ecommerce"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/remixer-website-builder/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "professional-email",
+          "name": "Professional email",
+          "text": "Standalone business-email subscriptions.",
+          "url": "https://www.dreamhost.com/products/email/",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/products/email/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "google-workspace",
+          "name": "Google Workspace",
+          "text": "Workspace email and collaboration subscriptions.",
+          "url": "https://www.dreamhost.com/products/email/google-workspace/",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/products/email/google-workspace/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain registrations sold separately or subject to plan-specific offers.",
+          "url": "https://www.dreamhost.com/domains/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/domains/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-transfer",
+          "name": "Domain transfer",
+          "text": "Domain transfer services for eligible extensions.",
+          "url": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-privacy",
+          "name": "Domain privacy",
+          "text": "Privacy protection for eligible domain registrations.",
+          "url": "https://www.dreamhost.com/features/private-registration/",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/features/private-registration/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "bunny-cdn",
+          "name": "Bunny CDN",
+          "text": "A content-delivery option; check the product and tier that includes it.",
+          "url": "https://www.dreamhost.com/features/cdn/",
+          "categories": [
+            "performance"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/features/cdn/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-design",
+          "name": "Website design",
+          "text": "Professional website design services.",
+          "url": "https://www.dreamhost.com/pro-services/design/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/design/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-management",
+          "name": "Website management",
+          "text": "A separate service for website maintenance tasks.",
+          "url": "https://www.dreamhost.com/pro-services/management/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/management/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "custom-development",
+          "name": "Custom development",
+          "text": "Custom website development with an agreed scope of work.",
+          "url": "https://www.dreamhost.com/pro-services/development/",
+          "categories": [
+            "professional",
+            "applications"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/development/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "seo-and-marketing-services",
+          "name": "SEO and marketing services",
+          "text": "SEO, social and other marketing services.",
+          "url": "https://www.dreamhost.com/pro-services/marketing/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/marketing/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-business-advisor",
+          "name": "AI Business Advisor",
+          "text": "An AI-assisted business-planning tool listed in the hosting platform.",
+          "url": "https://www.dreamhost.com/features/business-advisor/",
+          "categories": [
+            "professional",
+            "applications"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/features/business-advisor/",
+          "sourceType": "Official product page"
+        }
+      ]
+    },
+    "godaddy": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "shared-web-hosting-with-cpanel",
+          "name": "Shared web hosting with cPanel",
+          "text": "Standard web hosting currently lists cPanel. WordPress has a separate panel.",
+          "url": "https://www.godaddy.com/en/hosting/web-hosting",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/web-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-wordpress",
+          "name": "Managed WordPress",
+          "text": "A managed WordPress product separate from standard web hosting.",
+          "url": "https://www.godaddy.com/en/hosting/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/wordpress-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "vps-hosting",
+          "name": "VPS hosting",
+          "text": "Virtual servers with Linux or Windows and optional panel choices.",
+          "url": "https://www.godaddy.com/en/hosting/vps-hosting",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "windows-vps",
+          "name": "Windows VPS",
+          "text": "The VPS product lists Windows Server and Plesk options.",
+          "url": "https://www.godaddy.com/en/hosting/vps-hosting",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "node-js-hosting",
+          "name": "Node.js hosting",
+          "text": "A separate service for deploying Node.js applications.",
+          "url": "https://www.godaddy.com/en/hosting/nodejs",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/nodejs",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-builder",
+          "name": "Website builder",
+          "text": "A website-building service with its own subscriptions.",
+          "url": "https://www.godaddy.com/en/websites/website-builder",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/websites/website-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "online-store-builder",
+          "name": "Online store builder",
+          "text": "Store-building tools for products, services and bookings.",
+          "url": "https://www.godaddy.com/en/websites/online-store",
+          "categories": [
+            "builders",
+            "ecommerce"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/websites/online-store",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "airo-ai-builder",
+          "name": "Airo AI builder",
+          "text": "An AI-assisted builder for websites and web apps.",
+          "url": "https://www.godaddy.com/en/airo/ai-builder",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/airo/ai-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "professional-business-email",
+          "name": "Professional business email",
+          "text": "Business-email plans with their own mailbox and subscription terms.",
+          "url": "https://www.godaddy.com/en/email/professional-business-email",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/email/professional-business-email",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain search and registration services.",
+          "url": "https://www.godaddy.com/en/domains",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/domains",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-transfer",
+          "name": "Domain transfer",
+          "text": "Transfer services for eligible domain names.",
+          "url": "https://www.godaddy.com/en/domains/domain-transfer",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/domains/domain-transfer",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-auctions",
+          "name": "Domain auctions",
+          "text": "A separate marketplace for domain auctions.",
+          "url": "https://auctions.godaddy.com/beta",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://auctions.godaddy.com/beta",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-value-appraisal",
+          "name": "Domain value appraisal",
+          "text": "A domain-estimation tool; it is not a guaranteed selling price.",
+          "url": "https://www.godaddy.com/en/domain-value-appraisal",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/domain-value-appraisal",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "discount-domain-club",
+          "name": "Discount Domain Club",
+          "text": "A domain membership listed in the global navigation.",
+          "url": "https://www.godaddy.com/en",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "Certificate products with separate validation and renewal terms.",
+          "url": "https://www.godaddy.com/en/web-security/ssl-certificate",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/web-security/ssl-certificate",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-design-services",
+          "name": "Website design services",
+          "text": "Professional website design with an agreed scope.",
+          "url": "https://www.godaddy.com/en/websites/web-design",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/websites/web-design",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "digital-marketing-tools",
+          "name": "Digital marketing tools",
+          "text": "Tools for email, social media and search visibility.",
+          "url": "https://www.godaddy.com/en/online-marketing/digital-marketing",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/online-marketing/digital-marketing",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-seo-services",
+          "name": "Managed SEO services",
+          "text": "A separate managed SEO service.",
+          "url": "https://www.godaddy.com/en/online-marketing/seo-services",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/online-marketing/seo-services",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-digital-marketing",
+          "name": "Managed digital marketing",
+          "text": "Managed marketing services listed in the global navigation.",
+          "url": "https://www.godaddy.com/en",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "logo-maker",
+          "name": "Logo maker",
+          "text": "A logo-creation tool, separate from a hosting plan.",
+          "url": "https://www.godaddy.com/en/logo-maker",
+          "categories": [
+            "professional",
+            "builders"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/logo-maker",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "conversations-unified-inbox",
+          "name": "Conversations unified inbox",
+          "text": "A tool for bringing business messages into one inbox.",
+          "url": "https://www.godaddy.com/en/conversations",
+          "categories": [
+            "professional",
+            "email"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/conversations",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-security",
+          "name": "Website Security",
+          "text": "Malware scanning, cleanup and a web application firewall are listed. CDN and backup coverage depend on the selected plan.",
+          "url": "https://www.godaddy.com/en/web-security/website-security",
+          "categories": [
+            "security",
+            "performance",
+            "storage"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/web-security/website-security",
+          "sourceType": "Official .com product page"
+        },
+        {
+          "key": "reseller-program",
+          "name": "Reseller storefront programme",
+          "text": "Sell domains, hosting and other products through a branded storefront. This is a product-resale programme; confirm its account model rather than assuming WHM reseller hosting.",
+          "url": "https://www.godaddy.com/en/reseller-program",
+          "categories": [
+            "reseller"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/reseller-program",
+          "sourceType": "Official .com product page"
+        }
+      ]
+    },
+    "hosting": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "hosting-panel-shared-hosting",
+          "name": "Hosting Panel shared hosting",
+          "text": "The standard Starter, Pro and Max family uses the Hosting Panel.",
+          "url": "https://hosting.com/hosting/",
+          "categories": [
+            "shared"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cpanel-shared-hosting",
+          "name": "cPanel shared hosting",
+          "text": "A separate cPanel product; do not use the standard-panel quote for it.",
+          "url": "https://hosting.com/hosting/cpanel-hosting/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/cpanel-hosting/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-wordpress",
+          "name": "Managed WordPress",
+          "text": "Managed hosting specifically for WordPress.",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "woocommerce-hosting",
+          "name": "WooCommerce hosting",
+          "text": "A WooCommerce-focused hosting service.",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+          "categories": [
+            "wordpress",
+            "ecommerce"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "enhance-reseller-hosting",
+          "name": "Enhance reseller hosting",
+          "text": "Reseller hosting using the Enhance dashboard. It lets you offer hosting under your own brand.",
+          "url": "https://hosting.com/hosting/resellers/",
+          "categories": [
+            "reseller"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://hosting.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "cpanel-reseller-hosting",
+          "name": "cPanel reseller hosting",
+          "text": "A separate reseller service using cPanel and WHM.",
+          "url": "https://hosting.com/hosting/cpanel-reseller-hosting/",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/cpanel-reseller-hosting/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cloud-servers",
+          "name": "Cloud servers",
+          "text": "Cloud-server products with separate capacity and pricing.",
+          "url": "https://hosting.com/hosting/servers/",
+          "categories": [
+            "cloud",
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://hosting.com/",
+          "sourceType": "Official .com catalogue"
+        },
+        {
+          "key": "managed-linux-vps",
+          "name": "Managed Linux VPS",
+          "text": "Managed Linux virtual servers.",
+          "url": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "unmanaged-linux-vps",
+          "name": "Unmanaged Linux VPS",
+          "text": "Linux virtual servers managed by the customer.",
+          "url": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Dedicated hardware with a separate order and management scope.",
+          "url": "https://hosting.com/hosting/dedicated-servers/",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/dedicated-servers/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-application-hosting",
+          "name": "AI application hosting",
+          "text": "Hosting for applications built with AI tools.",
+          "url": "https://hosting.com/hosting/platforms/ai-application-hosting/",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/ai-application-hosting/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-builder",
+          "name": "Website builder",
+          "text": "Website-building options listed separately from server hosting.",
+          "url": "https://hosting.com/build-a-website/",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://hosting.com/build-a-website/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "wp-rocket",
+          "name": "WP Rocket",
+          "text": "Software that helps WordPress reuse saved pages and improve delivery. Check which licence and features the chosen plan includes.",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/wp-rocket/",
+          "categories": [
+            "performance",
+            "wordpress"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/wp-rocket/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "wordpress-maintenance",
+          "name": "WordPress maintenance",
+          "text": "A maintenance service with its own covered tasks.",
+          "url": "https://hosting.com/security/maintenance-for-wordpress/",
+          "categories": [
+            "professional",
+            "wordpress",
+            "security"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://hosting.com/security/maintenance-for-wordpress/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain-name registration services.",
+          "url": "https://hosting.com/domains/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://hosting.com/domains/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-transfer",
+          "name": "Domain transfer",
+          "text": "Transfer services for eligible domain names.",
+          "url": "https://hosting.com/domains/domain-transfer/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://hosting.com/domains/domain-transfer/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "Certificate services with separate coverage and terms.",
+          "url": "https://hosting.com/security/ssl-certificates/",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://hosting.com/security/ssl-certificates/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-migration",
+          "name": "Website migration",
+          "text": "Migration assistance; confirm which accounts and data are covered.",
+          "url": "https://hosting.com/hosting/free-website-migration/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/free-website-migration/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "marketing-suite",
+          "name": "Marketing Suite",
+          "text": "SEO, advertising and visibility tools; ad spend has separate terms.",
+          "url": "https://hosting.com/grow/marketing-suite/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://hosting.com/grow/marketing-suite/",
+          "sourceType": "Official product page"
+        }
+      ]
+    },
+    "hostinger": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Original service catalogue checked 20 November 2026. Seven additional services and developer tools were verified on official .com pages on 21 November; those entries show their own dates. Products and included tools can have different billing models.",
+      "services": [
+        {
+          "key": "shared-web-hosting",
+          "name": "Shared web hosting",
+          "text": "The website-hosting service compared in the dated plan tables.",
+          "url": "https://www.hostinger.com/web-hosting",
+          "categories": [
+            "shared"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/web-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-wordpress",
+          "name": "Managed WordPress",
+          "text": "Hosting offered for WordPress websites.",
+          "url": "https://www.hostinger.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/wordpress-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-woocommerce",
+          "name": "Managed WooCommerce",
+          "text": "A WooCommerce-focused hosting service.",
+          "url": "https://www.hostinger.com/woocommerce-hosting",
+          "categories": [
+            "wordpress",
+            "ecommerce"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/woocommerce-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cloud-hosting",
+          "name": "Cloud hosting",
+          "text": "Managed website cloud hosting, distinct from VPS administration.",
+          "url": "https://www.hostinger.com/cloud-hosting",
+          "categories": [
+            "cloud"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/cloud-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "agency-hosting",
+          "name": "Agency hosting",
+          "text": "Client-site management for agencies; check the account and branding model.",
+          "url": "https://www.hostinger.com/pro",
+          "categories": [
+            "reseller"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/pro",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "vps-hosting",
+          "name": "VPS hosting",
+          "text": "Virtual-server plans with separate resources and administration.",
+          "url": "https://www.hostinger.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "web-apps-hosting",
+          "name": "Web apps hosting",
+          "text": "A service for deploying supported web applications.",
+          "url": "https://www.hostinger.com/web-apps-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/web-apps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "application-catalogue",
+          "name": "Application catalogue",
+          "text": "Ready-made app setups for supported VPS plans. Check who keeps the app and server updated.",
+          "url": "https://www.hostinger.com/applications",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/applications",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-openclaw",
+          "name": "Managed OpenClaw",
+          "text": "A managed OpenClaw service, separate from a raw VPS plan.",
+          "url": "https://www.hostinger.com/managed-openclaw",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/managed-openclaw",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-hermes-agent",
+          "name": "Managed Hermes Agent",
+          "text": "A managed service for Hermes agents.",
+          "url": "https://www.hostinger.com/managed-hermes-agent",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/managed-hermes-agent",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "self-hosted-n8n",
+          "name": "Self-hosted n8n",
+          "text": "A service for running n8n workflows.",
+          "url": "https://www.hostinger.com/self-hosted-n8n",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/self-hosted-n8n",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-automation-apps",
+          "name": "AI automation apps",
+          "text": "Hosted automation-app options with their own plan terms.",
+          "url": "https://www.hostinger.com/ai-automation-apps",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-automation-apps",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hostinger-agent",
+          "name": "Hostinger Agent",
+          "text": "An AI business-assistant product.",
+          "url": "https://www.hostinger.com/hostinger-agent",
+          "categories": [
+            "applications",
+            "professional"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/hostinger-agent",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "agentic-mail",
+          "name": "Agentic Mail",
+          "text": "Email tools designed for agents and automated workflows.",
+          "url": "https://www.hostinger.com/agentic-mail",
+          "categories": [
+            "email",
+            "applications"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/agentic-mail",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-website-builder",
+          "name": "AI website builder",
+          "text": "An AI-assisted website-building service.",
+          "url": "https://www.hostinger.com/ai-website-builder",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-website-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-app-builder",
+          "name": "AI app builder",
+          "text": "An AI-assisted tool for creating web applications.",
+          "url": "https://www.hostinger.com/ai-builder/ai-app-builder",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-builder/ai-app-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "booking-website-builder",
+          "name": "Booking website builder",
+          "text": "Website-building tools for bookings and payments.",
+          "url": "https://www.hostinger.com/booking-website-builder",
+          "categories": [
+            "builders",
+            "ecommerce"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/booking-website-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ecommerce-platform",
+          "name": "Ecommerce platform",
+          "text": "A separate product for building and running an online store.",
+          "url": "https://www.hostinger.com/ecommerce",
+          "categories": [
+            "ecommerce",
+            "builders"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ecommerce",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "business-email",
+          "name": "Business email",
+          "text": "Business mailbox subscriptions.",
+          "url": "https://www.hostinger.com/business-email",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/business-email",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "google-workspace",
+          "name": "Google Workspace",
+          "text": "Workspace email and collaboration subscriptions.",
+          "url": "https://www.hostinger.com/google-workspace",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/google-workspace",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "email-marketing",
+          "name": "Email marketing",
+          "text": "Email-campaign tools with their own subscription terms.",
+          "url": "https://www.hostinger.com/email-marketing",
+          "categories": [
+            "professional",
+            "email"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/email-marketing",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain-name registration services.",
+          "url": "https://www.hostinger.com/domains",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/domains",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-transfer",
+          "name": "Domain transfer",
+          "text": "Transfers for eligible domain names.",
+          "url": "https://www.hostinger.com/transfer-domain",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/transfer-domain",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "premium-domains",
+          "name": "Premium domains",
+          "text": "Premium-domain purchasing options.",
+          "url": "https://www.hostinger.com/premium-domains",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/premium-domains",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-migration",
+          "name": "Website migration",
+          "text": "Website migration assistance; check eligibility and scope.",
+          "url": "https://www.hostinger.com/website-migration",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/website-migration",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "minecraft-vps-hosting",
+          "name": "Minecraft VPS hosting",
+          "text": "Virtual-server hosting marketed for Minecraft.",
+          "url": "https://www.hostinger.com/vps/minecraft-hosting",
+          "categories": [
+            "gaming",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/vps/minecraft-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hermes-agent-vps-template",
+          "name": "Hermes Agent VPS template",
+          "text": "A VPS application template, separate from the managed Hermes service.",
+          "url": "https://www.hostinger.com/applications/hermes-agent",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/applications/hermes-agent",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "paperclip-vps-template",
+          "name": "Paperclip VPS template",
+          "text": "A ready-made Paperclip setup in the VPS app list. The app and server still need updates and backups.",
+          "url": "https://www.hostinger.com/applications/paperclip",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/applications/paperclip",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hostinger-headless",
+          "name": "Hostinger Headless",
+          "text": "Backend and hosting services for AI-built projects.",
+          "url": "https://www.hostinger.com/headless",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/headless",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hostinger-connector",
+          "name": "Hostinger Connector",
+          "text": "An integration for building sites and managing hosting from coding tools.",
+          "url": "https://www.hostinger.com/connector",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/connector",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "mail-api-and-cli",
+          "name": "Mail API and CLI",
+          "text": "Developer tools for sending and managing email.",
+          "url": "https://www.hostinger.com/mail-api",
+          "categories": [
+            "email",
+            "applications"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/mail-api",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "drag-and-drop-website-builder",
+          "name": "Drag-and-drop website builder",
+          "text": "A visual website builder with its own product terms.",
+          "url": "https://www.hostinger.com/website-builder",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/website-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-cloning-tool",
+          "name": "Website cloning tool",
+          "text": "An AI-assisted website recreation tool.",
+          "url": "https://www.hostinger.com/ai-builder/website-cloner",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-builder/website-cloner",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-game-maker",
+          "name": "AI game maker",
+          "text": "A game-building tool, distinct from hosting a multiplayer game server.",
+          "url": "https://www.hostinger.com/ai-builder/game-maker",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-builder/game-maker",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "logo-maker",
+          "name": "Logo maker",
+          "text": "A logo-creation tool listed in the global catalogue.",
+          "url": "https://www.hostinger.com/logo-maker",
+          "categories": [
+            "professional",
+            "builders"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/logo-maker",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ai-managed-vps",
+          "name": "AI-managed VPS",
+          "text": "VPS plans with an AI helper for setup, server commands and troubleshooting. This help comes with the VPS; it is not a separate physical server.",
+          "url": "https://www.hostinger.com/ai-managed-vps",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-managed-vps",
+          "sourceType": "Official .com product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "gpu-hosting",
+          "name": "GPU hosting",
+          "text": "Rent cloud graphics-processing power for AI, rendering and other computing work. Check the hardware, usage charges and limits.",
+          "url": "https://www.hostinger.com/gpu-hosting",
+          "categories": [
+            "cloud",
+            "applications"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/gpu-hosting",
+          "sourceType": "Official .com product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "managed-node-js-hosting",
+          "name": "Managed Node.js hosting",
+          "text": "Hosting for Node.js apps with tools to publish changes and connect a database. The provider handles agreed server work; check the tasks included.",
+          "url": "https://www.hostinger.com/nodejs-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/nodejs-hosting",
+          "sourceType": "Official .com product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "hostinger-cli",
+          "name": "Hostinger CLI",
+          "text": "A command-line tool for managing supported Hostinger services. You type commands instead of clicking through the dashboard.",
+          "url": "https://docs.hostinger.com/api-reference/cli",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://docs.hostinger.com/api-reference/cli",
+          "sourceType": "Official .com technical documentation",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "hostinger-preview",
+          "name": "Hostinger Preview",
+          "text": "A tool that shares a temporary link to an app running on your own computer. It has usage limits and is separate from publishing a hosted website.",
+          "url": "https://www.hostinger.com/preview",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/preview",
+          "sourceType": "Official .com product page",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "hostinger-sdk",
+          "name": "Hostinger SDKs",
+          "text": "Ready-made PHP, Python and TypeScript tools for connecting software to Hostinger. Email uses separate connection tools.",
+          "url": "https://docs.hostinger.com/api-reference/sdks",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://docs.hostinger.com/api-reference/sdks",
+          "sourceType": "Official .com technical documentation",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "ai-router",
+          "name": "Hostinger AI Router",
+          "text": "One software connection to supported AI models. It uses credits for billing and can switch to another model when needed.",
+          "url": "https://www.hostinger.com/ai-router",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-router",
+          "sourceType": "Official .com product page",
+          "checked": "2026-11-21"
+        }
+      ]
+    },
+    "namecheap": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "cpanel-shared-hosting",
+          "name": "cPanel shared hosting",
+          "text": "The Stellar shared-hosting family uses cPanel.",
+          "url": "https://www.namecheap.com/hosting/shared/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/shared/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "easywp-managed-wordpress",
+          "name": "EasyWP managed WordPress",
+          "text": "Managed WordPress on Namecheap’s cloud platform, with its own dashboard.",
+          "url": "https://www.namecheap.com/wordpress/",
+          "categories": [
+            "wordpress",
+            "cloud"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/wordpress/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "reseller-hosting",
+          "name": "Reseller hosting",
+          "text": "Reseller hosting with separate account and resource limits.",
+          "url": "https://www.namecheap.com/hosting/reseller/",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/reseller/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "vps-hosting",
+          "name": "VPS hosting",
+          "text": "Virtual servers with optional cPanel or Webuzo and separate management choices.",
+          "url": "https://www.namecheap.com/hosting/vps/",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/vps/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Dedicated hardware with its own configuration and management options.",
+          "url": "https://www.namecheap.com/hosting/dedicated-servers/",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/dedicated-servers/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "private-email",
+          "name": "Private Email",
+          "text": "Business mailbox subscriptions separate from hosting-plan mailboxes.",
+          "url": "https://www.namecheap.com/hosting/email/",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/email/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "anti-spam-protection",
+          "name": "Anti-spam protection",
+          "text": "Email filtering and anti-spam services.",
+          "url": "https://www.namecheap.com/security/anti-spam-protection/",
+          "categories": [
+            "security",
+            "email"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/anti-spam-protection/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain search and registration services.",
+          "url": "https://www.namecheap.com/domains/domain-name-search/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/domains/domain-name-search/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-transfer",
+          "name": "Domain transfer",
+          "text": "Transfer services for eligible domain extensions.",
+          "url": "https://www.namecheap.com/domains/transfer/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/domains/transfer/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "premiumdns",
+          "name": "PremiumDNS",
+          "text": "A separate DNS-hosting service.",
+          "url": "https://www.namecheap.com/security/premiumdns/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/premiumdns/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "freedns",
+          "name": "FreeDNS",
+          "text": "A free DNS-hosting service with its own terms.",
+          "url": "https://www.namecheap.com/domains/freedns/",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/domains/freedns/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-privacy",
+          "name": "Domain privacy",
+          "text": "Privacy services for eligible domain registrations.",
+          "url": "https://www.namecheap.com/security/domain-privacy-service/",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/domain-privacy-service/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "Certificate products with their own validation and renewal terms.",
+          "url": "https://www.namecheap.com/security/ssl-certificates/",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/ssl-certificates/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-security",
+          "name": "Website security",
+          "text": "SiteLock website protection products.",
+          "url": "https://www.namecheap.com/security/protect-website/",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/protect-website/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hacked-website-recovery",
+          "name": "Hacked-website recovery",
+          "text": "A recovery service for affected websites.",
+          "url": "https://www.namecheap.com/security/fix-hacked-website/",
+          "categories": [
+            "security",
+            "professional"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/fix-hacked-website/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "supersonic-cdn",
+          "name": "Supersonic CDN",
+          "text": "A content-delivery service separate from the hosting account.",
+          "url": "https://www.namecheap.com/supersonic-cdn/",
+          "categories": [
+            "performance"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/supersonic-cdn/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "fastvpn",
+          "name": "FastVPN",
+          "text": "A VPN subscription, not a web-hosting plan.",
+          "url": "https://www.namecheap.com/vpn/",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/vpn/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cyber-insurance",
+          "name": "Cyber insurance",
+          "text": "A separate insurance offering subject to eligibility and policy terms.",
+          "url": "https://www.namecheap.com/cyber-insurance/",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/cyber-insurance/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "site-maker",
+          "name": "Site Maker",
+          "text": "A tool for creating a bio or business website.",
+          "url": "https://www.namecheap.com/visual/site-maker/",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/visual/site-maker/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "relate-marketing-suite",
+          "name": "Relate Marketing Suite",
+          "text": "Marketing software for social, SEO and reputation tasks.",
+          "url": "https://www.namecheap.com/relate/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/relate/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "business-starter-kit-us-only",
+          "name": "Business Starter Kit (US only)",
+          "text": "A US-focused business setup offer with separate eligibility and registration terms.",
+          "url": "https://www.namecheap.com/apps/business-starter-kit/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/apps/business-starter-kit/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "hosting-migration",
+          "name": "Hosting migration",
+          "text": "Transfer assistance for eligible websites and hosting accounts.",
+          "url": "https://www.namecheap.com/hosting/hosting-migrate-to-namecheap/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/hosting-migrate-to-namecheap/",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "logo-maker",
+          "name": "Logo Maker",
+          "text": "An online tool for creating a logo. Check export options and usage terms.",
+          "url": "https://www.namecheap.com/logo-maker/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/logo-maker/",
+          "sourceType": "Official .com product page"
+        },
+        {
+          "key": "business-card-maker",
+          "name": "Business Card Maker",
+          "text": "Design and order printed business cards. Printing, delivery and order charges are separate from hosting.",
+          "url": "https://www.namecheap.com/visual/card-maker/",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://www.namecheap.com/visual/card-maker/",
+          "sourceType": "Official .com product page"
+        }
+      ]
+    },
+    "ultahost": {
+      "checked": "2026-11-20",
+      "status": "catalogue-checked",
+      "note": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "services": [
+        {
+          "key": "shared-hosting",
+          "name": "Shared hosting",
+          "text": "The shared-hosting family compared in this review.",
+          "url": "https://ultahost.com/shared-hosting",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://ultahost.com/shared-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-wordpress",
+          "name": "Managed WordPress",
+          "text": "Hosting marketed for WordPress websites.",
+          "url": "https://ultahost.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://ultahost.com/wordpress-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "managed-vps",
+          "name": "Managed VPS",
+          "text": "Managed virtual servers with their own resource limits.",
+          "url": "https://ultahost.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "virtual-dedicated-servers-vds",
+          "name": "Virtual dedicated servers (VDS)",
+          "text": "A virtual-server product, distinct from physical dedicated servers.",
+          "url": "https://ultahost.com/vds-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/vds-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "dedicated-servers",
+          "name": "Dedicated servers",
+          "text": "Physical-server hosting with a separate hardware specification.",
+          "url": "https://ultahost.com/dedicated-hosting",
+          "categories": [
+            "dedicated"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/dedicated-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "windows-vps",
+          "name": "Windows VPS",
+          "text": "Windows virtual-server hosting.",
+          "url": "https://ultahost.com/windows-hosting",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/windows-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "mac-vps-hosting",
+          "name": "Mac VPS hosting",
+          "text": "A virtual-server service using macOS.",
+          "url": "https://ultahost.com/mac-vps-hosting",
+          "categories": [
+            "vps",
+            "applications"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/mac-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "linux-vps-hosting",
+          "name": "Linux VPS hosting",
+          "text": "Linux virtual-server hosting.",
+          "url": "https://ultahost.com/linux-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/linux-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "reseller-hosting",
+          "name": "Reseller hosting",
+          "text": "A reseller-hosting service with separate account and billing terms.",
+          "url": "https://ultahost.com/reseller-hosting",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://ultahost.com/reseller-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ecommerce-hosting",
+          "name": "eCommerce hosting",
+          "text": "Hosting marketed for online stores.",
+          "url": "https://ultahost.com/ecommerce-hosting",
+          "categories": [
+            "ecommerce"
+          ],
+          "group": "hosting",
+          "verification": "listed",
+          "source": "https://ultahost.com/ecommerce-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "email-hosting",
+          "name": "Email hosting",
+          "text": "Business-email hosting services.",
+          "url": "https://ultahost.com/email-hosting",
+          "categories": [
+            "email"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://ultahost.com/email-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "gaming-hosting",
+          "name": "Gaming hosting",
+          "text": "Game-hosting products with their own software and resource needs.",
+          "url": "https://ultahost.com/gaming-hosting",
+          "categories": [
+            "gaming"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/gaming-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "android-emulator-vps",
+          "name": "Android emulator VPS",
+          "text": "Virtual-server hosting marketed for Android emulators.",
+          "url": "https://ultahost.com/bluestacks-android-vps",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/bluestacks-android-vps",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "radio-hosting",
+          "name": "Radio hosting",
+          "text": "A service for internet-radio hosting.",
+          "url": "https://ultahost.com/internet-radio-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/internet-radio-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "crm-hosting",
+          "name": "CRM hosting",
+          "text": "Hosting marketed for customer-management applications.",
+          "url": "https://ultahost.com/crm-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/crm-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "social-network-hosting",
+          "name": "Social-network hosting",
+          "text": "Hosting marketed for social-community applications.",
+          "url": "https://ultahost.com/social-network-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/social-network-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "envato-script-hosting",
+          "name": "Envato script hosting",
+          "text": "Hosting for supported Envato scripts.",
+          "url": "https://ultahost.com/envato-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/envato-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "name": "n8n VPS hosting",
+          "text": "Virtual-server hosting for n8n workflows.",
+          "url": "https://ultahost.com/vps-n8n-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/vps-n8n-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "openclaw-hosting",
+          "name": "OpenClaw hosting",
+          "text": "A hosting service for OpenClaw agents.",
+          "url": "https://ultahost.com/openclaw-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/openclaw-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "node-js-hosting",
+          "name": "Node.js hosting",
+          "text": "A hosting service for Node.js applications.",
+          "url": "https://ultahost.com/nodejs-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/nodejs-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "php-hosting",
+          "name": "PHP hosting",
+          "text": "A hosting category for PHP applications.",
+          "url": "https://ultahost.com/php-hosting",
+          "categories": [
+            "applications"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/php-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "forex-vps-hosting",
+          "name": "Forex VPS hosting",
+          "text": "VPS hosting marketed for trading applications.",
+          "url": "https://ultahost.com/forex-vps-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "group": "apps",
+          "verification": "listed",
+          "source": "https://ultahost.com/forex-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "cyberpanel-vps-hosting",
+          "name": "CyberPanel VPS hosting",
+          "text": "A virtual-server option using CyberPanel.",
+          "url": "https://ultahost.com/cyberpanel-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/cyberpanel-vps-hosting",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ispmanager-vps-hosting",
+          "name": "ISPmanager VPS hosting",
+          "text": "A virtual-server option using ISPmanager.",
+          "url": "https://ultahost.com/vps-ispmanager",
+          "categories": [
+            "vps"
+          ],
+          "group": "servers",
+          "verification": "listed",
+          "source": "https://ultahost.com/vps-ispmanager",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "vibe-ai-website-builder",
+          "name": "Vibe AI website builder",
+          "text": "An AI-assisted website-building product.",
+          "url": "https://ultahost.com/ultabuilder",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://ultahost.com/ultabuilder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "drag-and-drop-website-builder",
+          "name": "Drag-and-drop website builder",
+          "text": "A visual website-building product.",
+          "url": "https://ultahost.com/website-builder",
+          "categories": [
+            "builders"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://ultahost.com/website-builder",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "domain-registration",
+          "name": "Domain registration",
+          "text": "Domain-name registration services.",
+          "url": "https://ultahost.com/domains",
+          "categories": [
+            "domains"
+          ],
+          "group": "business",
+          "verification": "listed",
+          "source": "https://ultahost.com/domains",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "ssl-certificates",
+          "name": "SSL certificates",
+          "text": "SSL certificate products with their own terms.",
+          "url": "https://ultahost.com/ssl",
+          "categories": [
+            "security"
+          ],
+          "group": "security",
+          "verification": "listed",
+          "source": "https://ultahost.com/ssl",
+          "sourceType": "Official product page"
+        },
+        {
+          "key": "website-migration",
+          "name": "Website migration",
+          "text": "Migration assistance; confirm eligibility and the data covered.",
+          "url": "https://ultahost.com/free-website-migration",
+          "categories": [
+            "professional"
+          ],
+          "group": "professional",
+          "verification": "listed",
+          "source": "https://ultahost.com/free-website-migration",
+          "sourceType": "Official product page"
+        }
+      ]
+    }
+  },
+  "latestAddition": "2026-11-21"
+}

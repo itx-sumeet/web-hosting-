@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-25",
+  "change": "Removed MilesWeb from all public website content and assets",
+  "companies": [
+    "bigcloudy",
+    "bigrock",
+    "bluehost",
+    "dreamhost",
+    "godaddy",
+    "hosting",
+    "hostinger",
+    "namecheap",
+    "ultahost"
+  ],
+  "pageCount": 39,
+  "removed": [
+    "review route and legacy URL",
+    "review template and logo",
+    "homepage and reviews cards",
+    "service-category provider listings",
+    "comparison options and embedded data",
+    "header search index",
+    "navigation and related-provider links",
+    "cross-provider citation"
+  ],
+  "validation": "npm test and npm run seo:audit passed; removed URLs return 404 with noindex",
+  "historicalEvidence": "Original research snapshots retained; checked facts and dates for the remaining providers are unchanged"
+}

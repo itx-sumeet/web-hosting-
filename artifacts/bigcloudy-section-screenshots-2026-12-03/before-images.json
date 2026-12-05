@@ -1,0 +1,116 @@
+{
+  "checked": "2026-12-01",
+  "scope": "Original BigCloudy product artwork served from verified .com asset URLs. The review uses static images with no regional price screenshots, browser mockups or image enlargement links. Earlier regional captures are retained only in historical artifacts.",
+  "hero": {
+    "file": "/images/bigcloudy/panel-dashboard.webp",
+    "width": 2400,
+    "height": 1650,
+    "kind": "interface",
+    "section": "hero",
+    "label": "BigCloudy Panel",
+    "alt": "BigCloudy Panel demonstration showing hosting accounts, websites, databases and server status with sample data.",
+    "caption": "Provider demonstration with sample data. Confirm which panel your plan includes. Image: BigCloudy.",
+    "sourcePage": "https://www.bigcloudy.com/",
+    "original": "https://www.bigcloudy.com/static/images/b-panel/admin-dashboard%402x.webp?v=4",
+    "sha256": "0c85c17bc01d5c25058f1911bb36e2bcc8f1795e7d43dc742b26d1b7c026b071"
+  },
+  "office": {
+    "file": "/images/bigcloudy/team-office-1.png",
+    "width": 1024,
+    "height": 683,
+    "alt": "BigCloudy team working at desks in an office, from the company's About page.",
+    "caption": "Inside BigCloudy’s office. Photograph published by BigCloudy.",
+    "sourcePage": "https://www.bigcloudy.com/about-us",
+    "original": "https://www.bigcloudy.com/static/images/about-us/story-office-1.png",
+    "sha256": "feca200810b22eeb2478c1fcf9a5c32885c90bedec4facd245cf77c8b458ea6b"
+  },
+  "team": {
+    "file": "/images/bigcloudy/team-office-2.png",
+    "width": 1024,
+    "height": 683,
+    "alt": "BigCloudy team at office workstations, from the company's About page.",
+    "caption": "Another view of BigCloudy’s team at work, from its About page.",
+    "sourcePage": "https://www.bigcloudy.com/about-us",
+    "original": "https://www.bigcloudy.com/static/images/about-us/story-office-2.png",
+    "sha256": "c9f1ca142a5953bd8393ee776328b190c8331925c4b0fbb66b45519b8d545975"
+  },
+  "panel": {
+    "file": "/images/bigcloudy/panel-dashboard.webp",
+    "width": 2400,
+    "height": 1650,
+    "kind": "interface",
+    "alt": "BigCloudy Panel demonstration showing hosting accounts, websites, databases and server status with sample data.",
+    "caption": "BigCloudy Panel demonstration from the provider’s website. It uses sample data; confirm which panel your plan includes.",
+    "sourcePage": "https://www.bigcloudy.com/",
+    "original": "https://www.bigcloudy.com/static/images/b-panel/admin-dashboard%402x.webp?v=4",
+    "sha256": "0c85c17bc01d5c25058f1911bb36e2bcc8f1795e7d43dc742b26d1b7c026b071"
+  },
+  "officeExterior": {
+    "file": "/images/bigcloudy/office-nashik.png",
+    "width": 728,
+    "height": 687,
+    "alt": "BigCloudy office exterior in Nashik, as shown on the company's About page.",
+    "caption": "Nashik office",
+    "sourcePage": "https://www.bigcloudy.com/about-us",
+    "original": "https://www.bigcloudy.com/static/images/about-us/hero-nashik.png",
+    "sha256": "7e420b69ad401da326000ea4e8ca1dc6c22961a8dd11aa424bb322639949c388"
+  },
+  "plans": {
+    "file": "/images/bigcloudy/cpanel-hosting.png",
+    "width": 404,
+    "height": 322,
+    "kind": "illustration",
+    "section": "plans",
+    "label": "Hosting control panel",
+    "alt": "BigCloudy cPanel hosting illustration showing website management tools.",
+    "caption": "Official product artwork. Check the panel included with your selected plan. Image: BigCloudy.",
+    "sourcePage": "https://www.bigcloudy.com/",
+    "original": "https://www.bigcloudy.com/static/images/com/webhosting/cpanel-hosting.png",
+    "sha256": "e1fb72193721b954ea66f8c09f3abcb037ed65f0a66fe2067aee0624c9148489"
+  },
+  "features": {
+    "kind": "gallery",
+    "section": "features",
+    "label": "Hosting tools",
+    "caption": "Original product illustrations from BigCloudy. Features and allowances depend on the selected plan.",
+    "sourcePage": "https://www.bigcloudy.com/",
+    "items": [
+      {
+        "file": "/images/bigcloudy/feature-builder.png",
+        "width": 404,
+        "height": 322,
+        "label": "Website builder",
+        "alt": "BigCloudy website builder illustration showing a page editor.",
+        "original": "https://www.bigcloudy.com/static/images/com/webhosting/ai-website-builder.png",
+        "sha256": "7edd9cd62fa0ab2715c070672f1c6013a11e6ffbe1f6d82252c5373914cc1dfb"
+      },
+      {
+        "file": "/images/bigcloudy/feature-backups.png",
+        "width": 342,
+        "height": 246,
+        "label": "Backup and restore",
+        "alt": "BigCloudy backup illustration showing a backup in progress.",
+        "original": "https://www.bigcloudy.com/static/images/com/webhosting/backup-and-restore.png",
+        "sha256": "d20a6c8ca33eeb055b5de2e0c4cb9dbaf563e95d5a005a8df723206d480209c1"
+      },
+      {
+        "file": "/images/bigcloudy/feature-nvme.svg",
+        "width": 300,
+        "height": 300,
+        "label": "NVMe storage",
+        "alt": "BigCloudy illustration for NVMe website storage.",
+        "original": "https://www.bigcloudy.com/static/images/section-card/cpanel/nvme-ssd-support.svg",
+        "sha256": "403bb639d6181ca5d5b137e1de1b63fae275339832c613dbadeeefca9bb03536"
+      },
+      {
+        "file": "/images/bigcloudy/feature-cdn.svg",
+        "width": 300,
+        "height": 300,
+        "label": "Cloudflare CDN",
+        "alt": "BigCloudy illustration for Cloudflare content delivery.",
+        "original": "https://www.bigcloudy.com/static/images/section-card/cpanel/built-in-cloudflare-cdn.svg",
+        "sha256": "d4abcb16942406092388c35db752fdc639c80988ae5a9a8aed75b7646b2c152a"
+      }
+    ]
+  }
+}

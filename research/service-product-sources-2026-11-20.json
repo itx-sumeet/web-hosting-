@@ -1,0 +1,1134 @@
+{
+  "checked": "2026-11-20",
+  "scope": "Official .com source pages read during the service audit. No regional prices were imported.",
+  "sources": [
+    {
+      "title": "Managed WordPress Hosting | 200X Faster & Secure",
+      "url": "https://www.bigcloudy.com/wordpress-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Laravel Hosting | Best Managed Laravel Hosting",
+      "url": "https://www.bigcloudy.com/laravel-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Node.js Hosting | Scalable Node.js Hosting Solutions",
+      "url": "https://www.bigcloudy.com/nodejs-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Magento Hosting | Fast & Secure eCommerce Hosting",
+      "url": "https://www.bigcloudy.com/magento-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Affordable Django Hosting | Scale Python Apps with SSH Access",
+      "url": "https://www.bigcloudy.com/django-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "High-Performance WooCommerce Hosting for Your Online Store",
+      "url": "https://www.bigcloudy.com/woocommerce-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best eCommerce Hosting | Best Web Hosting for Online Store",
+      "url": "https://www.bigcloudy.com/ecommerce-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Envato Hosting | Expert Setup for Themes & Scripts",
+      "url": "https://www.bigcloudy.com/envato-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best Offshore VPS Hosting For Privacy, Speed & Reliability",
+      "url": "https://www.bigcloudy.com/offshore-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Forex VPS Hosting - Secure Trading Servers with Low Latency & Maximum Uptime",
+      "url": "https://www.bigcloudy.com/forex-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "SEO VPS Hosting - High-Speed & Optimized Servers",
+      "url": "https://www.bigcloudy.com/seo-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Self-Hosted n8n VPS Hosting - Automate Workflows Easily",
+      "url": "https://www.bigcloudy.com/n8n-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best OpenClaw VPS Hosting for AI Agents & Automation",
+      "url": "https://www.bigcloudy.com/openclaw-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Multiple IP Hosting - Clean Dedicated IPv4/IPv6 IPs",
+      "url": "https://www.bigcloudy.com/multiple-ip-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "DMCA-Ignored VPS Hosting - Private & Unrestricted Servers",
+      "url": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Plesk VPS Hosting - Easily Manage Website & Apps",
+      "url": "https://www.bigcloudy.com/plesk-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy cPanel VPS Hosting - Secure & Easy Server Management",
+      "url": "https://www.bigcloudy.com/cpanel-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "CyberPanel VPS Hosting - Fast, Secure & LiteSpeed Optimized",
+      "url": "https://www.bigcloudy.com/cyberpanel-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed ISPmanager VPS Hosting for High Performance Websites",
+      "url": "https://www.bigcloudy.com/ispmanager-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hestia VPS Hosting - Fast, Secure & Easy Server Management",
+      "url": "https://www.bigcloudy.com/hestia-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Direct Admin VPS Hosting - High Performance & Unlimited Websites",
+      "url": "https://www.bigcloudy.com/directadmin-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free Website Migration with Zero Downtime-Move to BigCloudy",
+      "url": "https://www.bigcloudy.com/free-website-migration",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI All-Access Pack | All-in-One AI Subscription Bundle",
+      "url": "https://www.bluehost.com/all-access",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed WordPress Hosting - Fast, Secure with AI Builder",
+      "url": "https://www.bluehost.com/wordpress-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "WooCommerce Hosting That Helps You Sell More | Bluehost",
+      "url": "https://www.bluehost.com/woocommerce-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Bluehost AI Builder | Build Websites & Apps with AI",
+      "url": "https://www.bluehost.com/ai-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI Store | Launch & Manage Your Online Store With AI",
+      "url": "https://www.bluehost.com/ai-store",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Bluehost AI Suite for Every Stage of Business Growth",
+      "url": "https://www.bluehost.com/ai-suite",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy Yoast SEO Premium for WordPress | Get Bluehost Perks",
+      "url": "https://www.bluehost.com/yoast-seo",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Google Workspace with Bluehost | Business Email & AI Tools",
+      "url": "https://www.bluehost.com/google-workspace",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Hosting Services | Fast & Secure Shared Hosting | Bluehost",
+      "url": "https://www.bluehost.com/web-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Cloud Hosting Services - Fast & Secure WordPress Cloud Hosting Plans",
+      "url": "https://www.bluehost.com/cloud-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hosting for Agencies: Manage WordPress & Multiple Client Sites",
+      "url": "https://www.bluehost.com/agency-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Dedicated Server Hosting | Secure & High-Performance Solutions",
+      "url": "https://www.bluehost.com/dedicated-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Fast Managed VPS Hosting with 24/7 Support | Bluehost",
+      "url": "https://www.bluehost.com/vps-hosting/managed",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI-Powered Website Security | Bluehost Malware Protection",
+      "url": "https://www.bluehost.com/website-security",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Protect Your Site with Automatic Website Backup | Bluehost",
+      "url": "https://www.bluehost.com/website-backup",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy SSL Certificates for Your Website | Bluehost",
+      "url": "https://www.bluehost.com/ssl-certificates",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Bluehost AI Gateway | Simplify LLM Access With One API Key",
+      "url": "https://www.bluehost.com/ai-gateway",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Bluehost MCP: VPS Hosting & Domains From Your AI Tool",
+      "url": "https://www.bluehost.com/mcp",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "n8n Self-Hosted on VPS | No Execution Fees - From $4.69/mo",
+      "url": "https://www.bluehost.com/vps-hosting/n8n",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "OpenClaw VPS Hosting with Root Access & Docker | Bluehost",
+      "url": "https://www.bluehost.com/vps-hosting/openclaw",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hermes Agent VPS Hosting | Run self-hosted AI agents",
+      "url": "https://www.bluehost.com/vps-hosting/hermes-agent",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Claude Code Hosting | Run It 24/7 on a Bluehost VPS",
+      "url": "https://www.bluehost.com/vps-hosting/claude-code",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "GatorClaw Hosting by Bluehost | Simplified AI Agent Automation",
+      "url": "https://www.bluehost.com/vps-hosting/gatorclaw",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI RECEPTIONIST | Book Appointments & Get Leads 24/7",
+      "url": "https://www.bluehost.com/ai-receptionist",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Build Your Brand with Website Design Services | Bluehost",
+      "url": "https://www.bluehost.com/website-design-services",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Get Web Design and SEO Services for Growth | Bluehost",
+      "url": "https://www.bluehost.com/full-service-seo",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Get Found Fast with Professional Digital Marketing Services",
+      "url": "https://www.bluehost.com/digital-marketing-services",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Growth with AI Tools | Bluehost",
+      "url": "https://www.bluehost.com/managed-growth-with-ai-tools",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Get Expert WordPress Support with Pro WordPress Live",
+      "url": "https://www.bluehost.com/wordpress-support-services",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Professional Website Services - Design, SEO & Support",
+      "url": "https://www.bluehost.com/professional-website-services",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Name Search: Buy & Register a Domain | Bluehost",
+      "url": "https://www.bluehost.com/domains",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Transfer | Fast & Secure Migration with Bluehost",
+      "url": "https://www.bluehost.com/domain-transfer",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy Premium Domain Names | Find the Perfect Domain with Bluehost",
+      "url": "https://www.bluehost.com/premium-domains",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Privacy Protection | Secure your Domain with Bluehost",
+      "url": "https://www.bluehost.com/domain-privacy",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Avoid Domain Loss with Bluehost Domain Expiration Protection",
+      "url": "https://www.bluehost.com/domain-protection",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Enterprise Hosting with Security and Support | Bluehost",
+      "url": "https://www.bluehost.com/enterprise?tab=enterprise",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Name Search | Free Check Domain Availability Tool - Namecheap",
+      "url": "https://www.namecheap.com/domains/domain-name-search/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Name Transfer Service - Great Prices and Unmissable Benefits - Namecheap",
+      "url": "https://www.namecheap.com/domains/transfer/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Premium DNS Hosting | Namecheap.com",
+      "url": "https://www.namecheap.com/security/premiumdns/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free DNS Hosting - Best FreeDNS Hosting Server by Namecheap",
+      "url": "https://www.namecheap.com/domains/freedns/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Shared Hosting — fast, affordable and secure web hosting plans",
+      "url": "https://www.namecheap.com/hosting/shared/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Fast Managed Hosting for WordPress - Try EasyWP for Free - Namecheap",
+      "url": "https://www.namecheap.com/wordpress/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Cheap Reseller Web Hosting Plans. Start your hosting business today with Namecheap",
+      "url": "https://www.namecheap.com/hosting/reseller/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Cheap VPS Hosting Services - Managed Virtual Servers at Namecheap.com",
+      "url": "https://www.namecheap.com/hosting/vps/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Dedicated Servers hosting — Full control, power, and performance | Namecheap",
+      "url": "https://www.namecheap.com/hosting/dedicated-servers/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Learn how easy it is to transfer your hosting from GoDaddy or another hosting provider to Namecheap.",
+      "url": "https://www.namecheap.com/hosting/hosting-migrate-to-namecheap/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Namecheap",
+      "url": "https://www.namecheap.com/hosting/email/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Namecheap",
+      "url": "https://www.namecheap.com/security/anti-spam-protection/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Start your business for FREE with Namecheap",
+      "url": "https://www.namecheap.com/apps/business-starter-kit/?aff_sub2=top_nav",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Namecheap",
+      "url": "https://www.namecheap.com/security/ssl-certificates/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free Domain Privacy Protection and Private Registration - Namecheap",
+      "url": "https://www.namecheap.com/security/domain-privacy-service/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Website Security Protection Against Malware Threats - SiteLock from Namecheap",
+      "url": "https://www.namecheap.com/security/protect-website/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Fix Your Hacked Website Fast With Sitelock - From Namecheap",
+      "url": "https://www.namecheap.com/security/fix-hacked-website/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Supersonic CDN - Fast, Global Content Delivery Network - Namecheap",
+      "url": "https://www.namecheap.com/supersonic-cdn/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "FastVPN - Private and Secure VPN Service - Easy Download",
+      "url": "https://www.namecheap.com/vpn/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Cyber Insurance - Security for Your Business - Namecheap",
+      "url": "https://www.namecheap.com/cyber-insurance/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Relate Marketing Suite - AI Tools with Free Trial | Namecheap",
+      "url": "https://www.namecheap.com/relate/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Site Maker: Build Your Own Bio Or Business Website",
+      "url": "https://www.namecheap.com/visual/site-maker/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Name Search - Find & Register an Available Domain with GoDaddy",
+      "url": "https://www.godaddy.com/en/domains",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Transfer | Domain Name Transferring Made Easy - GoDaddy",
+      "url": "https://www.godaddy.com/en/domains/domain-transfer",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "GoDaddy Domain Auctions",
+      "url": "https://auctions.godaddy.com/beta",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free Domain Value and Appraisal Tool | What is your domain worth? - GoDaddy",
+      "url": "https://www.godaddy.com/en/domain-value-appraisal",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Online Store Builder | Create an Ecommerce Website for Free GoDaddy",
+      "url": "https://www.godaddy.com/en/websites/online-store",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "",
+      "url": "https://www.godaddy.com/en/airo/ai-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Design Service | Professionally Designed Websites - GoDaddy",
+      "url": "https://www.godaddy.com/en/websites/web-design",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Professional Business Email | Get a Business Email Account Today - GoDaddy",
+      "url": "https://www.godaddy.com/en/email/professional-business-email",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Hosting | Lightning Fast Hosting & One Click Setup - GoDaddy",
+      "url": "https://www.godaddy.com/en/hosting/web-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "VPS Hosting | A Managed Virtual Server Solution for Pros - GoDaddy",
+      "url": "https://www.godaddy.com/en/hosting/vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Hosting for WordPress | Fast & Secure with AI Site Builder - GoDaddy",
+      "url": "https://www.godaddy.com/en/hosting/wordpress-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Node.js Hosting — Deploy Your Web App in Seconds | GoDaddy",
+      "url": "https://www.godaddy.com/en/hosting/nodejs",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Digital Marketing | Get Found Everywhere Online - GoDaddy",
+      "url": "https://www.godaddy.com/en/online-marketing/digital-marketing",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Logo Maker | Create Your Own Logo Design in Minutes - GoDaddy",
+      "url": "https://www.godaddy.com/en/logo-maker",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Unified Inbox for All Business Messages - GoDaddy Conversations",
+      "url": "https://www.godaddy.com/en/conversations",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "SEO Services | Managed Search Engine Optimization for Your Site - GoDaddy",
+      "url": "https://www.godaddy.com/en/online-marketing/seo-services",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Dedicated Servers end of life | VPS Hosting - GoDaddy Help IE",
+      "url": "https://www.godaddy.com/en/help/dedicated-servers-end-of-life-42327",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Website Builder | Create a Free Website in Minutes - No Tech Skills - GoDaddy",
+      "url": "https://www.godaddy.com/en/websites/website-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "<div entryId=\"541JJORzbMvFp7dm9F52X1\"></div>",
+      "url": "https://www.godaddy.com/en/web-security/ssl-certificate",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Reseller Hosting | White-Label cPanel & WHM | hosting.com",
+      "url": "https://hosting.com/hosting/cpanel-reseller-hosting/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Marketing Suite — SEO, Ads & AI Visibility | hosting.com",
+      "url": "https://hosting.com/grow/marketing-suite/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Grow Your Business with Reseller Hosting Powered by WHM & cPanel",
+      "url": "https://www.bigcloudy.com/reseller-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "VPS Hosting | Managed VPS with Root Access & 24/7 Support",
+      "url": "https://www.bigcloudy.com/vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Windows VPS Hosting with RDP Access & Full Admin Control",
+      "url": "https://www.bigcloudy.com/windows-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Register Your Domain Name | .com, .net, .in & more - BigCloudy",
+      "url": "https://www.bigcloudy.com/domain",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy SSL Certificate - HTTPS Security & 256-Bit Encryption for Your Website",
+      "url": "https://www.bigcloudy.com/ssl-certificate",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI Website Builder - Create Your Website in Minutes - BigCloudy",
+      "url": "https://www.bigcloudy.com/ai-website-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "#1 Ranked VPS Hosting from $4.49/mo | Next-Gen NVMe Servers",
+      "url": "https://www.bluehost.com/vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Docker Hosting | Self-Managed VPS with Full Root Access",
+      "url": "https://www.bluehost.com/vps-hosting/docker",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Agent Hosting for AI Builders and Deployments | Bluehost",
+      "url": "https://www.bluehost.com/agent-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Email Hosting | Get a Professional Email Address for Your Business",
+      "url": "https://www.bluehost.com/professional-email",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Hosting – Fast, Secure, 100% Uptime - DreamHost",
+      "url": "https://www.dreamhost.com/hosting/web-hosting/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "WordPress Hosting - Fast & Secure - DreamHost",
+      "url": "https://www.dreamhost.com/wordpress/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "DreamPress Managed WordPress Hosting - DreamHost",
+      "url": "https://www.dreamhost.com/wordpress/managed/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Launch Your Online Store in Minutes - DreamHost",
+      "url": "https://www.dreamhost.com/hosting/online-store/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed VPS Hosting with Unmetered Bandwidth | DreamHost",
+      "url": "https://www.dreamhost.com/hosting/managed-vps/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "VPS Hosting with Full Root Access | DreamHost",
+      "url": "https://www.dreamhost.com/hosting/vps/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Fully Managed Dedicated Server Hosting - DreamHost",
+      "url": "https://www.dreamhost.com/hosting/dedicated/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "DreamCompute FAQs — DreamHost Knowledge Base",
+      "url": "https://help.dreamhost.com/hc/en-us/articles/115001728332-DreamCompute-FAQs",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Cloud FAQs — DreamHost Knowledge Base",
+      "url": "https://help.dreamhost.com/hc/en-us/articles/360001331446-Cloud-FAQs",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Self-Hosted n8n VPS — Pre-Installed, Unlimited Executions - DreamHost",
+      "url": "https://www.dreamhost.com/hosting/vps/n8n/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "OpenClaw VPS Hosting — Own Your AI Data - DreamHost",
+      "url": "https://www.dreamhost.com/hosting/vps/openclaw/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hermes Agent VPS Hosting, Pre-Installed - DreamHost",
+      "url": "https://www.dreamhost.com/hosting/vps/hermes-agent/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Remixer AI Website & App Builder — Talk to It, Watch It Build",
+      "url": "https://www.dreamhost.com/remixer-website-builder/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Business Email Hosting at Your Own Domain - DreamHost",
+      "url": "https://www.dreamhost.com/products/email/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Google Workspace for your domain",
+      "url": "https://www.dreamhost.com/products/email/google-workspace/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Names - Find Your Perfect Domain Name - DreamHost",
+      "url": "https://www.dreamhost.com/domains/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "How to transfer your domain - DreamHost",
+      "url": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free Private Domain Registration - DreamHost",
+      "url": "https://www.dreamhost.com/features/private-registration/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Make Your WordPress Site Blazing Fast with CDN – DreamHost",
+      "url": "https://www.dreamhost.com/features/cdn/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Affordable Website Design Services - DreamHost",
+      "url": "https://www.dreamhost.com/pro-services/design/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Website Management Services - DreamHost",
+      "url": "https://www.dreamhost.com/pro-services/management/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Website Development Services - DreamHost",
+      "url": "https://www.dreamhost.com/pro-services/development/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Professional Marketing Services - DreamHost",
+      "url": "https://www.dreamhost.com/pro-services/marketing/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Get Expert Guidance with Business Advisor - DreamHost",
+      "url": "https://www.dreamhost.com/features/business-advisor/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Names, Websites, Hosting & Online Marketing Tools - GoDaddy",
+      "url": "https://www.godaddy.com/en",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Hosting Plans That Grow With You",
+      "url": "https://hosting.com/hosting/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "cPanel Hosting | High Performance cPanel Web Hosting",
+      "url": "https://hosting.com/hosting/cpanel-hosting/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Powerful & Secure Managed Hosting for WordPress",
+      "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "WooCommerce Hosting | Premium WooCommerce Web Hosting",
+      "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Linux VPS Hosting with cPanel - hosting.com",
+      "url": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Linux VPS Hosting - Unmanaged Servers - hosting.com",
+      "url": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Dedicated Server Hosting | Fast Dedicated Server Web Hosting",
+      "url": "https://hosting.com/hosting/dedicated-servers/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI Application Hosting",
+      "url": "https://hosting.com/hosting/platforms/ai-application-hosting/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Build a Website - Website Builder",
+      "url": "https://hosting.com/build-a-website/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "WP Rocket Hosting | Speed Up Your Website | hosting.com",
+      "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/wp-rocket/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Maintenance for WordPress | hosting.com",
+      "url": "https://hosting.com/security/maintenance-for-wordpress/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Registration | Easy Domain Name Search & Domain Lookup",
+      "url": "https://hosting.com/domains/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain Transfer | Transfer Your Domain Name",
+      "url": "https://hosting.com/domains/domain-transfer/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy SSL Certificates | hosting.com",
+      "url": "https://hosting.com/security/ssl-certificates/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free website migration to a better host | hosting.com",
+      "url": "https://hosting.com/hosting/free-website-migration/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Hosting — Fast, Secure & Affordable | Hostinger",
+      "url": "https://www.hostinger.com/web-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Hosting for WordPress: Premium Performance Made Affordable | Hostinger",
+      "url": "https://www.hostinger.com/wordpress-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed WooCommerce hosting for your eCommerce store",
+      "url": "https://www.hostinger.com/woocommerce-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed cloud hosting | 4X more speed | 99.9% uptime",
+      "url": "https://www.hostinger.com/cloud-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Pro – Web hosting for agencies and professionals",
+      "url": "https://www.hostinger.com/pro",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "VPS Hosting | Fast, AI-Ready KVM VPS up to 70% off - Hostinger",
+      "url": "https://www.hostinger.com/vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Web Apps Hosting | High-Performance App Hosting",
+      "url": "https://www.hostinger.com/web-apps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "VPS Docker Templates | One-Click App Deployment Templates",
+      "url": "https://www.hostinger.com/applications",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "1-click OpenClaw: Your 24/7 AI assistant",
+      "url": "https://www.hostinger.com/managed-openclaw",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Hermes Agent Hosting | Hostinger",
+      "url": "https://www.hostinger.com/managed-hermes-agent",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Self-hosted n8n | Secure and scalable automation",
+      "url": "https://www.hostinger.com/self-hosted-n8n",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed AI Automations: Switch Tools Anytime, One Plan | Hostinger",
+      "url": "https://www.hostinger.com/ai-automation-apps",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Agent Plus: An AI Agent for Every Business Task",
+      "url": "https://www.hostinger.com/hostinger-agent",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Email for AI agents & workflows | Hostinger Agentic Mail",
+      "url": "https://www.hostinger.com/agentic-mail",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI Website Builder | Launch your dream site in seconds",
+      "url": "https://www.hostinger.com/ai-website-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI app builder | Prompt your app ideas to life",
+      "url": "https://www.hostinger.com/ai-builder/ai-app-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Booking website builder | Accept appointments with ease",
+      "url": "https://www.hostinger.com/booking-website-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Ecommerce | Sell everywhere",
+      "url": "https://www.hostinger.com/ecommerce",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Professional business email for your brand | Hostinger Mail",
+      "url": "https://www.hostinger.com/business-email",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Google Workspace: business email and collaboration tools",
+      "url": "https://www.hostinger.com/google-workspace",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI email marketing platform built for day one | Hostinger Reach",
+      "url": "https://www.hostinger.com/email-marketing",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy a Domain Name – Register Your Domain From $0.01",
+      "url": "https://www.hostinger.com/domains",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Domain transfer | Transfer your domains in 4 simple steps",
+      "url": "https://www.hostinger.com/transfer-domain",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Premium domains | Buy a name people remember",
+      "url": "https://www.hostinger.com/premium-domains",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free website migration | Transfer a site to Hostinger",
+      "url": "https://www.hostinger.com/website-migration",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Minecraft server hosting | Low latency and high performance",
+      "url": "https://www.hostinger.com/vps/minecraft-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hermes Agent VPS Hosting | One-Click Docker Setup",
+      "url": "https://www.hostinger.com/applications/hermes-agent",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Paperclip VPS | One-Click AI Orchestration",
+      "url": "https://www.hostinger.com/applications/paperclip",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Headless — Build with any AI tool. Run it on Hostinger.",
+      "url": "https://www.hostinger.com/headless",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Connector — bring Hostinger into your AI coding workflow",
+      "url": "https://www.hostinger.com/connector",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Mail API and MCP Server for Developers",
+      "url": "https://www.hostinger.com/mail-api",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hostinger Restore: Build Environmental Solutions with AI",
+      "url": "https://www.hostinger.com/hostinger-restore",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Website builder | Drag, drop, and launch your website in minutes",
+      "url": "https://www.hostinger.com/website-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI Website Cloner | Recreate your website from a URL",
+      "url": "https://www.hostinger.com/ai-builder/website-cloner",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI game maker: make a game without coding",
+      "url": "https://www.hostinger.com/ai-builder/game-maker",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "AI logo design with Hostinger Agent Plus",
+      "url": "https://www.hostinger.com/logo-maker",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Shared Hosting - Fast & Cheap Web Hosting Plans - UltaHost",
+      "url": "https://ultahost.com/shared-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Hosting for WordPress - Best Secure & Managed Hosting for WP",
+      "url": "https://ultahost.com/wordpress-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed VPS Hosting | Unlimited Bandwidth VPS Server - UltaHost",
+      "url": "https://ultahost.com/vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best VDS Hosting | Buy Cheap VDS server | 100% SSD - UltaHost",
+      "url": "https://ultahost.com/vds-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Managed Dedicated Server Hosting | UltaHost",
+      "url": "https://ultahost.com/dedicated-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Fast Windows VPS Hosting for Your Business | UltaHost",
+      "url": "https://ultahost.com/windows-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "High-Performance Mac VPS Hosting - UltaHost",
+      "url": "https://ultahost.com/mac-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Linux VPS Hosting | Cheap Linux VPS on NVMe Disks - Ultahost",
+      "url": "https://ultahost.com/linux-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Reseller Hosting | Best cPanel Reseller Web Hosting - Ultahost",
+      "url": "https://ultahost.com/reseller-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "eCommerce Hosting | Best eCommerce Website Hosting - UltaHost",
+      "url": "https://ultahost.com/ecommerce-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Business Email Hosting » Get Professional Email for Your Domain",
+      "url": "https://ultahost.com/email-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Game Server Hosting for High Performance Gaming | UltaHost",
+      "url": "https://ultahost.com/gaming-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Android Emulator VPS Hosting (BlueStacks, LDPlayer, Nox)",
+      "url": "https://ultahost.com/bluestacks-android-vps",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Internet Radio Hosting: Start Your Station With Our Cheap Plans",
+      "url": "https://ultahost.com/internet-radio-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "CRM Hosting - Best Hosted CRM Servers by UltaHost",
+      "url": "https://ultahost.com/crm-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best Managed Social Network Hosting - Fast and Free Install",
+      "url": "https://ultahost.com/social-network-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Envato Hosting - Free Setup | 20x Faster, Secure - Ultahost",
+      "url": "https://ultahost.com/envato-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best n8n VPS Hosting for Workflows and Automation | UltaHost",
+      "url": "https://ultahost.com/vps-n8n-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "OpenClaw Hosting by UltaHost – AI Agent VPS Hosting",
+      "url": "https://ultahost.com/openclaw-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best Node.js Hosting - Buy Preinstalled Node VPS Server",
+      "url": "https://ultahost.com/nodejs-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "PHP Hosting | Best Managed PHP Web Hosting with MySQL - UltaHost",
+      "url": "https://ultahost.com/php-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Forex VPS Hosting - Ultra-Low Latency for Traders | UltaHost",
+      "url": "https://ultahost.com/forex-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "CyberPanel Hosting - Free Preinstalled CyberPanel VPS With Addons",
+      "url": "https://ultahost.com/cyberpanel-vps-hosting",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "ispmanager VPS Hosting: Unleash Optimal Performance and Control",
+      "url": "https://ultahost.com/vps-ispmanager",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "UltaBuilder AI Website Builder: Everything You Imagine. Ready Before You Finish.",
+      "url": "https://ultahost.com/ultabuilder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Best Website Builder - Build Your Site in Minutes! | Ultahost",
+      "url": "https://ultahost.com/website-builder",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy Domain Names - Domain Checker and Registration | UltaHost",
+      "url": "https://ultahost.com/domains",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Buy SSL Certificate & Digital Certificate Authority | UltaHost",
+      "url": "https://ultahost.com/ssl",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Free Website Migration | Ultahost Web Hosting - Fully Managed",
+      "url": "https://ultahost.com/free-website-migration",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "GoDaddy Website Security",
+      "url": "https://www.godaddy.com/en/web-security/website-security",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "GoDaddy Reseller Program",
+      "url": "https://www.godaddy.com/en/reseller-program",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Namecheap Logo Maker",
+      "url": "https://www.namecheap.com/logo-maker/",
+      "checked": "2026-11-20"
+    },
+    {
+      "title": "Namecheap Business Card Maker",
+      "url": "https://www.namecheap.com/visual/card-maker/",
+      "checked": "2026-11-20"
+    }
+  ],
+  "unreadable": [
+    {
+      "url": "https://www.bluehost.com/vds-hosting",
+      "status": "Page could not be read; catalogue evidence retained",
+      "checked": "2026-11-20"
+    },
+    {
+      "url": "https://hosting.com/hosting/resellers/",
+      "status": "Page could not be read; catalogue evidence retained",
+      "checked": "2026-11-20"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Hostinger Restore",
+      "url": "https://www.hostinger.com/hostinger-restore",
+      "reason": "Environmental initiative, not a website backup service."
+    },
+    {
+      "name": "GoDaddy dedicated servers",
+      "url": "https://www.godaddy.com/en/help/dedicated-servers-end-of-life-42327",
+      "reason": "Retired; excluded from current dedicated-server matches."
+    },
+    {
+      "name": "Regional storefronts and development sites",
+      "reason": "Regional .in pages, regional mail-host mirrors and development shops were not used to establish global services."
+    }
+  ]
+}

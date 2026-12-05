@@ -1,0 +1,18 @@
+{
+  "scope": "Local rendered HTML before the SEO changes on 19 November 2026; these are not the live site's byte sizes.",
+  "pages": [
+    {"route":"/","titleLength":67,"descriptionLength":133,"bytes":799386,"gzip":564125},
+    {"route":"/bigcloudy","titleLength":71,"descriptionLength":165,"bytes":91442,"gzip":36698},
+    {"route":"/bigrock","titleLength":69,"descriptionLength":161,"bytes":86842,"gzip":34224},
+    {"route":"/bluehost","titleLength":70,"descriptionLength":147,"bytes":397734,"gzip":245526},
+    {"route":"/dreamhost","titleLength":71,"descriptionLength":165,"bytes":301252,"gzip":169480},
+    {"route":"/godaddy","titleLength":69,"descriptionLength":159,"bytes":343696,"gzip":203030},
+    {"route":"/hosting","titleLength":73,"descriptionLength":160,"bytes":88425,"gzip":35197},
+    {"route":"/hostinger","titleLength":71,"descriptionLength":142,"bytes":87650,"gzip":34458},
+    {"route":"/milesweb","titleLength":70,"descriptionLength":152,"bytes":87233,"gzip":34422},
+    {"route":"/namecheap","titleLength":71,"descriptionLength":168,"bytes":301630,"gzip":179547},
+    {"route":"/ultahost","titleLength":70,"descriptionLength":155,"bytes":374108,"gzip":235566},
+    {"route":"/compare","titleLength":68,"descriptionLength":113,"bytes":85726,"gzip":33506},
+    {"route":"/compression","titleLength":50,"descriptionLength":95,"bytes":74700,"gzip":30406}
+  ]
+}

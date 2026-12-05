@@ -1,0 +1,18 @@
+const fs=require('node:fs');
+const file='scripts/refresh-editorial.js';
+let source=fs.readFileSync(file,'utf8');
+const featureStart=source.indexOf('function companyFeatures(p) {');
+const featureEnd=source.indexOf('function companyServices(p) {',featureStart);
+if(featureStart<0||featureEnd<featureStart)throw new Error('Missing old feature helper');
+source=source.slice(0,featureStart)+source.slice(featureEnd);
+const navStart=source.indexOf("  const navigation = p.id==='bigcloudy'");
+const navEnd=source.indexOf('  const profile = companyDetails.profile(p);',navStart);
+if(navStart<0||navEnd<navStart)throw new Error('Missing old navigation');
+source=source.slice(0,navStart)+source.slice(navEnd);
+source=source.split('\n').filter(line=>!line.startsWith('  const captures = (providerImages')&&!line.startsWith('  const old = pages.get(id)')&&!line.startsWith('  const features = companyFeatures')&&!line.startsWith('  const assessment = authority.assessment')&&!line.startsWith('  const fit = `<section')).join('\n');
+fs.writeFileSync(file,source);
+const extra='scripts/additional-company-review.js';
+let additional=fs.readFileSync(extra,'utf8');
+additional=additional.split('\n').filter(line=>!line.startsWith('  const assessment=')&&!line.startsWith('  const featureSection=')&&!line.startsWith('  const related=')).join('\n');
+fs.writeFileSync(extra,additional);
+console.log('Removed the superseded long-layout rendering paths.');

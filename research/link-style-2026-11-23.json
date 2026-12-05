@@ -1,0 +1,210 @@
+{
+  "checkedOn": "2026-11-23",
+  "pages": 40,
+  "visibleLinks": 3362,
+  "persistentUnderlines": 0,
+  "hoverUnderline": false,
+  "keyboardFocus": "2px solid purple outline, 4px offset",
+  "routes": [
+    {
+      "route": "/",
+      "links": 69,
+      "underlined": []
+    },
+    {
+      "route": "/reviews",
+      "links": 39,
+      "underlined": []
+    },
+    {
+      "route": "/bigcloudy",
+      "links": 189,
+      "underlined": []
+    },
+    {
+      "route": "/bigrock",
+      "links": 128,
+      "underlined": []
+    },
+    {
+      "route": "/bluehost",
+      "links": 200,
+      "underlined": []
+    },
+    {
+      "route": "/dreamhost",
+      "links": 159,
+      "underlined": []
+    },
+    {
+      "route": "/godaddy",
+      "links": 148,
+      "underlined": []
+    },
+    {
+      "route": "/hosting",
+      "links": 145,
+      "underlined": []
+    },
+    {
+      "route": "/hostinger",
+      "links": 190,
+      "underlined": []
+    },
+    {
+      "route": "/milesweb",
+      "links": 122,
+      "underlined": []
+    },
+    {
+      "route": "/namecheap",
+      "links": 149,
+      "underlined": []
+    },
+    {
+      "route": "/ultahost",
+      "links": 166,
+      "underlined": []
+    },
+    {
+      "route": "/compare",
+      "links": 47,
+      "underlined": []
+    },
+    {
+      "route": "/compression",
+      "links": 27,
+      "underlined": []
+    },
+    {
+      "route": "/how-we-review",
+      "links": 21,
+      "underlined": []
+    },
+    {
+      "route": "/about",
+      "links": 22,
+      "underlined": []
+    },
+    {
+      "route": "/hosting-types",
+      "links": 43,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/vps",
+      "links": 107,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/dedicated",
+      "links": 58,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/cpanel",
+      "links": 66,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "links": 62,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/shared",
+      "links": 63,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/wordpress",
+      "links": 73,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/cloud",
+      "links": 62,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/reseller",
+      "links": 61,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/windows",
+      "links": 53,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/applications",
+      "links": 115,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/gaming",
+      "links": 46,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/email",
+      "links": 68,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/domains",
+      "links": 81,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/builders",
+      "links": 75,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/security",
+      "links": 74,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/professional",
+      "links": 89,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/storage",
+      "links": 49,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/performance",
+      "links": 52,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "links": 47,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "links": 53,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "links": 48,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "links": 48,
+      "underlined": []
+    },
+    {
+      "route": "/hosting/magento",
+      "links": 48,
+      "underlined": []
+    }
+  ]
+}

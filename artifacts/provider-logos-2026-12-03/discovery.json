@@ -1,0 +1,180 @@
+[
+  {
+    "id": "siteground",
+    "url": "https://www.siteground.com/",
+    "status": 200,
+    "candidates": [
+      "<link href=\"/img/favicon.ico\" rel=\"shortcut icon\" type=\"image/x-icon\" />",
+      "<link href=\"/img/apple-touch-icon.png\" rel=\"apple-touch-icon\" />"
+    ]
+  },
+  {
+    "id": "inmotion-hosting",
+    "url": "https://www.inmotionhosting.com/",
+    "status": 403,
+    "candidates": []
+  },
+  {
+    "id": "hostgator",
+    "url": "https://www.hostgator.com/",
+    "status": 403,
+    "candidates": [
+      "<link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"/hg_files/favicon.ico\" />",
+      "<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/hg_files/apple-touch-icon.png\">",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/hg_files/favicon-32x32.png\">",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/hg_files/favicon-16x16.png\">"
+    ]
+  },
+  {
+    "id": "wp-engine",
+    "url": "https://wpengine.com/",
+    "status": 200,
+    "candidates": [
+      "<link rel=\"apple-touch-icon\" href=\"/assets/manifest/apple-touch-icon.png\"/>",
+      "<link rel=\"icon\" href=\"/assets/manifest/favicon-32x32.png\" sizes=\"32x32\" type=\"image/png\"/>",
+      "<link rel=\"icon\" href=\"/assets/manifest/favicon-48x48.png\" sizes=\"48x48\" type=\"image/png\"/>",
+      "<link rel=\"icon\" href=\"/assets/manifest/favicon-64x64.png\" sizes=\"64x64\" type=\"image/png\"/>",
+      "<link rel=\"icon\" href=\"/assets/manifest/favicon-96x96.png\" sizes=\"96x96\" type=\"image/png\"/>",
+      "<link rel=\"icon\" href=\"/assets/manifest/favicon-144x144.png\" sizes=\"144x144\" type=\"image/png\"/>",
+      "<link rel=\"icon\" href=\"/assets/manifest/favicon-192x192.png\" sizes=\"192x192\" type=\"image/png\"/>",
+      "<img src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2025/10/WPEngine_Logo_White_R.svg\" width=\"150\" height=\"28\" alt=\"WP Engine\" class=\"_1ez47ib0\"/>",
+      "<img alt=\"Laptop displaying a dashboard with overlay of WP Engine Agency Partner Program logo\" loading=\"lazy\" width=\"423\" height=\"528\" decoding=\"async\" data-nimg=\"1\" class=\"vihyrj4\" style=\"color:transparent\" sizes=\"17.5rem\" srcSet=\"/_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=16&amp;q=80 16w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=32&amp;q=80 32w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=48&amp;q=80 48w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=64&amp;q=80 64w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=96&amp;q=80 96w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=128&amp;q=80 128w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=256&amp;q=80 256w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=384&amp;q=80 384w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=640&amp;q=80 640w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&amp;w=750&amp;q=80 750w, /_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-conten",
+      "<img alt=\"Tiffany &amp; Co Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Tiffany.svg\"/>",
+      "<img alt=\"Stanford University Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Stanford.svg\"/>",
+      "<img alt=\"Thomson Reuters Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_ThomsonReuters.svg\"/>",
+      "<img alt=\"AMD Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_AMD.svg\"/>",
+      "<img alt=\"Sleep Number Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_SleepNumber.svg\"/>",
+      "<img alt=\"Yelp Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Yelp.svg\"/>",
+      "<img alt=\"Petco Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Petco.svg\"/>",
+      "<img alt=\"CMA Awards Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_CMAs.svg\"/>",
+      "<img alt=\"Pandora Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Pandora.svg\"/>",
+      "<img alt=\"Instacart Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Instacart.svg\"/>",
+      "<img alt=\"Warby Parker Logo\" loading=\"lazy\" width=\"16\" height=\"9\" decoding=\"async\" data-nimg=\"1\" class=\"_7sb7ff2\" style=\"color:transparent\" src=\"https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_WarbyParker.svg\"/>"
+    ]
+  },
+  {
+    "id": "greengeeks",
+    "url": "https://www.greengeeks.com/",
+    "status": 200,
+    "candidates": [
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-icon.svg 1x, /_ipx/_/img/logo-icon.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt aria-hidden=\"true\" class=\"h-9 w-auto\" loading=\"eager\" src=\"/_ipx/_/img/logo-icon.svg\" data-v-734cc20b>",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-text.svg 1x, /_ipx/_/img/logo-text.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"GreenGeeks logotype\" class=\"h-4.25 w-auto\" loading=\"eager\" src=\"/_ipx/_/img/logo-text.svg\" data-v-734cc20b>",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-icon.svg 1x, /_ipx/_/img/logo-icon.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"GreenGeeks logotype\" class=\"hidden h-[32.15px] w-[29.09px] lg:block\" loading=\"eager\" src=\"/_ipx/_/img/logo-icon.svg\" data-v-734cc20b>",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-text.svg 1x, /_ipx/_/img/logo-text.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"GreenGeeks logotype\" class=\"h-[16.22px] w-[116.39px]\" loading=\"eager\" src=\"/_ipx/_/img/logo-text.svg\" data-v-734cc20b>",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-icon.svg 1x, /_ipx/_/img/logo-icon.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"GreenGeeks logotype\" class=\"h-8 w-auto\" src=\"/_ipx/_/img/logo-icon.svg\">",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-text.svg 1x, /_ipx/_/img/logo-text.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"GreenGeeks logotype\" class=\"h-4 w-auto\" src=\"/_ipx/_/img/logo-text.svg\">",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/partner-bef.png 1x, /_ipx/_/img/partner-bef.png 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"Bonneville Environmental Foundation logo\" class=\"h-full w-auto\" src=\"/_ipx/_/img/partner-bef.png\">",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/partner-otp.png 1x, /_ipx/_/img/partner-otp.png 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"One Tree Planted logo\" class=\"h-full w-auto\" src=\"/_ipx/_/img/partner-otp.png\">",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/partner-epa.png 1x, /_ipx/_/img/partner-epa.png 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"US Environmental Protection Agency logo\" class=\"h-full w-auto\" src=\"/_ipx/_/img/partner-epa.png\">",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-icon.svg 1x, /_ipx/_/img/logo-icon.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt class=\"h-6.5 w-6.5\" loading=\"lazy\" src=\"/_ipx/_/img/logo-icon.svg\">",
+      "<img data-nuxt-img srcset=\"/_ipx/_/img/logo-text-white.svg 1x, /_ipx/_/img/logo-text-white.svg 2x\" onerror=\"this.setAttribute(&#39;data-error&#39;, 1)\" alt=\"GreenGeeks\" class=\"h-4.75 w-auto\" loading=\"lazy\" src=\"/_ipx/_/img/logo-text-white.svg\">"
+    ]
+  },
+  {
+    "id": "kinsta",
+    "url": "https://kinsta.com/",
+    "status": 200,
+    "candidates": [
+      "<link rel=\"icon\" href=\"https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-32x32.png\" sizes=\"32x32\" />",
+      "<link rel=\"icon\" href=\"https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png\" sizes=\"192x192\" />",
+      "<link rel=\"apple-touch-icon\" href=\"https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-180x180.png\" />",
+      "<meta name=\"msapplication-TileImage\" content=\"https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-270x270.png\" />",
+      "<img decoding=\"async\"  src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/tripadvisor.svg?v=2026-02-23\" width=\"275\" height=\"50\" alt=\"TripAdvisor company logo\" loading=\"lazy\" class=\"logos__logo\" />",
+      "<img decoding=\"async\"  src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/calm.svg?v=2026-02-23\" width=\"50\" height=\"50\" alt=\"Calm company logo\" loading=\"lazy\" class=\"logos__logo logos__logo--has-shades\" />",
+      "<img decoding=\"async\"  src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/clickup.svg?v=2026-02-23\" width=\"201\" height=\"50\" alt=\"ClickUp company logo\" loading=\"lazy\" class=\"logos__logo\" />",
+      "<img decoding=\"async\"  src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/nasa.svg?v=2026-02-23\" width=\"62\" height=\"51\" alt=\"NASA company logo\" loading=\"lazy\" class=\"logos__logo logos__logo--has-shades\" />",
+      "<img decoding=\"async\"  src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/hootsuite.svg?v=2026-02-23\" width=\"225\" height=\"74\" alt=\"Hootsuite company logo\" loading=\"lazy\" class=\"logos__logo\" />",
+      "<img decoding=\"async\"  src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/konica-minolta.svg?v=2026-02-23\" width=\"240\" height=\"50\" alt=\"Konica Minolta company logo\" loading=\"lazy\" class=\"logos__logo logos__logo--has-shades\" />",
+      "<img decoding=\"async\" class=\"homepage-hero-badges__img\" loading=\"lazy\" width=\"41\" height=\"40\" src=\"https://kinsta.com/wp-content/themes/kinsta/images/components/homepage-hero-badges/icon-g2.svg?2024-08-28\" alt=\"G2 logo\" />",
+      "<img src=\"https://kinsta.com/wp-content/themes/kinsta/images/sevalla-by-kinsta-logo-light.svg\" alt=\"Sevalla Logo\" />"
+    ]
+  },
+  {
+    "id": "scalahosting",
+    "url": "https://www.scalahosting.com/",
+    "status": 200,
+    "candidates": [
+      "<link rel=\"shortcut icon\" href=\"https://www.scalahosting.com/asset/images/favicons/favicon.ico\" type=\"image/x-icon\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-57x57.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"60x60\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-60x60.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-72x72.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-76x76.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-114x114.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-120x120.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-144x144.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-152x152.png\">",
+      "<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://www.scalahosting.com/asset/images/favicons/apple-icon-180x180.png\">",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\"  href=\"https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png\">",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://www.scalahosting.com/asset/images/favicons/favicon-32x32.png\">",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"https://www.scalahosting.com/asset/images/favicons/favicon-96x96.png\">",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"https://www.scalahosting.com/asset/images/favicons/favicon-16x16.png\">",
+      "<meta name=\"msapplication-TileImage\" content=\"https://www.scalahosting.com/asset/images/favicons/ms-icon-144x144.png\">",
+      "<meta name=\"apple-touch-fullscreen\" content=\"yes\">",
+      "<img class=\" logo\" src=\"https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/trustpilot-logo.svg\" loading=\"lazy\" alt=\"Trustpilot logo\" width=\"112\" height=\"27\">",
+      "<img class=\" logo\" src=\"https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/g2-logo.svg\" loading=\"lazy\" alt=\"g2.com logo\" width=\"110\" height=\"32\">",
+      "<img class=\" logo\" src=\"https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/google-logo.svg\" loading=\"lazy\" alt=\"Google logo\" width=\"103\" height=\"34\">",
+      "<img class=\" img\" src=\"https://www.scalahosting.com/asset/images/pages/awards/top-line/PCMag_logo.svg\" loading=\"lazy\" alt=\"PCMag logo\" width=\"50\" height=\"50\">"
+    ]
+  },
+  {
+    "id": "liquid-web",
+    "url": "https://www.liquidweb.com/",
+    "status": 200,
+    "candidates": [
+      "<link rel=preload as=image href=\"https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776857540/prod/lw-logotype/lw-logotype.svg?_i=AA\" fetchpriority=high>",
+      "<link rel=icon href=\"https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA\" sizes=32x32>",
+      "<link rel=icon href=\"https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA\" sizes=192x192>",
+      "<link rel=apple-touch-icon href=\"https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA\">",
+      "<meta name=\"msapplication-TileImage\" content=\"https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA\">",
+      "<img data-od-removed-fetchpriority=high data-od-xpath=\"/HTML/BODY/DIV[@id=&apos;wrapper&apos;]/*[4][self::HEADER]/*[1][self::DIV]/*[4][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[2][self::DIV]/*[1][self::A]/*[1][self::DIV]/*[1][self::IMG]\" width=216 height=47 src=\"https://res.cloudinary.com/lwcom/images/f_svg,q_auto/fl_sanitize/v1776857540/prod/lw-logotype/lw-logotype.svg?_i=AA\" class=\"custom-logo wp-image-426244\" alt=\"Liquid Web\" decoding=async loading=eager  data-public-id=prod/lw-logotype/lw-logotype.svg data-format=svg data-transformations=f_svg,q_auto/fl_sanitize data-version=1776857540 data-seo=1>",
+      "<img data-od-removed-fetchpriority=high data-od-xpath=\"/HTML/BODY/DIV[@id=&apos;wrapper&apos;]/*[4][self::HEADER]/*[2][self::DIV]/*[3][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::A]/*[1][self::DIV]/*[1][self::IMG]\" width=138 height=30 src=\"https://res.cloudinary.com/lwcom/images/f_svg,q_auto/fl_sanitize/v1776857540/prod/lw-logotype/lw-logotype.svg?_i=AA\" class=\"custom-logo wp-image-426244\" alt=\"Liquid Web\" decoding=async loading=eager  data-public-id=prod/lw-logotype/lw-logotype.svg data-format=svg data-transformations=f_svg,q_auto/fl_sanitize data-version=1776857540 data-seo=1>",
+      "<img data-od-added-fetchpriority data-od-xpath=\"/HTML/BODY/DIV[@id=&apos;wrapper&apos;]/*[4][self::HEADER]/*[4][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::FIGURE]/*[1][self::IMG]\" fetchpriority=low width height data-public-id=prod/Liquid-Web-Logotype-Light_431991863f9/Liquid-Web-Logotype-Light_431991863f9.png decoding=async src=\"https://res.cloudinary.com/lwcom/images/c_fill,g_auto/f_auto,q_auto/v1776862922/prod/Liquid-Web-Logotype-Light_431991863f9/Liquid-Web-Logotype-Light_431991863f9.png?_i=AA\" alt class=\"kb-img wp-image-431991\" data-format=png data-transformations=f_auto,q_auto data-version=1776862922 data-seo=1 data-responsive=1>",
+      "<img data-od-xpath=\"/HTML/BODY/DIV[@id=&apos;wrapper&apos;]/*[6][self::FOOTER]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[1][self::FIGURE]/*[1][self::IMG]\" width=80 height=104 loading=lazy decoding=async src=\"https://res.cloudinary.com/lwcom/images/w_80,h_104,c_scale/f_auto,q_auto/v1776922436/prod/HIPAA/HIPAA.png?_i=AA\" alt=\"HIPAA logo.\" class=\"kb-img wp-image-315561\" data-public-id=prod/HIPAA/HIPAA.png data-format=png data-transformations=f_auto,q_auto data-version=1776922436 data-seo=1 data-responsive=1>",
+      "<img data-od-replaced-sizes=\"(max-width: 224px) 100vw, 224px\" data-od-xpath=\"/HTML/BODY/DIV[@id=&apos;wrapper&apos;]/*[6][self::FOOTER]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[2][self::FIGURE]/*[1][self::IMG]\" width=224 height=104 loading=lazy decoding=async src=\"https://res.cloudinary.com/lwcom/images/w_224,h_104,c_scale/f_auto,q_auto/v1776922425/prod/RedHat/RedHat.png?_i=AA\" alt=\"RedHat logo\" class=\"kb-img wp-image-315563\" data-public-id=prod/RedHat/RedHat.png data-format=png data-transformations=f_auto,q_auto data-version=1776922425 data-seo=1 data-responsive=1 srcset=\"https://res.cloudinary.com/lwcom/images/w_224,h_104,c_scale/f_auto,q_auto/v1776922425/prod/RedHat/RedHat.png?_i=AA 224w, https://res.cloudinary.com/lwcom/images/w_200,h_92,c_scale/f_auto,q_auto/v1776922425/prod/RedHat/RedHat.png?_i=AA 200w\" sizes=\"auto, (max-width: 224px) 100vw, 224px\">",
+      "<img data-od-xpath=\"/HTML/BODY/DIV[@id=&apos;wrapper&apos;]/*[6][self::FOOTER]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[2][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[1][self::DIV]/*[9][self::FIGURE]/*[1][self::IMG]\" width=114 height=196 loading=lazy decoding=async src=\"https://res.cloudinary.com/lwcom/images/w_114,h_196,c_scale/f_auto,q_auto/v1776922439/prod/bbb_315558348a1/bbb_315558348a1.png?_i=AA\" alt=\"BBB Accredited Business logo with A+ rating.\" class=\"kb-img wp-image-315558\" data-public-id=prod/bbb_315558348a1/bbb_315558348a1.png data-format=png data-transformations=f_auto,q_auto data-version=1776922439 data-seo=1 data-responsive=1>"
+    ]
+  },
+  {
+    "id": "cloudways",
+    "url": "https://www.cloudways.com/en",
+    "status": 403,
+    "candidates": []
+  },
+  {
+    "id": "hostwinds",
+    "url": "https://www.hostwinds.com/",
+    "status": 200,
+    "candidates": [
+      "<link href=\"/images/favicon-32x32.png\" rel=\"icon\" type=\"image/png\" sizes=\"32x32\"/>",
+      "<link href=\"/images/apple-touch-icon-180x180.png\" rel=\"apple-touch-icon\" sizes=\"180x180\"/>",
+      "<meta property=\"og:image\" content=\"https://www.hostwinds.com/images/logo-preview.png\"/>"
+    ]
+  },
+  {
+    "id": "ionos",
+    "url": "https://www.ionos.com/",
+    "status": 200,
+    "candidates": [
+      "<link rel=\"shortcut icon\" href=\"/favicon.ico?v2\" sizes=\"16x16 24x24 32x32 48x48 64x64 72x72 96x96\" type=\"image/x-icon\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-16x16.png\" sizes=\"16x16\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-24x24.png\" sizes=\"24x24\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-32x32.png\" sizes=\"32x32\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-48x48.png\" sizes=\"48x48\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-64x64.png\" sizes=\"64x64\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-72x72.png\" sizes=\"72x72\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-96x96.png\" sizes=\"96x96\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"/favicon-256x256.png\" sizes=\"256x256\">",
+      "<link rel=\"icon\" href=\"/favicon.svg\" sizes=\"any\" type=\"image/svg+xml\">",
+      "<link rel=\"apple-touch-icon\" type=\"image/png\" href=\"/apple-touch-icon-180x180.png\">",
+      "<img data-nav-logo-img=\"\" data-logo-closed=\"/_astro/ionos.Bw92jskw.svg\" data-logo-open=\"/_astro/ionos-blue.Bk-9eotI.svg\" src=\"/_astro/ionos.Bw92jskw.svg\" width=\"96\" height=\"28\" alt=\"IONOS\" loading=\"eager\">",
+      "<img alt=\"IONOS Momentum AI logo\" src=\"/_img/i/9d25e3e555186bfa-4c870ce0/public\" loading=\"lazy\" class=\"!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105\">",
+      "<img alt=\"\" src=\"/_img/c/images/user_upload/Icons/on-light/icon-logo-nextcloud.svg\" width=\"32\" height=\"32\" loading=\"lazy\" class=\"tw--mr-1 tw-ml-1 tw-mt-1\">",
+      "<img alt=\"\" src=\"/_img/c/images/user_upload/Icons/on-light/icon-logo-nextcloud.svg\" width=\"32\" height=\"32\" loading=\"lazy\">",
+      "<img src=\"/_astro/ionos.Bw92jskw.svg\" alt=\"IONOS Logo\" width=\"288\" height=\"85\" class=\"tw-pb-16 tw-stage-drop-shadow\" loading=\"eager\">",
+      "<img src=\"/_img/i/2cca90051c700c35-4c870ce0/w800\" alt=\"MyDomain AI logo with various domain extensions.\" width=\"680\" height=\"505\" loading=\"lazy\" data-astro-cid-ex7a3q6u=\"true\" class=\"tw-absolute tw-bottom-0 tw-right-0 tw-w-auto group-hover:tw-animate-image-scale-bounce tw-max-h-400 md:tw-max-h-[430px]\">",
+      "<img src=\"/_img/i/b348eb4ed82caf7d-4c870ce0/w800\" alt=\"Stylized IONOS logo with badges &quot;Exclusive migration bonus&quot; and &quot;Powered by Momentum AI&quot;\" width=\"688\" height=\"513\" loading=\"lazy\" data-astro-cid-ex7a3q6u=\"true\" class=\"tw-absolute tw-bottom-0 tw-right-0 tw-w-auto group-hover:tw-animate-image-scale-bounce tw-max-h-400 md:tw-max-h-[430px]\">",
+      "<img src=\"/_img/i/b17003fa1ea3319f-4c870ce0/public\" alt=\"AMD logo, stylized text with a red arrow pointing upwards.\" loading=\"lazy\" data-carousel-img=\"\" class=\"tw-h-90 tw-w-[170px] tw-object-contain tw-grayscale tw-transition-all tw-duration-300 hover:tw-grayscale-0\">",
+      "<img src=\"/_img/i/3c688b992089656d-4c870ce0/public\" alt=\"BVB 09 logo, yellow circle with black letters and numbers.\" loading=\"lazy\" data-carousel-img=\"\" class=\"tw-h-90 tw-w-[170px] tw-object-contain tw-grayscale tw-transition-all tw-duration-300 hover:tw-grayscale-0\">"
+    ]
+  }
+]

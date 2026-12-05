@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "route": "/bigcloudy",
+  "status": "implemented locally; not deployed",
+  "purpose": "Show the official screenshots in the shortened review, with related content beside them on desktop.",
+  "revisionOf": "bigcloudy-compact-review-2026-12-01.json",
+  "layout": {
+    "hero": "Original official screenshot stays visible.",
+    "plans": "Visible official screenshot on the left, billing explanation and checked source on the right; four plan cards follow.",
+    "features": "Feature and support summary on the left, visible official screenshot with source caption on the right.",
+    "smallScreens": "Single-column image and content sections below 1021px.",
+    "images": "Original image files and aspect ratios preserved, with full-size links and dated regional source credits.",
+    "supportingDetails": "Detailed plan table, full notes, specialist prices, service catalogues and sources remain expandable."
+  },
+  "defaultPageHeightPixels": [
+    {"viewportWidth": 1280, "height": 6559},
+    {"viewportWidth": 1024, "height": 7260},
+    {"viewportWidth": 768, "height": 9012},
+    {"viewportWidth": 390, "height": 11929},
+    {"viewportWidth": 320, "height": 13150}
+  ],
+  "verification": {
+    "command": "npm test",
+    "result": "passed; 39 routes, 2188 internal links, protected facts and SEO checks",
+    "browser": "All three screenshots loaded outside disclosures at five viewport widths; four plan cards remained present; desktop sections have two columns, smaller screens one; no horizontal document overflow.",
+    "otherPages": "All other 38 pages match the saved HTML hashes after normalizing asset cache versions.",
+    "artifacts": "artifacts/bigcloudy-visible-images-2026-12-01/"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "checked": "2026-11-30",
+  "revisions": {
+    "tabler": "219e486d52361e449e4c975256e16bb767e332a8",
+    "fontawesome": "14c65a3747d0f3b751f15831fc719236aea8729d",
+    "cloudflare": "e910d8fb7f5f8fd1877d7de6b7c9017b053ae326"
+  },
+  "brandReference": "User-supplied n8n SVG (2026-11-30)",
+  "notes": [
+    "Original visible SVG path geometry is preserved.",
+    "n8n uses the owner-supplied connected-node SVG in its original pink color. Its viewBox trims blank canvas space without changing its path.",
+    "The owner selected the original Cloudflare logo for CDN and performance tools. The asset comes from Cloudflare’s official documentation repository.",
+    "cPanel viewBox trims the source canvas whitespace without changing its path."
+  ],
+  "icons": {
+    "vps": {
+      "file": "tabler-server-2.svg",
+      "library": "tabler",
+      "name": "server-2",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/server-2.svg",
+      "sha256": "1506143f1e2d9cdddeff0c349e90f6619a108920eaeb1ea4c6ed11ea18839ea2"
+    },
+    "dedicated": {
+      "file": "tabler-server.svg",
+      "library": "tabler",
+      "name": "server",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/server.svg",
+      "sha256": "6c4aa71ca6fd11a738abf7972ad893f808e2e25d6181b5b329784050f95490d2"
+    },
+    "cpanel": {
+      "file": "fontawesome-cpanel.svg",
+      "library": "fontawesome",
+      "name": "cpanel",
+      "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/svgs/brands/cpanel.svg",
+      "sha256": "e48c17fbc6de079d1338140f231341ffc55012f96691d2817de2e560aa059b51",
+      "wide": true,
+      "viewBox": "0 170 640 160"
+    },
+    "ecommerce": {
+      "file": "tabler-shopping-cart.svg",
+      "library": "tabler",
+      "name": "shopping-cart",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/shopping-cart.svg",
+      "sha256": "01e6dbbc101a0e84c59831992b97838cf932f3007d6fa0dbc8c0c954fcbec233"
+    },
+    "shared": {
+      "file": "tabler-network.svg",
+      "library": "tabler",
+      "name": "network",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/network.svg",
+      "sha256": "41a8ff03ae456bdbb860aa664ec2c572ef316a60e86bab223e6037b841403d78"
+    },
+    "wordpress": {
+      "file": "fontawesome-wordpress-simple.svg",
+      "library": "fontawesome",
+      "name": "wordpress-simple",
+      "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/svgs/brands/wordpress-simple.svg",
+      "sha256": "be0780a611b94e903c81a4a79362b94a6468b04b6458152c6b47463d82e9e259"
+    },
+    "cloud": {
+      "file": "tabler-cloud.svg",
+      "library": "tabler",
+      "name": "cloud",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/cloud.svg",
+      "sha256": "abbbc58eb9bdd3e5b1f41b28b1d9743274d79762d248c88d72455c47f674f8e2"
+    },
+    "reseller": {
+      "file": "tabler-users-group.svg",
+      "library": "tabler",
+      "name": "users-group",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/users-group.svg",
+      "sha256": "9ae9a4c9dd1d3aa9c7ee85fe7edc3e9ed463a715c14d0591562dd8d148f536b2"
+    },
+    "windows": {
+      "file": "fontawesome-windows.svg",
+      "library": "fontawesome",
+      "name": "windows",
+      "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/svgs/brands/windows.svg",
+      "sha256": "080587816be2b53ad667938b752b5d269a7c60ffa1914ce8368da8a4686c2863"
+    },
+    "applications": {
+      "file": "tabler-automation.svg",
+      "library": "tabler",
+      "name": "automation",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/automation.svg",
+      "sha256": "44764f23f08e2f12ad139928cfc31ad485ae44d2f5cc1c11f3bcb984364cdcea"
+    },
+    "gaming": {
+      "file": "tabler-device-gamepad-2.svg",
+      "library": "tabler",
+      "name": "device-gamepad-2",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/device-gamepad-2.svg",
+      "sha256": "16b925ed58791c114e354e90f5d67a8c2bb348ee596d8ade64ce9d1f4b90026b"
+    },
+    "email": {
+      "file": "tabler-mail.svg",
+      "library": "tabler",
+      "name": "mail",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/mail.svg",
+      "sha256": "94ca7eed1a9b89c7d3345e7c62a622060a502645b4ae10b7ed160294583d3c33"
+    },
+    "domains": {
+      "file": "tabler-world-www.svg",
+      "library": "tabler",
+      "name": "world-www",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/world-www.svg",
+      "sha256": "7ce12f469a46dfdfcc8e35800efa001cfca44919bbb11b80612e8c18df9f2e6a"
+    },
+    "builders": {
+      "file": "tabler-browser-plus.svg",
+      "library": "tabler",
+      "name": "browser-plus",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/browser-plus.svg",
+      "sha256": "dabbc64e69761165a3fb26b3b00a39b414ff9e16762ddc3c8275900bf4dac289"
+    },
+    "security": {
+      "file": "tabler-shield-lock.svg",
+      "library": "tabler",
+      "name": "shield-lock",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/shield-lock.svg",
+      "sha256": "9fc37c3b11a297a81371652d89407b2bd19c17dfdffe0ff500d3426d96236d13"
+    },
+    "professional": {
+      "file": "tabler-speakerphone.svg",
+      "library": "tabler",
+      "name": "speakerphone",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/speakerphone.svg",
+      "sha256": "a742c28463202e453e7bdf342fce6032451005734f85356b86f5ceb51481feba"
+    },
+    "storage": {
+      "file": "tabler-database-export.svg",
+      "library": "tabler",
+      "name": "database-export",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/database-export.svg",
+      "sha256": "4c3a224c446099515610b8bbfa5732b58e0ad6de6072669d2fbc58227da4d62c"
+    },
+    "performance": {
+      "file": "cloudflare-cloudflare.svg",
+      "library": "cloudflare",
+      "name": "cloudflare",
+      "source": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/e910d8fb7f5f8fd1877d7de6b7c9017b053ae326/src/assets/logo.svg",
+      "sha256": "ca5df5ab3c083f8eddcf588c7dc883861abd8650d2cb6937cf94fc112aed37a3",
+      "wide": true
+    },
+    "forex-vps": {
+      "file": "tabler-chart-candle.svg",
+      "library": "tabler",
+      "name": "chart-candle",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/chart-candle.svg",
+      "sha256": "74565140ef036d3c3429e91d9a4b3a69428cf09277684aa5f4075b191c58cf04"
+    },
+    "seo-vps": {
+      "file": "tabler-seo.svg",
+      "library": "tabler",
+      "name": "seo",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/seo.svg",
+      "sha256": "3bc1e999c6aa7d35cf1a1e3acb82956ce470f73fdcc61e43334fd15f12fdadbf"
+    },
+    "n8n-vps": {
+      "file": "n8n-n8n-connected-nodes.svg",
+      "library": "n8n",
+      "name": "n8n-connected-nodes",
+      "source": "User-supplied SVG (2026-11-30)",
+      "sha256": "d73fc99dfe9bbe5c6749b77c5c647c7af2987a1b1d322aad6888ea1f918b15c3",
+      "wide": true,
+      "viewBox": "0 128 512 256"
+    },
+    "dmca-ignored-vps": {
+      "file": "tabler-file-certificate.svg",
+      "library": "tabler",
+      "name": "file-certificate",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/file-certificate.svg",
+      "sha256": "8898a656510954deaadb36fe0638bf14caabd24307efd660509c98859e1fa628"
+    },
+    "magento": {
+      "file": "fontawesome-magento.svg",
+      "library": "fontawesome",
+      "name": "magento",
+      "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/svgs/brands/magento.svg",
+      "sha256": "a3930e1c7505f5a1cbde14ad4ba6400a0d787bfeae9f38c60a1611664f472c9f"
+    },
+    "server": {
+      "file": "tabler-server.svg",
+      "library": "tabler",
+      "name": "server",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/server.svg",
+      "sha256": "6c4aa71ca6fd11a738abf7972ad893f808e2e25d6181b5b329784050f95490d2"
+    },
+    "panel": {
+      "file": "tabler-layout-dashboard.svg",
+      "library": "tabler",
+      "name": "layout-dashboard",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/layout-dashboard.svg",
+      "sha256": "8210661405d0e6b7b5ea671a136c59e3e8fcc5e708a9fa332601bbf4a3d2b91a"
+    },
+    "cart": {
+      "file": "tabler-shopping-cart.svg",
+      "library": "tabler",
+      "name": "shopping-cart",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/shopping-cart.svg",
+      "sha256": "01e6dbbc101a0e84c59831992b97838cf932f3007d6fa0dbc8c0c954fcbec233"
+    },
+    "grid": {
+      "file": "tabler-layout-grid.svg",
+      "library": "tabler",
+      "name": "layout-grid",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/layout-grid.svg",
+      "sha256": "91f923bcca6e9201ccedd2a10bb5d5a7eb3dbb5fa5a26af394d362f35c935237"
+    },
+    "document": {
+      "file": "tabler-file-text.svg",
+      "library": "tabler",
+      "name": "file-text",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/file-text.svg",
+      "sha256": "afc807ae397fc2419ac5cbca6a1e085a5f761277397682cbad3d907ca78693f5"
+    },
+    "accounts": {
+      "file": "tabler-users.svg",
+      "library": "tabler",
+      "name": "users",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/219e486d52361e449e4c975256e16bb767e332a8/icons/outline/users.svg",
+      "sha256": "a9892bcba1adad20184c0b50641b1a96a56fb9ef5135ff60462c664874021cc3"
+    }
+  }
+}

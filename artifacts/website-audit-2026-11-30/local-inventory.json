@@ -1,0 +1,4034 @@
+{
+  "date": "2026-11-30",
+  "scope": "Current local repository; source text includes closed accordions and inactive product panels.",
+  "pageCount": 39,
+  "rows": [
+    {
+      "route": "/",
+      "title": "Web Hosting Reviews, Plans &amp; Features Compared",
+      "wordsInSource": 4193,
+      "htmlBytes": 160347,
+      "gzipBytes": 31118,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "A better home for your website."
+      ],
+      "h2": [
+        "Good hosting starts with a closer look.",
+        "More context. Better choices.",
+        "A little understanding goes a long way.",
+        "Explore web hosting services",
+        "Start with the website you want to run",
+        "Compare hosting prices and plan features",
+        "Compare the full cost before you pay",
+        "How to use our research",
+        "Questions before you choose?",
+        "Big ideas deserve a good foundation.",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": "Violet light illuminating an orderly data centre aisle."
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/images/wordpress-guide-bb625ad942aa.jpg",
+          "bytes": 80344,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "A website being edited on a laptop."
+        },
+        {
+          "src": "/images/cpanel-guide-37392cd09c18.jpg",
+          "bytes": 72493,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "A hosting control panel on a laptop."
+        },
+        {
+          "src": "/images/wordpress-guide-bb625ad942aa.jpg",
+          "bytes": 80344,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "Editing a WordPress page."
+        },
+        {
+          "src": "/images/ecommerce-guide-6c0efaed1173.jpg",
+          "bytes": 84965,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "An online store and a parcel ready to ship."
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 67,
+      "genericReviewLinks": 9,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/reviews",
+      "title": "Web Hosting Company Reviews: Compare 9 Providers",
+      "wordsInSource": 2588,
+      "htmlBytes": 128132,
+      "gzipBytes": 25175,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Web hosting reviews made clear"
+      ],
+      "h2": [
+        "Find your shortlist",
+        "Good hosting starts with a closer look.",
+        "Turn your shortlist into a clear choice",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 29,
+      "genericReviewLinks": 9,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/bigcloudy",
+      "title": "BigCloudy Review: Hosting Plans, Features &amp; Pricing",
+      "wordsInSource": 4372,
+      "htmlBytes": 142658,
+      "gzipBytes": 29945,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "BigCloudy in perspective."
+      ],
+      "h2": [
+        "About BigCloudy",
+        "Specialist products from BigCloudy",
+        "What stands out about BigCloudy?",
+        "Plans and pricing",
+        "Which BigCloudy plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on BigCloudy",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "BigCloudy FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 104,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/bigrock",
+      "title": "BigRock Review: Hosting Options &amp; Buying Guide",
+      "wordsInSource": 3190,
+      "htmlBytes": 117189,
+      "gzipBytes": 25627,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "BigRock in perspective."
+      ],
+      "h2": [
+        "About BigRock",
+        "What stands out about BigRock?",
+        "Plans and pricing",
+        "Which BigRock plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on BigRock",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "BigRock FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 64,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/bluehost",
+      "title": "Bluehost Review: Hosting Plans, Features &amp; Pricing",
+      "wordsInSource": 3913,
+      "htmlBytes": 139137,
+      "gzipBytes": 29235,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Bluehost in perspective."
+      ],
+      "h2": [
+        "About Bluehost",
+        "What stands out about Bluehost?",
+        "Plans and pricing",
+        "Which Bluehost plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on Bluehost",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "Bluehost FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/images/5387152fead8be495b31.jpg",
+          "bytes": 81638,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "Bluehost web hosting hero on the official site"
+        },
+        {
+          "src": "/images/9c39954b632acab6c8cc.jpg",
+          "bytes": 150494,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "Bluehost Starter pricing and plans on the official site"
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 108,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/dreamhost",
+      "title": "DreamHost Review: Hosting Plans, Features &amp; Pricing",
+      "wordsInSource": 3606,
+      "htmlBytes": 133544,
+      "gzipBytes": 28719,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "DreamHost in perspective."
+      ],
+      "h2": [
+        "About DreamHost",
+        "What stands out about DreamHost?",
+        "Plans and pricing",
+        "Which DreamHost plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on DreamHost",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "DreamHost FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/images/00e43ec2c0142384f393.jpg",
+          "bytes": 40494,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "DreamHost web hosting hero on the official site"
+        },
+        {
+          "src": "/images/4edeca376431542cac1c.jpg",
+          "bytes": 118965,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "DreamHost Web Hosting Launch pricing and plans on the official site"
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 83,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/godaddy",
+      "title": "GoDaddy Review: Hosting Plans, Features &amp; Pricing",
+      "wordsInSource": 3576,
+      "htmlBytes": 128703,
+      "gzipBytes": 28295,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "GoDaddy in perspective."
+      ],
+      "h2": [
+        "About GoDaddy",
+        "What stands out about GoDaddy?",
+        "Plans and pricing",
+        "Which GoDaddy plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on GoDaddy",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "GoDaddy FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/images/3de251587cba4fa7bf57.jpg",
+          "bytes": 79306,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "GoDaddy web hosting hero on the official site"
+        },
+        {
+          "src": "/images/c82800093c3d32b880e3.jpg",
+          "bytes": 110698,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "GoDaddy Economy pricing and plans on the official site"
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 80,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting",
+      "title": "Hosting.com Review: Plans, Features &amp; Pricing",
+      "wordsInSource": 3505,
+      "htmlBytes": 127652,
+      "gzipBytes": 27841,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Hosting.com in perspective."
+      ],
+      "h2": [
+        "About Hosting.com",
+        "What stands out about Hosting.com?",
+        "Plans and pricing",
+        "Which Hosting.com plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on Hosting.com",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "Hosting.com FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 75,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hostinger",
+      "title": "Hostinger Review: Hosting Plans, Features &amp; Pricing",
+      "wordsInSource": 3915,
+      "htmlBytes": 137805,
+      "gzipBytes": 28991,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Hostinger in perspective."
+      ],
+      "h2": [
+        "About Hostinger",
+        "What stands out about Hostinger?",
+        "Plans and pricing",
+        "Which Hostinger plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on Hostinger",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "Hostinger FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/design/hostinger-logo.png",
+          "bytes": 11175,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 102,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/namecheap",
+      "title": "Namecheap Review: Shared Hosting Plans &amp; Features",
+      "wordsInSource": 3548,
+      "htmlBytes": 131370,
+      "gzipBytes": 28357,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Namecheap in perspective."
+      ],
+      "h2": [
+        "About Namecheap",
+        "What stands out about Namecheap?",
+        "Plans and pricing",
+        "Which Namecheap plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on Namecheap",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "Namecheap FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/images/5b495d10b384c58b45cc.jpg",
+          "bytes": 74862,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "Namecheap web hosting hero on the official site"
+        },
+        {
+          "src": "/images/11edc89728e640bd7768.jpg",
+          "bytes": 84147,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "Namecheap Stellar pricing and plans on the official site"
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 77,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/ultahost",
+      "title": "UltaHost Review: Shared Hosting Plans &amp; Features",
+      "wordsInSource": 3753,
+      "htmlBytes": 133090,
+      "gzipBytes": 28402,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "UltaHost in perspective."
+      ],
+      "h2": [
+        "About UltaHost",
+        "What stands out about UltaHost?",
+        "Plans and pricing",
+        "Which UltaHost plan fits your website?",
+        "More services and prices",
+        "Features the company provides",
+        "Who handles support, backups and updates?",
+        "Our take on UltaHost",
+        "Hosting types and other services",
+        "Is this hosting right for you?",
+        "Before you buy",
+        "What customers and reviewers say",
+        "UltaHost FAQs",
+        "Sources and verification",
+        "Understand the hosting services before you choose",
+        "Compare other hosting providers",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/design/infrastructure.jpg",
+          "bytes": 275365,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/images/c3a7604f74486b6a64a4.jpg",
+          "bytes": 99562,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "UltaHost web hosting hero on the official site"
+        },
+        {
+          "src": "/images/229b8e9faae21e1def20.jpg",
+          "bytes": 112512,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": "UltaHost Shared Starter pricing and plans on the official site"
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 86,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/compare",
+      "title": "Compare Web Hosting Plans, Prices &amp; Features",
+      "wordsInSource": 1095,
+      "htmlBytes": 117083,
+      "gzipBytes": 24471,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Compare hosting plans and features"
+      ],
+      "h2": [
+        "Look beyond the monthly rate",
+        "Compare product offers",
+        "Company plan ranges and features",
+        "Compare two basic plans",
+        "What will the first payment cover?",
+        "What to check before choosing",
+        "What these figures mean",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 39,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/compression",
+      "title": "Gzip vs Brotli: Website Compression Explained",
+      "wordsInSource": 649,
+      "htmlBytes": 78278,
+      "gzipBytes": 18975,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Gzip and Brotli website compression"
+      ],
+      "h2": [
+        "Understand what changes",
+        "File size lab",
+        "What happens when a page loads",
+        "How to compare hosting results",
+        "How to read the results",
+        "What do Gzip and Brotli do?",
+        "What should you ask your host?",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 19,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/how-we-review",
+      "title": "How We Research Hosting Providers &amp; Plans",
+      "wordsInSource": 1041,
+      "htmlBytes": 80118,
+      "gzipBytes": 19624,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "How we check hosting plans and reviews"
+      ],
+      "h2": [
+        "Know where the facts come from",
+        "What do we check?",
+        "Where does the information come from?",
+        "How do companies enter a service category?",
+        "How should you read the prices?",
+        "Have we tested these hosting plans ourselves?",
+        "Questions about the research",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 20,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/about",
+      "title": "About top web hosting reviews. &amp; Contact",
+      "wordsInSource": 404,
+      "htmlBytes": 73672,
+      "gzipBytes": 17796,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "About top web hosting reviews."
+      ],
+      "h2": [
+        "Written by top web hosting reviews.",
+        "top web hosting reviews.",
+        "How this website can help",
+        "Contact top web hosting reviews.",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 20,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting-types",
+      "title": "Web Hosting Types Explained: Find Your Fit",
+      "wordsInSource": 765,
+      "htmlBytes": 89910,
+      "gzipBytes": 19697,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Find the right hosting and website services"
+      ],
+      "h2": [
+        "Start with the service",
+        "Hosting services",
+        "Website and business services",
+        "Choose the service before the company",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 42,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/vps",
+      "title": "VPS hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1510,
+      "htmlBytes": 100632,
+      "gzipBytes": 22554,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "VPS hosting"
+      ],
+      "h2": [
+        "What is VPS hosting?",
+        "Why would you choose a VPS?",
+        "When would you use this service?",
+        "VPS hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "VPS hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 40,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/dedicated",
+      "title": "Dedicated hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1324,
+      "htmlBytes": 92855,
+      "gzipBytes": 21764,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Dedicated hosting"
+      ],
+      "h2": [
+        "What is dedicated hosting?",
+        "Why use a whole server?",
+        "When would you use this service?",
+        "Dedicated hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Dedicated hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 38,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/cpanel",
+      "title": "cPanel hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1477,
+      "htmlBytes": 95293,
+      "gzipBytes": 22168,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "cPanel hosting"
+      ],
+      "h2": [
+        "What is cPanel hosting?",
+        "Why use the cPanel dashboard?",
+        "When would you use this service?",
+        "cPanel hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "cPanel hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 38,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "title": "eCommerce hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1324,
+      "htmlBytes": 93395,
+      "gzipBytes": 21856,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "eCommerce hosting"
+      ],
+      "h2": [
+        "What is eCommerce hosting?",
+        "Why does store hosting need extra care?",
+        "When would you use this service?",
+        "eCommerce hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "eCommerce hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 38,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/shared",
+      "title": "Shared hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1342,
+      "htmlBytes": 94033,
+      "gzipBytes": 21896,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Shared hosting"
+      ],
+      "h2": [
+        "What is shared hosting?",
+        "Why start with shared hosting?",
+        "When would you use this service?",
+        "Shared hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Shared hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 40,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/wordpress",
+      "title": "WordPress hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1344,
+      "htmlBytes": 95605,
+      "gzipBytes": 22075,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "WordPress hosting"
+      ],
+      "h2": [
+        "What is WordPress hosting?",
+        "Why choose a WordPress-focused plan?",
+        "When would you use this service?",
+        "WordPress hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "WordPress hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 40,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/cloud",
+      "title": "Cloud hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1337,
+      "htmlBytes": 93017,
+      "gzipBytes": 21901,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Cloud hosting"
+      ],
+      "h2": [
+        "What is cloud hosting?",
+        "Why consider cloud hosting?",
+        "When would you use this service?",
+        "Cloud hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Cloud hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 38,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/reseller",
+      "title": "Reseller and agency hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1325,
+      "htmlBytes": 93670,
+      "gzipBytes": 21848,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Reseller and agency hosting"
+      ],
+      "h2": [
+        "What is reseller and agency hosting?",
+        "Why choose hosting for client work?",
+        "When would you use this service?",
+        "Reseller and agency hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Reseller and agency hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 39,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/windows",
+      "title": "Windows hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1169,
+      "htmlBytes": 89839,
+      "gzipBytes": 21250,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Windows hosting"
+      ],
+      "h2": [
+        "What is Windows hosting?",
+        "Why choose a Windows server?",
+        "When would you use this service?",
+        "Windows hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Windows hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 35,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/applications",
+      "title": "Applications and automation: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1433,
+      "htmlBytes": 100375,
+      "gzipBytes": 22600,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Applications and automation"
+      ],
+      "h2": [
+        "What are app and automation services?",
+        "Why choose hosting around your app?",
+        "When would you use this service?",
+        "Applications and automation companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Applications and automation questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 38,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/gaming",
+      "title": "Game server hosting: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1154,
+      "htmlBytes": 88037,
+      "gzipBytes": 21090,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Game server hosting"
+      ],
+      "h2": [
+        "What is game server hosting?",
+        "Why use a hosted game server?",
+        "When would you use this service?",
+        "Game server hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Game server hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 33,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/email",
+      "title": "Business email: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1270,
+      "htmlBytes": 93259,
+      "gzipBytes": 21821,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Business email"
+      ],
+      "h2": [
+        "What is business email?",
+        "Why use an address at your own domain?",
+        "When would you use this service?",
+        "Business email companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Business email questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 38,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/domains",
+      "title": "Domains and DNS: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1308,
+      "htmlBytes": 96047,
+      "gzipBytes": 21928,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Domains and DNS"
+      ],
+      "h2": [
+        "What are domains and DNS?",
+        "Why do domain control and DNS matter?",
+        "When would you use this service?",
+        "Domains and DNS companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Domains and DNS questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 40,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/builders",
+      "title": "Website builders: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1306,
+      "htmlBytes": 95046,
+      "gzipBytes": 21923,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Website builders"
+      ],
+      "h2": [
+        "What is a website builder?",
+        "Why choose a website builder?",
+        "When would you use this service?",
+        "Website builders companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Website builders questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 40,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/security",
+      "title": "Website security: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1297,
+      "htmlBytes": 94824,
+      "gzipBytes": 21979,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Website security"
+      ],
+      "h2": [
+        "What do website security services do?",
+        "Why choose security tools by the job they do?",
+        "When would you use this service?",
+        "Website security companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Website security questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 39,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/professional",
+      "title": "Website and marketing services: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1344,
+      "htmlBytes": 97662,
+      "gzipBytes": 22322,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Website and marketing services"
+      ],
+      "h2": [
+        "What are website and marketing services?",
+        "When is outside help useful?",
+        "When would you use this service?",
+        "Website and marketing services companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Website and marketing services questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bigrock.png",
+          "bytes": 1671,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hostinger.png",
+          "bytes": 1317,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/ultahost.png",
+          "bytes": 2813,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 40,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/storage",
+      "title": "Backups and cloud storage: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1209,
+      "htmlBytes": 89183,
+      "gzipBytes": 21351,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Backups and cloud storage"
+      ],
+      "h2": [
+        "What are backups and cloud storage?",
+        "Why plan how to recover your data?",
+        "When would you use this service?",
+        "Backups and cloud storage companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Backups and cloud storage questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bluehost.png",
+          "bytes": 503,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 34,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/performance",
+      "title": "CDN and performance tools: What It Is, Uses &amp; Companies",
+      "wordsInSource": 1209,
+      "htmlBytes": 90279,
+      "gzipBytes": 21481,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "CDN and performance tools"
+      ],
+      "h2": [
+        "What are CDNs and website speed tools?",
+        "When can a CDN or speed tool help?",
+        "When would you use this service?",
+        "CDN and performance tools companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "CDN and performance tools questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/dreamhost.png",
+          "bytes": 496,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/godaddy.png",
+          "bytes": 1963,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/hosting.png",
+          "bytes": 2137,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "src": "/logo/namecheap.png",
+          "bytes": 1391,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 35,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "title": "Forex VPS Hosting: MT4/MT5 Plans &amp; Buying Guide",
+      "wordsInSource": 1569,
+      "htmlBytes": 93469,
+      "gzipBytes": 22463,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Forex VPS hosting"
+      ],
+      "h2": [
+        "What is forex VPS hosting?",
+        "Why use a separate server for trading software?",
+        "When would you use this service?",
+        "BigCloudy’s published Forex VPS plans",
+        "Forex VPS hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Forex VPS hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 32,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "title": "SEO VPS Hosting: Class C IPs, Clean IPs &amp; Plans",
+      "wordsInSource": 2143,
+      "htmlBytes": 99153,
+      "gzipBytes": 23750,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "SEO VPS hosting"
+      ],
+      "h2": [
+        "What is SEO VPS hosting?",
+        "Why choose a separate server for website and audit workloads?",
+        "When would you use this service?",
+        "Class C, clean and fresh IPs: what to check",
+        "BigCloudy’s published SEO VPS plans",
+        "SEO VPS hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "SEO VPS hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 32,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "title": "n8n VPS Hosting: Self-Hosting, Plans &amp; Resource Guide",
+      "wordsInSource": 1565,
+      "htmlBytes": 93862,
+      "gzipBytes": 22710,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "n8n VPS hosting"
+      ],
+      "h2": [
+        "What is n8n VPS hosting?",
+        "Why self-host n8n on a VPS?",
+        "When would you use this service?",
+        "BigCloudy’s published n8n VPS plans",
+        "n8n VPS hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "n8n VPS hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 32,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "title": "DMCA-Ignored VPS Hosting: Policies, Plans &amp; Limits",
+      "wordsInSource": 1587,
+      "htmlBytes": 94521,
+      "gzipBytes": 22536,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "DMCA-ignored VPS hosting"
+      ],
+      "h2": [
+        "What does DMCA-ignored VPS hosting mean?",
+        "Why compare the policy before the server?",
+        "When would you use this service?",
+        "BigCloudy’s published DMCA-ignored VPS plans",
+        "DMCA-ignored VPS hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "DMCA-ignored VPS hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 32,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    },
+    {
+      "route": "/hosting/magento",
+      "title": "Magento Hosting: Plans, Requirements &amp; Backup Checks",
+      "wordsInSource": 1550,
+      "htmlBytes": 93539,
+      "gzipBytes": 22515,
+      "inlineCssBytes": 32667,
+      "h1": [
+        "Magento hosting"
+      ],
+      "h2": [
+        "What is Magento hosting?",
+        "Why choose hosting around your store’s software?",
+        "When would you use this service?",
+        "BigCloudy’s published Magento plans",
+        "Magento hosting companies",
+        "Choose the service that fits your website",
+        "What should you compare before choosing?",
+        "What should you check before paying?",
+        "Magento hosting questions",
+        "Sources and what we checked",
+        "Related service guides",
+        "Provider screenshot",
+        "Explore",
+        "A closer look"
+      ],
+      "images": [
+        {
+          "src": "/logo/bigcloudy.png",
+          "bytes": 3873,
+          "loading": "lazy",
+          "srcset": false,
+          "alt": ""
+        },
+        {
+          "bytes": null,
+          "loading": "eager/default",
+          "srcset": false,
+          "alt": ""
+        }
+      ],
+      "css": [
+        "/authority.css?v=882f230973ec",
+        "/professional.css?v=05be444aebe6",
+        "/hero-design.css?v=1c2f09341eec",
+        "/premium-fonts.css?v=8ce2966e86df",
+        "/premium.css?v=04236ae4f75d",
+        "/premium-content.css?v=aba53531cf52"
+      ],
+      "scripts": [
+        "https://www.googletagmanager.com/gtm.js?id=GTM-KGXRLNXL",
+        "https://www.googletagmanager.com/gtag/js?id=G-9ZMR1KG4NL",
+        "/authority.js?v=2d7ea25599b5",
+        "/price-format.js?v=c73993028798",
+        "/premium.js?v=fd77328e761f"
+      ],
+      "internalLinks": 32,
+      "genericReviewLinks": 0,
+      "hasSkipLink": false
+    }
+  ],
+  "assets": [
+    {
+      "src": "/authority.css",
+      "bytes": 116981
+    },
+    {
+      "src": "/professional.css",
+      "bytes": 59191
+    },
+    {
+      "src": "/hero-design.css",
+      "bytes": 35778
+    },
+    {
+      "src": "/premium-fonts.css",
+      "bytes": 770
+    },
+    {
+      "src": "/premium.css",
+      "bytes": 51438
+    },
+    {
+      "src": "/premium-content.css",
+      "bytes": 61320
+    },
+    {
+      "src": "/authority.js",
+      "bytes": 8217
+    },
+    {
+      "src": "/price-format.js",
+      "bytes": 2631
+    },
+    {
+      "src": "/premium.js",
+      "bytes": 17505
+    }
+  ],
+  "repeatedParagraphs": [
+    {
+      "text": "Use these questions to compare the exact plans. Features can differ even when two products use the same hosting label.",
+      "routes": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/reseller",
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/gaming",
+        "/hosting/email",
+        "/hosting/domains",
+        "/hosting/builders",
+        "/hosting/security",
+        "/hosting/professional",
+        "/hosting/storage",
+        "/hosting/performance",
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    },
+    {
+      "text": "Save the plan name, full price and the jobs the provider agrees to do. Check the server location and current offer before moving your live website.",
+      "routes": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/reseller",
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/gaming",
+        "/hosting/email",
+        "/hosting/domains",
+        "/hosting/builders",
+        "/hosting/security",
+        "/hosting/professional",
+        "/hosting/storage",
+        "/hosting/performance",
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    },
+    {
+      "text": "This guide explains the service and helps you ask useful questions. The company listings and guide sources have separate dates. We have not tested these companies’ performance ourselves.",
+      "routes": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/reseller",
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/gaming",
+        "/hosting/email",
+        "/hosting/domains",
+        "/hosting/builders",
+        "/hosting/security",
+        "/hosting/professional",
+        "/hosting/storage",
+        "/hosting/performance",
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    },
+    {
+      "text": "These companies list services in this category. Open a review to see their plans and source links. The list helps you compare choices; it does not rank their speed or reliability.",
+      "routes": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/reseller",
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/gaming",
+        "/hosting/email",
+        "/hosting/domains",
+        "/hosting/builders",
+        "/hosting/security",
+        "/hosting/professional",
+        "/hosting/storage",
+        "/hosting/performance"
+      ]
+    },
+    {
+      "text": "Service listings checked 20 November 2026 ; additions checked 21 November 2026 . Global offers that need confirmation are marked.",
+      "routes": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/reseller",
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/gaming",
+        "/hosting/email",
+        "/hosting/domains",
+        "/hosting/builders",
+        "/hosting/security",
+        "/hosting/professional",
+        "/hosting/storage",
+        "/hosting/performance"
+      ]
+    },
+    {
+      "text": "Product information checked 21 November 2026 . Compare the named product and plan; the shared-hosting prices below may cover a different service.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Compare other hosting products and website tools. Each offer has its own plan limits and payment term.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Offers checked 21 November 2026 . You may need to pay for the whole period at once. Add taxes and any extra software or tools. The full service list below has its own check date.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Service listings checked 20 November 2026 . These listings do not update the dated plan prices above. Features, availability and charges depend on the selected product.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Before paying, confirm the plan, billing term, global offer and control panel. Check the full first payment, renewal costs, trial charges and what the migration service covers.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Sources checked 19 November 2026 . Trustpilot scores cover feedback about the whole company and may change. Customer comments describe individual experiences. We identify the product covered by each outside reviewer.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Plan details come from the linked provider pages. Notes from company profiles and other reviewers are named separately. Prices show a dated offer. Check the product, payment period and final bill before buying.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "We have not run our own speed, uptime or support tests for these plans. A company rating or a test of another product does not measure the performance of this plan.",
+      "routes": [
+        "/bigcloudy",
+        "/bigrock",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Compare the features of the exact plan you want. Plan details were checked 21 November 2026 . A tool sold by the company is not automatically included in every plan.",
+      "routes": [
+        "/bigcloudy",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Guide references checked 19 November 2026 . Read how we research hosting for source and testing limits.",
+      "routes": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/reseller"
+      ]
+    },
+    {
+      "text": "Official plan comparison and current offer . Calculated base payments use the advertised monthly rate and billed term. Confirm taxes and any optional charges before paying. “Unlimited” and “unmetered” remain subject to the provider’s resource and usage terms.",
+      "routes": [
+        "/bigcloudy",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/hostinger",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Service listings checked against official .com pages. Product availability and terms can vary; use the exact service order.",
+      "routes": [
+        "/bigcloudy",
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/hosting",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "For a website or app that needs its own virtual server and control over the software.",
+      "routes": [
+        "/",
+        "/reviews",
+        "/bigcloudy",
+        "/bigrock",
+        "/hostinger",
+        "/namecheap"
+      ]
+    },
+    {
+      "text": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+      "routes": [
+        "/",
+        "/reviews",
+        "/dreamhost",
+        "/hosting",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Global web and Cloud Startup offers. Web, WordPress, cloud and VPS hosting. AI website-building and app products.",
+      "routes": [
+        "/bigcloudy",
+        "/bluehost",
+        "/dreamhost",
+        "/hosting",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "These older screenshots are for reference. Use the dated plan details above and check the current official order before buying.",
+      "routes": [
+        "/bluehost",
+        "/dreamhost",
+        "/godaddy",
+        "/namecheap",
+        "/ultahost"
+      ]
+    },
+    {
+      "text": "Guide references checked 20 November 2026 . Read how we research hosting for source and testing limits.",
+      "routes": [
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/gaming",
+        "/hosting/builders",
+        "/hosting/professional"
+      ]
+    },
+    {
+      "text": "Guide references checked 20 November 2026 . Additional educational references checked 21 November 2026 . Read how we research hosting for source and testing limits.",
+      "routes": [
+        "/hosting/email",
+        "/hosting/domains",
+        "/hosting/security",
+        "/hosting/storage",
+        "/hosting/performance"
+      ]
+    },
+    {
+      "text": "Checked 21 November 2026 using the US-dollar display on the product page. The complete selected term is payable; confirm the actual first invoice, server location, renewal, taxes and licence charges. Crossed-out comparison amounts are not verified renewal rates.",
+      "routes": [
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    },
+    {
+      "text": "This guide currently documents BigCloudy’s published offer. It is not an exhaustive provider list or a performance ranking. Open the review for company context and the product page for the current order.",
+      "routes": [
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    },
+    {
+      "text": "This product listing was checked 21 November 2026 . Confirm the exact location and current order terms.",
+      "routes": [
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    },
+    {
+      "text": "Guide references checked 21 November 2026 . Read how we research hosting for source and testing limits.",
+      "routes": [
+        "/hosting/forex-vps",
+        "/hosting/seo-vps",
+        "/hosting/n8n-vps",
+        "/hosting/dmca-ignored-vps",
+        "/hosting/magento"
+      ]
+    }
+  ]
+}

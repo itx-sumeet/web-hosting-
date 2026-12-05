@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-03",
+  "updatedCompanies": [
+    "siteground",
+    "wp-engine",
+    "greengeeks",
+    "kinsta",
+    "scalahosting",
+    "hostwinds",
+    "ionos",
+    "inmotion-hosting",
+    "cloudways",
+    "bigrock",
+    "liquid-web",
+    "hostgator"
+  ],
+  "officialAssets": 12,
+  "sharedCompanyLogos": 20,
+  "browserChecks": 41,
+  "widths": [
+    320,
+    390,
+    1440
+  ],
+  "allPassed": true,
+  "placements": [
+    "Company directory",
+    "Review heroes",
+    "Comparison selectors",
+    "USA comparison"
+  ],
+  "testResult": "npm test passed for all 52 pages, including logo provenance, image files, shared sources, SEO and HTTP delivery."
+}

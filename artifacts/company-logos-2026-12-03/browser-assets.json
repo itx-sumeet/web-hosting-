@@ -1,0 +1,44 @@
+[
+  {
+    "id": "inmotion-hosting",
+    "kind": "wordmark",
+    "sourcePage": "https://www.inmotionhosting.com/press",
+    "asset": {
+      "contentType": "image/webp",
+      "id": "15b308bfce857292",
+      "kind": "image",
+      "name": "imh-logo-all-colors-300x82.png",
+      "path": "C:\\Users\\SNWN\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{92a7be20-8f4f-4e40-8dc9-b31d0a0355cc}\\Temp/browser-use/assets/e4f7c623-af90-40ef-95c1-cc485337ec91/15b308bfce857292.png",
+      "url": "https://www.inmotionhosting.com/wp-content/uploads/2022/07/imh-logo-all-colors-300x82.png"
+    },
+    "file": "inmotion-hosting-official.webp"
+  },
+  {
+    "id": "cloudways",
+    "kind": "mark",
+    "sourcePage": "https://www.cloudways.com/en/media-kit.php",
+    "asset": {
+      "contentType": "image/svg+xml",
+      "id": "8ede5c6402eab9f8",
+      "kind": "image",
+      "name": "cw-logo-without-text-blue.svg",
+      "path": "C:\\Users\\SNWN\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{92a7be20-8f4f-4e40-8dc9-b31d0a0355cc}\\Temp/browser-use/assets/8fe96388-a957-43e5-9ed0-1db852c044be/8ede5c6402eab9f8.svg",
+      "url": "https://www.cloudways.com/wp-content/uploads/2022/11/cw-logo-without-text-blue.svg"
+    },
+    "file": "cloudways-official.svg"
+  },
+  {
+    "id": "bigrock",
+    "kind": "wordmark",
+    "sourcePage": "https://www.bigrock.com/",
+    "asset": {
+      "contentType": "image/svg+xml",
+      "id": "f400c0c6ebc93d96",
+      "kind": "image",
+      "name": "image",
+      "path": "C:\\Users\\SNWN\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{92a7be20-8f4f-4e40-8dc9-b31d0a0355cc}\\Temp/browser-use/assets/07c4f0ef-649f-4415-9e18-c8c361f15341/f400c0c6ebc93d96",
+      "url": "https://www.bigrock.in/_next/image?url=https%3A%2F%2Fassets.bigrock.in%2Fui%2Fresellerdata%2F240000_269999%2F247133%2Fassets.bigrock.in%2Fbigrock%2Fthemes%2FClassicBlue-MyTheme%2Fimages%2FmyUploadedImages%2Fphx_br_logo.svg&w=256&q=75"
+    },
+    "file": "bigrock-official.svg"
+  }
+]

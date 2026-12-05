@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "checks": [
+    "Mobile menu opens and Escape closes it",
+    "SEO VPS header search returns the exact guide and BigCloudy; ArrowDown updates active-descendant",
+    "VPS directory changes the displayed products/prices and retains VPS context into the comparison URL",
+    "Two-company selection opens matching side-by-side VPS offers",
+    "Company Plans and pricing navigation scrolls to the section without changing the path",
+    "Five specialist guides match BigCloudy only; SEO VPS verified directly",
+    "Footer About uses an absolute public-domain URL",
+    "BigCloudy plan-card buttons share the same hosting-family URL",
+    "Public homepage still displays old content and performance-testing claims"
+  ],
+  "warnings": [
+    "Hidden empty screenshot-modal image is not a visible broken image",
+    "One 7px document overflow at 320px on /hosting; no document overflow at 1280px or 390px across all39 pages",
+    "All checked solid-background contrast candidates passed the initial screen; not a formal accessibility audit"
+  ]
+}

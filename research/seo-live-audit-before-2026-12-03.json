@@ -1,0 +1,211 @@
+{
+  "origin": "https://www.topwebhostingreviews101.com",
+  "capturedAt": "2026-11-19T07:40:54.795Z",
+  "endpoints": [
+    {
+      "route": "/robots.txt",
+      "status": 500
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 500
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "description": "Independent 2026 reviews of ten popular web hosting companies. Each provider is tested for speed, uptime, caching, compression, security and support.",
+      "canonical": null,
+      "h1": [
+        "Top Web Hosting Companies Reviews 2026"
+      ],
+      "structuredData": false,
+      "words": 565,
+      "htmlBytes": 26477
+    },
+    {
+      "route": "/bigcloudy",
+      "status": 200,
+      "title": "BigCloudy Review 2026: Speed Tests, Features, Pros and Cons",
+      "description": "BigCloudy review based on 2026 testing. Covers LiteSpeed servers, NVMe storage, caching, Cloudflare CDN, backups, support, pricing, pros and cons.",
+      "canonical": null,
+      "h1": [
+        "BigCloudy Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1714,
+      "htmlBytes": 30472
+    },
+    {
+      "route": "/bigrock",
+      "status": 200,
+      "title": "BigRock Review 2026: Plans, Performance, Pros and Cons",
+      "description": "BigRock review based on 2026 testing covering shared and CMS hosting, LiteSpeed caching, SSD storage, SSL, backups, local support, pros and cons.",
+      "canonical": null,
+      "h1": [
+        "BigRock Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1457,
+      "htmlBytes": 27148
+    },
+    {
+      "route": "/bluehost",
+      "status": 200,
+      "title": "BlueHost Review 2026: Speed Tests, Features, Pros and Cons",
+      "description": "A 2026 BlueHost review based on real testing. Covers built-in caching, NVMe storage, CDN setup, SSL, backups, support quality, and honest pros and cons.",
+      "canonical": null,
+      "h1": [
+        "BlueHost Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1445,
+      "htmlBytes": 27164
+    },
+    {
+      "route": "/dreamhost",
+      "status": 200,
+      "title": "DreamHost Review 2026: Caching, Uptime and Real Testing",
+      "description": "A 2026 DreamHost review based on testing. Covers DreamPress Nginx and Redis caching, GZIP compression, the 100% uptime guarantee, SSL, backups, and support.",
+      "canonical": null,
+      "h1": [
+        "DreamHost Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1444,
+      "htmlBytes": 27497
+    },
+    {
+      "route": "/godaddy",
+      "status": 200,
+      "title": "GoDaddy Review 2026: Hosting Plans, Speed and Support",
+      "description": "GoDaddy hosting review based on 2026 testing. Covers Managed WordPress, shared cPanel plans, caching, CDN, SSL, backups, support, pros and cons.",
+      "canonical": null,
+      "h1": [
+        "GoDaddy Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1464,
+      "htmlBytes": 27439
+    },
+    {
+      "route": "/hosting",
+      "status": 200,
+      "title": "Hosting.com Review 2026: Performance, Features, Pros and Cons",
+      "description": "Hosting.com review based on 2026 testing: LiteSpeed servers, NVMe SSD storage, caching, security, uptime, support quality, plus honest pros and cons.",
+      "canonical": null,
+      "h1": [
+        "Hosting.com Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1437,
+      "htmlBytes": 27447
+    },
+    {
+      "route": "/hostinger",
+      "status": 200,
+      "title": "Hostinger Review 2026: Speed, hPanel, Caching and Pricing",
+      "description": "Hostinger review based on 2026 testing. Covers LiteSpeed servers, LSCache, hPanel, CDN, compression, backups, support, renewal pricing, pros and cons.",
+      "canonical": null,
+      "h1": [
+        "Hostinger Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1460,
+      "htmlBytes": 27611
+    },
+    {
+      "route": "/milesweb",
+      "status": 200,
+      "title": "MilesWeb Review 2026: Speed Tests, Features, Pros and Cons",
+      "description": "MilesWeb review based on 2026 testing covering LiteSpeed servers, NVMe SSD storage, caching, CDN support, uptime, support quality, pros and cons.",
+      "canonical": null,
+      "h1": [
+        "MilesWeb Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1414,
+      "htmlBytes": 26841
+    },
+    {
+      "route": "/namecheap",
+      "status": 200,
+      "title": "NameCheap Hosting Review 2026: Price, Speed and Features",
+      "description": "A 2026 NameCheap hosting review based on testing. Covers the Apache stack, SSD storage, GZIP setup, Supersonic CDN, backups, SSL, and honest pros and cons.",
+      "canonical": null,
+      "h1": [
+        "NameCheap Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1517,
+      "htmlBytes": 27652
+    },
+    {
+      "route": "/ultahost",
+      "status": 200,
+      "title": "UltaHost Review 2026: NVMe Speed, Security and Pricing",
+      "description": "UltaHost review based on 2026 testing covering NVMe SSD hosting, Varnish and Redis caching, DDoS protection, uptime guarantee, pricing, pros and cons.",
+      "canonical": null,
+      "h1": [
+        "UltaHost Hosting Review 2026"
+      ],
+      "structuredData": true,
+      "words": 1425,
+      "htmlBytes": 27101
+    },
+    {
+      "route": "/compare",
+      "status": 404,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "description": "Independent 2026 reviews of ten popular web hosting companies. Each provider is tested for speed, uptime, caching, compression, security and support.",
+      "canonical": null,
+      "h1": [
+        "Top Web Hosting Companies Reviews 2026"
+      ],
+      "structuredData": false,
+      "words": 565,
+      "htmlBytes": 26477
+    },
+    {
+      "route": "/compression",
+      "status": 404,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "description": "Independent 2026 reviews of ten popular web hosting companies. Each provider is tested for speed, uptime, caching, compression, security and support.",
+      "canonical": null,
+      "h1": [
+        "Top Web Hosting Companies Reviews 2026"
+      ],
+      "structuredData": false,
+      "words": 565,
+      "htmlBytes": 26477
+    },
+    {
+      "route": "/how-we-review",
+      "status": 404,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "description": "Independent 2026 reviews of ten popular web hosting companies. Each provider is tested for speed, uptime, caching, compression, security and support.",
+      "canonical": null,
+      "h1": [
+        "Top Web Hosting Companies Reviews 2026"
+      ],
+      "structuredData": false,
+      "words": 565,
+      "htmlBytes": 26477
+    },
+    {
+      "route": "/about",
+      "status": 404,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "description": "Independent 2026 reviews of ten popular web hosting companies. Each provider is tested for speed, uptime, caching, compression, security and support.",
+      "canonical": null,
+      "h1": [
+        "Top Web Hosting Companies Reviews 2026"
+      ],
+      "structuredData": false,
+      "words": 565,
+      "htmlBytes": 26477
+    }
+  ]
+}

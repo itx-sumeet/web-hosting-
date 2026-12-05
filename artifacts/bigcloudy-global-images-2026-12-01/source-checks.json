@@ -1,0 +1,56 @@
+[
+  {
+    "name": "cpanel-hosting.png",
+    "source": "https://www.bigcloudy.com/static/images/com/webhosting/cpanel-hosting.png",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/webhosting/cpanel-hosting.png",
+    "status": 200,
+    "type": "image/png",
+    "sha256": "e1fb72193721b954ea66f8c09f3abcb037ed65f0a66fe2067aee0624c9148489",
+    "bytes": 16146
+  },
+  {
+    "name": "feature-nvme.svg",
+    "source": "https://www.bigcloudy.com/static/images/section-card/cpanel/nvme-ssd-support.svg",
+    "finalUrl": "https://www.bigcloudy.com/static/images/section-card/cpanel/nvme-ssd-support.svg",
+    "status": 200,
+    "type": "image/svg+xml",
+    "sha256": "403bb639d6181ca5d5b137e1de1b63fae275339832c613dbadeeefca9bb03536",
+    "bytes": 4845
+  },
+  {
+    "name": "feature-cdn.svg",
+    "source": "https://www.bigcloudy.com/static/images/section-card/cpanel/built-in-cloudflare-cdn.svg",
+    "finalUrl": "https://www.bigcloudy.com/static/images/section-card/cpanel/built-in-cloudflare-cdn.svg",
+    "status": 200,
+    "type": "image/svg+xml",
+    "sha256": "d4abcb16942406092388c35db752fdc639c80988ae5a9a8aed75b7646b2c152a",
+    "bytes": 5049
+  },
+  {
+    "name": "feature-builder.png",
+    "source": "https://www.bigcloudy.com/static/images/com/webhosting/ai-website-builder.png",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/webhosting/ai-website-builder.png",
+    "status": 200,
+    "type": "image/png",
+    "sha256": "7edd9cd62fa0ab2715c070672f1c6013a11e6ffbe1f6d82252c5373914cc1dfb",
+    "bytes": 33221
+  },
+  {
+    "name": "feature-backups.png",
+    "source": "https://www.bigcloudy.com/static/images/com/webhosting/backup-and-restore.png",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/webhosting/backup-and-restore.png",
+    "status": 200,
+    "type": "image/png",
+    "sha256": "d20a6c8ca33eeb055b5de2e0c4cb9dbaf563e95d5a005a8df723206d480209c1",
+    "bytes": 18088
+  },
+  {
+    "name": "panel-dashboard.webp",
+    "source": "https://www.bigcloudy.com/static/images/b-panel/admin-dashboard%402x.webp?v=4",
+    "finalUrl": "https://www.bigcloudy.com/static/images/b-panel/admin-dashboard%402x.webp?v=4",
+    "status": 200,
+    "type": "image/webp",
+    "sha256": "0c85c17bc01d5c25058f1911bb36e2bcc8f1795e7d43dc742b26d1b7c026b071",
+    "bytes": 245710
+  }
+]

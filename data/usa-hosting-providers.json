@@ -1,0 +1,1116 @@
+[
+  {
+    "id": "hostinger",
+    "name": "Hostinger",
+    "official": "https://www.hostinger.com/web-hosting",
+    "source": "https://www.hostinger.com/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Premium",
+    "price": "US$1.99/mo",
+    "term": "48 months prepaid",
+    "firstPayment": "US$95.52 advertised upfront",
+    "renewal": "US$10.99/month for 12 months",
+    "websites": "3",
+    "storage": "20 GB SSD",
+    "email": "2/site; free first year",
+    "backups": "Weekly",
+    "support": "24/7 chat support",
+    "usLocation": "Phoenix, Boston and Asheville are listed for web and cloud hosting; confirm capacity at setup.",
+    "usLocationSource": "https://www.hostinger.com/support/1583267-where-are-hostinger-servers-located/",
+    "summary": "Premium combines hosting, WordPress and website-building tools for a small set of sites.",
+    "fit": "A first website or a small portfolio with predictable storage needs.",
+    "tradeoff": "The introductory rate requires four years upfront. The current card renews for 12 months, and domain and mailbox offers last one year.",
+    "features": [
+      "3 websites",
+      "20 GB SSD storage",
+      "Weekly backups",
+      "2 mailboxes per site free for one year"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.hostinger.com/web-hosting"
+      },
+      {
+        "label": "Location information",
+        "url": "https://www.hostinger.com/support/1583267-where-are-hostinger-servers-located/"
+      }
+    ],
+    "logo": "/logo/hostinger.png",
+    "monogram": "Ho"
+  },
+  {
+    "id": "bigcloudy",
+    "name": "BigCloudy",
+    "official": "https://www.bigcloudy.com/",
+    "source": "https://www.bigcloudy.com/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Essential",
+    "price": "US$1.79/mo",
+    "term": "36 months prepaid",
+    "firstPayment": "US$64.44 calculated base",
+    "renewal": "Written quote required",
+    "websites": "1",
+    "storage": "20 GB NVMe",
+    "email": "1 account",
+    "backups": "Daily databases / weekly website; media and email exclusions",
+    "support": "24/7 support advertised",
+    "usLocation": "USA appears in the global location list. Confirm the shared-plan location with the order.",
+    "usLocationSource": "https://www.bigcloudy.com/",
+    "summary": "Essential is a one-site shared plan with NVMe storage, an email account and website-building tools.",
+    "fit": "One small website whose owner wants a modest account and migration help.",
+    "tradeoff": "The complimentary backup terms exclude media and email, despite broader JetBackup marketing. Confirm the full renewal invoice.",
+    "features": [
+      "1 website",
+      "20 GB NVMe storage",
+      "1 email account",
+      "SSL and migration assistance"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Global hosting offer",
+        "url": "https://www.bigcloudy.com/"
+      },
+      {
+        "label": "Backup terms and exclusions",
+        "url": "https://www.bigcloudy.com/terms-of-service"
+      }
+    ],
+    "logo": "/logo/bigcloudy.png",
+    "monogram": "Bi"
+  },
+  {
+    "id": "bluehost",
+    "name": "Bluehost",
+    "official": "https://www.bluehost.com/web-hosting",
+    "source": "https://www.bluehost.com/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Starter",
+    "price": "US$4.24/mo",
+    "term": "12 months prepaid",
+    "firstPayment": "US$50.88 calculated base",
+    "renewal": "US$13.79/month advertised",
+    "websites": "10",
+    "storage": "10 GB NVMe",
+    "email": "Pro Email trial",
+    "backups": "Weekly",
+    "support": "24/7 chat; phone not included on Starter",
+    "usLocation": "The web page lists global data centers. Ask for U.S. placement on Starter; server and cloud location choices have separate terms.",
+    "usLocationSource": "https://www.bluehost.com/web-hosting",
+    "summary": "Starter provides WordPress updates, staging and a CDN within a shared storage allowance.",
+    "fit": "Several lightweight WordPress sites that fit within the combined storage limit.",
+    "tradeoff": "All ten sites share 10 GB. Backups are weekly on the named card, and phone support starts above Starter.",
+    "features": [
+      "10 websites",
+      "10 GB NVMe storage",
+      "Weekly website backups",
+      "WordPress staging and CDN"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.bluehost.com/web-hosting"
+      }
+    ],
+    "logo": "/logo/bluehost.png",
+    "monogram": "Bl"
+  },
+  {
+    "id": "dreamhost",
+    "name": "DreamHost",
+    "official": "https://www.dreamhost.com/hosting/web-hosting/",
+    "source": "https://www.dreamhost.com/hosting/web-hosting/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Launch",
+    "price": "US$2.89/mo",
+    "term": "First 12 months prepaid",
+    "firstPayment": "US$34.68 calculated base",
+    "renewal": "US$10.99/month after year one",
+    "websites": "25",
+    "storage": "25 GB NVMe",
+    "email": "20 mailboxes; first 3 months",
+    "backups": "Daily",
+    "support": "24/7 chat and email support",
+    "usLocation": "U.S. East in Ashburn, Virginia, and U.S. West in Hillsboro, Oregon are documented. Confirm the account assignment.",
+    "usLocationSource": "https://help.dreamhost.com/hc/en-us/articles/360003842672-Data-center-FAQs",
+    "summary": "Web Hosting Launch offers daily backups and space for a collection of modest websites.",
+    "fit": "Creators and small businesses managing more than one lightweight site.",
+    "tradeoff": "The selected offer is annual. Email is free for three months, then a paid email plan is added to continue service.",
+    "features": [
+      "25 websites",
+      "25 GB NVMe storage",
+      "Daily automated backups",
+      "20 mailboxes free for three months"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.dreamhost.com/hosting/web-hosting/"
+      },
+      {
+        "label": "Location information",
+        "url": "https://help.dreamhost.com/hc/en-us/articles/360003842672-Data-center-FAQs"
+      }
+    ],
+    "logo": "/logo/dreamhost.png",
+    "monogram": "Dr"
+  },
+  {
+    "id": "godaddy",
+    "name": "GoDaddy",
+    "official": "https://www.godaddy.com/hosting/web-hosting",
+    "source": "https://www.godaddy.com/hosting/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Economy",
+    "price": "US$5.99/mo",
+    "term": "First 36 months prepaid",
+    "firstPayment": "US$215.64 calculated base",
+    "renewal": "Written quote required",
+    "websites": "1",
+    "storage": "25 GB NVMe",
+    "email": "Free email listed; check term",
+    "backups": "Daily account rollback",
+    "support": "24/7 phone and chat advertised",
+    "usLocation": "North American data centers are advertised. Confirm the exact U.S. assignment before ordering.",
+    "usLocationSource": "https://www.godaddy.com/hosting/web-hosting",
+    "summary": "Economy pairs cPanel with a one-site account and a published Node.js app slot.",
+    "fit": "A single business site or a supported app that fits the plan’s resource limits.",
+    "tradeoff": "The offer requires three years upfront. Confirm email trial terms and the included AutoSSL option separately from paid certificate offers.",
+    "features": [
+      "1 website",
+      "25 GB NVMe storage",
+      "cPanel and Node.js support",
+      "Daily whole-account rollback"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.godaddy.com/hosting/web-hosting"
+      }
+    ],
+    "logo": "/logo/godaddy.png",
+    "monogram": "Go"
+  },
+  {
+    "id": "namecheap",
+    "name": "Namecheap",
+    "official": "https://www.namecheap.com/hosting/shared/",
+    "source": "https://www.namecheap.com/hosting/shared/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Stellar",
+    "price": "US$2.28/mo",
+    "term": "US data center; 12 months prepaid",
+    "firstPayment": "US$26.88 advertised upfront",
+    "renewal": "US$55.88/year",
+    "websites": "3",
+    "storage": "20 GB SSD",
+    "email": "30 mailboxes",
+    "backups": "Best-effort internal copies",
+    "support": "24/7 live chat",
+    "usLocation": "The selected shared-hosting card explicitly uses the US data center.",
+    "usLocationSource": "https://www.namecheap.com/hosting/shared/",
+    "summary": "Stellar offers a cPanel account with room for three sites and included mailboxes.",
+    "fit": "A small site owner who wants website and email management in one account.",
+    "tradeoff": "The card’s US$2.28 monthly label does not multiply to its stated annual payment. Use the displayed total. Stellar internal backups are not guaranteed.",
+    "features": [
+      "3 websites",
+      "20 GB SSD storage",
+      "30 mailboxes",
+      "cPanel dashboard"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.namecheap.com/hosting/shared/"
+      }
+    ],
+    "logo": "/logo/namecheap.png",
+    "monogram": "Na"
+  },
+  {
+    "id": "ultahost",
+    "name": "UltaHost",
+    "official": "https://ultahost.com/shared-hosting",
+    "source": "https://ultahost.com/shared-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Shared Starter",
+    "price": "US$2.75/mo",
+    "term": "24 months; selected two-year card",
+    "firstPayment": "US$65.99 advertised upfront",
+    "renewal": "US$3.44/month for 24 months",
+    "websites": "1 domain",
+    "storage": "30 GB NVMe",
+    "email": "Confirm mailbox limits",
+    "backups": "Daily; retention unspecified",
+    "support": "24/7 chat and tickets",
+    "usLocation": "Seattle, Dallas, Los Angeles, New York and Chicago are listed. Confirm availability for shared hosting.",
+    "usLocationSource": "https://ultahost.com/data-center",
+    "summary": "Shared Starter is a one-domain NVMe plan with included SSL and advertised account backups.",
+    "fit": "A small website whose owner wants managed shared hosting and a named U.S. location.",
+    "tradeoff": "Use the card’s US$65.99 two-year invoice rather than multiplying the rounded monthly label. Confirm mailbox limits and backup retention.",
+    "features": [
+      "1 domain",
+      "30 GB NVMe storage",
+      "SSL included",
+      "Account backups advertised"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://ultahost.com/shared-hosting"
+      },
+      {
+        "label": "Location information",
+        "url": "https://ultahost.com/data-center"
+      }
+    ],
+    "logo": "/logo/ultahost.png",
+    "monogram": "Ul"
+  },
+  {
+    "id": "hosting",
+    "name": "Hosting.com",
+    "official": "https://hosting.com/hosting/",
+    "source": "https://hosting.com/black-friday/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Starter",
+    "price": "US$1.49/mo",
+    "term": "12 months prepaid; Cyber Week offer",
+    "firstPayment": "US$17.88 advertised upfront",
+    "renewal": "US$13.99/month",
+    "websites": "5",
+    "storage": "15 GB NVMe",
+    "email": "5 mailboxes",
+    "backups": "Daily",
+    "support": "24/7 chat, email and phone",
+    "usLocation": "Confirm U.S. placement for the Hosting Panel shared plan before migration.",
+    "usLocationSource": "https://hosting.com/hosting/",
+    "summary": "Starter uses the Hosting Panel for a small multi-site account with daily backups and migration help.",
+    "fit": "A small business or creator who wants several sites on a one-year introductory offer.",
+    "tradeoff": "The separate cPanel Starter allows a different site count. The campaign says Marketing Suite is added at checkout; inspect its charge.",
+    "features": [
+      "5 websites",
+      "15 GB NVMe storage",
+      "Daily backups",
+      "Free managed migration"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://hosting.com/black-friday/"
+      },
+      {
+        "label": "Location information",
+        "url": "https://hosting.com/hosting/"
+      }
+    ],
+    "logo": "/logo/hosting.png",
+    "monogram": "Ho"
+  },
+  {
+    "id": "siteground",
+    "name": "SiteGround",
+    "official": "https://www.siteground.com/",
+    "source": "https://www.siteground.com/web-hosting.htm",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "StartUp",
+    "price": "US$2.99/mo",
+    "term": "12 months prepaid",
+    "firstPayment": "US$35.88 calculated before taxes and extras",
+    "renewal": "US$17.99/mo advertised",
+    "websites": "1 website",
+    "storage": "10 GB Premium Google storage",
+    "email": "Free email listed; confirm mailbox limits",
+    "backups": "Daily backups; on-demand copies require a higher tier",
+    "support": "24/7 support",
+    "usLocation": "Virginia, Iowa, Texas and California locations listed",
+    "usLocationSource": "https://www.siteground.com/kb/where_are_sitegrounds_servers",
+    "summary": "SiteGround combines website hosting with WordPress tools, daily backups and its own management interface. StartUp suits one modest site.",
+    "fit": "A single website whose owner wants included email and recovery tools.",
+    "tradeoff": "The low first-year price increases at renewal. Staging and on-demand backups start above StartUp.",
+    "features": [
+      "1 website; 10 GB storage",
+      "Daily backups",
+      "SSL and CDN included",
+      "WordPress updates; SSH and WP-CLI"
+    ],
+    "strengths": [
+      "Email is listed",
+      "Daily backup schedule",
+      "Several U.S. locations"
+    ],
+    "considerations": [
+      "12 months paid upfront",
+      "Higher renewal rate",
+      "Staging requires a higher tier"
+    ],
+    "sections": [
+      {
+        "title": "What StartUp includes",
+        "text": "The entry plan combines one website, SSL, CDN, caching and WordPress tools. Check your media library against its storage limit."
+      },
+      {
+        "title": "How the bill changes",
+        "text": "The promotional rate is tied to a prepaid year. Include the advertised renewal and separately renewed services in your budget."
+      },
+      {
+        "title": "Hosting for a U.S. audience",
+        "text": "The current location guide lists four U.S. data centers. Select the appropriate available location when opening the account."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official StartUp plan and billing terms",
+        "url": "https://www.siteground.com/web-hosting.htm"
+      },
+      {
+        "label": "Current data center and backup locations",
+        "url": "https://www.siteground.com/kb/where_are_sitegrounds_servers"
+      }
+    ],
+    "verificationNotes": "The data center guide was last updated 20 November 2026. No performance tests or customer-rating refresh was performed.",
+    "logo": "/logo/official/siteground.png",
+    "monogram": "SG"
+  },
+  {
+    "id": "inmotion-hosting",
+    "name": "InMotion Hosting",
+    "official": "https://www.inmotionhosting.com/",
+    "source": "https://www.inmotionhosting.com/shared-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Launch",
+    "price": "US$3.49/mo",
+    "term": "36 months prepaid; 3 Year selector",
+    "firstPayment": "US$125.64 calculated before taxes and extras",
+    "renewal": "US$13.99/mo advertised",
+    "websites": "2 websites",
+    "storage": "100 GB NVMe",
+    "email": "Unlimited addresses; 5 GB per inbox listed",
+    "backups": "Backup Manager available as an add-on",
+    "support": "Launch: chat and ticket support; phone listed on higher tiers",
+    "usLocation": "Virginia and California locations listed",
+    "usLocationSource": "https://www.inmotionhosting.com/shared-hosting",
+    "summary": "InMotion’s Launch plan pairs cPanel with a relatively large storage allowance. The named entry card supports two websites.",
+    "fit": "A small business with two sites and a larger media library.",
+    "tradeoff": "The advertised rate uses three years paid upfront. Backup Manager is an add-on, and Launch does not include phone support.",
+    "features": [
+      "2 websites",
+      "100 GB NVMe",
+      "cPanel email",
+      "SSH, Git and application tools"
+    ],
+    "strengths": [
+      "Substantial entry storage",
+      "cPanel account controls",
+      "East and West Coast options"
+    ],
+    "considerations": [
+      "Three-year commitment",
+      "Backup service costs need checking",
+      "Launch excludes phone support"
+    ],
+    "sections": [
+      {
+        "title": "Capacity and control",
+        "text": "Launch provides cPanel and email alongside its website storage. The sites share server resources; they do not receive dedicated CPU allocations."
+      },
+      {
+        "title": "Choose the matching term",
+        "text": "The three-year selection shows the quoted introductory rate. Other periods have different prices, so compare their complete payments."
+      },
+      {
+        "title": "Support and recovery",
+        "text": "Use the named-plan support table when choosing. Budget separately for Backup Manager and keep independent copies of important changes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shared plans, term selectors and U.S. location FAQ",
+        "url": "https://www.inmotionhosting.com/shared-hosting"
+      }
+    ],
+    "verificationNotes": "Browser checked the 3 Year selector. The Launch card/specification table says chat and ticket only, despite broader page copy mentioning phone support. Promotion shown valid through 17 December 2026, noon Eastern.",
+    "logo": "/logo/official/inmotion-hosting.webp",
+    "monogram": "IM"
+  },
+  {
+    "id": "hostgator",
+    "name": "HostGator",
+    "official": "https://www.hostgator.com/",
+    "source": "https://www.hostgator.com/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Hatchling",
+    "price": null,
+    "term": "36-month card; current numerical price requires confirmation",
+    "firstPayment": "Quote required",
+    "renewal": "Quote required",
+    "websites": "10 websites on the current sales card",
+    "storage": "10 GB SSD",
+    "email": "Optional one-month Professional Email trial; US$2.99/mo continuation stated",
+    "backups": "Courtesy copies advertised; confirm paid recovery and retention",
+    "support": "24/7 chat; Hatchling table excludes phone support",
+    "usLocation": "Official help lists Houston and Provo; confirm the current assigned location",
+    "usLocationSource": "https://www.hostgator.com/help/article/server-specifications-specs",
+    "summary": "HostGator offers shared hosting with WordPress tools and separate server products. The current Hatchling sales card lists ten websites sharing 10 GB SSD.",
+    "fit": "Small sites that fit the shared storage limit and need chat support.",
+    "tradeoff": "Both the text reader and browser returned price placeholders. Obtain the actual introductory payment and renewal before buying.",
+    "features": [
+      "10 websites on the sales card",
+      "10 GB SSD",
+      "Free SSL listed",
+      "WordPress updates and migration tool"
+    ],
+    "strengths": [
+      "Several site slots",
+      "SSL listed",
+      "WordPress migration tool"
+    ],
+    "considerations": [
+      "Current quote required",
+      "Email trial can become paid",
+      "Phone support excluded on Hatchling"
+    ],
+    "sections": [
+      {
+        "title": "Use the current plan card",
+        "text": "The sales page and older help material disagree about website count. Confirm the ten-site allowance in your order."
+      },
+      {
+        "title": "Confirm the actual invoice",
+        "text": "No numerical price was readable on the checked card. Avoid substituting an older advertised rate for today’s quote."
+      },
+      {
+        "title": "Review the extra services",
+        "text": "Email trials and backup products have separate terms. Check their charges and confirm the available U.S. server assignment."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Current shared hosting card and extra-service terms",
+        "url": "https://www.hostgator.com/web-hosting"
+      },
+      {
+        "label": "Official server-location help; includes older technical specifications",
+        "url": "https://www.hostgator.com/help/article/server-specifications-specs"
+      },
+      {
+        "label": "Hatchling help article with conflicting older website allowance",
+        "url": "https://www.hostgator.com/help/article/hatchling-plan"
+      }
+    ],
+    "verificationNotes": "Browser and official page showed $X.XX/$XX placeholders, so no amount was invented. Current sales card has 10 websites; older Hatchling help says one. Location help contains obsolete OS/hardware details; its cities should be confirmed rather than treated as a guaranteed allocation.",
+    "logo": "/logo/official/hostgator.svg",
+    "monogram": "HG"
+  },
+  {
+    "id": "wp-engine",
+    "name": "WP Engine",
+    "official": "https://wpengine.com/",
+    "source": "https://wpengine.com/plans/",
+    "checked": "2026-12-03",
+    "category": "managed-wordpress",
+    "plan": "Essential — 1 site",
+    "price": "US$28.00/mo",
+    "term": "Annual billing; first-year terms apply",
+    "firstPayment": "US$336.00 advertised upfront",
+    "renewal": "Confirm the current annual renewal quote",
+    "websites": "1 website",
+    "storage": "10 GB",
+    "email": "Mailbox hosting is separate; use a third-party provider",
+    "backups": "Automatic daily and on-demand copies; 30–60-day retention stated",
+    "support": "24/7 chat; Business adds phone support",
+    "usLocation": "Google Cloud Iowa and South Carolina listed; availability depends on plan",
+    "usLocationSource": "https://wpengine.com/support/servers/",
+    "summary": "WP Engine focuses on managed WordPress. Essential brings platform updates, backups and developer tools together rather than bundling general-purpose hosting.",
+    "fit": "A WordPress site whose owner wants managed platform care and staging.",
+    "tradeoff": "The entry plan has storage and traffic allowances. Email, some security tools and plugin management can require separate services or add-ons.",
+    "features": [
+      "1 site; 10 GB storage",
+      "25,000 visits/month allowance",
+      "Daily backups and staging",
+      "SSL, SSH and managed platform updates"
+    ],
+    "strengths": [
+      "WordPress-specific tooling",
+      "Automatic recovery copies",
+      "U.S. cloud regions"
+    ],
+    "considerations": [
+      "Mailbox hosting separate",
+      "Taxes and overages can apply",
+      "Phone support starts on Business"
+    ],
+    "sections": [
+      {
+        "title": "Managed WordPress scope",
+        "text": "WP Engine maintains the WordPress platform. Owners still manage content and custom development, and must check plugin compatibility."
+      },
+      {
+        "title": "Plan capacity and billing",
+        "text": "The one-site Essential selection has a stated annual payment. Review traffic, storage and optional extensions before selecting it."
+      },
+      {
+        "title": "Choose a U.S. region",
+        "text": "The location guide lists Iowa and South Carolina for Google Cloud hosting. Some other regions require upgraded plans."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Essential pricing, capacity and feature comparison",
+        "url": "https://wpengine.com/plans/"
+      },
+      {
+        "label": "Data center selection and availability",
+        "url": "https://wpengine.com/support/servers/"
+      },
+      {
+        "label": "Support responsibilities and email limitations",
+        "url": "https://wpengine.com/support/wp-engine-scope-of-support/"
+      }
+    ],
+    "verificationNotes": "Current naming is Essential, not the older Startup label. Source displays US$28 billed annually and US$336 today. No guaranteed future renewal was derived from the introductory rate.",
+    "logo": "/logo/official/wp-engine.png",
+    "monogram": "WP"
+  },
+  {
+    "id": "greengeeks",
+    "name": "GreenGeeks",
+    "official": "https://www.greengeeks.com/",
+    "source": "https://www.greengeeks.com/pricing/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Lite",
+    "price": "US$2.95/mo",
+    "term": "12 months prepaid",
+    "firstPayment": "US$35.40 calculated before taxes and extras",
+    "renewal": "US$14.95/mo advertised",
+    "websites": "5 websites",
+    "storage": "25 GB web space",
+    "email": "Confirm current mailbox inclusion and limits",
+    "backups": "Daily backups; confirm retention and restore terms",
+    "support": "24/7 support listed",
+    "usLocation": "U.S. locations advertised; confirm the available city when ordering",
+    "usLocationSource": "https://www.greengeeks.com/blog/best-web-hosting-for-small-business/",
+    "summary": "GreenGeeks combines shared hosting with a renewable-energy certificate matching program. The current Lite card supports five websites within 25 GB.",
+    "fit": "Small websites whose owners also value the provider’s environmental program.",
+    "tradeoff": "The promotional annual rate increases at renewal. Older provider articles show different limits and rates; use the current pricing card.",
+    "features": [
+      "5 websites; 25 GB web space",
+      "Unmetered traffic",
+      "Daily backups",
+      "SSL, cPanel and CDN integration"
+    ],
+    "strengths": [
+      "Several entry-level site slots",
+      "Daily recovery copies",
+      "Renewable-energy certificate program"
+    ],
+    "considerations": [
+      "12 months paid upfront",
+      "Substantial renewal increase",
+      "Confirm mailbox and location details"
+    ],
+    "sections": [
+      {
+        "title": "Read the current Lite offer",
+        "text": "The current card allows five sites. Those sites share the stated storage allowance; unmetered traffic does not remove resource limits."
+      },
+      {
+        "title": "Backups and account tools",
+        "text": "The pricing page describes daily backups, cPanel, SSL and CDN integration. Confirm how long copies remain available."
+      },
+      {
+        "title": "What the green claim means",
+        "text": "GreenGeeks describes an annual renewable-energy certificate match. It also states that data-center electricity still comes from the local grid."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Current Lite plan and platform features",
+        "url": "https://www.greengeeks.com/pricing/"
+      },
+      {
+        "label": "Official shared hosting page",
+        "url": "https://www.greengeeks.com/web-hosting/"
+      },
+      {
+        "label": "U.S. location discussion; older plan examples are superseded",
+        "url": "https://www.greengeeks.com/blog/best-web-hosting-for-small-business/"
+      },
+      {
+        "label": "Company and environmental-program context",
+        "url": "https://www.greengeeks.com/about/"
+      }
+    ],
+    "verificationNotes": "The current pricing page and browser card show 5 websites and renewal US$14.95, superseding indexed articles showing 1 site and US$13.95. Official older blog lists Chicago/Phoenix, but exact available deployment must be confirmed.",
+    "logo": "/logo/official/greengeeks.svg",
+    "monogram": "GG"
+  },
+  {
+    "id": "kinsta",
+    "name": "Kinsta",
+    "official": "https://kinsta.com/",
+    "source": "https://kinsta.com/pricing/",
+    "checked": "2026-12-03",
+    "category": "managed-wordpress",
+    "plan": "Launch — monthly",
+    "price": "US$35/mo",
+    "term": "Monthly after an eligible first month free; taxes extra",
+    "firstPayment": "US$0 first month for eligible new customers; then US$35/month",
+    "renewal": "US$35/month after the free month",
+    "websites": "1 WordPress site",
+    "storage": "15 GB",
+    "email": "Mailbox hosting sold separately through another provider",
+    "backups": "Automatic daily copies; 14-day retention",
+    "support": "24/7 human support",
+    "usLocation": "Ashburn, Chicago, Phoenix and San Jose listed; choose when creating the site",
+    "usLocationSource": "https://kinsta.com/docs/service-information/data-center-locations/",
+    "summary": "A managed WordPress option with staging, backups and a choice of U.S. server regions. Launch is for one site; email and usage overages need a separate budget.",
+    "fit": "A business WordPress site whose owner wants platform management and a staging workflow.",
+    "tradeoff": "The free first month is temporary. Storage, visits, server bandwidth and CDN allowances still apply.",
+    "features": [
+      "1 WordPress site; 15 GB storage",
+      "75,000 estimated monthly visits",
+      "Daily backups kept for 14 days",
+      "Staging and SSL included"
+    ],
+    "strengths": [
+      "Managed WordPress workflow",
+      "Several U.S. server regions",
+      "Daily backup and staging tools"
+    ],
+    "considerations": [
+      "Mailboxes are not included",
+      "Usage overages may add cost",
+      "Annual and bandwidth-based selections differ"
+    ],
+    "sections": [
+      {
+        "title": "Match the plan to your traffic",
+        "text": "Compare a normal month and your busiest month before choosing. Leave room for new media, and check how the provider counts visits and bills usage beyond the allowance."
+      },
+      {
+        "title": "Keep business email separate",
+        "text": "Choose a mailbox provider and arrange its DNS records before migrating. Website-generated transactional mail and a staff inbox are different services."
+      },
+      {
+        "title": "Choose the U.S. region deliberately",
+        "text": "Select a server region near the people using your site. Location alone does not prove a loading-time result; test important pages after migration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kinsta plans and billing",
+        "url": "https://kinsta.com/pricing/"
+      },
+      {
+        "label": "Kinsta U.S. server regions",
+        "url": "https://kinsta.com/docs/service-information/data-center-locations/"
+      },
+      {
+        "label": "Kinsta mailbox policy",
+        "url": "https://kinsta.com/docs/wordpress-hosting/mykinsta-tools/email/"
+      }
+    ],
+    "verificationNotes": "The comparison table explicitly lists Launch at US$35 monthly and US$350 annually. The annual monthly equivalent and a separate Single 20GB bandwidth-based plan must not be mixed with Launch's 15 GB allocation. First-month eligibility and final taxes remain subject to checkout.",
+    "logo": "/logo/official/kinsta.png",
+    "monogram": "K"
+  },
+  {
+    "id": "scalahosting",
+    "name": "ScalaHosting",
+    "official": "https://www.scalahosting.com/",
+    "source": "https://www.scalahosting.com/web-hosting-for-small-business.html",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Mini",
+    "price": "US$2.95/mo",
+    "term": "Introductory card; 1-, 12- and 36-month selectors shown; confirm selected commitment",
+    "firstPayment": "Confirm the selected term and amount due today",
+    "renewal": "US$11.95/month advertised; confirm renewal term",
+    "websites": "1 website",
+    "storage": "10 GB fixed NVMe SSD",
+    "email": "Email tools listed; confirm mailbox and sending limits",
+    "backups": "Daily automated offsite copies; confirm retention",
+    "support": "24/7 chat, email and tickets",
+    "usLocation": "Native infrastructure in Dallas, New York and Seattle; confirm Mini availability in the selected location",
+    "usLocationSource": "https://www.scalahosting.com/network-and-datacenters.html",
+    "summary": "Mini is ScalaHosting's one-site shared plan, with NVMe storage and offsite backups. Panel choices and the commitment behind the introductory rate need checking before purchase.",
+    "fit": "A small website that fits a fixed 10 GB allowance and wants shared hosting support.",
+    "tradeoff": "The advertised renewal is higher, and features can depend on the selected control panel.",
+    "features": [
+      "1 website; 10 GB NVMe",
+      "Daily offsite backups",
+      "SSL and migration tools listed",
+      "SPanel or cPanel selection"
+    ],
+    "strengths": [
+      "A fixed entry storage allowance",
+      "Offsite backup copies",
+      "U.S. infrastructure choices"
+    ],
+    "considerations": [
+      "Confirm the introductory commitment",
+      "Mini allows one website",
+      "Panel-specific tools differ"
+    ],
+    "sections": [
+      {
+        "title": "Check the control panel",
+        "text": "Compare the panel you are ordering with the tasks you expect to perform. Ask for written confirmation of any security or WordPress feature that matters to your workflow."
+      },
+      {
+        "title": "Budget beyond the introduction",
+        "text": "Save the plan name, period and full first invoice before paying. Use the matching renewal period when comparing long-term costs."
+      },
+      {
+        "title": "Plan your recovery",
+        "text": "Ask how many backup dates are available and how a restore works. Keep an independent copy of important website changes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ScalaHosting Mini plan and features",
+        "url": "https://www.scalahosting.com/web-hosting-for-small-business.html"
+      },
+      {
+        "label": "ScalaHosting infrastructure locations",
+        "url": "https://www.scalahosting.com/network-and-datacenters.html"
+      },
+      {
+        "label": "ScalaHosting general service questions",
+        "url": "https://www.scalahosting.com/kb/general-questions/"
+      }
+    ],
+    "verificationNotes": "The product card advertises US$2.95 and US$11.95 renewal. Text extraction exposes three initial terms without an authoritative selected-state marker, so no upfront total is invented. The product FAQ confirms daily offsite backups and 24/7 support.",
+    "logo": "/logo/official/scalahosting.png",
+    "monogram": "SC"
+  },
+  {
+    "id": "liquid-web",
+    "name": "Liquid Web",
+    "official": "https://www.liquidweb.com/",
+    "source": "https://www.liquidweb.com/pricing/",
+    "checked": "2026-12-03",
+    "category": "vps",
+    "plan": "4 GB RAM VPS",
+    "price": "US$18/mo",
+    "term": "Displayed monthly rate; confirm billing commitment and management package",
+    "firstPayment": "Quote required for the selected server, software and billing period",
+    "renewal": "No separate renewal quote verified",
+    "websites": "Depends on application resources and control-panel licence",
+    "storage": "80 GB SSD",
+    "email": "Mailbox service not established by the base VPS card",
+    "backups": "Confirm backup service, retention and separate charges",
+    "support": "24/7 support; management scope depends on the order",
+    "usLocation": "Lansing, Southfield, Phoenix, San Jose and Ashburn listed; availability varies by server",
+    "usLocationSource": "https://www.liquidweb.com/data-centers/",
+    "summary": "A server-focused option for sites and applications needing their own VPS resources. Specify the management and software package before comparing it with a managed website plan.",
+    "fit": "A project with technical help that needs root access and a configurable server environment.",
+    "tradeoff": "A VPS base rate does not establish the price of a fully managed hosting stack, licences or backups.",
+    "features": [
+      "2 vCPU; 4 GB RAM",
+      "80 GB SSD; 3 TB transfer",
+      "Root access and dedicated IP",
+      "Linux or Windows options listed"
+    ],
+    "strengths": [
+      "Configurable server environment",
+      "Allocated VPS resources",
+      "U.S. data center options"
+    ],
+    "considerations": [
+      "Confirm management responsibilities",
+      "Software licences can affect the bill",
+      "Obtain a backup and renewal quote"
+    ],
+    "sections": [
+      {
+        "title": "Order the management you need",
+        "text": "Write down who will patch the operating system, maintain the web server and investigate application faults. A support channel is not a promise to manage every layer."
+      },
+      {
+        "title": "Size the whole workload",
+        "text": "Allow memory and disk headroom for the operating system, databases, logs and updates. A server's website count depends on the applications running on it."
+      },
+      {
+        "title": "Request one complete invoice",
+        "text": "Ask for the server, location, licence, backup and support costs together. Compare the next payment as well as the starting figure."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Liquid Web live pricing",
+        "url": "https://www.liquidweb.com/pricing/"
+      },
+      {
+        "label": "Liquid Web VPS resources and management choices",
+        "url": "https://www.liquidweb.com/vps-hosting/"
+      },
+      {
+        "label": "Liquid Web data centers",
+        "url": "https://www.liquidweb.com/data-centers/"
+      }
+    ],
+    "verificationNotes": "Live pricing and the current VPS card both show the 4 GB VPS at US$18/month. Search snippets and the VPS page title retain older US$5/US$8.50 claims; those were not substituted for the live named card. No checkout was submitted.",
+    "logo": "/logo/official/liquid-web.svg",
+    "monogram": "LW"
+  },
+  {
+    "id": "cloudways",
+    "name": "Cloudways",
+    "official": "https://www.cloudways.com/",
+    "source": "https://www.cloudways.com/en/pricing.php",
+    "checked": "2026-12-03",
+    "category": "cloud",
+    "plan": "Flexible — DigitalOcean Premium Micro",
+    "price": "US$14/mo",
+    "term": "Usage billed monthly; advertised US$0.0208/hour with a monthly cap for the selected server",
+    "firstPayment": "Usage-based invoice; backup storage, extras and taxes added",
+    "renewal": "No separate introductory renewal rate; ongoing usage billing",
+    "websites": "Unlimited applications subject to server capacity",
+    "storage": "25 GB NVMe",
+    "email": "Email services are paid add-ons",
+    "backups": "Offsite storage costs US$0.033/GB per server",
+    "support": "24/7 expert support; confirm any premium support charge",
+    "usLocation": "DigitalOcean New York and San Francisco listed; select the cloud provider and region together",
+    "usLocationSource": "https://www.cloudways.com/en/pricing.php",
+    "summary": "Managed cloud hosting with a choice of infrastructure providers and server sizes. Flexible Micro charges for server usage, with backup storage and email added separately.",
+    "fit": "A WordPress or PHP project whose owner wants cloud resources through a managed dashboard.",
+    "tradeoff": "The plan is priced per server, and additional services can make the invoice exceed its base monthly cap.",
+    "features": [
+      "1 vCPU; 1 GB RAM",
+      "25 GB NVMe; 1 TB transfer",
+      "Staging and cloning tools",
+      "DigitalOcean U.S. locations"
+    ],
+    "strengths": [
+      "Choice of cloud infrastructure",
+      "Server-size scaling options",
+      "Managed application tools"
+    ],
+    "considerations": [
+      "Backup storage is metered",
+      "Email is separate",
+      "Stopping a server does not necessarily end charges"
+    ],
+    "sections": [
+      {
+        "title": "Choose the exact cloud configuration",
+        "text": "Match the provider, region and server type in your comparison and order. A rate shown for one infrastructure option does not describe every configuration."
+      },
+      {
+        "title": "Understand the monthly invoice",
+        "text": "Flexible usage is calculated hourly and invoiced monthly. Eligible servers have a monthly cap; extras and overages remain separate. Remove unused resources rather than assuming a stopped server is free."
+      },
+      {
+        "title": "Leave capacity for the application",
+        "text": "Multiple sites share the same server resources. Test the busiest pages and background tasks before placing several production projects on the smallest configuration."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cloudways Flexible pricing and regions",
+        "url": "https://www.cloudways.com/en/pricing.php"
+      },
+      {
+        "label": "Cloudways billing guide",
+        "url": "https://support.cloudways.com/en/articles/5116158-guide-to-billing-at-cloudways"
+      },
+      {
+        "label": "Cloudways monthly caps and hourly billing",
+        "url": "https://support.cloudways.com/en/articles/12157984-understanding-monthly-vs-hourly-billing-on-cloudways"
+      },
+      {
+        "label": "Cloudways payment and stopped-server charges",
+        "url": "https://support.cloudways.com/en/articles/5119615-how-does-cloudways-payment-system-work"
+      }
+    ],
+    "verificationNotes": "The selected visible Micro specifications are the Premium NVMe configuration. A separate Cyber Week coupon advertises a temporary discount with a cap; its eligible checkout total was not verified and is not used as the base offer. Autonomous and Velocity are different products.",
+    "logo": "/logo/official/cloudways.svg",
+    "monogram": "CW"
+  },
+  {
+    "id": "hostwinds",
+    "name": "Hostwinds",
+    "official": "https://www.hostwinds.com/",
+    "source": "https://www.hostwinds.com/hosting/shared",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Basic Shared Hosting",
+    "price": "US$6.99/mo",
+    "term": "Starting monthly equivalent; confirm the billing cycle that qualifies",
+    "firstPayment": "Confirm the selected billing cycle, backup add-on and first invoice",
+    "renewal": "No separate renewal quote verified",
+    "websites": "1 domain",
+    "storage": "Unlimited SSD space, subject to the hosting-use policy",
+    "email": "Unlimited email accounts, subject to usage limits",
+    "backups": "Paid nightly service: US$3/month plus US$0.03/GB stored",
+    "support": "24/7 support; managed shared hosting",
+    "usLocation": "Seattle and Dallas listed alongside Amsterdam; select the location during ordering",
+    "usLocationSource": "https://www.hostwinds.com/company/datacenters",
+    "summary": "A one-domain cPanel shared plan with email, SSL and SSD storage. Backup pricing is separate, and the advertised starting rate needs a matching billing-cycle quote.",
+    "fit": "A conventional business website whose owner wants shared hosting and a familiar control panel.",
+    "tradeoff": "Unlimited space is restricted to legitimate website use, and nightly backups add a recurring charge.",
+    "features": [
+      "1 domain; SSD hosting",
+      "cPanel and application installer",
+      "SSL and email accounts listed",
+      "Seattle or Dallas location choices"
+    ],
+    "strengths": [
+      "Shared hosting management",
+      "Website and email tools together",
+      "Two published U.S. locations"
+    ],
+    "considerations": [
+      "Confirm the starting-price commitment",
+      "Backups are a paid service",
+      "Unlimited resources have usage conditions"
+    ],
+    "sections": [
+      {
+        "title": "Add recovery to the budget",
+        "text": "The backup documentation lists a service fee and stored-data charges. Check the selected add-ons before paying and choose a retention period that fits the importance of your changes."
+      },
+      {
+        "title": "Read unlimited as a usage policy",
+        "text": "The terms restrict storage and transfer to files relevant to the hosted websites. Ask about your workload before treating the account as an archive or backup drive."
+      },
+      {
+        "title": "Verify the order details",
+        "text": "Choose the domain, billing cycle and server location deliberately. Save a quote showing the full first invoice and the next charge."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hostwinds Basic shared offer",
+        "url": "https://www.hostwinds.com/hosting/shared"
+      },
+      {
+        "label": "Hostwinds backup fees and retention",
+        "url": "https://www.hostwinds.com/product-docs/backups/backups-retention-periods"
+      },
+      {
+        "label": "Hostwinds shared ordering and billing choices",
+        "url": "https://www.hostwinds.com/product-docs/account/ordering-a-shared-hosting-account"
+      },
+      {
+        "label": "Hostwinds data centers",
+        "url": "https://www.hostwinds.com/company/datacenters"
+      },
+      {
+        "label": "Hostwinds unlimited-use policy",
+        "url": "https://www.hostwinds.com/legal/terms"
+      }
+    ],
+    "verificationNotes": "The Basic card shows Starting at US$6.99/month. No unambiguous qualifying cycle or renewal invoice was exposed, and checkout access failed. The backup documentation explicitly describes the service as paid, despite the product page's broad nightly-backup marketing.",
+    "logo": "/logo/official/hostwinds.png",
+    "monogram": "HW"
+  },
+  {
+    "id": "ionos",
+    "name": "IONOS",
+    "official": "https://www.ionos.com/",
+    "source": "https://www.ionos.com/hosting/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Essential",
+    "price": "US$4/mo",
+    "term": "One-year introductory commitment; then US$8/month",
+    "firstPayment": "Confirm amount due today; US$48 calculated first-year hosting base",
+    "renewal": "US$8/month advertised after the introductory year",
+    "websites": "Unlimited websites, sharing the plan's resources",
+    "storage": "100 GB NVMe SSD",
+    "email": "1 email address with 2 GB mailbox storage",
+    "backups": "Daily storage and database backups; confirm retention",
+    "support": "24/7 support and personal consultant service",
+    "usLocation": "IONOS documents a Lenexa, Kansas facility used for hosting products; confirm the exact account location",
+    "usLocationSource": "https://www.ionos.com/newsroom/news/ionos-launches-a-new-us-location-for-its-cloud-platform-in-the-ionos-owned-data-center-in-lenexa-kansas/",
+    "summary": "Essential combines shared web hosting with one mailbox and a fixed NVMe allowance. The first-year offer and later monthly rate should both be included in the budget.",
+    "fit": "A small website owner who wants hosting, a domain offer and a mailbox in one account.",
+    "tradeoff": "Website slots share processing resources, and a one-year commitment does not establish how much is collected on the first invoice.",
+    "features": [
+      "100 GB NVMe SSD",
+      "1 mailbox with 2 GB storage",
+      "Wildcard SSL included",
+      "Daily file and database backups"
+    ],
+    "strengths": [
+      "Published introductory and later prices",
+      "A mailbox is included",
+      "Fixed storage allowance"
+    ],
+    "considerations": [
+      "Introductory pricing ends after one year",
+      "One mailbox may be insufficient for a team",
+      "Confirm account location and backup retention"
+    ],
+    "sections": [
+      {
+        "title": "Compare the second year",
+        "text": "Multiply the later monthly rate by the period you expect to keep the service. Include domain renewal and any extra mailbox or software charges."
+      },
+      {
+        "title": "Size the shared account",
+        "text": "An unlimited website count is not a separate allocation for every site. Add up the storage and workload of all projects before placing them on one account."
+      },
+      {
+        "title": "Confirm the U.S. hosting location",
+        "text": "The company documents U.S. infrastructure, but that does not prove where every order is provisioned. Request the location of your selected hosting account before moving sensitive or time-critical workloads."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IONOS U.S. Essential offer",
+        "url": "https://www.ionos.com/hosting/web-hosting"
+      },
+      {
+        "label": "IONOS Lenexa hosting facility",
+        "url": "https://www.ionos.com/newsroom/news/ionos-launches-a-new-us-location-for-its-cloud-platform-in-the-ionos-owned-data-center-in-lenexa-kansas/"
+      },
+      {
+        "label": "IONOS cloud location catalogue",
+        "url": "https://cloud.ionos.com/data-centers"
+      }
+    ],
+    "verificationNotes": "Essential advertises US$4/month with a one-year term and then US$8/month. The same page advertises a separate Plus promotion at US$1/month for a year, then US$14/month, with different resources. No assumption is made that a one-year term requires prepayment. Cloud-region choices are not transferred to the shared Essential order.",
+    "logo": "/logo/official/ionos.svg",
+    "monogram": "IO"
+  }
+]

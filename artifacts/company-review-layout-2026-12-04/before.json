@@ -1,0 +1,102 @@
+[
+  {
+    "route": "/hostinger",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/bigcloudy",
+    "compact": true,
+    "disclosures": 6
+  },
+  {
+    "route": "/bluehost",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/dreamhost",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/hosting",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/namecheap",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/godaddy",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/ultahost",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/bigrock",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/siteground",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/inmotion-hosting",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/hostgator",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/wp-engine",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/greengeeks",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/kinsta",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/scalahosting",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/liquid-web",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/cloudways",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/hostwinds",
+    "compact": false,
+    "disclosures": 0
+  },
+  {
+    "route": "/ionos",
+    "compact": false,
+    "disclosures": 0
+  }
+]

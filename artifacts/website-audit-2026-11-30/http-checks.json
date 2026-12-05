@@ -1,0 +1,455 @@
+{
+  "date": "2026-11-30",
+  "origin": "https://www.topwebhostingreviews101.com",
+  "local": [
+    {
+      "route": "/",
+      "status": 200,
+      "url": "http://localhost:3000/",
+      "elapsedMs": 206,
+      "title": "Web Hosting Reviews, Plans &amp; Features Compared",
+      "robots": "noindex, nofollow",
+      "canonical": "https://www.topwebhostingreviews101.com/",
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/reviews",
+      "status": 200,
+      "url": "http://localhost:3000/reviews",
+      "elapsedMs": 178,
+      "title": "Web Hosting Company Reviews: Compare 9 Providers",
+      "robots": "noindex, nofollow",
+      "canonical": "https://www.topwebhostingreviews101.com/reviews",
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/bigcloudy",
+      "status": 200,
+      "url": "http://localhost:3000/bigcloudy",
+      "elapsedMs": 181,
+      "title": "BigCloudy Review: Hosting Plans, Features &amp; Pricing",
+      "robots": "noindex, nofollow",
+      "canonical": "https://www.topwebhostingreviews101.com/bigcloudy",
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/compare",
+      "status": 200,
+      "url": "http://localhost:3000/compare",
+      "elapsedMs": 182,
+      "title": "Compare Web Hosting Plans, Prices &amp; Features",
+      "robots": "noindex, nofollow",
+      "canonical": "https://www.topwebhostingreviews101.com/compare",
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/milesweb",
+      "status": 404,
+      "url": "http://localhost:3000/milesweb",
+      "elapsedMs": 179,
+      "title": "Page not found",
+      "robots": "noindex, nofollow",
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "url": "http://localhost:3000/sitemap.xml",
+      "elapsedMs": 180,
+      "robots": "noindex, nofollow",
+      "hasRemovedProvider": false,
+      "pageCount": 39
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "url": "http://localhost:3000/robots.txt",
+      "elapsedMs": 180,
+      "robots": "noindex, nofollow",
+      "hasRemovedProvider": false,
+      "robotsBody": "User-agent: *\nDisallow: /\nSitemap: https://www.topwebhostingreviews101.com/sitemap.xml\n"
+    }
+  ],
+  "public": [
+    {
+      "route": "/",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/",
+      "elapsedMs": 1075,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/reviews",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/reviews",
+      "elapsedMs": 1060,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/bigcloudy",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/bigcloudy",
+      "elapsedMs": 1072,
+      "title": "BigCloudy Review 2026: Speed Tests, Features, Pros and Cons",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/robots.txt",
+      "status": 500,
+      "url": "https://www.topwebhostingreviews101.com/robots.txt",
+      "elapsedMs": 1136,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false,
+      "robotsBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Internal Server Error</pre>\n</body>\n</html>\n"
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 500,
+      "url": "https://www.topwebhostingreviews101.com/sitemap.xml",
+      "elapsedMs": 1173,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false,
+      "pageCount": 0
+    },
+    {
+      "route": "/milesweb",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/milesweb",
+      "elapsedMs": 1043,
+      "title": "MilesWeb Review 2026: Speed Tests, Features, Pros and Cons",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/bigrock",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/bigrock",
+      "elapsedMs": 297,
+      "title": "BigRock Review 2026: Plans, Performance, Pros and Cons",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/bluehost",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/bluehost",
+      "elapsedMs": 283,
+      "title": "BlueHost Review 2026: Speed Tests, Features, Pros and Cons",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/dreamhost",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/dreamhost",
+      "elapsedMs": 290,
+      "title": "DreamHost Review 2026: Caching, Uptime and Real Testing",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/godaddy",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/godaddy",
+      "elapsedMs": 294,
+      "title": "GoDaddy Review 2026: Hosting Plans, Speed and Support",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/hosting",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting",
+      "elapsedMs": 266,
+      "title": "Hosting.com Review 2026: Performance, Features, Pros and Cons",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/hostinger",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hostinger",
+      "elapsedMs": 277,
+      "title": "Hostinger Review 2026: Speed, hPanel, Caching and Pricing",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/namecheap",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/namecheap",
+      "elapsedMs": 306,
+      "title": "NameCheap Hosting Review 2026: Price, Speed and Features",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/ultahost",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/ultahost",
+      "elapsedMs": 248,
+      "title": "UltaHost Review 2026: NVMe Speed, Security and Pricing",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/compare",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/compare",
+      "elapsedMs": 296,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/compression",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/compression",
+      "elapsedMs": 287,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/how-we-review",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/how-we-review",
+      "elapsedMs": 266,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/about",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/about",
+      "elapsedMs": 281,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/hosting-types",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting-types",
+      "elapsedMs": 294,
+      "title": "Best Web Hosting Reviews 2026: Speed, Uptime and Value Compared",
+      "robots": null,
+      "hasRemovedProvider": true
+    },
+    {
+      "route": "/hosting/vps",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/vps",
+      "elapsedMs": 294,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/dedicated",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/dedicated",
+      "elapsedMs": 250,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/cpanel",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/cpanel",
+      "elapsedMs": 284,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/ecommerce",
+      "elapsedMs": 279,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/shared",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/shared",
+      "elapsedMs": 257,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/wordpress",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/wordpress",
+      "elapsedMs": 269,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/cloud",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/cloud",
+      "elapsedMs": 271,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/reseller",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/reseller",
+      "elapsedMs": 251,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/windows",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/windows",
+      "elapsedMs": 248,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/applications",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/applications",
+      "elapsedMs": 278,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/gaming",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/gaming",
+      "elapsedMs": 256,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/email",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/email",
+      "elapsedMs": 247,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/domains",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/domains",
+      "elapsedMs": 249,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/builders",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/builders",
+      "elapsedMs": 265,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/security",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/security",
+      "elapsedMs": 263,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/professional",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/professional",
+      "elapsedMs": 259,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/storage",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/storage",
+      "elapsedMs": 239,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/performance",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/performance",
+      "elapsedMs": 246,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/forex-vps",
+      "elapsedMs": 258,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/seo-vps",
+      "elapsedMs": 247,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/n8n-vps",
+      "elapsedMs": 270,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/dmca-ignored-vps",
+      "elapsedMs": 270,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    },
+    {
+      "route": "/hosting/magento",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hosting/magento",
+      "elapsedMs": 270,
+      "title": "Error",
+      "robots": null,
+      "hasRemovedProvider": false
+    }
+  ]
+}

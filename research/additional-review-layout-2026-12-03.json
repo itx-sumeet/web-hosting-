@@ -1,0 +1,80 @@
+{
+  "checked": "2026-12-03",
+  "updatedReviews": [
+    "siteground",
+    "inmotion-hosting",
+    "hostgator",
+    "wp-engine",
+    "greengeeks",
+    "kinsta",
+    "scalahosting",
+    "liquid-web",
+    "cloudways",
+    "hostwinds",
+    "ionos"
+  ],
+  "sharedComponents": [
+    "company-review hero",
+    "key facts",
+    "jump navigation",
+    "plan cards",
+    "feature rows",
+    "support and backup cards",
+    "pros and cons",
+    "sources",
+    "related reviews"
+  ],
+  "sourceFilesUnchanged": {
+    "data/usa-hosting-providers.json": true,
+    "data/provider-catalogue.js": true,
+    "data/provider-research.js": true
+  },
+  "retainedReviewBodies": [
+    {
+      "id": "bigcloudy",
+      "unchanged": true
+    },
+    {
+      "id": "bigrock",
+      "unchanged": true
+    },
+    {
+      "id": "bluehost",
+      "unchanged": true
+    },
+    {
+      "id": "dreamhost",
+      "unchanged": true
+    },
+    {
+      "id": "godaddy",
+      "unchanged": true
+    },
+    {
+      "id": "hosting",
+      "unchanged": true
+    },
+    {
+      "id": "hostinger",
+      "unchanged": true
+    },
+    {
+      "id": "namecheap",
+      "unchanged": true
+    },
+    {
+      "id": "ultahost",
+      "unchanged": true
+    }
+  ],
+  "browserChecks": 44,
+  "checkedWidths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "noOverflow": true,
+  "allHeroImagesLoaded": true,
+  "testResult": "npm test passed for all 52 pages; links, SEO, source facts, shared layouts and HTTP delivery checked."
+}

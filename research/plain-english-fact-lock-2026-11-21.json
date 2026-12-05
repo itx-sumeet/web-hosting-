@@ -1,0 +1,3609 @@
+{
+  "plans": {
+    "bigcloudy": {
+      "plans": [
+        {
+          "name": "Essential",
+          "intro": "US$1.79/mo",
+          "renewal": "Quote required",
+          "websites": "1",
+          "storage": "20 GB NVMe",
+          "email": "1 account",
+          "backups": "Policy exclusions apply",
+          "extra": "LiteSpeed; Cloudflare; AI builder",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$64.44 calculated"
+        },
+        {
+          "name": "Business",
+          "intro": "US$2.19/mo",
+          "renewal": "Quote required",
+          "websites": "20",
+          "storage": "50 GB NVMe",
+          "email": "50 accounts",
+          "backups": "Policy exclusions apply",
+          "extra": "Larger multi-site allowance",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$78.84 calculated"
+        },
+        {
+          "name": "Premium",
+          "intro": "US$2.49/mo",
+          "renewal": "Quote required",
+          "websites": "100",
+          "storage": "80 GB NVMe",
+          "email": "Unlimited accounts",
+          "backups": "Policy exclusions apply",
+          "extra": "More sites and storage",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$89.64 calculated"
+        },
+        {
+          "name": "Premium Cloud",
+          "intro": "US$3.29/mo",
+          "renewal": "Quote required",
+          "websites": "Unlimited",
+          "storage": "120 GB NVMe",
+          "email": "Unlimited accounts",
+          "backups": "Policy exclusions apply",
+          "extra": "Largest storage tier in this range",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$118.44 calculated"
+        }
+      ],
+      "family": "Global shared hosting",
+      "term": "36-month advertised offers",
+      "range": "US$1.79–US$3.29/month",
+      "planSource": "https://www.bigcloudy.com/",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "bigrock": {
+      "plans": [],
+      "family": "Global hosting · quote pending",
+      "term": "offer and billing term need confirmation",
+      "range": "Global quote required",
+      "planSource": "https://www.bigrock.com/",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-20"
+    },
+    "bluehost": {
+      "plans": [
+        {
+          "name": "Starter",
+          "intro": "US$4.24/mo",
+          "renewal": "US$11.99/mo",
+          "websites": "10",
+          "storage": "10 GB NVMe",
+          "email": "Pro Email trial",
+          "backups": "Weekly",
+          "extra": "24/7 chat; no phone support",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$50.88 calculated"
+        },
+        {
+          "name": "Business",
+          "intro": "US$6.79/mo",
+          "renewal": "US$15.99/mo",
+          "websites": "50",
+          "storage": "50 GB NVMe",
+          "email": "Pro Email trial",
+          "backups": "Weekly",
+          "extra": "Phone support; WAF and DDoS listed",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$81.48 calculated"
+        },
+        {
+          "name": "eCommerce Essentials",
+          "intro": "US$15.99/mo",
+          "renewal": "US$23.99/mo",
+          "websites": "100",
+          "storage": "100 GB NVMe",
+          "email": "Pro Email trial",
+          "backups": "Weekly",
+          "extra": "Commerce tools; subscriptions and memberships",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$191.88 calculated"
+        }
+      ],
+      "family": "Standard web hosting",
+      "term": "12-month advertised offers · taxes extra",
+      "range": "US$4.24–US$15.99/month",
+      "planSource": "https://www.bluehost.com/web-hosting",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "dreamhost": {
+      "plans": [
+        {
+          "name": "Launch",
+          "intro": "US$2.89/mo",
+          "renewal": "US$10.99/mo",
+          "websites": "25",
+          "storage": "25 GB NVMe",
+          "email": "20 mailboxes; first 3 months",
+          "backups": "Daily",
+          "extra": "SSL; Liftoff builder",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$34.68 calculated"
+        },
+        {
+          "name": "Growth",
+          "intro": "US$3.99/mo",
+          "renewal": "US$12.99/mo",
+          "websites": "50",
+          "storage": "50 GB NVMe",
+          "email": "40 mailboxes; first 3 months",
+          "backups": "Daily",
+          "extra": "Higher site and storage allowances",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$47.88 calculated"
+        },
+        {
+          "name": "Scale",
+          "intro": "US$9.99/mo",
+          "renewal": "US$25.99/mo",
+          "websites": "100",
+          "storage": "100 GB NVMe",
+          "email": "60 mailboxes; first 3 months",
+          "backups": "Daily",
+          "extra": "Largest shared tier in this range",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$119.88 calculated"
+        }
+      ],
+      "family": "Web hosting",
+      "term": "First-year advertised offers",
+      "range": "US$2.89–US$9.99/month",
+      "planSource": "https://www.dreamhost.com/hosting/web-hosting/",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "godaddy": {
+      "plans": [
+        {
+          "name": "Economy",
+          "intro": "US$5.99/mo",
+          "renewal": "Quote required",
+          "websites": "1",
+          "storage": "25 GB NVMe",
+          "email": "Free email listed; check term",
+          "backups": "Daily account rollback",
+          "extra": "One-year SSL offer; AutoSSL alternative",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$215.64 calculated"
+        },
+        {
+          "name": "Deluxe",
+          "intro": "US$7.99/mo",
+          "renewal": "Quote required",
+          "websites": "10",
+          "storage": "50 GB NVMe",
+          "email": "Free email listed; check term",
+          "backups": "Daily account rollback",
+          "extra": "Unlimited SSL for hosted sites listed",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$287.64 calculated"
+        },
+        {
+          "name": "Ultimate",
+          "intro": "US$12.99/mo",
+          "renewal": "Quote required",
+          "websites": "25",
+          "storage": "75 GB NVMe",
+          "email": "Free email listed; check term",
+          "backups": "Daily account rollback",
+          "extra": "Unlimited SSL for hosted sites listed",
+          "priceChecked": "2026-11-21",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$467.64 calculated"
+        }
+      ],
+      "family": "Standard web hosting",
+      "term": "First 36-month advertised offers",
+      "range": "US$5.99–US$12.99/month",
+      "planSource": "https://www.godaddy.com/hosting/web-hosting",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "hosting": {
+      "plans": [
+        {
+          "name": "Starter",
+          "intro": "US$1.49/mo",
+          "renewal": "US$13.99/mo",
+          "websites": "5",
+          "storage": "15 GB NVMe",
+          "email": "5 mailboxes",
+          "backups": "Daily",
+          "extra": "Hosting Panel; AI builder; OpenAPI and MCP Server",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$17.88 calculated"
+        },
+        {
+          "name": "Pro",
+          "intro": "US$3.49/mo",
+          "renewal": "US$19.99/mo",
+          "websites": "10",
+          "storage": "50 GB NVMe",
+          "email": "20 mailboxes",
+          "backups": "Daily",
+          "extra": "Staging; preview URLs; Node.js; Claude Skills Pack",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$41.88 calculated"
+        },
+        {
+          "name": "Max",
+          "intro": "US$5.99/mo",
+          "renewal": "US$27.99/mo",
+          "websites": "50",
+          "storage": "100 GB NVMe",
+          "email": "40 mailboxes",
+          "backups": "Daily",
+          "extra": "Premium SSL; priority support; SLA",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$71.88 calculated"
+        }
+      ],
+      "family": "Shared hosting with the Hosting Panel",
+      "term": "One-year promotional cards",
+      "range": "US$1.49–US$5.99/month",
+      "planSource": "https://hosting.com/black-friday/",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "hostinger": {
+      "plans": [
+        {
+          "name": "Premium",
+          "intro": "US$1.99/mo",
+          "renewal": "US$10.99/mo",
+          "websites": "3",
+          "storage": "20 GB SSD",
+          "email": "2/site; free first year",
+          "backups": "Weekly",
+          "extra": "First-year domain offer",
+          "priceChecked": "2026-11-21",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$95.52 calculated"
+        },
+        {
+          "name": "Unlimited",
+          "intro": "US$2.79/mo",
+          "renewal": "US$16.99/mo",
+          "websites": "Unlimited",
+          "storage": "50 GB NVMe",
+          "email": "Unlimited/site; free first year",
+          "backups": "Daily",
+          "extra": "CDN included",
+          "priceChecked": "2026-11-21",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$133.92 calculated"
+        },
+        {
+          "name": "Cloud Startup",
+          "intro": "US$7.99/mo",
+          "renewal": "US$25.99/mo",
+          "websites": "Unlimited",
+          "storage": "100 GB NVMe",
+          "email": "Unlimited/site; free first year",
+          "backups": "Daily and on demand",
+          "extra": "CDN; cloud resources",
+          "priceChecked": "2026-11-21",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$383.52 calculated"
+        }
+      ],
+      "family": "Global web and Cloud Startup offers",
+      "term": "48-month advertised offers",
+      "range": "US$1.99–US$7.99/month",
+      "planSource": "https://www.hostinger.com/web-hosting",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "milesweb": {
+      "plans": [],
+      "family": "Global hosting · quote pending",
+      "term": "offer and billing term need confirmation",
+      "range": "Global quote required",
+      "planSource": "https://www.milesweb.com/",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-20"
+    },
+    "namecheap": {
+      "plans": [
+        {
+          "name": "Stellar",
+          "intro": "US$2.28/mo",
+          "renewal": "US$55.88/year",
+          "websites": "3",
+          "storage": "20 GB SSD",
+          "email": "30 mailboxes",
+          "backups": "Best-effort internal copies",
+          "extra": "cPanel; website-building tools",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$26.88 advertised"
+        },
+        {
+          "name": "Stellar Plus",
+          "intro": "US$2.98/mo",
+          "renewal": "US$85.44/year",
+          "websites": "Unlimited",
+          "storage": "Unmetered SSD",
+          "email": "Unlimited mailboxes",
+          "backups": "AutoBackup",
+          "extra": "Daily / weekly / monthly recovery tools",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$34.88 advertised"
+        },
+        {
+          "name": "Stellar Business",
+          "intro": "US$4.98/mo",
+          "renewal": "US$128.88/year",
+          "websites": "Unlimited",
+          "storage": "50 GB storage",
+          "email": "Unlimited mailboxes",
+          "backups": "AutoBackup",
+          "extra": "Different storage tier",
+          "priceChecked": "2026-11-21",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$58.88 advertised"
+        }
+      ],
+      "family": "Shared hosting · US data-centre listing",
+      "term": "12-month US data-centre offers",
+      "range": "US$2.28–US$4.98/month advertised",
+      "planSource": "https://www.namecheap.com/hosting/shared/",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    },
+    "ultahost": {
+      "plans": [
+        {
+          "name": "Shared Starter",
+          "intro": "US$2.75/mo",
+          "renewal": "US$3.44/mo",
+          "websites": "1 domain",
+          "storage": "30 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "Included SSL; cPanel",
+          "priceChecked": "2026-11-21",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        },
+        {
+          "name": "Shared Basic",
+          "intro": "US$4.14/mo",
+          "renewal": "US$5.18/mo",
+          "websites": "4 domains",
+          "storage": "60 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "More domains and storage",
+          "priceChecked": "2026-11-21",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        },
+        {
+          "name": "Shared Business",
+          "intro": "US$8.27/mo",
+          "renewal": "US$10.35/mo",
+          "websites": "Unlimited domains",
+          "storage": "80 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "Larger website collection",
+          "priceChecked": "2026-11-21",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        },
+        {
+          "name": "Shared Pro",
+          "intro": "US$10.58/mo",
+          "renewal": "US$13.23/mo",
+          "websites": "Unlimited domains",
+          "storage": "110 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "Largest storage tier in this range",
+          "priceChecked": "2026-11-21",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        }
+      ],
+      "family": "Shared hosting",
+      "term": "offers · 24-month renewal stated; confirm initial term",
+      "range": "US$2.75–US$10.58/month",
+      "planSource": "https://ultahost.com/shared-hosting",
+      "planChecked": "2026-11-21",
+      "featuresChecked": "2026-11-21"
+    }
+  },
+  "products": {
+    "bluehost": [
+      {
+        "name": "WordPress hosting",
+        "plan": "Starter",
+        "category": "wordpress",
+        "price": "US$3.99/mo",
+        "term": "36-month advertised term; taxes extra",
+        "source": "https://www.bluehost.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "WooCommerce hosting",
+        "plan": "eCommerce Essentials",
+        "category": "ecommerce",
+        "price": "US$14.99/mo",
+        "term": "36-month advertised term; taxes extra",
+        "source": "https://www.bluehost.com/woocommerce-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Self-managed VPS",
+        "plan": "NVMe 2",
+        "category": "vps",
+        "price": "US$4.49/mo",
+        "term": "24 months; advertised initial total US$107.76; taxes extra",
+        "source": "https://www.bluehost.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "WordPress cloud hosting",
+        "plan": "Cloud 10",
+        "category": "cloud",
+        "price": "US$65.00/mo",
+        "term": "36-month advertised term; taxes extra",
+        "source": "https://www.bluehost.com/cloud-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Dedicated servers",
+        "plan": "Standard NVMe 32",
+        "category": "dedicated",
+        "price": "US$144.19/mo",
+        "term": "36-month advertised term; taxes extra",
+        "source": "https://www.bluehost.com/dedicated-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Professional Email",
+        "plan": "Confirm selected mailbox plan",
+        "category": "email",
+        "price": null,
+        "term": "Current global mailbox rate and term not confirmed",
+        "source": "https://www.bluehost.com/professional-email",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      }
+    ],
+    "dreamhost": [
+      {
+        "name": "DreamPress managed WordPress",
+        "plan": "DreamPress 1",
+        "category": "wordpress",
+        "price": "US$14.99/mo",
+        "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+        "source": "https://www.dreamhost.com/wordpress/managed/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Managed VPS",
+        "plan": "Business",
+        "category": "vps",
+        "price": "US$10.00/mo",
+        "term": "First 36 months; taxes extra",
+        "source": "https://www.dreamhost.com/hosting/managed-vps/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Self-managed VPS",
+        "plan": "Stack 4",
+        "category": "vps",
+        "price": "US$8.99/mo",
+        "term": "Monthly offer for the first 3 months; then US$15.99/month; taxes extra",
+        "source": "https://www.dreamhost.com/hosting/vps/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Managed dedicated server",
+        "plan": "Standard",
+        "category": "dedicated",
+        "price": "US$119.99/mo",
+        "term": "First 12 months; advertised renewal US$165/month; taxes extra",
+        "source": "https://www.dreamhost.com/hosting/dedicated/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Professional Email",
+        "plan": "Professional Email",
+        "category": "email",
+        "price": "US$1.49/mo per mailbox",
+        "term": "24-month plan; taxes extra",
+        "source": "https://www.dreamhost.com/products/email/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Remixer website and app builder",
+        "plan": "Remixer Build",
+        "category": "builders",
+        "price": "US$9.99/mo",
+        "term": "Annual plan; taxes extra",
+        "source": "https://www.dreamhost.com/remixer-website-builder/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      }
+    ],
+    "godaddy": [
+      {
+        "name": "Managed WordPress",
+        "plan": null,
+        "category": "wordpress",
+        "price": "US$6.99/mo",
+        "term": "First 12 months",
+        "source": "https://www.godaddy.com/hosting/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Self-managed VPS",
+        "plan": null,
+        "category": "vps",
+        "price": "US$8.99/mo",
+        "term": "First 36 months",
+        "source": "https://www.godaddy.com/hosting/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Microsoft 365 Email Essentials",
+        "plan": null,
+        "category": "email",
+        "price": "US$1.99/mailbox/mo",
+        "term": "First 12 months",
+        "source": "https://www.godaddy.com/email/professional-business-email",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Node.js hosting",
+        "plan": null,
+        "category": "applications",
+        "price": null,
+        "term": "Free private preview; payment required to publish",
+        "source": "https://www.godaddy.com/hosting/nodejs",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      },
+      {
+        "name": "Website builder / Airo",
+        "plan": null,
+        "category": "builders",
+        "price": null,
+        "term": "Free starting allowance advertised; paid subscription terms differ",
+        "source": "https://www.godaddy.com/websites/website-builder",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      }
+    ],
+    "hosting": [
+      {
+        "name": "cPanel shared hosting",
+        "plan": null,
+        "category": "cpanel",
+        "price": null,
+        "term": "Separate product and billing selector",
+        "source": "https://hosting.com/hosting/cpanel-hosting/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      },
+      {
+        "name": "Managed WordPress",
+        "plan": null,
+        "category": "wordpress",
+        "price": null,
+        "term": "Monthly/yearly options; exact rate not readable",
+        "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      },
+      {
+        "name": "Managed Linux VPS",
+        "plan": null,
+        "category": "vps",
+        "price": null,
+        "term": "Confirm selected term and cPanel licence",
+        "source": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      },
+      {
+        "name": "Unmanaged Linux VPS",
+        "plan": null,
+        "category": "vps",
+        "price": "US$6.49/mo",
+        "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+        "source": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed"
+      },
+      {
+        "name": "Unmanaged dedicated servers",
+        "plan": null,
+        "category": "dedicated",
+        "price": null,
+        "term": "Confirm configuration and location",
+        "source": "https://hosting.com/hosting/dedicated-servers/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      },
+      {
+        "name": "Enhance reseller hosting",
+        "plan": null,
+        "category": "reseller",
+        "price": null,
+        "term": "Confirm account allocation and billing",
+        "source": "https://hosting.com/hosting/resellers/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed"
+      }
+    ],
+    "hostinger": [
+      {
+        "name": "Managed WordPress",
+        "plan": "Premium",
+        "category": "wordpress",
+        "price": "US$1.99/mo",
+        "term": "48 months; US$95.52 upfront",
+        "source": "https://www.hostinger.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "VPS hosting",
+        "plan": "KVM 1",
+        "category": "vps",
+        "price": "US$6.49/mo",
+        "term": "24 months; US$155.76 upfront",
+        "source": "https://www.hostinger.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Managed cloud hosting",
+        "plan": "Cloud Startup",
+        "category": "cloud",
+        "price": "US$7.99/mo",
+        "term": "48 months; US$383.52 upfront",
+        "source": "https://www.hostinger.com/cloud-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Business email",
+        "plan": "Starter",
+        "category": "email",
+        "price": "US$0.39/mailbox/mo",
+        "term": "48 months; US$18.72 per mailbox upfront",
+        "source": "https://www.hostinger.com/business-email",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Website builder",
+        "plan": "Premium",
+        "category": "builders",
+        "price": "US$1.99/mo",
+        "term": "48 months; US$95.52 upfront",
+        "source": "https://www.hostinger.com/website-builder",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      }
+    ],
+    "namecheap": [
+      {
+        "name": "Managed WordPress",
+        "plan": "EasyWP Starter",
+        "category": "wordpress",
+        "price": "US$1.48/mo",
+        "term": "Yearly; US$17.76 first payment",
+        "source": "https://www.namecheap.com/wordpress/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "VPS hosting",
+        "plan": "Spark",
+        "category": "vps",
+        "price": "US$3.88/mo",
+        "term": "Yearly; US$46.56 first payment",
+        "source": "https://www.namecheap.com/hosting/vps/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Dedicated servers",
+        "plan": "Xeon E-2236",
+        "category": "dedicated",
+        "price": "US$37.33/mo",
+        "term": "Yearly; US$447.94 first payment",
+        "source": "https://www.namecheap.com/hosting/dedicated-servers/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Reseller hosting",
+        "plan": "Nebula",
+        "category": "reseller",
+        "price": "US$25.88/mo",
+        "term": "Monthly card",
+        "source": "https://www.namecheap.com/hosting/reseller/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Business email",
+        "plan": "Launch",
+        "category": "email",
+        "price": "US$14.88/year after trial",
+        "term": "30-day trial; displayed annual continuation",
+        "source": "https://www.namecheap.com/hosting/email/",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      }
+    ],
+    "ultahost": [
+      {
+        "name": "Managed WordPress",
+        "plan": "Ulta WordPress",
+        "category": "wordpress",
+        "price": "US$2.57/mo",
+        "term": "Displayed card; 2-year renewal stated; confirm initial term",
+        "source": "https://ultahost.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed"
+      },
+      {
+        "name": "Managed VPS",
+        "plan": "VPS Basic",
+        "category": "vps",
+        "price": "US$4.69/mo",
+        "term": "Displayed card; 2-year renewal stated; confirm initial term",
+        "source": "https://ultahost.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed"
+      },
+      {
+        "name": "Dedicated servers",
+        "plan": "Ulta-X1",
+        "category": "dedicated",
+        "price": "US$93.50/mo",
+        "term": "Displayed card; initial billing period requires confirmation",
+        "source": "https://ultahost.com/dedicated-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed"
+      },
+      {
+        "name": "Reseller hosting",
+        "plan": "Ulta 25",
+        "category": "reseller",
+        "price": "US$23.40/mo",
+        "term": "Displayed card; 2-year renewal stated; confirm initial term",
+        "source": "https://ultahost.com/reseller-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed"
+      },
+      {
+        "name": "Business email",
+        "plan": "UltaMail Business",
+        "category": "email",
+        "price": "US$2.09/mo",
+        "term": "Displayed card; 2-year renewal stated; confirm initial term",
+        "source": "https://ultahost.com/email-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed"
+      }
+    ],
+    "bigcloudy": [
+      {
+        "name": "Managed WordPress",
+        "plan": "Essential",
+        "category": "wordpress",
+        "price": "US$1.79/mo",
+        "term": "36 months prepaid; confirm bonus-month eligibility",
+        "source": "https://www.bigcloudy.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "WooCommerce hosting",
+        "plan": "Essential",
+        "category": "ecommerce",
+        "price": "US$3.47/mo",
+        "term": "36 months prepaid",
+        "source": "https://www.bigcloudy.com/woocommerce-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Reseller hosting",
+        "plan": "Essential",
+        "category": "reseller",
+        "price": "US$4.12/mo",
+        "term": "36 months prepaid",
+        "source": "https://www.bigcloudy.com/reseller-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Linux VPS",
+        "plan": "Starter",
+        "category": "vps",
+        "price": "US$5.99/mo",
+        "term": "12 months prepaid; confirm panel and management charges",
+        "source": "https://www.bigcloudy.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      },
+      {
+        "name": "Windows VPS",
+        "plan": "Windows Basic",
+        "category": "windows",
+        "price": "US$53.25/mo",
+        "term": "12 months prepaid",
+        "source": "https://www.bigcloudy.com/windows-vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed"
+      }
+    ],
+    "bigrock": [
+      {
+        "name": "Linux shared hosting",
+        "plan": null,
+        "category": "shared",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.bigrock.com/press.php",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Windows shared hosting",
+        "plan": null,
+        "category": "windows",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.bigrock.com/press.php",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Reseller hosting",
+        "plan": null,
+        "category": "reseller",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.bigrock.com/press.php",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "VPS hosting",
+        "plan": null,
+        "category": "vps",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Business email",
+        "plan": null,
+        "category": "email",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.bigrock.com/press.php",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Domain registration",
+        "plan": null,
+        "category": "domains",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.bigrock.com/press.php",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      }
+    ],
+    "milesweb": [
+      {
+        "name": "Web hosting",
+        "plan": null,
+        "category": "shared",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "WordPress hosting",
+        "plan": null,
+        "category": "wordpress",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "VPS hosting",
+        "plan": null,
+        "category": "vps",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Cloud hosting",
+        "plan": null,
+        "category": "cloud",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Dedicated servers",
+        "plan": null,
+        "category": "dedicated",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      },
+      {
+        "name": "Website builder",
+        "plan": null,
+        "category": "builders",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "id": "bigcloudy",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/bigcloudy.com",
+        "score": "4.1",
+        "count": "21"
+      }
+    },
+    {
+      "id": "bigrock",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.bigrock.com",
+        "score": null,
+        "count": null,
+        "status": "Global profile not verified"
+      }
+    },
+    {
+      "id": "bluehost",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.bluehost.com",
+        "score": "4.4",
+        "count": "32,356"
+      }
+    },
+    {
+      "id": "dreamhost",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.dreamhost.com",
+        "score": "4.6",
+        "count": "8,316"
+      }
+    },
+    {
+      "id": "godaddy",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.godaddy.com",
+        "score": "4.4",
+        "count": "145,647"
+      }
+    },
+    {
+      "id": "hosting",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/hosting.com",
+        "score": "4.8",
+        "count": "7,332"
+      }
+    },
+    {
+      "id": "hostinger",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/hostinger.com",
+        "score": "4.6",
+        "count": "74,239"
+      }
+    },
+    {
+      "id": "milesweb",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/milesweb.com",
+        "score": null,
+        "count": "13,574",
+        "status": "Rating unavailable"
+      }
+    },
+    {
+      "id": "namecheap",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/www.namecheap.com",
+        "score": "4.2",
+        "count": "22,260"
+      }
+    },
+    {
+      "id": "ultahost",
+      "checked": "2026-11-19",
+      "trustpilot": {
+        "url": "https://www.trustpilot.com/review/ultahost.com",
+        "score": "3.7",
+        "count": "1,954"
+      }
+    }
+  ],
+  "services": {
+    "bigcloudy": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "shared-hosting-and-premium-cloud",
+          "url": "https://www.bigcloudy.com/",
+          "categories": [
+            "shared",
+            "cloud"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/"
+        },
+        {
+          "key": "cpanel-shared-hosting",
+          "url": "https://www.bigcloudy.com/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigcloudy.com/"
+        },
+        {
+          "key": "managed-wordpress-hosting",
+          "url": "https://www.bigcloudy.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/wordpress-hosting"
+        },
+        {
+          "key": "woocommerce-hosting",
+          "url": "https://www.bigcloudy.com/woocommerce-hosting",
+          "categories": [
+            "ecommerce",
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/woocommerce-hosting"
+        },
+        {
+          "key": "magento-hosting",
+          "url": "https://www.bigcloudy.com/magento-hosting",
+          "categories": [
+            "ecommerce",
+            "applications",
+            "magento"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/magento-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "ecommerce-hosting",
+          "url": "https://www.bigcloudy.com/ecommerce-hosting",
+          "categories": [
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ecommerce-hosting"
+        },
+        {
+          "key": "reseller-and-agency-hosting",
+          "url": "https://www.bigcloudy.com/reseller-hosting",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/reseller-hosting"
+        },
+        {
+          "key": "vps-hosting",
+          "url": "https://www.bigcloudy.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/vps-hosting"
+        },
+        {
+          "key": "windows-vps-hosting",
+          "url": "https://www.bigcloudy.com/windows-vps-hosting",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/windows-vps-hosting"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://www.bigcloudy.com/",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigcloudy.com/"
+        },
+        {
+          "key": "laravel-hosting",
+          "url": "https://www.bigcloudy.com/laravel-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/laravel-hosting"
+        },
+        {
+          "key": "node-js-hosting",
+          "url": "https://www.bigcloudy.com/nodejs-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/nodejs-hosting"
+        },
+        {
+          "key": "django-hosting",
+          "url": "https://www.bigcloudy.com/django-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/django-hosting"
+        },
+        {
+          "key": "envato-hosting",
+          "url": "https://www.bigcloudy.com/envato-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/envato-hosting"
+        },
+        {
+          "key": "offshore-vps-hosting",
+          "url": "https://www.bigcloudy.com/offshore-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/offshore-vps-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "forex-vps-hosting",
+          "url": "https://www.bigcloudy.com/forex-vps-hosting",
+          "categories": [
+            "vps",
+            "applications",
+            "forex-vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/forex-vps-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "seo-vps-hosting",
+          "url": "https://www.bigcloudy.com/seo-vps-hosting",
+          "categories": [
+            "vps",
+            "applications",
+            "seo-vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/seo-vps-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "url": "https://www.bigcloudy.com/n8n-vps-hosting",
+          "categories": [
+            "applications",
+            "vps",
+            "n8n-vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/n8n-vps-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "openclaw-vps-hosting",
+          "url": "https://www.bigcloudy.com/openclaw-vps-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/openclaw-vps-hosting"
+        },
+        {
+          "key": "multiple-ip-hosting",
+          "url": "https://www.bigcloudy.com/multiple-ip-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/multiple-ip-hosting"
+        },
+        {
+          "key": "dmca-ignored-vps-hosting",
+          "url": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+          "categories": [
+            "vps",
+            "dmca-ignored-vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "plesk-vps-hosting",
+          "url": "https://www.bigcloudy.com/plesk-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/plesk-vps-hosting"
+        },
+        {
+          "key": "cpanel-vps-hosting",
+          "url": "https://www.bigcloudy.com/cpanel-vps-hosting",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/cpanel-vps-hosting"
+        },
+        {
+          "key": "cyberpanel-vps-hosting",
+          "url": "https://www.bigcloudy.com/cyberpanel-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/cyberpanel-vps-hosting"
+        },
+        {
+          "key": "ispmanager-vps-hosting",
+          "url": "https://www.bigcloudy.com/ispmanager-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ispmanager-vps-hosting"
+        },
+        {
+          "key": "hestia-vps-hosting",
+          "url": "https://www.bigcloudy.com/hestia-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/hestia-vps-hosting"
+        },
+        {
+          "key": "directadmin-vps-hosting",
+          "url": "https://www.bigcloudy.com/directadmin-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/directadmin-vps-hosting"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.bigcloudy.com/domain",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/domain"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://www.bigcloudy.com/ssl-certificate",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ssl-certificate"
+        },
+        {
+          "key": "ai-website-builder",
+          "url": "https://www.bigcloudy.com/ai-website-builder",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/ai-website-builder"
+        },
+        {
+          "key": "website-migration",
+          "url": "https://www.bigcloudy.com/free-website-migration",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bigcloudy.com/free-website-migration"
+        }
+      ]
+    },
+    "bigrock": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "linux-shared-hosting",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "windows-shared-hosting",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "windows",
+            "shared"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "linux-reseller-hosting",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "windows-reseller-hosting",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "reseller",
+            "windows"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "wordpress-hosting",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "key": "vps-and-managed-vps",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "vps"
+          ],
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "key": "cloud-hosting",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "cloud"
+          ],
+          "verification": "confirm-global",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "business-email",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "email"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://www.bigrock.com/",
+          "categories": [
+            "security"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "diy-website-builder",
+          "url": "https://www.bigrock.com/website-builder.php",
+          "categories": [
+            "builders"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        },
+        {
+          "key": "website-design-services",
+          "url": "https://www.bigrock.com/website-design/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.bigrock.com/press.php"
+        }
+      ]
+    },
+    "bluehost": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "shared-web-hosting",
+          "url": "https://www.bluehost.com/web-hosting",
+          "categories": [
+            "shared"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/web-hosting"
+        },
+        {
+          "key": "managed-wordpress-hosting",
+          "url": "https://www.bluehost.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/wordpress-hosting"
+        },
+        {
+          "key": "woocommerce-hosting",
+          "url": "https://www.bluehost.com/woocommerce-hosting",
+          "categories": [
+            "wordpress",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/woocommerce-hosting"
+        },
+        {
+          "key": "wordpress-cloud-hosting",
+          "url": "https://www.bluehost.com/cloud-hosting",
+          "categories": [
+            "cloud",
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/cloud-hosting"
+        },
+        {
+          "key": "agency-hosting",
+          "url": "https://www.bluehost.com/agency-hosting",
+          "categories": [
+            "reseller",
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/agency-hosting"
+        },
+        {
+          "key": "self-managed-vps",
+          "url": "https://www.bluehost.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting"
+        },
+        {
+          "key": "managed-vps-with-cpanel",
+          "url": "https://www.bluehost.com/vps-hosting/managed",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/managed"
+        },
+        {
+          "key": "virtual-dedicated-servers-vds",
+          "url": "https://www.bluehost.com/vds-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://www.bluehost.com/dedicated-hosting",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/dedicated-hosting"
+        },
+        {
+          "key": "managed-private-cloud",
+          "url": "https://www.bluehost.com/private-cloud",
+          "categories": [
+            "cloud"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/"
+        },
+        {
+          "key": "docker-hosting",
+          "url": "https://www.bluehost.com/vps-hosting/docker",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/docker"
+        },
+        {
+          "key": "agent-hosting",
+          "url": "https://www.bluehost.com/agent-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/agent-hosting"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "url": "https://www.bluehost.com/vps-hosting/n8n",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/n8n"
+        },
+        {
+          "key": "openclaw-vps-hosting",
+          "url": "https://www.bluehost.com/vps-hosting/openclaw",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/openclaw"
+        },
+        {
+          "key": "hermes-agent-vps-hosting",
+          "url": "https://www.bluehost.com/vps-hosting/hermes-agent",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/hermes-agent"
+        },
+        {
+          "key": "claude-code-hosting",
+          "url": "https://www.bluehost.com/vps-hosting/claude-code",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/claude-code"
+        },
+        {
+          "key": "gatorclaw-hosting",
+          "url": "https://www.bluehost.com/vps-hosting/gatorclaw",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/vps-hosting/gatorclaw"
+        },
+        {
+          "key": "enterprise-wordpress-hosting",
+          "url": "https://www.bluehost.com/enterprise",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/enterprise"
+        },
+        {
+          "key": "professional-email",
+          "url": "https://www.bluehost.com/professional-email",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/professional-email"
+        },
+        {
+          "key": "google-workspace",
+          "url": "https://www.bluehost.com/google-workspace",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/google-workspace"
+        },
+        {
+          "key": "ai-website-and-app-builder",
+          "url": "https://www.bluehost.com/ai-builder",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-builder"
+        },
+        {
+          "key": "ai-store",
+          "url": "https://www.bluehost.com/ai-store",
+          "categories": [
+            "builders",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-store"
+        },
+        {
+          "key": "ai-all-access-pack",
+          "url": "https://www.bluehost.com/all-access",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/all-access"
+        },
+        {
+          "key": "ai-suite",
+          "url": "https://www.bluehost.com/ai-suite",
+          "categories": [
+            "applications",
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-suite"
+        },
+        {
+          "key": "ai-gateway",
+          "url": "https://www.bluehost.com/ai-gateway",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-gateway"
+        },
+        {
+          "key": "mcp-integration",
+          "url": "https://www.bluehost.com/mcp",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/mcp"
+        },
+        {
+          "key": "ai-receptionist",
+          "url": "https://www.bluehost.com/ai-receptionist",
+          "categories": [
+            "applications",
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ai-receptionist"
+        },
+        {
+          "key": "yoast-seo",
+          "url": "https://www.bluehost.com/yoast-seo",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/yoast-seo"
+        },
+        {
+          "key": "website-security",
+          "url": "https://www.bluehost.com/website-security",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/website-security"
+        },
+        {
+          "key": "website-backup",
+          "url": "https://www.bluehost.com/website-backup",
+          "categories": [
+            "storage",
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/website-backup"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://www.bluehost.com/ssl-certificates",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/ssl-certificates"
+        },
+        {
+          "key": "website-design",
+          "url": "https://www.bluehost.com/website-design-services",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/website-design-services"
+        },
+        {
+          "key": "website-design-and-seo",
+          "url": "https://www.bluehost.com/full-service-seo",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/full-service-seo"
+        },
+        {
+          "key": "digital-marketing-services",
+          "url": "https://www.bluehost.com/digital-marketing-services",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/digital-marketing-services"
+        },
+        {
+          "key": "managed-growth-with-ai-tools",
+          "url": "https://www.bluehost.com/managed-growth-with-ai-tools",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/managed-growth-with-ai-tools"
+        },
+        {
+          "key": "wordpress-live-support",
+          "url": "https://www.bluehost.com/wordpress-support-services",
+          "categories": [
+            "professional",
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/wordpress-support-services"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.bluehost.com/domains",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domains"
+        },
+        {
+          "key": "domain-transfer",
+          "url": "https://www.bluehost.com/domain-transfer",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domain-transfer"
+        },
+        {
+          "key": "premium-domains",
+          "url": "https://www.bluehost.com/premium-domains",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/premium-domains"
+        },
+        {
+          "key": "domain-privacy",
+          "url": "https://www.bluehost.com/domain-privacy",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domain-privacy"
+        },
+        {
+          "key": "domain-expiration-protection",
+          "url": "https://www.bluehost.com/domain-protection",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.bluehost.com/domain-protection"
+        }
+      ]
+    },
+    "dreamhost": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "shared-web-hosting",
+          "url": "https://www.dreamhost.com/hosting/web-hosting/",
+          "categories": [
+            "shared"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/web-hosting/"
+        },
+        {
+          "key": "wordpress-hosting",
+          "url": "https://www.dreamhost.com/wordpress/",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/wordpress/"
+        },
+        {
+          "key": "dreampress-managed-wordpress",
+          "url": "https://www.dreamhost.com/wordpress/managed/",
+          "categories": [
+            "wordpress",
+            "cloud"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/wordpress/managed/"
+        },
+        {
+          "key": "online-store-hosting",
+          "url": "https://www.dreamhost.com/hosting/online-store/",
+          "categories": [
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/online-store/"
+        },
+        {
+          "key": "managed-vps",
+          "url": "https://www.dreamhost.com/hosting/managed-vps/",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/managed-vps/"
+        },
+        {
+          "key": "self-managed-vps",
+          "url": "https://www.dreamhost.com/hosting/vps/",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://www.dreamhost.com/hosting/dedicated/",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/dedicated/"
+        },
+        {
+          "key": "dreamcompute-cloud-servers",
+          "url": "https://help.dreamhost.com/hc/en-us/articles/115001728332-DreamCompute-FAQs",
+          "categories": [
+            "cloud",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://help.dreamhost.com/hc/en-us/articles/115001728332-DreamCompute-FAQs"
+        },
+        {
+          "key": "dreamobjects-object-storage",
+          "url": "https://help.dreamhost.com/hc/en-us/articles/360001331446-Cloud-FAQs",
+          "categories": [
+            "storage",
+            "cloud"
+          ],
+          "verification": "listed",
+          "source": "https://help.dreamhost.com/hc/en-us/articles/360001331446-Cloud-FAQs"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "url": "https://www.dreamhost.com/hosting/vps/n8n/",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/n8n/"
+        },
+        {
+          "key": "openclaw-vps-hosting",
+          "url": "https://www.dreamhost.com/hosting/vps/openclaw/",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/openclaw/"
+        },
+        {
+          "key": "hermes-agent-hosting",
+          "url": "https://www.dreamhost.com/hosting/vps/hermes-agent/",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/hosting/vps/hermes-agent/"
+        },
+        {
+          "key": "remixer-website-and-app-builder",
+          "url": "https://www.dreamhost.com/remixer-website-builder/",
+          "categories": [
+            "builders",
+            "applications",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "key": "professional-email",
+          "url": "https://www.dreamhost.com/products/email/",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/products/email/"
+        },
+        {
+          "key": "google-workspace",
+          "url": "https://www.dreamhost.com/products/email/google-workspace/",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/products/email/google-workspace/"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.dreamhost.com/domains/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/domains/"
+        },
+        {
+          "key": "domain-transfer",
+          "url": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/"
+        },
+        {
+          "key": "domain-privacy",
+          "url": "https://www.dreamhost.com/features/private-registration/",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/features/private-registration/"
+        },
+        {
+          "key": "bunny-cdn",
+          "url": "https://www.dreamhost.com/features/cdn/",
+          "categories": [
+            "performance"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/features/cdn/"
+        },
+        {
+          "key": "website-design",
+          "url": "https://www.dreamhost.com/pro-services/design/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/design/"
+        },
+        {
+          "key": "website-management",
+          "url": "https://www.dreamhost.com/pro-services/management/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/management/"
+        },
+        {
+          "key": "custom-development",
+          "url": "https://www.dreamhost.com/pro-services/development/",
+          "categories": [
+            "professional",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/development/"
+        },
+        {
+          "key": "seo-and-marketing-services",
+          "url": "https://www.dreamhost.com/pro-services/marketing/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/pro-services/marketing/"
+        },
+        {
+          "key": "ai-business-advisor",
+          "url": "https://www.dreamhost.com/features/business-advisor/",
+          "categories": [
+            "professional",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.dreamhost.com/features/business-advisor/"
+        }
+      ]
+    },
+    "godaddy": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "shared-web-hosting-with-cpanel",
+          "url": "https://www.godaddy.com/en/hosting/web-hosting",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/web-hosting"
+        },
+        {
+          "key": "managed-wordpress",
+          "url": "https://www.godaddy.com/en/hosting/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/wordpress-hosting"
+        },
+        {
+          "key": "vps-hosting",
+          "url": "https://www.godaddy.com/en/hosting/vps-hosting",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/vps-hosting"
+        },
+        {
+          "key": "windows-vps",
+          "url": "https://www.godaddy.com/en/hosting/vps-hosting",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/vps-hosting"
+        },
+        {
+          "key": "node-js-hosting",
+          "url": "https://www.godaddy.com/en/hosting/nodejs",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/hosting/nodejs"
+        },
+        {
+          "key": "website-builder",
+          "url": "https://www.godaddy.com/en/websites/website-builder",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/websites/website-builder"
+        },
+        {
+          "key": "online-store-builder",
+          "url": "https://www.godaddy.com/en/websites/online-store",
+          "categories": [
+            "builders",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/websites/online-store"
+        },
+        {
+          "key": "airo-ai-builder",
+          "url": "https://www.godaddy.com/en/airo/ai-builder",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/airo/ai-builder"
+        },
+        {
+          "key": "professional-business-email",
+          "url": "https://www.godaddy.com/en/email/professional-business-email",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/email/professional-business-email"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.godaddy.com/en/domains",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/domains"
+        },
+        {
+          "key": "domain-transfer",
+          "url": "https://www.godaddy.com/en/domains/domain-transfer",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/domains/domain-transfer"
+        },
+        {
+          "key": "domain-auctions",
+          "url": "https://auctions.godaddy.com/beta",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://auctions.godaddy.com/beta"
+        },
+        {
+          "key": "domain-value-appraisal",
+          "url": "https://www.godaddy.com/en/domain-value-appraisal",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/domain-value-appraisal"
+        },
+        {
+          "key": "discount-domain-club",
+          "url": "https://www.godaddy.com/en",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://www.godaddy.com/en/web-security/ssl-certificate",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/web-security/ssl-certificate"
+        },
+        {
+          "key": "website-design-services",
+          "url": "https://www.godaddy.com/en/websites/web-design",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/websites/web-design"
+        },
+        {
+          "key": "digital-marketing-tools",
+          "url": "https://www.godaddy.com/en/online-marketing/digital-marketing",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/online-marketing/digital-marketing"
+        },
+        {
+          "key": "managed-seo-services",
+          "url": "https://www.godaddy.com/en/online-marketing/seo-services",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/online-marketing/seo-services"
+        },
+        {
+          "key": "managed-digital-marketing",
+          "url": "https://www.godaddy.com/en",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en"
+        },
+        {
+          "key": "logo-maker",
+          "url": "https://www.godaddy.com/en/logo-maker",
+          "categories": [
+            "professional",
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/logo-maker"
+        },
+        {
+          "key": "conversations-unified-inbox",
+          "url": "https://www.godaddy.com/en/conversations",
+          "categories": [
+            "professional",
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/conversations"
+        },
+        {
+          "key": "website-security",
+          "url": "https://www.godaddy.com/en/web-security/website-security",
+          "categories": [
+            "security",
+            "performance",
+            "storage"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/web-security/website-security"
+        },
+        {
+          "key": "reseller-program",
+          "url": "https://www.godaddy.com/en/reseller-program",
+          "categories": [
+            "reseller"
+          ],
+          "verification": "listed",
+          "source": "https://www.godaddy.com/en/reseller-program"
+        }
+      ]
+    },
+    "hosting": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "hosting-panel-shared-hosting",
+          "url": "https://hosting.com/hosting/",
+          "categories": [
+            "shared"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/"
+        },
+        {
+          "key": "cpanel-shared-hosting",
+          "url": "https://hosting.com/hosting/cpanel-hosting/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/cpanel-hosting/"
+        },
+        {
+          "key": "managed-wordpress",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/"
+        },
+        {
+          "key": "woocommerce-hosting",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+          "categories": [
+            "wordpress",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/"
+        },
+        {
+          "key": "enhance-reseller-hosting",
+          "url": "https://hosting.com/hosting/resellers/",
+          "categories": [
+            "reseller"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/"
+        },
+        {
+          "key": "cpanel-reseller-hosting",
+          "url": "https://hosting.com/hosting/cpanel-reseller-hosting/",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/cpanel-reseller-hosting/"
+        },
+        {
+          "key": "cloud-servers",
+          "url": "https://hosting.com/hosting/servers/",
+          "categories": [
+            "cloud",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/"
+        },
+        {
+          "key": "managed-linux-vps",
+          "url": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/vps-hosting/managed/linux/"
+        },
+        {
+          "key": "unmanaged-linux-vps",
+          "url": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://hosting.com/hosting/dedicated-servers/",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/dedicated-servers/"
+        },
+        {
+          "key": "ai-application-hosting",
+          "url": "https://hosting.com/hosting/platforms/ai-application-hosting/",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/ai-application-hosting/"
+        },
+        {
+          "key": "website-builder",
+          "url": "https://hosting.com/build-a-website/",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/build-a-website/"
+        },
+        {
+          "key": "wp-rocket",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/wp-rocket/",
+          "categories": [
+            "performance",
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/wp-rocket/"
+        },
+        {
+          "key": "wordpress-maintenance",
+          "url": "https://hosting.com/security/maintenance-for-wordpress/",
+          "categories": [
+            "professional",
+            "wordpress",
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/security/maintenance-for-wordpress/"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://hosting.com/domains/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/domains/"
+        },
+        {
+          "key": "domain-transfer",
+          "url": "https://hosting.com/domains/domain-transfer/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/domains/domain-transfer/"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://hosting.com/security/ssl-certificates/",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/security/ssl-certificates/"
+        },
+        {
+          "key": "website-migration",
+          "url": "https://hosting.com/hosting/free-website-migration/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/hosting/free-website-migration/"
+        },
+        {
+          "key": "marketing-suite",
+          "url": "https://hosting.com/grow/marketing-suite/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://hosting.com/grow/marketing-suite/"
+        }
+      ]
+    },
+    "hostinger": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "shared-web-hosting",
+          "url": "https://www.hostinger.com/web-hosting",
+          "categories": [
+            "shared"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/web-hosting"
+        },
+        {
+          "key": "managed-wordpress",
+          "url": "https://www.hostinger.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/wordpress-hosting"
+        },
+        {
+          "key": "managed-woocommerce",
+          "url": "https://www.hostinger.com/woocommerce-hosting",
+          "categories": [
+            "wordpress",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/woocommerce-hosting"
+        },
+        {
+          "key": "cloud-hosting",
+          "url": "https://www.hostinger.com/cloud-hosting",
+          "categories": [
+            "cloud"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/cloud-hosting"
+        },
+        {
+          "key": "agency-hosting",
+          "url": "https://www.hostinger.com/pro",
+          "categories": [
+            "reseller"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/pro"
+        },
+        {
+          "key": "vps-hosting",
+          "url": "https://www.hostinger.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/vps-hosting"
+        },
+        {
+          "key": "web-apps-hosting",
+          "url": "https://www.hostinger.com/web-apps-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/web-apps-hosting"
+        },
+        {
+          "key": "application-catalogue",
+          "url": "https://www.hostinger.com/applications",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/applications"
+        },
+        {
+          "key": "managed-openclaw",
+          "url": "https://www.hostinger.com/managed-openclaw",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/managed-openclaw"
+        },
+        {
+          "key": "managed-hermes-agent",
+          "url": "https://www.hostinger.com/managed-hermes-agent",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/managed-hermes-agent"
+        },
+        {
+          "key": "self-hosted-n8n",
+          "url": "https://www.hostinger.com/self-hosted-n8n",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/self-hosted-n8n"
+        },
+        {
+          "key": "ai-automation-apps",
+          "url": "https://www.hostinger.com/ai-automation-apps",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-automation-apps"
+        },
+        {
+          "key": "hostinger-agent",
+          "url": "https://www.hostinger.com/hostinger-agent",
+          "categories": [
+            "applications",
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/hostinger-agent"
+        },
+        {
+          "key": "agentic-mail",
+          "url": "https://www.hostinger.com/agentic-mail",
+          "categories": [
+            "email",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/agentic-mail"
+        },
+        {
+          "key": "ai-website-builder",
+          "url": "https://www.hostinger.com/ai-website-builder",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-website-builder"
+        },
+        {
+          "key": "ai-app-builder",
+          "url": "https://www.hostinger.com/ai-builder/ai-app-builder",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-builder/ai-app-builder"
+        },
+        {
+          "key": "booking-website-builder",
+          "url": "https://www.hostinger.com/booking-website-builder",
+          "categories": [
+            "builders",
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/booking-website-builder"
+        },
+        {
+          "key": "ecommerce-platform",
+          "url": "https://www.hostinger.com/ecommerce",
+          "categories": [
+            "ecommerce",
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ecommerce"
+        },
+        {
+          "key": "business-email",
+          "url": "https://www.hostinger.com/business-email",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/business-email"
+        },
+        {
+          "key": "google-workspace",
+          "url": "https://www.hostinger.com/google-workspace",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/google-workspace"
+        },
+        {
+          "key": "email-marketing",
+          "url": "https://www.hostinger.com/email-marketing",
+          "categories": [
+            "professional",
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/email-marketing"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.hostinger.com/domains",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/domains"
+        },
+        {
+          "key": "domain-transfer",
+          "url": "https://www.hostinger.com/transfer-domain",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/transfer-domain"
+        },
+        {
+          "key": "premium-domains",
+          "url": "https://www.hostinger.com/premium-domains",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/premium-domains"
+        },
+        {
+          "key": "website-migration",
+          "url": "https://www.hostinger.com/website-migration",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/website-migration"
+        },
+        {
+          "key": "minecraft-vps-hosting",
+          "url": "https://www.hostinger.com/vps/minecraft-hosting",
+          "categories": [
+            "gaming",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/vps/minecraft-hosting"
+        },
+        {
+          "key": "hermes-agent-vps-template",
+          "url": "https://www.hostinger.com/applications/hermes-agent",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/applications/hermes-agent"
+        },
+        {
+          "key": "paperclip-vps-template",
+          "url": "https://www.hostinger.com/applications/paperclip",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/applications/paperclip"
+        },
+        {
+          "key": "hostinger-headless",
+          "url": "https://www.hostinger.com/headless",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/headless"
+        },
+        {
+          "key": "hostinger-connector",
+          "url": "https://www.hostinger.com/connector",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/connector"
+        },
+        {
+          "key": "mail-api-and-cli",
+          "url": "https://www.hostinger.com/mail-api",
+          "categories": [
+            "email",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/mail-api"
+        },
+        {
+          "key": "drag-and-drop-website-builder",
+          "url": "https://www.hostinger.com/website-builder",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/website-builder"
+        },
+        {
+          "key": "website-cloning-tool",
+          "url": "https://www.hostinger.com/ai-builder/website-cloner",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-builder/website-cloner"
+        },
+        {
+          "key": "ai-game-maker",
+          "url": "https://www.hostinger.com/ai-builder/game-maker",
+          "categories": [
+            "builders",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-builder/game-maker"
+        },
+        {
+          "key": "logo-maker",
+          "url": "https://www.hostinger.com/logo-maker",
+          "categories": [
+            "professional",
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/logo-maker"
+        },
+        {
+          "key": "ai-managed-vps",
+          "url": "https://www.hostinger.com/ai-managed-vps",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-managed-vps",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "gpu-hosting",
+          "url": "https://www.hostinger.com/gpu-hosting",
+          "categories": [
+            "cloud",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/gpu-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "managed-node-js-hosting",
+          "url": "https://www.hostinger.com/nodejs-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/nodejs-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "hostinger-cli",
+          "url": "https://docs.hostinger.com/api-reference/cli",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://docs.hostinger.com/api-reference/cli",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "hostinger-preview",
+          "url": "https://www.hostinger.com/preview",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/preview",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "hostinger-sdk",
+          "url": "https://docs.hostinger.com/api-reference/sdks",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://docs.hostinger.com/api-reference/sdks",
+          "checked": "2026-11-21"
+        },
+        {
+          "key": "ai-router",
+          "url": "https://www.hostinger.com/ai-router",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://www.hostinger.com/ai-router",
+          "checked": "2026-11-21"
+        }
+      ]
+    },
+    "milesweb": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "web-hosting",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "shared"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "wordpress-hosting",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "cloud-hosting",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "cloud"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "vps-hosting",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "vps"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "managed-vps",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "vps"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.milesweb.com/"
+        },
+        {
+          "key": "windows-vps",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.milesweb.com/"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "reseller-hosting",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "reseller"
+          ],
+          "verification": "confirm-global",
+          "source": "https://hostadvice.com/hosting-company/milesweb-reviews/"
+        },
+        {
+          "key": "node-js-hosting",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "applications"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.milesweb.com/"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "business-email-and-google-workspace",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "email"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.milesweb.com/"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "security"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "ai-website-builder",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "builders"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "key": "website-migration",
+          "url": "https://www.milesweb.com/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "confirm-global",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        }
+      ]
+    },
+    "namecheap": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "cpanel-shared-hosting",
+          "url": "https://www.namecheap.com/hosting/shared/",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/shared/"
+        },
+        {
+          "key": "easywp-managed-wordpress",
+          "url": "https://www.namecheap.com/wordpress/",
+          "categories": [
+            "wordpress",
+            "cloud"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/wordpress/"
+        },
+        {
+          "key": "reseller-hosting",
+          "url": "https://www.namecheap.com/hosting/reseller/",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/reseller/"
+        },
+        {
+          "key": "vps-hosting",
+          "url": "https://www.namecheap.com/hosting/vps/",
+          "categories": [
+            "vps",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/vps/"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://www.namecheap.com/hosting/dedicated-servers/",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/dedicated-servers/"
+        },
+        {
+          "key": "private-email",
+          "url": "https://www.namecheap.com/hosting/email/",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/email/"
+        },
+        {
+          "key": "anti-spam-protection",
+          "url": "https://www.namecheap.com/security/anti-spam-protection/",
+          "categories": [
+            "security",
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/anti-spam-protection/"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://www.namecheap.com/domains/domain-name-search/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/domains/domain-name-search/"
+        },
+        {
+          "key": "domain-transfer",
+          "url": "https://www.namecheap.com/domains/transfer/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/domains/transfer/"
+        },
+        {
+          "key": "premiumdns",
+          "url": "https://www.namecheap.com/security/premiumdns/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/premiumdns/"
+        },
+        {
+          "key": "freedns",
+          "url": "https://www.namecheap.com/domains/freedns/",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/domains/freedns/"
+        },
+        {
+          "key": "domain-privacy",
+          "url": "https://www.namecheap.com/security/domain-privacy-service/",
+          "categories": [
+            "domains",
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/domain-privacy-service/"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://www.namecheap.com/security/ssl-certificates/",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/ssl-certificates/"
+        },
+        {
+          "key": "website-security",
+          "url": "https://www.namecheap.com/security/protect-website/",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/protect-website/"
+        },
+        {
+          "key": "hacked-website-recovery",
+          "url": "https://www.namecheap.com/security/fix-hacked-website/",
+          "categories": [
+            "security",
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/security/fix-hacked-website/"
+        },
+        {
+          "key": "supersonic-cdn",
+          "url": "https://www.namecheap.com/supersonic-cdn/",
+          "categories": [
+            "performance"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/supersonic-cdn/"
+        },
+        {
+          "key": "fastvpn",
+          "url": "https://www.namecheap.com/vpn/",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/vpn/"
+        },
+        {
+          "key": "cyber-insurance",
+          "url": "https://www.namecheap.com/cyber-insurance/",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/cyber-insurance/"
+        },
+        {
+          "key": "site-maker",
+          "url": "https://www.namecheap.com/visual/site-maker/",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/visual/site-maker/"
+        },
+        {
+          "key": "relate-marketing-suite",
+          "url": "https://www.namecheap.com/relate/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/relate/"
+        },
+        {
+          "key": "business-starter-kit-us-only",
+          "url": "https://www.namecheap.com/apps/business-starter-kit/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/apps/business-starter-kit/"
+        },
+        {
+          "key": "hosting-migration",
+          "url": "https://www.namecheap.com/hosting/hosting-migrate-to-namecheap/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/hosting/hosting-migrate-to-namecheap/"
+        },
+        {
+          "key": "logo-maker",
+          "url": "https://www.namecheap.com/logo-maker/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/logo-maker/"
+        },
+        {
+          "key": "business-card-maker",
+          "url": "https://www.namecheap.com/visual/card-maker/",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://www.namecheap.com/visual/card-maker/"
+        }
+      ]
+    },
+    "ultahost": {
+      "checked": "2026-11-20",
+      "services": [
+        {
+          "key": "shared-hosting",
+          "url": "https://ultahost.com/shared-hosting",
+          "categories": [
+            "shared",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "key": "managed-wordpress",
+          "url": "https://ultahost.com/wordpress-hosting",
+          "categories": [
+            "wordpress"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/wordpress-hosting"
+        },
+        {
+          "key": "managed-vps",
+          "url": "https://ultahost.com/vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/vps-hosting"
+        },
+        {
+          "key": "virtual-dedicated-servers-vds",
+          "url": "https://ultahost.com/vds-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/vds-hosting"
+        },
+        {
+          "key": "dedicated-servers",
+          "url": "https://ultahost.com/dedicated-hosting",
+          "categories": [
+            "dedicated"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/dedicated-hosting"
+        },
+        {
+          "key": "windows-vps",
+          "url": "https://ultahost.com/windows-hosting",
+          "categories": [
+            "windows",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/windows-hosting"
+        },
+        {
+          "key": "mac-vps-hosting",
+          "url": "https://ultahost.com/mac-vps-hosting",
+          "categories": [
+            "vps",
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/mac-vps-hosting"
+        },
+        {
+          "key": "linux-vps-hosting",
+          "url": "https://ultahost.com/linux-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/linux-vps-hosting"
+        },
+        {
+          "key": "reseller-hosting",
+          "url": "https://ultahost.com/reseller-hosting",
+          "categories": [
+            "reseller",
+            "cpanel"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/reseller-hosting"
+        },
+        {
+          "key": "ecommerce-hosting",
+          "url": "https://ultahost.com/ecommerce-hosting",
+          "categories": [
+            "ecommerce"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/ecommerce-hosting"
+        },
+        {
+          "key": "email-hosting",
+          "url": "https://ultahost.com/email-hosting",
+          "categories": [
+            "email"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/email-hosting"
+        },
+        {
+          "key": "gaming-hosting",
+          "url": "https://ultahost.com/gaming-hosting",
+          "categories": [
+            "gaming"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/gaming-hosting"
+        },
+        {
+          "key": "android-emulator-vps",
+          "url": "https://ultahost.com/bluestacks-android-vps",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/bluestacks-android-vps"
+        },
+        {
+          "key": "radio-hosting",
+          "url": "https://ultahost.com/internet-radio-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/internet-radio-hosting"
+        },
+        {
+          "key": "crm-hosting",
+          "url": "https://ultahost.com/crm-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/crm-hosting"
+        },
+        {
+          "key": "social-network-hosting",
+          "url": "https://ultahost.com/social-network-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/social-network-hosting"
+        },
+        {
+          "key": "envato-script-hosting",
+          "url": "https://ultahost.com/envato-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/envato-hosting"
+        },
+        {
+          "key": "n8n-vps-hosting",
+          "url": "https://ultahost.com/vps-n8n-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/vps-n8n-hosting"
+        },
+        {
+          "key": "openclaw-hosting",
+          "url": "https://ultahost.com/openclaw-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/openclaw-hosting"
+        },
+        {
+          "key": "node-js-hosting",
+          "url": "https://ultahost.com/nodejs-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/nodejs-hosting"
+        },
+        {
+          "key": "php-hosting",
+          "url": "https://ultahost.com/php-hosting",
+          "categories": [
+            "applications"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/php-hosting"
+        },
+        {
+          "key": "forex-vps-hosting",
+          "url": "https://ultahost.com/forex-vps-hosting",
+          "categories": [
+            "applications",
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/forex-vps-hosting"
+        },
+        {
+          "key": "cyberpanel-vps-hosting",
+          "url": "https://ultahost.com/cyberpanel-vps-hosting",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/cyberpanel-vps-hosting"
+        },
+        {
+          "key": "ispmanager-vps-hosting",
+          "url": "https://ultahost.com/vps-ispmanager",
+          "categories": [
+            "vps"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/vps-ispmanager"
+        },
+        {
+          "key": "vibe-ai-website-builder",
+          "url": "https://ultahost.com/ultabuilder",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/ultabuilder"
+        },
+        {
+          "key": "drag-and-drop-website-builder",
+          "url": "https://ultahost.com/website-builder",
+          "categories": [
+            "builders"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/website-builder"
+        },
+        {
+          "key": "domain-registration",
+          "url": "https://ultahost.com/domains",
+          "categories": [
+            "domains"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/domains"
+        },
+        {
+          "key": "ssl-certificates",
+          "url": "https://ultahost.com/ssl",
+          "categories": [
+            "security"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/ssl"
+        },
+        {
+          "key": "website-migration",
+          "url": "https://ultahost.com/free-website-migration",
+          "categories": [
+            "professional"
+          ],
+          "verification": "listed",
+          "source": "https://ultahost.com/free-website-migration"
+        }
+      ]
+    }
+  }
+}

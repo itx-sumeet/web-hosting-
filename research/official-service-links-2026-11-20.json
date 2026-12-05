@@ -1,0 +1,1790 @@
+{
+  "checked": "2026-11-20",
+  "scope": "Public links on official global .com pages; navigation evidence, not a checkout or price audit.",
+  "providers": [
+    {
+      "id": "bigcloudy",
+      "url": "https://www.bigcloudy.com/",
+      "status": 302,
+      "redirect": "https://www.bigcloudy.in/",
+      "links": []
+    },
+    {
+      "id": "bluehost",
+      "url": "https://www.bluehost.com/",
+      "status": 403,
+      "redirect": null,
+      "links": []
+    },
+    {
+      "id": "dreamhost",
+      "url": "https://www.dreamhost.com/",
+      "status": 200,
+      "redirect": null,
+      "links": [
+        {
+          "label": "Meet Remixer: Build a site with your words, not code. Start for Free Talk to It. Watch It Build.",
+          "url": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "label": "Knowledge Base",
+          "url": "https://help.dreamhost.com/hc/en-us/"
+        },
+        {
+          "label": "News",
+          "url": "https://www.dreamhost.com/news/"
+        },
+        {
+          "label": "Support",
+          "url": "https://www.dreamhost.com/support/"
+        },
+        {
+          "label": "DreamHost",
+          "url": "https://www.dreamhost.com/"
+        },
+        {
+          "label": "Websites AI",
+          "url": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "label": "WordPress",
+          "url": "https://www.dreamhost.com/wordpress/"
+        },
+        {
+          "label": "Hosting",
+          "url": "https://www.dreamhost.com/hosting/"
+        },
+        {
+          "label": "Domains",
+          "url": "https://www.dreamhost.com/domains/"
+        },
+        {
+          "label": "Email",
+          "url": "https://www.dreamhost.com/products/email/"
+        },
+        {
+          "label": "Pro Services",
+          "url": "https://www.dreamhost.com/pro-services/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://www.dreamhost.com/pricing/"
+        },
+        {
+          "label": "Login",
+          "url": "https://panel.dreamhost.com/"
+        },
+        {
+          "label": "Get Started",
+          "url": "https://www.dreamhost.com/hosting/"
+        },
+        {
+          "label": "WordPress Hosting On Sale Simple, secure hosting to support a WordPress site",
+          "url": "https://www.dreamhost.com/wordpress/"
+        },
+        {
+          "label": "High-Performance WordPress On Sale High-performance hosting with powerful tools built in",
+          "url": "https://www.dreamhost.com/wordpress/managed/"
+        },
+        {
+          "label": "View All Hosting Features",
+          "url": "https://www.dreamhost.com/features/"
+        },
+        {
+          "label": "Free WordPress Migrations Easily migrate your existing site to DreamHost",
+          "url": "https://www.dreamhost.com/features/free-wordpress-migrations/"
+        },
+        {
+          "label": "WordPress Backups Daily automated and on-demand WordPress backups",
+          "url": "https://www.dreamhost.com/features/wordpress-backups/"
+        },
+        {
+          "label": "Bunny CDN New! Deliver pages faster worldwide",
+          "url": "https://www.dreamhost.com/features/cdn/"
+        },
+        {
+          "label": "Traffic Dashboard See traffic, trends, and performance at a glance",
+          "url": "https://www.dreamhost.com/features/traffic-dashboard/"
+        },
+        {
+          "label": "Web Hosting On Sale Reliable hosting for new and growing sites",
+          "url": "https://www.dreamhost.com/hosting/web-hosting/"
+        },
+        {
+          "label": "Online Store Everything you need to sell online—set up in minutes",
+          "url": "https://www.dreamhost.com/hosting/online-store/"
+        },
+        {
+          "label": "n8n Hosting New! Build and run powerful automations your way",
+          "url": "https://www.dreamhost.com/hosting/vps/n8n/"
+        },
+        {
+          "label": "OpenClaw Hosting New! Operate powerful AI agents with full flexibility",
+          "url": "https://www.dreamhost.com/hosting/vps/openclaw/"
+        },
+        {
+          "label": "Hermes Agent Hosting New! Run an AI agent that learns and remembers",
+          "url": "https://www.dreamhost.com/hosting/vps/hermes-agent/"
+        },
+        {
+          "label": "Managed VPS Hosting On Sale Allocated resources for demanding performance needs",
+          "url": "https://www.dreamhost.com/hosting/managed-vps/"
+        },
+        {
+          "label": "VPS Hosting New! Full control for your server and apps",
+          "url": "https://www.dreamhost.com/hosting/vps/"
+        },
+        {
+          "label": "Dedicated Server Hosting Top-tier performance on your own server",
+          "url": "https://www.dreamhost.com/hosting/dedicated/"
+        },
+        {
+          "label": "Remixer Website Builder Build a professional website in minutes",
+          "url": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "label": "Business Advisor Plan, launch, and grow smarter",
+          "url": "https://www.dreamhost.com/features/business-advisor/"
+        },
+        {
+          "label": "See all domain extensions",
+          "url": "https://www.dreamhost.com/domains/pricing/"
+        },
+        {
+          "label": "AI Domain Suggestions Free Try our FREE AI-powered tool to get a unique and memorable new name",
+          "url": "https://www.dreamhost.com/domains/"
+        },
+        {
+          "label": "Transfer Domain to DreamHost On Sale Make DreamHost your new home for your existing domain name",
+          "url": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/"
+        },
+        {
+          "label": "More About Domains at DreamHost",
+          "url": "https://www.dreamhost.com/domains/"
+        },
+        {
+          "label": "FREE Domain Privacy Protection",
+          "url": "https://www.dreamhost.com/features/private-registration/"
+        },
+        {
+          "label": "How to Transfer a Domain to DreamHost",
+          "url": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/"
+        },
+        {
+          "label": "Move Beyond Just .COM - See All Extensions",
+          "url": "https://www.dreamhost.com/domains/pricing/"
+        },
+        {
+          "label": "Learn More",
+          "url": "https://www.dreamhost.com/domains/com/"
+        },
+        {
+          "label": "Professional Email Powerful, simple, reliable email @ your domain",
+          "url": "https://www.dreamhost.com/products/email/"
+        },
+        {
+          "label": "Google Workspace Work together from anywhere",
+          "url": "https://www.dreamhost.com/products/email/google-workspace/"
+        },
+        {
+          "label": "More About Professional Email",
+          "url": "https://www.dreamhost.com/products/email/"
+        },
+        {
+          "label": "Design Services Get a polished, professional website to reflect your vision at an affordable price",
+          "url": "https://www.dreamhost.com/pro-services/design/"
+        },
+        {
+          "label": "Website Management Services Hire our experts to maintain your web software and handle the backend",
+          "url": "https://www.dreamhost.com/pro-services/management/"
+        },
+        {
+          "label": "Marketing Services Help customers find your site with SEO, social media, and more",
+          "url": "https://www.dreamhost.com/pro-services/marketing/"
+        },
+        {
+          "label": "Custom Web Development Services Need help with your site? Just put in a request and we’ll take it from there",
+          "url": "https://www.dreamhost.com/pro-services/development/"
+        },
+        {
+          "label": "Pro Services Overview",
+          "url": "https://www.dreamhost.com/pro-services/"
+        },
+        {
+          "label": "Schedule a Consultation",
+          "url": "https://calendar.google.com/calendar/u/0/appointments/AcZssZ2ANr_CIy-po65B70nCO3WQsBUGJtS3wccUaVc="
+        },
+        {
+          "label": "Custom Web Design Get a beautiful WordPress site 100% unique to your brand",
+          "url": "https://www.dreamhost.com/pro-services/design/custom-web-design/"
+        },
+        {
+          "label": "SEO Marketing We take the guesswork (and actual work) out of growing your website traffic with SEO",
+          "url": "https://www.dreamhost.com/pro-services/marketing/seo-marketing/"
+        },
+        {
+          "label": "Social Media Marketing Grow your social reach through strategic social content without lifting a finger",
+          "url": "https://www.dreamhost.com/pro-services/marketing/social-media-marketing/"
+        },
+        {
+          "label": "WordPress Hosting On Sale",
+          "url": "https://www.dreamhost.com/wordpress/"
+        },
+        {
+          "label": "High-Performance WordPress On Sale",
+          "url": "https://www.dreamhost.com/wordpress/managed/"
+        },
+        {
+          "label": "View All WordPress Hosting Features",
+          "url": "https://www.dreamhost.com/wordpress/"
+        },
+        {
+          "label": "Web Hosting On Sale",
+          "url": "https://www.dreamhost.com/hosting/web-hosting/"
+        },
+        {
+          "label": "Online Store",
+          "url": "https://www.dreamhost.com/hosting/online-store/"
+        },
+        {
+          "label": "View All Web Hosting Features",
+          "url": "https://www.dreamhost.com/hosting/"
+        },
+        {
+          "label": "n8n Hosting New!",
+          "url": "https://www.dreamhost.com/hosting/vps/n8n/"
+        },
+        {
+          "label": "OpenClaw Hosting New!",
+          "url": "https://www.dreamhost.com/hosting/vps/openclaw/"
+        },
+        {
+          "label": "Hermes Agent Hosting New!",
+          "url": "https://www.dreamhost.com/hosting/vps/hermes-agent/"
+        },
+        {
+          "label": "Managed VPS Hosting On Sale",
+          "url": "https://www.dreamhost.com/hosting/managed-vps/"
+        },
+        {
+          "label": "VPS Hosting New!",
+          "url": "https://www.dreamhost.com/hosting/vps/"
+        },
+        {
+          "label": "Dedicated Server Hosting",
+          "url": "https://www.dreamhost.com/hosting/dedicated/"
+        },
+        {
+          "label": "Remixer Website Builder",
+          "url": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "label": "Business Advisor",
+          "url": "https://www.dreamhost.com/features/business-advisor/"
+        },
+        {
+          "label": "Bunny CDN New!",
+          "url": "https://www.dreamhost.com/features/cdn/"
+        },
+        {
+          "label": "Traffic Dashboard",
+          "url": "https://www.dreamhost.com/features/traffic-dashboard/"
+        },
+        {
+          "label": "Free WordPress Migrations",
+          "url": "https://www.dreamhost.com/features/free-wordpress-migrations/"
+        },
+        {
+          "label": "WordPress Backups",
+          "url": "https://www.dreamhost.com/features/wordpress-backups/"
+        },
+        {
+          "label": "AI Domain Suggestions Free",
+          "url": "https://www.dreamhost.com/domains/"
+        },
+        {
+          "label": "Transfer Domain to DreamHost On Sale",
+          "url": "https://www.dreamhost.com/domains/transfer-domains-to-dreamhost/"
+        },
+        {
+          "label": "Professional Email",
+          "url": "https://www.dreamhost.com/products/email/"
+        },
+        {
+          "label": "Google Workspace",
+          "url": "https://www.dreamhost.com/products/email/google-workspace/"
+        },
+        {
+          "label": "Design Services",
+          "url": "https://www.dreamhost.com/pro-services/design/"
+        },
+        {
+          "label": "Website Management Services",
+          "url": "https://www.dreamhost.com/pro-services/management/"
+        },
+        {
+          "label": "Marketing Services",
+          "url": "https://www.dreamhost.com/pro-services/marketing/"
+        },
+        {
+          "label": "Custom Web Development Services",
+          "url": "https://www.dreamhost.com/pro-services/development/"
+        },
+        {
+          "label": "FREE Private Registration",
+          "url": "https://www.dreamhost.com/features/private-registration/"
+        },
+        {
+          "label": "Rated 4.6 out of 5 on Trustpilot",
+          "url": "https://www.trustpilot.com/review/www.dreamhost.com"
+        },
+        {
+          "label": "Start For Free",
+          "url": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "label": "Contact Customer Support",
+          "url": "https://www.dreamhost.com/support/"
+        },
+        {
+          "label": "Sign Up Now",
+          "url": "https://www.dreamhost.com/cart/"
+        },
+        {
+          "label": "Starts at $1,499 Web Design A site your customers trust the moment they land on it. Custom-designed by real people, not generated from a template.",
+          "url": "https://www.dreamhost.com/pro-services/design/"
+        },
+        {
+          "label": "Starts at $24.50 Site Management You run your business. We run your site. Updates, security, backups — handled, so you never have to worry about it.",
+          "url": "https://www.dreamhost.com/pro-services/management/"
+        },
+        {
+          "label": "See terms.",
+          "url": "https://www.dreamhost.com/legal/terms-of-service/"
+        },
+        {
+          "label": "Get Started Now",
+          "url": "https://www.dreamhost.com/cart/"
+        },
+        {
+          "label": "Go to Panel",
+          "url": "https://panel.dreamhost.com/index.cgi"
+        },
+        {
+          "label": "Remixer",
+          "url": "https://www.dreamhost.com/remixer-website-builder/"
+        },
+        {
+          "label": "VPS Hosting",
+          "url": "https://www.dreamhost.com/hosting/vps/"
+        },
+        {
+          "label": "Managed VPS",
+          "url": "https://www.dreamhost.com/hosting/managed-vps/"
+        },
+        {
+          "label": "Managed Hosting for WordPress",
+          "url": "https://www.dreamhost.com/wordpress/managed/"
+        },
+        {
+          "label": "WordPress Hosting",
+          "url": "https://www.dreamhost.com/wordpress/"
+        },
+        {
+          "label": "Migrate to DreamHost",
+          "url": "https://www.dreamhost.com/features/free-wordpress-migrations/"
+        },
+        {
+          "label": "Web Hosting",
+          "url": "https://www.dreamhost.com/hosting/"
+        },
+        {
+          "label": "Dedicated Servers",
+          "url": "https://www.dreamhost.com/hosting/dedicated/"
+        },
+        {
+          "label": "Domain Names",
+          "url": "https://www.dreamhost.com/domains/"
+        },
+        {
+          "label": "Features",
+          "url": "https://www.dreamhost.com/features/"
+        },
+        {
+          "label": "Buying Guides",
+          "url": "https://www.dreamhost.com/guides/"
+        },
+        {
+          "label": "About",
+          "url": "https://www.dreamhost.com/company/"
+        },
+        {
+          "label": "Affiliates",
+          "url": "https://www.dreamhost.com/affiliates/"
+        },
+        {
+          "label": "Blog",
+          "url": "https://www.dreamhost.com/blog/"
+        },
+        {
+          "label": "Careers",
+          "url": "https://www.dreamhost.com/careers/"
+        },
+        {
+          "label": "Community",
+          "url": "https://help.dreamhost.com/hc/en-us/"
+        },
+        {
+          "label": "Green Hosting",
+          "url": "https://www.dreamhost.com/company/we-are-green/"
+        },
+        {
+          "label": "Partners",
+          "url": "https://www.dreamhost.com/partners/"
+        },
+        {
+          "label": "Press Releases",
+          "url": "https://www.dreamhost.com/news/press-releases/"
+        },
+        {
+          "label": "Reviews",
+          "url": "https://www.dreamhost.com/hosting/reviews/"
+        },
+        {
+          "label": "Awards",
+          "url": "https://www.dreamhost.com/awards/"
+        },
+        {
+          "label": "Legal Information",
+          "url": "https://www.dreamhost.com/legal/"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://www.dreamhost.com/legal/privacy-policy/"
+        },
+        {
+          "label": "Report Abuse",
+          "url": "https://www.dreamhost.com/legal/abuse/"
+        },
+        {
+          "label": "Terms of Service",
+          "url": "https://www.dreamhost.com/legal/terms-of-service/"
+        },
+        {
+          "label": "Accessibility",
+          "url": "https://www.dreamhost.com/legal/accessibility/"
+        },
+        {
+          "label": "Nonpublic Registration Data Requests",
+          "url": "https://www.dreamhost.com/legal/nonpublic-registration-data/"
+        },
+        {
+          "label": "Contact",
+          "url": "https://www.dreamhost.com/support/"
+        },
+        {
+          "label": "System Status",
+          "url": "https://www.dreamhoststatus.com/"
+        },
+        {
+          "label": "Business Name Generator",
+          "url": "https://www.dreamhost.com/tools/business-name-generator/"
+        },
+        {
+          "label": "Web Hosting",
+          "url": "https://panel.dreamhost.com/"
+        },
+        {
+          "label": "Webmail",
+          "url": "https://webmail.dreamhost.com/"
+        }
+      ]
+    },
+    {
+      "id": "godaddy",
+      "url": "https://www.godaddy.com/en",
+      "status": 403,
+      "redirect": null,
+      "links": []
+    },
+    {
+      "id": "hosting",
+      "url": "https://hosting.com/",
+      "status": 200,
+      "redirect": null,
+      "links": [
+        {
+          "label": "See limited time deals",
+          "url": "https://hosting.com/black-friday/"
+        },
+        {
+          "label": "Partners",
+          "url": "https://hosting.com/partners/"
+        },
+        {
+          "label": "Email Reach out anytime — we respond with care and clarity.",
+          "url": "https://hosting.com/cdn-cgi/l/email-protection"
+        },
+        {
+          "label": "hosting.com",
+          "url": "https://hosting.com/"
+        },
+        {
+          "label": "See Black Friday plans",
+          "url": "https://hosting.com/black-friday/"
+        },
+        {
+          "label": "$12.99 for the 1 st year",
+          "url": "https://hosting.com/domains/com/"
+        },
+        {
+          "label": "$10.99 for the 1 st year",
+          "url": "https://hosting.com/domains/org/"
+        },
+        {
+          "label": "$2.00 for the 1 st year",
+          "url": "https://hosting.com/domains/online/"
+        },
+        {
+          "label": "7,353 reviews",
+          "url": "https://www.trustpilot.com/review/hosting.com"
+        },
+        {
+          "label": "See Plan Comparison",
+          "url": "https://hosting.com/package-comparison/"
+        },
+        {
+          "label": "Start building",
+          "url": "https://hosting.com/build-a-website/"
+        },
+        {
+          "label": "4.8 out of 5 7,353 reviews",
+          "url": "https://www.trustpilot.com/review/hosting.com"
+        },
+        {
+          "label": "See all case studies",
+          "url": "https://hosting.com/customers/"
+        },
+        {
+          "label": "Hosting Plans",
+          "url": "https://hosting.com/hosting/"
+        },
+        {
+          "label": "Web Servers",
+          "url": "https://hosting.com/hosting/servers/"
+        },
+        {
+          "label": "Package Comparison",
+          "url": "https://hosting.com/package-comparison/"
+        },
+        {
+          "label": "AI Application Hosting",
+          "url": "https://hosting.com/hosting/platforms/ai-application-hosting/"
+        },
+        {
+          "label": "Reseller Hosting",
+          "url": "https://hosting.com/hosting/resellers/"
+        },
+        {
+          "label": "Free Website Migration",
+          "url": "https://hosting.com/hosting/free-website-migration/"
+        },
+        {
+          "label": "Build a Website",
+          "url": "https://hosting.com/build-a-website/"
+        },
+        {
+          "label": "Managed Servers",
+          "url": "https://hosting.com/hosting/servers/"
+        },
+        {
+          "label": "Managed Linux VPS",
+          "url": "https://hosting.com/hosting/vps-hosting/managed/linux/"
+        },
+        {
+          "label": "Unmanaged VPS",
+          "url": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/"
+        },
+        {
+          "label": "Dedicated Servers",
+          "url": "https://hosting.com/hosting/dedicated-servers/"
+        },
+        {
+          "label": "Hosting for WordPress",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/"
+        },
+        {
+          "label": "WooCommerce Hosting",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/"
+        },
+        {
+          "label": "WP Rocket",
+          "url": "https://hosting.com/hosting/platforms/hosting-for-wordpress/wp-rocket/"
+        },
+        {
+          "label": "Maintenance for WordPress",
+          "url": "https://hosting.com/security/maintenance-for-wordpress/"
+        },
+        {
+          "label": "Domains",
+          "url": "https://hosting.com/domains/"
+        },
+        {
+          "label": "Domain Pricing",
+          "url": "https://hosting.com/domains/all/"
+        },
+        {
+          "label": "Domain Transfer",
+          "url": "https://hosting.com/domains/domain-transfer/"
+        },
+        {
+          "label": "SSL Certificates",
+          "url": "https://hosting.com/security/ssl-certificates/"
+        },
+        {
+          "label": "Customer Login",
+          "url": "https://my.hosting.com/login"
+        },
+        {
+          "label": "Create New Account",
+          "url": "https://my.hosting.com/sign-up"
+        },
+        {
+          "label": "Open Support Ticket",
+          "url": "https://my.hosting.com/login"
+        },
+        {
+          "label": "About",
+          "url": "https://hosting.com/about/"
+        },
+        {
+          "label": "Contact",
+          "url": "https://hosting.com/about/contact/"
+        },
+        {
+          "label": "Affiliate Program",
+          "url": "https://hosting.com/about/affiliate-program/"
+        },
+        {
+          "label": "Refer a Friend",
+          "url": "https://hosting.com/about/refer-a-friend/"
+        },
+        {
+          "label": "Knowledge Base",
+          "url": "https://kb.hosting.com/"
+        },
+        {
+          "label": "Blog",
+          "url": "https://hosting.com/blog/"
+        },
+        {
+          "label": "Service Status",
+          "url": "https://status.hosting.com/"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/wearehostingcom"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/wearehostingcom/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/wearehostingcom/"
+        },
+        {
+          "label": "TikTok",
+          "url": "https://www.tiktok.com/@wearehostingcom"
+        },
+        {
+          "label": "4.8 Rating from 7,353 reviews",
+          "url": "https://www.trustpilot.com/review/hosting.com"
+        },
+        {
+          "label": "Accessibility Statement",
+          "url": "https://terms.hosting.com/accessibility"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://terms.hosting.com/privacy-policy"
+        },
+        {
+          "label": "Legal",
+          "url": "https://terms.hosting.com/"
+        }
+      ]
+    },
+    {
+      "id": "hostinger",
+      "url": "https://www.hostinger.com/",
+      "status": 200,
+      "redirect": null,
+      "links": [
+        {
+          "label": "Biggest deals of the year . 30-day money-back guarantee . Black Friday up to 85% off . 24/7 support . Don't miss out .",
+          "url": "https://www.hostinger.com/"
+        },
+        {
+          "label": "Pricing",
+          "url": "https://www.hostinger.com/pricing"
+        },
+        {
+          "label": "Hostinger Agent New Ready-to-use AI team for daily business tasks.",
+          "url": "https://www.hostinger.com/hostinger-agent"
+        },
+        {
+          "label": "OpenClaw Personal, always-on AI assistant for everyday automation.",
+          "url": "https://www.hostinger.com/managed-openclaw"
+        },
+        {
+          "label": "Hermes Agent New Persistent, context-aware AI agent for continuous automations.",
+          "url": "https://www.hostinger.com/managed-hermes-agent"
+        },
+        {
+          "label": "Self-hosted n8n Custom, node-based AI workflows with full control.",
+          "url": "https://www.hostinger.com/self-hosted-n8n"
+        },
+        {
+          "label": "AI automation apps One plan, any AI automation app. Switch anytime.",
+          "url": "https://www.hostinger.com/ai-automation-apps"
+        },
+        {
+          "label": "Agentic Mail Email built for AI agents and workflows.",
+          "url": "https://www.hostinger.com/agentic-mail"
+        },
+        {
+          "label": "AI Builder Popular Describe what you need and AI will build it. No tech skills needed.",
+          "url": "https://www.hostinger.com/ai-builder"
+        },
+        {
+          "label": "Email marketing Create and send AI powered email campaigns.",
+          "url": "https://www.hostinger.com/email-marketing"
+        },
+        {
+          "label": "Agentic AI hub Use agents. Build agents. Host agents. Hostinger's agentic AI ecosystem is built for all three. Explore agentic AI",
+          "url": "https://www.hostinger.com/agentic-ai"
+        },
+        {
+          "label": "Launch your business online Build a website with AI and let it bring in customers.",
+          "url": "https://www.hostinger.com/business-website"
+        },
+        {
+          "label": "Create websites with AI Turn your idea into a website in minutes.",
+          "url": "https://www.hostinger.com/ai-website-builder"
+        },
+        {
+          "label": "AI app builder Build and launch web apps without coding.",
+          "url": "https://www.hostinger.com/ai-builder/ai-app-builder"
+        },
+        {
+          "label": "Rebuild your site with AI Recreate and improve your existing website.",
+          "url": "https://www.hostinger.com/ai-builder/website-cloner"
+        },
+        {
+          "label": "Create games with AI Build and publish games without coding.",
+          "url": "https://www.hostinger.com/ai-builder/game-maker"
+        },
+        {
+          "label": "Start from a template Start with an existing project and make it your own.",
+          "url": "https://www.hostinger.com/templates"
+        },
+        {
+          "label": "Take bookings online Let customers book and pay online.",
+          "url": "https://www.hostinger.com/booking-website-builder"
+        },
+        {
+          "label": "AI coding templates Build with your AI coding assistant using starter templates.",
+          "url": "https://www.hostinger.com/templates/ai-coding"
+        },
+        {
+          "label": "Hostinger Connector Build sites and manage hosting with your AI coding assistant.",
+          "url": "https://www.hostinger.com/connector"
+        },
+        {
+          "label": "Hostinger Headless Backend and hosting for your AI-built projects.",
+          "url": "https://www.hostinger.com/headless"
+        },
+        {
+          "label": "Hostinger CLI Control Hostinger from your terminal, scripts, and agents.",
+          "url": "https://docs.hostinger.com/api-reference/cli"
+        },
+        {
+          "label": "Hostinger Preview New Share your localhost app with anyone using one command.",
+          "url": "https://www.hostinger.com/preview"
+        },
+        {
+          "label": "Hostinger Mail API & CLI Send and manage email from your terminal, scripts, and automated workflows.",
+          "url": "https://www.hostinger.com/mail-api"
+        },
+        {
+          "label": "Hostinger SDK Official Hostinger libraries for your language.",
+          "url": "https://docs.hostinger.com/api-reference/sdks"
+        },
+        {
+          "label": "Open-source partners New Earn on referrals while your users save on hosting.",
+          "url": "https://www.hostinger.com/open-source-partners"
+        },
+        {
+          "label": "Open-source partners New Earn 20% commission Add a Deploy on Hostinger button to your project and earn from every referral. Become a partner",
+          "url": "https://www.hostinger.com/open-source-partners"
+        },
+        {
+          "label": "Blog Expert tips, product updates, and customer stories.",
+          "url": "https://www.hostinger.com/blog/"
+        },
+        {
+          "label": "Changelog Latest releases and new features.",
+          "url": "https://www.hostinger.com/changelog"
+        },
+        {
+          "label": "Roadmap What we’re building next.",
+          "url": "https://www.hostinger.com/roadmap"
+        },
+        {
+          "label": "About Meet the people and platform behind your success.",
+          "url": "https://www.hostinger.com/about"
+        },
+        {
+          "label": "Careers Explore open roles at Hostinger.",
+          "url": "https://www.hostinger.com/career"
+        },
+        {
+          "label": "Contact How to reach us.",
+          "url": "https://www.hostinger.com/contacts"
+        },
+        {
+          "label": "Knowledge Base Help articles and guides for every Hostinger service.",
+          "url": "https://www.hostinger.com/support/"
+        },
+        {
+          "label": "Tutorials Articles to help you achieve your online success story.",
+          "url": "https://www.hostinger.com/tutorials/"
+        },
+        {
+          "label": "Hostinger Academy Practical video guides to help you build and grow online.",
+          "url": "https://www.youtube.com/HostingerAcademy"
+        },
+        {
+          "label": "Learning lab Guided paths to build, launch, and grow online.",
+          "url": "https://www.hostinger.com/tutorials/learning-lab/"
+        },
+        {
+          "label": "Newsroom Official Hostinger news and press releases.",
+          "url": "https://www.hostinger.com/newsroom"
+        },
+        {
+          "label": "AI Visibility Checker Free tool to check if AI can access and read your website.",
+          "url": "https://www.hostinger.com/ai-visibility-checker"
+        },
+        {
+          "label": "Learning lab Find the right learning path for you Choose your goal, learn your way, and keep building with confidence. Go to Learning lab",
+          "url": "https://www.hostinger.com/tutorials/learning-lab/"
+        },
+        {
+          "label": "Search",
+          "url": "https://www.hostinger.com/domain-name-results"
+        },
+        {
+          "label": "yearly plans",
+          "url": "https://www.hostinger.com/"
+        },
+        {
+          "label": "Claim deal",
+          "url": "https://www.hostinger.com/"
+        },
+        {
+          "label": "View all features",
+          "url": "https://www.hostinger.com/pricing"
+        },
+        {
+          "label": "Fair Usage Policy",
+          "url": "https://www.hostinger.com/legal/hosting-agreement"
+        },
+        {
+          "label": "Explore all offers before they’re gone",
+          "url": "https://www.hostinger.com/pricing"
+        },
+        {
+          "label": "Grow your online store for less",
+          "url": "https://www.hostinger.com/ecommerce"
+        },
+        {
+          "label": "Launch your AI automation app, working 24/7",
+          "url": "https://www.hostinger.com/ai-automation-apps"
+        },
+        {
+          "label": "Save on VPS this Black Friday",
+          "url": "https://www.hostinger.com/vps-hosting"
+        },
+        {
+          "label": "Create with AI",
+          "url": "https://www.hostinger.com/ai-builder"
+        },
+        {
+          "label": "Hosting for WordPress AI-assisted, plugin-rich, fully managed.",
+          "url": "https://www.hostinger.com/wordpress-hosting"
+        },
+        {
+          "label": "Hostinger templates Designer-made templates for every niche.",
+          "url": "https://www.hostinger.com/templates"
+        },
+        {
+          "label": "Explore Ecommerce",
+          "url": "https://www.hostinger.com/ecommerce"
+        },
+        {
+          "label": "Explore AI email marketing",
+          "url": "https://www.hostinger.com/email-marketing"
+        },
+        {
+          "label": "OpenClaw",
+          "url": "https://www.hostinger.com/managed-openclaw"
+        },
+        {
+          "label": "Hermes Agent",
+          "url": "https://www.hostinger.com/managed-hermes-agent"
+        },
+        {
+          "label": "Self-hosted n8n",
+          "url": "https://www.hostinger.com/self-hosted-n8n"
+        },
+        {
+          "label": "VPS hosting Run your projects on a VPS with full root access.",
+          "url": "https://www.hostinger.com/vps-hosting"
+        },
+        {
+          "label": "Web app deployment Deploy AI-built or custom Node.js apps from GitHub or your code editor.",
+          "url": "https://www.hostinger.com/web-apps-hosting"
+        },
+        {
+          "label": "Cloud hosting Scale with more power and resources.",
+          "url": "https://www.hostinger.com/cloud-hosting"
+        },
+        {
+          "label": "App catalog Launch AI tools, dev stacks, and popular apps in a few clicks.",
+          "url": "https://www.hostinger.com/applications"
+        },
+        {
+          "label": "Agency hosting One safe place to share access, manage your sites, and work with clients.",
+          "url": "https://www.hostinger.com/pro"
+        },
+        {
+          "label": "Explore templates",
+          "url": "https://www.hostinger.com/templates"
+        },
+        {
+          "label": "full pricing",
+          "url": "https://www.hostinger.com/pricing"
+        },
+        {
+          "label": "agentic AI",
+          "url": "https://www.hostinger.com/agentic-ai"
+        },
+        {
+          "label": "Get the deal",
+          "url": "https://www.hostinger.com/"
+        },
+        {
+          "label": "Web hosting",
+          "url": "https://www.hostinger.com/web-hosting"
+        },
+        {
+          "label": "Shared hosting",
+          "url": "https://www.hostinger.com/shared-hosting"
+        },
+        {
+          "label": "Hosting for WordPress",
+          "url": "https://www.hostinger.com/wordpress-hosting"
+        },
+        {
+          "label": "VPS hosting",
+          "url": "https://www.hostinger.com/vps-hosting"
+        },
+        {
+          "label": "Business email",
+          "url": "https://www.hostinger.com/business-email"
+        },
+        {
+          "label": "Cloud hosting",
+          "url": "https://www.hostinger.com/cloud-hosting"
+        },
+        {
+          "label": "Hosting for WooCommerce",
+          "url": "https://www.hostinger.com/woocommerce-hosting"
+        },
+        {
+          "label": "Hosting for agencies",
+          "url": "https://www.hostinger.com/pro"
+        },
+        {
+          "label": "Minecraft hosting",
+          "url": "https://www.hostinger.com/vps/minecraft-hosting"
+        },
+        {
+          "label": "Hermes Agent VPS",
+          "url": "https://www.hostinger.com/applications/hermes-agent"
+        },
+        {
+          "label": "OpenClaw",
+          "url": "https://www.hostinger.com/ai-automation-apps"
+        },
+        {
+          "label": "Paperclip VPS",
+          "url": "https://www.hostinger.com/applications/paperclip"
+        },
+        {
+          "label": "Google Workspace",
+          "url": "https://www.hostinger.com/google-workspace"
+        },
+        {
+          "label": "Domain name search",
+          "url": "https://www.hostinger.com/domain-name-search"
+        },
+        {
+          "label": "Buy a domain",
+          "url": "https://www.hostinger.com/domains"
+        },
+        {
+          "label": "Cheap domain names",
+          "url": "https://www.hostinger.com/cheap-domain-names"
+        },
+        {
+          "label": "Free domain",
+          "url": "https://www.hostinger.com/free-domain"
+        },
+        {
+          "label": "WHOIS Lookup",
+          "url": "https://www.hostinger.com/whois"
+        },
+        {
+          "label": "DNS Propagation Checker",
+          "url": "https://www.hostinger.com/dns-propagation-checker"
+        },
+        {
+          "label": "Free SSL certificate",
+          "url": "https://www.hostinger.com/free-ssl-certificate"
+        },
+        {
+          "label": "Domain transfer",
+          "url": "https://www.hostinger.com/transfer-domain"
+        },
+        {
+          "label": "Domain extensions",
+          "url": "https://www.hostinger.com/tld"
+        },
+        {
+          "label": "Personal domain name",
+          "url": "https://www.hostinger.com/personal-domain-name"
+        },
+        {
+          "label": "Premium domains",
+          "url": "https://www.hostinger.com/premium-domains"
+        },
+        {
+          "label": "AI Builder",
+          "url": "https://www.hostinger.com/ai-builder"
+        },
+        {
+          "label": "Drag-and-drop website builder",
+          "url": "https://www.hostinger.com/website-builder"
+        },
+        {
+          "label": "Ecommerce Website Builder",
+          "url": "https://www.hostinger.com/ecommerce-website"
+        },
+        {
+          "label": "Templates",
+          "url": "https://www.hostinger.com/templates"
+        },
+        {
+          "label": "Domain Name Generator",
+          "url": "https://www.hostinger.com/domain-name-generator"
+        },
+        {
+          "label": "Print on Demand",
+          "url": "https://www.hostinger.com/print-on-demand"
+        },
+        {
+          "label": "Link in Bio",
+          "url": "https://www.hostinger.com/link-in-bio"
+        },
+        {
+          "label": "Business Name Generator",
+          "url": "https://www.hostinger.com/business-name-generator"
+        },
+        {
+          "label": "AI Newsletter Generator",
+          "url": "https://www.hostinger.com/ai-email-generator"
+        },
+        {
+          "label": "AI Logo Generator",
+          "url": "https://www.hostinger.com/logo-maker"
+        },
+        {
+          "label": "Migrate to Hostinger",
+          "url": "https://www.hostinger.com/website-migration"
+        },
+        {
+          "label": "AI visibility checker",
+          "url": "https://www.hostinger.com/ai-visibility-checker"
+        },
+        {
+          "label": "Hostinger API",
+          "url": "https://docs.hostinger.com/api-reference/overview"
+        },
+        {
+          "label": "Hostinger Agent",
+          "url": "https://www.hostinger.com/hostinger-agent"
+        },
+        {
+          "label": "Reviews",
+          "url": "https://www.hostinger.com/reviews"
+        },
+        {
+          "label": "Affiliate program",
+          "url": "https://www.hostinger.com/affiliates"
+        },
+        {
+          "label": "Educational partnership",
+          "url": "https://www.hostinger.com/educational-partnership"
+        },
+        {
+          "label": "Referral program",
+          "url": "https://www.hostinger.com/referral-program"
+        },
+        {
+          "label": "Agency directory",
+          "url": "https://www.hostinger.com/agency-directory"
+        },
+        {
+          "label": "Black Friday deals",
+          "url": "https://www.hostinger.com/black-friday"
+        },
+        {
+          "label": "Roadmap",
+          "url": "https://www.hostinger.com/roadmap"
+        },
+        {
+          "label": "Changelog",
+          "url": "https://www.hostinger.com/changelog"
+        },
+        {
+          "label": "System status",
+          "url": "https://statuspage.hostinger.com/"
+        },
+        {
+          "label": "Trust center",
+          "url": "https://trust.hostinger.com/"
+        },
+        {
+          "label": "Sitemap",
+          "url": "https://www.hostinger.com/sitemap"
+        },
+        {
+          "label": "EntityMap",
+          "url": "https://www.hostinger.com/entitymap"
+        },
+        {
+          "label": "About Hostinger",
+          "url": "https://www.hostinger.com/about"
+        },
+        {
+          "label": "Our technology",
+          "url": "https://www.hostinger.com/technology"
+        },
+        {
+          "label": "Newsroom",
+          "url": "https://www.hostinger.com/newsroom"
+        },
+        {
+          "label": "Careers",
+          "url": "https://www.hostinger.com/career"
+        },
+        {
+          "label": "Blog",
+          "url": "https://www.hostinger.com/blog/"
+        },
+        {
+          "label": "Student discount",
+          "url": "https://www.hostinger.com/student-discount"
+        },
+        {
+          "label": "Sustainability",
+          "url": "https://www.hostinger.com/sustainability"
+        },
+        {
+          "label": "Principles",
+          "url": "https://www.hostinger.com/principles"
+        },
+        {
+          "label": "Hostinger Restore",
+          "url": "https://www.hostinger.com/hostinger-restore"
+        },
+        {
+          "label": "Tutorials",
+          "url": "https://www.hostinger.com/tutorials/"
+        },
+        {
+          "label": "Knowledge Base",
+          "url": "https://www.hostinger.com/support/"
+        },
+        {
+          "label": "Hostinger Academy",
+          "url": "https://www.youtube.com/HostingerAcademy"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://www.hostinger.com/contacts"
+        },
+        {
+          "label": "Report abuse",
+          "url": "https://www.hostinger.com/report-abuse"
+        },
+        {
+          "label": "Hire an expert",
+          "url": "https://www.hostinger.com/agency-directory"
+        },
+        {
+          "label": "NPRD request policy",
+          "url": "https://www.hostinger.com/legal/non-public-registrant-data-request-policy"
+        },
+        {
+          "label": "Privacy policy",
+          "url": "https://www.hostinger.com/legal/privacy-policy"
+        },
+        {
+          "label": "Refund policy",
+          "url": "https://www.hostinger.com/legal/refund-policy"
+        },
+        {
+          "label": "Terms of service",
+          "url": "https://www.hostinger.com/legal/universal-terms-of-service-agreement"
+        },
+        {
+          "label": "and more",
+          "url": "https://www.hostinger.com/payments"
+        },
+        {
+          "label": "Cookie policy",
+          "url": "https://www.hostinger.com/legal/cookie-policy"
+        }
+      ]
+    },
+    {
+      "id": "namecheap",
+      "url": "https://www.namecheap.com/",
+      "status": 403,
+      "redirect": null,
+      "links": []
+    },
+    {
+      "id": "ultahost",
+      "url": "https://ultahost.com/",
+      "status": 200,
+      "redirect": null,
+      "links": [
+        {
+          "label": "GRAB OFFER",
+          "url": "https://ultahost.com/"
+        },
+        {
+          "label": "Contact Us",
+          "url": "https://ultahost.com/contact"
+        },
+        {
+          "label": "Knowledge Base",
+          "url": "https://ultahost.com/knowledge-base/"
+        },
+        {
+          "label": "Client Area",
+          "url": "https://bill.ultahost.com/index.php/login"
+        },
+        {
+          "label": "Register Domain AI Powered Find and register your perfect domain.",
+          "url": "https://ultahost.com/domains"
+        },
+        {
+          "label": "Transfer Domain 1 Year Free Transfer your domain and get 1 year free.",
+          "url": "https://bill.ultahost.com/cart.php"
+        },
+        {
+          "label": "SSL Certificates Choose a SSL certificate to secure your site.",
+          "url": "https://ultahost.com/ssl"
+        },
+        {
+          "label": "AI Domain Name Generator AI Powered Generate domain name with AI suggestions.",
+          "url": "https://ultahost.com/domain-name-ai-generator"
+        },
+        {
+          "label": "WHOIS Lookup Find out who owns the website.",
+          "url": "https://ultahost.com/whois"
+        },
+        {
+          "label": "Domain SSL Checker Verify SSL encryption on your site.",
+          "url": "https://ultahost.com/ssl-checker"
+        },
+        {
+          "label": "Domain DNS Checker Quickly verify domain DNS configurations.",
+          "url": "https://ultahost.com/domain-dns-lookup"
+        },
+        {
+          "label": "Shared Hosting Performance meets affordability.",
+          "url": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "label": "VPS Hosting Popular Power and performance combined.",
+          "url": "https://ultahost.com/vps-hosting"
+        },
+        {
+          "label": "VDS Hosting Next-gen hosting solutions.",
+          "url": "https://ultahost.com/vds-hosting"
+        },
+        {
+          "label": "Dedicated Hosting Maximize control and reliability.",
+          "url": "https://ultahost.com/dedicated-hosting"
+        },
+        {
+          "label": "Hosting for WordPress AI Powered Tailored solutions for Wordpress websites.",
+          "url": "https://ultahost.com/wordpress-hosting"
+        },
+        {
+          "label": "Website Uptime Checker Check Website Availability Status.",
+          "url": "https://ultahost.com/website-status-checker"
+        },
+        {
+          "label": "Email Hosting Promote your business with email Hosting.",
+          "url": "https://ultahost.com/email-hosting"
+        },
+        {
+          "label": "Windows Hosting Tailored solutions on Microsoft Windows.",
+          "url": "https://ultahost.com/windows-hosting"
+        },
+        {
+          "label": "Mac Hosting MacOS powers your server.",
+          "url": "https://ultahost.com/mac-vps-hosting"
+        },
+        {
+          "label": "Game Hosting Your gaming adventure starts here.",
+          "url": "https://ultahost.com/gaming-hosting"
+        },
+        {
+          "label": "Android Emulator Hosting Search domain names in bulk.",
+          "url": "https://ultahost.com/bluestacks-android-vps"
+        },
+        {
+          "label": "Reseller Hosting Boost your income with reseller services.",
+          "url": "https://ultahost.com/reseller-hosting"
+        },
+        {
+          "label": "Radio Hosting Engage listeners with seamless streaming",
+          "url": "https://ultahost.com/internet-radio-hosting"
+        },
+        {
+          "label": "CRM Hosting Secure CRM hosting for business growth.",
+          "url": "https://ultahost.com/crm-hosting"
+        },
+        {
+          "label": "E-commerce Hosting Managed e-commerce hosting solutions.",
+          "url": "https://ultahost.com/ecommerce-hosting"
+        },
+        {
+          "label": "N8N Hosting Hosting for n8n automation workflows.",
+          "url": "https://ultahost.com/vps-n8n-hosting"
+        },
+        {
+          "label": "Social Network Hosting Get your social community off the ground.",
+          "url": "https://ultahost.com/social-network-hosting"
+        },
+        {
+          "label": "Envato Scripts Hosting Explore our Envato Hosting.",
+          "url": "https://ultahost.com/envato-hosting"
+        },
+        {
+          "label": "Forex Hosting Reliable, low-latency Forex trading.",
+          "url": "https://ultahost.com/forex-vps-hosting"
+        },
+        {
+          "label": "Vibe AI Website Builder Generate full sites with AI.",
+          "url": "https://ultahost.com/ultabuilder"
+        },
+        {
+          "label": "Drag-and-Drop Website Builder Design visually, no code required.",
+          "url": "https://ultahost.com/website-builder"
+        },
+        {
+          "label": "Free Website Migration Move your existing site to Ultahost for free.",
+          "url": "https://ultahost.com/free-website-migration"
+        },
+        {
+          "label": "Knowledge Base Empower yourself with self-help resources.",
+          "url": "https://ultahost.com/knowledge-base/"
+        },
+        {
+          "label": "Blog Learn something new everyday.",
+          "url": "https://ultahost.com/blog/"
+        },
+        {
+          "label": "System Status Technical System Status.",
+          "url": "https://ultahoststatus.com/"
+        },
+        {
+          "label": "FAQ Explore answers to common queries.",
+          "url": "https://ultahost.com/knowledge-base/faqs/"
+        },
+        {
+          "label": "Contact Us We're here to assist you.",
+          "url": "https://ultahost.com/contact"
+        },
+        {
+          "label": "Submit a Ticket Critical tickets get a first reply in under 30 minutes.",
+          "url": "https://bill.ultahost.com/submitticket.php"
+        },
+        {
+          "label": "Affiliate Partner Program Earn by promoting our services.",
+          "url": "https://ultahost.com/affiliates"
+        },
+        {
+          "label": "Agency Partner Program Partner with us to grow your agency.",
+          "url": "https://ultahost.com/agency-partner-program"
+        },
+        {
+          "label": "Chat with UltaAI",
+          "url": "https://ultahost.com/ultaai"
+        },
+        {
+          "label": "Claim Offer",
+          "url": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "label": "Buy Now",
+          "url": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "label": "Buy Now",
+          "url": "https://ultahost.com/vps-hosting"
+        },
+        {
+          "label": "Buy Now",
+          "url": "https://ultahost.com/vds-hosting"
+        },
+        {
+          "label": "Buy Now",
+          "url": "https://ultahost.com/dedicated-hosting"
+        },
+        {
+          "label": "Ask UltaAI Which type of hosting is perfect for me?",
+          "url": "https://ultahost.com/ultaai"
+        },
+        {
+          "label": "View Plans",
+          "url": "https://ultahost.com/mac-vps-hosting"
+        },
+        {
+          "label": "View Plans",
+          "url": "https://ultahost.com/gaming-hosting"
+        },
+        {
+          "label": "View Plans",
+          "url": "https://ultahost.com/email-hosting"
+        },
+        {
+          "label": "View Plans",
+          "url": "https://ultahost.com/windows-hosting"
+        },
+        {
+          "label": "Ticket Support",
+          "url": "https://bill.ultahost.com/submitticket.php"
+        },
+        {
+          "label": "UltaAI Support",
+          "url": "https://ultahost.com/ultaai"
+        },
+        {
+          "label": "Migrate to Ultahost",
+          "url": "https://ultahost.com/free-website-migration"
+        },
+        {
+          "label": "30+",
+          "url": "https://ultahost.com/data-center"
+        },
+        {
+          "label": "GET STARTED",
+          "url": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-hostgator"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-godaddy"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-bluehost"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-dreamhost"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-contabo"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-siteground"
+        },
+        {
+          "label": "compare",
+          "url": "https://ultahost.com/ultahost-vs-hostinger"
+        },
+        {
+          "label": "Get Started Now",
+          "url": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "label": "See All",
+          "url": "https://ultahost.com/reviews"
+        },
+        {
+          "label": "Get Started Now",
+          "url": "https://bill.ultahost.com/register.php"
+        },
+        {
+          "label": "Ultahost",
+          "url": "https://ultahost.com/"
+        },
+        {
+          "label": "Hostings",
+          "url": "https://ultahost.com/all-hosting"
+        },
+        {
+          "label": "Shared Hosting",
+          "url": "https://ultahost.com/shared-hosting"
+        },
+        {
+          "label": "Hosting for WordPress",
+          "url": "https://ultahost.com/wordpress-hosting"
+        },
+        {
+          "label": "VPS Hosting",
+          "url": "https://ultahost.com/vps-hosting"
+        },
+        {
+          "label": "VDS Hosting",
+          "url": "https://ultahost.com/vds-hosting"
+        },
+        {
+          "label": "Dedicated Server Hosting",
+          "url": "https://ultahost.com/dedicated-hosting"
+        },
+        {
+          "label": "Windows VPS Hosting",
+          "url": "https://ultahost.com/windows-hosting"
+        },
+        {
+          "label": "Mac Hosting",
+          "url": "https://ultahost.com/mac-vps-hosting"
+        },
+        {
+          "label": "Domain Names",
+          "url": "https://ultahost.com/domains"
+        },
+        {
+          "label": "SSL Certificates",
+          "url": "https://ultahost.com/ssl"
+        },
+        {
+          "label": "WHOIS Checker",
+          "url": "https://ultahost.com/whois"
+        },
+        {
+          "label": "Domain DNS Checker",
+          "url": "https://ultahost.com/domain-dns-lookup"
+        },
+        {
+          "label": "Domain SSL Checker",
+          "url": "https://ultahost.com/ssl-checker"
+        },
+        {
+          "label": "Website Uptime Checker",
+          "url": "https://ultahost.com/website-status-checker"
+        },
+        {
+          "label": "PHP Hosting",
+          "url": "https://ultahost.com/php-hosting"
+        },
+        {
+          "label": "Linux Hosting",
+          "url": "https://ultahost.com/linux-vps-hosting"
+        },
+        {
+          "label": "Node.js Hosting",
+          "url": "https://ultahost.com/nodejs-hosting"
+        },
+        {
+          "label": "CyberPanel Hosting",
+          "url": "https://ultahost.com/cyberpanel-vps-hosting"
+        },
+        {
+          "label": "ispmanager Hosting",
+          "url": "https://ultahost.com/vps-ispmanager"
+        },
+        {
+          "label": "Openclaw Hosting",
+          "url": "https://ultahost.com/openclaw-hosting"
+        },
+        {
+          "label": "Affiliate Program",
+          "url": "https://ultahost.com/affiliates"
+        },
+        {
+          "label": "Data Center & Servers",
+          "url": "https://ultahost.com/data-center"
+        },
+        {
+          "label": "Payment Methods",
+          "url": "https://ultahost.com/payments"
+        },
+        {
+          "label": "UltaHost Reviews",
+          "url": "https://ultahost.com/reviews"
+        },
+        {
+          "label": "Partners",
+          "url": "https://ultahost.com/partners"
+        },
+        {
+          "label": "Servers Status",
+          "url": "https://ultahoststatus.com/"
+        },
+        {
+          "label": "Free Website Migration",
+          "url": "https://ultahost.com/free-website-migration"
+        },
+        {
+          "label": "Report abuse",
+          "url": "https://ultahost.com/report-abuse"
+        },
+        {
+          "label": "Blog",
+          "url": "https://ultahost.com/blog/"
+        },
+        {
+          "label": "Career",
+          "url": "https://ultahost.com/career"
+        },
+        {
+          "label": "Reseller Hosting",
+          "url": "https://ultahost.com/reseller-hosting"
+        },
+        {
+          "label": "Social Network Hosting",
+          "url": "https://ultahost.com/social-network-hosting"
+        },
+        {
+          "label": "Ecommerce Hosting",
+          "url": "https://ultahost.com/ecommerce-hosting"
+        },
+        {
+          "label": "Email Hosting",
+          "url": "https://ultahost.com/email-hosting"
+        },
+        {
+          "label": "CRM Hosting",
+          "url": "https://ultahost.com/crm-hosting"
+        },
+        {
+          "label": "Envato Hosting",
+          "url": "https://ultahost.com/envato-hosting"
+        },
+        {
+          "label": "Bluehost vs. UltaHost",
+          "url": "https://ultahost.com/ultahost-vs-bluehost"
+        },
+        {
+          "label": "DreamHost vs. UltaHost",
+          "url": "https://ultahost.com/ultahost-vs-dreamhost"
+        },
+        {
+          "label": "Contabo vs. UltaHost",
+          "url": "https://ultahost.com/ultahost-vs-contabo"
+        },
+        {
+          "label": "Godaddy vs. UltaHost",
+          "url": "https://ultahost.com/ultahost-vs-godaddy"
+        },
+        {
+          "label": "SiteGround vs. UltaHost",
+          "url": "https://ultahost.com/ultahost-vs-siteground"
+        },
+        {
+          "label": "Compare more",
+          "url": "https://ultahost.com/web-hosting-comparison"
+        },
+        {
+          "label": "All Tutorials",
+          "url": "https://ultahost.com/blog/category/tutorial/"
+        },
+        {
+          "label": "WordPress Tutorials",
+          "url": "https://ultahost.com/blog/category/wordpress/"
+        },
+        {
+          "label": "Domain Tutorials",
+          "url": "https://ultahost.com/blog/category/tutorial/domain-name/"
+        },
+        {
+          "label": "SEO Tutorials",
+          "url": "https://ultahost.com/blog/category/seo/"
+        },
+        {
+          "label": "How-To Tutorials",
+          "url": "https://ultahost.com/blog/category/website-hosting/"
+        },
+        {
+          "label": "Hosting Video Tutorials",
+          "url": "https://ultahost.com/blog/category/video-tutorials/"
+        },
+        {
+          "label": "Windows Hosting",
+          "url": "https://ultahost.com/windows-hosting"
+        },
+        {
+          "label": "About Us",
+          "url": "https://ultahost.com/about"
+        },
+        {
+          "label": "Cancellation & Refunds Policy",
+          "url": "https://ultahost.com/refund"
+        },
+        {
+          "label": "Terms and Conditions",
+          "url": "https://ultahost.com/terms"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "https://ultahost.com/privacy-policy"
+        },
+        {
+          "label": "Legal",
+          "url": "https://ultahost.com/legal"
+        },
+        {
+          "label": "Sitemap",
+          "url": "https://ultahost.com/sitemap"
+        },
+        {
+          "label": "NPRD Requests Policy",
+          "url": "https://ultahost.com/non-public-registration"
+        },
+        {
+          "label": "Cookie settings",
+          "url": "https://ultahost.com/"
+        }
+      ]
+    }
+  ]
+}

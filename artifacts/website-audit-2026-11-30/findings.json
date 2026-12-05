@@ -1,0 +1,679 @@
+{
+  "date": "2026-11-30",
+  "scope": {
+    "pages": 39,
+    "companies": 9,
+    "guides": 23,
+    "browserWidths": [
+      1280,
+      390,
+      320
+    ],
+    "browserPageChecks": 117,
+    "publicCurrentPages200": 10,
+    "publicCurrentPages404": 29,
+    "publicAuxiliaryErrors": [
+      "/robots.txt: 500",
+      "/sitemap.xml: 500"
+    ],
+    "localTests": "passed",
+    "changes": "Audit artifacts only; no recommended design/content changes or deployment performed"
+  },
+  "findings": [
+    {
+      "id": "01",
+      "priority": "Urgent",
+      "area": "Public delivery",
+      "title": "Publish the current version and verify the complete route set",
+      "evidence": "Only 10 of the 39 current editorial URLs return HTTP 200 on the public domain. The other 29 return 404, including /reviews, /compare, /about and all 23 service guides. /milesweb still returns 200 publicly, while the current local version returns 404.",
+      "action": "Publish the reviewed repository to the existing project when authorised. Check the deployed build/version, all 39 URLs, old review aliases and removal of MilesWeb. Add a release check that fails when expected routes or company counts differ.",
+      "accept": "39/39 intended public pages return 200; removed URLs return a real 404 or deliberately chosen 410; public navigation matches this repository.",
+      "effort": "Medium"
+    },
+    {
+      "id": "02",
+      "priority": "Urgent",
+      "area": "Public SEO",
+      "title": "Restore robots.txt and sitemap.xml",
+      "evidence": "Both public endpoints returned HTTP 500 in this audit. The local sitemap returns 200 and contains 39 URLs; local preview noindex is intentional.",
+      "action": "Diagnose deployment/runtime routing and serve the intended text/XML endpoints successfully. Check public indexability and canonical URLs after the new release, then verify in Search Console. Google documents that robots.txt server errors can interrupt crawling.",
+      "accept": "Both endpoints return 200 with appropriate content types; sitemap lists the 39 canonical URLs; intended public pages allow indexing; preview URLs retain protection.",
+      "effort": "Small–medium",
+      "reference": [
+        "Google robots.txt error handling",
+        "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec#handling-of-errors-and-http-status-codes"
+      ]
+    },
+    {
+      "id": "03",
+      "priority": "Urgent",
+      "area": "Public content",
+      "title": "Replace unsupported testing language in the old deployment",
+      "evidence": "The live homepage says every provider is checked for speed and uptime. Live review titles still include speed tests or real testing. The current local research-method page explicitly states that no independent hosting performance or support tests have been run.",
+      "action": "Make the public claims agree with the evidence. Use published-feature comparison language. If first-hand tests are added later, publish the plan, location, test dates, tools, workload, raw results and limits.",
+      "accept": "Every testing/performance claim has attributable evidence or is clearly described as an advertised provider claim. No inferred benchmark winners.",
+      "effort": "Small initially; large for real testing",
+      "reference": [
+        "Google review-writing guidance",
+        "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews"
+      ]
+    },
+    {
+      "id": "04",
+      "priority": "Next",
+      "area": "Homepage",
+      "title": "Lead with the practical comparison task",
+      "evidence": "The headline “A better home for your website” is visually distinctive but does not state the comparison task. At 390px, the directory heading is around y=1,495; the homepage is about 17,984px tall in its default state.",
+      "action": "Keep the established violet/plum branding and serif accent. Use a clearer headline such as “Compare hosting plans, features and the full cost.” Add a small task selector for WordPress, VPS, WooCommerce and first websites. Reduce the mobile photograph height and bring a short shortlist closer to the introduction.",
+      "accept": "A new visitor can identify the site purpose and start the relevant comparison in the opening one or two screens. Validate with task testing rather than an arbitrary word target.",
+      "effort": "Medium"
+    },
+    {
+      "id": "05",
+      "priority": "Next",
+      "area": "Review structure",
+      "title": "Put verdict, main costs and pricing before the full catalogue",
+      "evidence": "BigCloudy is about 35,671px tall at 390px. Its Plans and pricing heading begins around y=10,566; Our take is around y=22,804. The specialist section precedes the main shared plans. The page has 18 visible main sections at desktop width.",
+      "action": "Use this reading order: concise product-specific verdict → suitable/unsuitable uses → headline price with term and upfront payment → plan comparison → practical differences and limits → support/backup responsibilities → other products → evidence/FAQ. On BigCloudy, show six specialist product links in a compact overview and expand their details on demand.",
+      "accept": "The top of each review answers who it suits, what the selected product costs and its main limitation. The full pricing section is reachable directly and appears much earlier in the document.",
+      "effort": "Medium"
+    },
+    {
+      "id": "06",
+      "priority": "Next",
+      "area": "Content editing",
+      "title": "Merge repeated decision sections and allow natural FAQ length",
+      "evidence": "Reviews repeat advice in plan analysis, Our take, fit, Before you buy and alternative sections. Three generic paragraphs recur across all 23 service guides. All 134 FAQ answers are currently required by tests to contain 50–60 words.",
+      "action": "Keep one short verdict and one useful buying checklist per page. Retain important evidence and product differences while merging duplicate warnings. Answer FAQs at the length each question needs; update the rigid length checks to test clarity and essential facts. Preserve plain English and definitions for beginners.",
+      "accept": "Each major section contributes a distinct answer. FAQs contain no filler added to satisfy a word count. Facts, billing qualifiers and source dates remain intact.",
+      "effort": "Medium"
+    },
+    {
+      "id": "07",
+      "priority": "Next",
+      "area": "Comparison",
+      "title": "Open the comparison controls before the all-company table",
+      "evidence": "On the default /compare page at 390px, “Compare two basic plans” starts around y=2,520. A company-range table comes first. Filtered VPS comparison works, but product specifications are grouped into a single features row; selectors occupy separate full-width rows on desktop.",
+      "action": "Put product type and company selectors at the top. Align the two selectors above their corresponding columns on desktop. Keep the company overview as a secondary section. Use separate fields for CPU, RAM, storage, transfer, management, backups, panel/licence, term and upfront payment. Add a differences-only option when normalized data supports it.",
+      "accept": "Users see their selected offers immediately; unlike billing periods remain explicit; missing values are labelled; mobile keeps the row label and selected-company identity understandable.",
+      "effort": "Medium–large"
+    },
+    {
+      "id": "08",
+      "priority": "Next",
+      "area": "Directory",
+      "title": "Shorten provider cards and make the selected product clearer",
+      "evidence": "Desktop VPS cards measured about 716px tall. The default directory opens six full cards, and each includes five features, source notes, a review link and customer-feedback information. Tabs correctly change the products, features and prices.",
+      "action": "Preserve the working tabs. Show named product/plan, advertised price and term, two or three decision-critical features, and one primary action. Keep full features/source detail in a disclosure. Use specific accessible action names such as “Read Hostinger review.” Offer a list/table view for comparing all nine providers.",
+      "accept": "A reader can scan several companies with less scrolling, and can always identify the product and term associated with a price. Filter state survives comparison navigation.",
+      "effort": "Medium"
+    },
+    {
+      "id": "09",
+      "priority": "Next",
+      "area": "Trust and evidence",
+      "title": "Explain editorial responsibility, coverage and featured placement",
+      "evidence": "The About page mostly describes the purpose and contact address. The byline uses the brand name, and BigCloudy is featured in the hero without a visible reason for that placement. The method page explains sources and AI-assisted drafting, which is useful.",
+      "action": "Keep brand authorship if that is the chosen identity. Explain who maintains/reviews the information, the actual research experience, company-selection criteria, ordering rules, corrections process and how the site is funded. State any real affiliate, ownership or sponsored relationship near relevant recommendations. Use a named human only when accurate and approved.",
+      "accept": "Readers can understand why companies are included/featured and who is accountable. Commercial statements reflect the real arrangement. Paid links are qualified if applicable.",
+      "effort": "Medium",
+      "reference": [
+        "Google on helpful content and authorship",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      ]
+    },
+    {
+      "id": "10",
+      "priority": "Next",
+      "area": "Content coverage",
+      "title": "State the coverage limit of single-provider specialist guides",
+      "evidence": "Forex VPS, SEO VPS, n8n VPS, DMCA-ignored VPS and Magento guides each list BigCloudy as their only matching provider. They are useful sourced product guides, but a plural companies heading can suggest a wider comparison.",
+      "action": "Show “Provider covered in this guide” and an explicit coverage note while the evidence covers one company. Add independently researched alternatives when appropriate. Keep BigCloudy’s contractual backup/policy conflicts prominent. Never manufacture competitors, price quotes or an objective ranking to fill the layout.",
+      "accept": "Guide titles, headings and recommendations match the actual research scope. Any future alternative has product-specific evidence and its own date/term.",
+      "effort": "Small for labelling; medium–large for research"
+    },
+    {
+      "id": "11",
+      "priority": "Next",
+      "area": "Price maintenance",
+      "title": "Add an offer-maintenance process and clearer full-cost context",
+      "evidence": "Main plan sources are dated 21 November and customer-feedback snapshots 19 November. Hosting.com uses a Black Friday source. Four BigCloudy “Explore this plan” buttons all point to https://www.bigcloudy.com/. Pricing markup itself preserves exact source strings and is well separated visually.",
+      "action": "Assign owners and review cadence to promotional records; retain checked dates and add expiry/validity when confirmed. Put term and first payment next to the headline price. Show later costs in a concise summary without restoring the renewal table row the owner removed. Use one family CTA when plan-specific deep links do not exist, or make the destination explicit.",
+      "accept": "The source date is not silently refreshed; unknown renewals remain unknown; the invoice/term is visible beside the rate; repeated actions do not imply distinct plan destinations.",
+      "effort": "Medium"
+    },
+    {
+      "id": "12",
+      "priority": "Next",
+      "area": "Navigation",
+      "title": "Use the local About route in the shared footer",
+      "evidence": "The footer About link is an absolute https://www.topwebhostingreviews101.com/about link with target=_blank. That public URL currently returns 404. Other internal footer links use local routes.",
+      "action": "Change the internal destination to /about and use normal same-tab navigation. Check same-site absolute links across shared templates so preview/release testing stays on the current version.",
+      "accept": "The footer opens the current About page in the current site context; internal-link validation checks same-origin absolute URLs too.",
+      "effort": "Small"
+    },
+    {
+      "id": "13",
+      "priority": "Next",
+      "area": "Accessibility and mobile",
+      "title": "Add a skip link and improve practical reading/navigation comfort",
+      "evidence": "No skip-to-content link was detected. Small secondary labels commonly use 12–13px. At 390px the company section strip is 1,127px wide inside a horizontal scroller; later destinations are offscreen. Menu Escape and search keyboard navigation worked. The initial solid-background contrast screen found no candidates below the checked thresholds.",
+      "action": "Add a visible-on-focus skip link with a real main-content target. Prefer 14–16px for useful secondary text, while allowing genuinely minor captions to remain smaller. Offer a compact “On this page” selector on phones. Keep the requested underline-free navigation/buttons and use clear weight, icons/context and focus feedback for inline links.",
+      "accept": "Keyboard users can bypass the header. Essential labels remain comfortable at narrow widths. Section destinations are easy to discover. A dedicated keyboard/screen-reader/zoom audit checks the whole interaction flow.",
+      "effort": "Medium",
+      "reference": [
+        "W3C contrast guidance",
+        "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+      ]
+    },
+    {
+      "id": "14",
+      "priority": "Later",
+      "area": "Responsive edge case",
+      "title": "Fix Hosting.com’s very narrow overflow",
+      "evidence": "At a 320px viewport, /hosting measured document width 312px against a 305px client width: a 7px overflow. The company heading/hero contributes. No document overflow was observed across all 39 pages at 1280px or 390px.",
+      "action": "Allow the company hero grid/text to shrink with min-width:0 and review the Hosting.com heading wrap at the narrow breakpoint. Verify sticky controls do not cover primary actions or table content.",
+      "accept": "Document width stays within the client width at 320px; only deliberate table/navigation frames scroll horizontally.",
+      "effort": "Small"
+    },
+    {
+      "id": "15",
+      "priority": "Later",
+      "area": "Visual consistency",
+      "title": "Consolidate spacing, surfaces and utility controls",
+      "evidence": "The current identity is coherent and pricing/use-case alignment has improved. There are many large stacked cards, wide section gaps and repeated decorative company backdrops. Two Back to top controls are present: footer and floating progress button.",
+      "action": "Define shared spacing tokens and a small set of card styles. Reduce oversized hero and section gaps on long reviews. Use a compact sticky review utility bar. Keep one clear floating back-to-top control and a simpler footer. Reserve large photography for places where it supports the explanation.",
+      "accept": "Related sections feel like one continuous review, first-screen controls are obvious, and repeated utility controls do not compete. Keep the four-plan desktop row and responsive stacking.",
+      "effort": "Medium"
+    },
+    {
+      "id": "16",
+      "priority": "Later",
+      "area": "Original content",
+      "title": "Add practical evidence readers can use",
+      "evidence": "The current research is sourced and transparent, but largely summarizes published offers. There are no first-hand hosting performance/support tests. The compression guide is correctly described as a sample learning tool.",
+      "action": "Build original, reproducible decision aids: total-payment calculator with confirmed extras, a restore/migration checklist, dated IP-reputation evidence, and workload examples. If real test accounts are commissioned, document method and results before publishing performance conclusions. Keep provider-advertised claims separate from observations.",
+      "accept": "Each new guide or review adds useful analysis/evidence beyond rewritten feature lists. Utilities show assumptions, dates and unknown costs.",
+      "effort": "Medium–large",
+      "reference": [
+        "Google review-writing guidance",
+        "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews"
+      ]
+    },
+    {
+      "id": "17",
+      "priority": "Later",
+      "area": "Performance and maintainability",
+      "title": "Reduce layered CSS and repeated inline styles",
+      "evidence": "Every page loads six stylesheets totalling about 325KB uncompressed, plus about 33KB of inline CSS. Homepage HTML is about 160KB raw / 31KB Gzip. The infrastructure image is about 275KB and has no srcset. These are source sizes, not measured load times.",
+      "action": "Consolidate the legacy override layers into component styles/tokens, move reusable inline CSS into cacheable files, and split guide/review-specific CSS when justified. Generate responsive WebP/AVIF variants for large photographs; keep dimensions, lazy loading for below-fold media and appropriate priority for the main image.",
+      "accept": "Measure before/after with real production tooling. Target good Core Web Vitals at the 75th percentile: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1. No Lighthouse score is claimed by this audit.",
+      "effort": "Medium–large",
+      "reference": [
+        "Web Vitals thresholds",
+        "https://web.dev/articles/vitals"
+      ]
+    },
+    {
+      "id": "18",
+      "priority": "Later",
+      "area": "SEO and information architecture",
+      "title": "Keep the working structure and strengthen descriptive entry points",
+      "evidence": "All 39 local pages have unique titles/descriptions, canonicals and matching structured data. There are no orphan pages in the generated internal-link graph. The five specialist guides and gaming guide each have links from only three distinct page sources. Review H1s use “Company in perspective.”",
+      "action": "Keep current canonical paths and descriptive title tags. Make review H1s explicit, e.g. “BigCloudy hosting review: plans, costs and limitations.” Add contextually relevant links from VPS/WordPress/application hubs to specialist guides. Use Search Console evidence to select future head-to-head topics; publish substantive pair-specific analysis only when useful.",
+      "accept": "Internal links describe the destination and help the reader’s next step. New pages answer distinct questions and do not merely duplicate the parameterized comparison.",
+      "effort": "Medium"
+    },
+    {
+      "id": "19",
+      "priority": "Later",
+      "area": "Measurement",
+      "title": "Measure whether users reach useful decisions",
+      "evidence": "The repository loads both Google Tag Manager and a direct GA4 tag. No repository-level custom events for filters/comparison were found. GTM’s account configuration and analytics data were not inspected.",
+      "action": "Check Tag Assistant/DebugView for duplicate page views before changing tags. Verify or add search-used/no-result, product-filter, comparison-started, company-review-opened and provider-outbound events without capturing sensitive query data. Publish an accurate explanation of analytics/privacy and maintain the site’s real editorial/commercial disclosures.",
+      "accept": "Each key action is measured once; dashboards distinguish product type and page family; the actual privacy description matches deployed tags and data collection.",
+      "effort": "Medium"
+    },
+    {
+      "id": "20",
+      "priority": "Later",
+      "area": "Content QA",
+      "title": "Make release checks cover public delivery and common content faults",
+      "evidence": "The local suite passes 39 routes, 2,186 internal links, 134 FAQs, service memberships and price-string preservation. It does not prove deployment parity or prevent the same-family CTA destinations and absolute footer URL found here.",
+      "action": "Keep the existing fact-preservation tests. Add post-release route/sitemap/removal checks, same-origin absolute link checks, meaningful accessible CTA labels, promotion review flags and a narrow-screen smoke test. Keep historical evidence separate from current public content.",
+      "accept": "A release cannot appear complete while key public routes are missing or removed providers remain published. Tests protect actual user outcomes and factual boundaries.",
+      "effort": "Medium"
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 160347,
+      "gzipBytes": 31118,
+      "mobileHeight": 17984,
+      "desktopHeight": 9916,
+      "visibleMainWords": 1655,
+      "recommendation": "Reduce competing sections; lead with task → shortlist → full-cost comparison → evidence → focused FAQ."
+    },
+    {
+      "route": "/reviews",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 128132,
+      "gzipBytes": 25175,
+      "mobileHeight": 7545,
+      "desktopHeight": 3387,
+      "visibleMainWords": 668,
+      "recommendation": "Keep the working product tabs; make cards shorter, named-product prices obvious and comparison selection easier to scan."
+    },
+    {
+      "route": "/bigcloudy",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 142658,
+      "gzipBytes": 29945,
+      "mobileHeight": 35671,
+      "desktopHeight": 17899,
+      "visibleMainWords": 3288,
+      "recommendation": "Lead with shared-plan verdict/pricing. Reduce the six specialist blocks to a compact gateway; retain separate product-specific guides and visible backup/policy limits."
+    },
+    {
+      "route": "/bigrock",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 117189,
+      "gzipBytes": 25627,
+      "mobileHeight": 25112,
+      "desktopHeight": 14162,
+      "visibleMainWords": 2355,
+      "recommendation": "Present a clearly scoped catalogue/quote guide. Replace “0 plans compared” with a useful verification-status label and provide the exact questions needed for a global quote."
+    },
+    {
+      "route": "/bluehost",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 139137,
+      "gzipBytes": 29235,
+      "mobileHeight": 28806,
+      "desktopHeight": 15704,
+      "visibleMainWords": 2637,
+      "recommendation": "Keep standard web, WordPress Cloud and WooCommerce offers distinct. Bring storage, weekly backup scope, email trial and support-channel differences into the quick summary."
+    },
+    {
+      "route": "/dreamhost",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 133544,
+      "gzipBytes": 28719,
+      "mobileHeight": 28467,
+      "desktopHeight": 15605,
+      "visibleMainWords": 2639,
+      "recommendation": "Highlight the post-trial email cost and selected-plan backup scope near pricing. Keep DreamPress separate from the ordinary website-hosting range."
+    },
+    {
+      "route": "/godaddy",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 128703,
+      "gzipBytes": 28295,
+      "mobileHeight": 27492,
+      "desktopHeight": 15074,
+      "visibleMainWords": 2547,
+      "recommendation": "Keep included AutoSSL nuances, full upfront term and account-level restore scope visible. Separate ordinary web, WordPress and VPS product choices."
+    },
+    {
+      "route": "/hosting",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 127652,
+      "gzipBytes": 27841,
+      "mobileHeight": 29656,
+      "desktopHeight": 16050,
+      "visibleMainWords": 2704,
+      "recommendation": "Recheck the seasonal offer source and optional Marketing Suite charges. Fix the 320px hero overflow and clarify Hosting Panel versus cPanel product scope."
+    },
+    {
+      "route": "/hostinger",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 137805,
+      "gzipBytes": 28991,
+      "mobileHeight": 27373,
+      "desktopHeight": 15178,
+      "visibleMainWords": 2552,
+      "recommendation": "Put the four-year initial commitment beside the headline rate. Make the selected shared/WordPress/VPS product obvious; keep daily versus weekly backup differences scoped."
+    },
+    {
+      "route": "/namecheap",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 131370,
+      "gzipBytes": 28357,
+      "mobileHeight": 27645,
+      "desktopHeight": 14937,
+      "visibleMainWords": 2550,
+      "recommendation": "Keep the exact advertised annual payments, trial terms and best-effort versus AutoBackup distinctions. Avoid silently replacing the displayed invoice with a monthly multiplication."
+    },
+    {
+      "route": "/ultahost",
+      "localStatus": 200,
+      "publicStatus": 200,
+      "htmlBytes": 133090,
+      "gzipBytes": 28402,
+      "mobileHeight": 29148,
+      "desktopHeight": 15589,
+      "visibleMainWords": 2742,
+      "recommendation": "Keep the unconfirmed initial invoice/term and separately stated renewal term explicit. Do not infer shared mailbox limits or backup retention from other products."
+    },
+    {
+      "route": "/compare",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 117083,
+      "gzipBytes": 24471,
+      "mobileHeight": 7290,
+      "desktopHeight": 4974,
+      "visibleMainWords": 827,
+      "recommendation": "Move product/company choices and results above all-company ranges; normalize specification rows and separate different payment terms."
+    },
+    {
+      "route": "/compression",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 78278,
+      "gzipBytes": 18975,
+      "mobileHeight": 5958,
+      "desktopHeight": 3283,
+      "visibleMainWords": 544,
+      "recommendation": "Preserve sample-tool labelling. Add a short interpretation/limits guide and links from relevant performance/CDN topics."
+    },
+    {
+      "route": "/how-we-review",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 80118,
+      "gzipBytes": 19624,
+      "mobileHeight": 7426,
+      "desktopHeight": 4224,
+      "visibleMainWords": 772,
+      "recommendation": "Add coverage/ordering rules, research maintenance cadence, corrections process and actual commercial/editorial responsibility."
+    },
+    {
+      "route": "/about",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 73672,
+      "gzipBytes": 17796,
+      "mobileHeight": 3657,
+      "desktopHeight": 2386,
+      "visibleMainWords": 301,
+      "recommendation": "Replace repeated brand-only headings with specific publishing/team information and clear Contact/Corrections headings; keep factual brand authorship."
+    },
+    {
+      "route": "/hosting-types",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 89910,
+      "gzipBytes": 19697,
+      "mobileHeight": 10087,
+      "desktopHeight": 4882,
+      "visibleMainWords": 665,
+      "recommendation": "Keep the service-first hub. Distinguish technical hosting, application platforms and business add-ons; add relevant cross-links."
+    },
+    {
+      "route": "/hosting/vps",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 100632,
+      "gzipBytes": 22554,
+      "mobileHeight": 12890,
+      "desktopHeight": 7302,
+      "visibleMainWords": 1123,
+      "recommendation": "Separate CPU, RAM, storage, transfer, management, control-panel licence and backup questions into comparable fields."
+    },
+    {
+      "route": "/hosting/dedicated",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 92855,
+      "gzipBytes": 21764,
+      "mobileHeight": 12110,
+      "desktopHeight": 6626,
+      "visibleMainWords": 1049,
+      "recommendation": "Add a practical hardware/management checklist: CPU model, disks/RAID, access tools, replacement process and backups."
+    },
+    {
+      "route": "/hosting/cpanel",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 95293,
+      "gzipBytes": 22168,
+      "mobileHeight": 13042,
+      "desktopHeight": 7292,
+      "visibleMainWords": 1150,
+      "recommendation": "Explain that cPanel is a control panel; compare licence/account limits and provider responsibilities separately from server resources."
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93395,
+      "gzipBytes": 21856,
+      "mobileHeight": 11980,
+      "desktopHeight": 6653,
+      "visibleMainWords": 1048,
+      "recommendation": "Distinguish platform hosting, store builders and WooCommerce. Prioritize order recovery, checkout compatibility and payment-related responsibilities."
+    },
+    {
+      "route": "/hosting/shared",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 94033,
+      "gzipBytes": 21896,
+      "mobileHeight": 12394,
+      "desktopHeight": 6906,
+      "visibleMainWords": 1066,
+      "recommendation": "Explain CPU/process/inode limits and shared storage. Use a small beginner example for a one-site owner."
+    },
+    {
+      "route": "/hosting/wordpress",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 95605,
+      "gzipBytes": 22075,
+      "mobileHeight": 12602,
+      "desktopHeight": 7086,
+      "visibleMainWords": 1061,
+      "recommendation": "Compare update responsibility, staging, recovery workflow, PHP compatibility and genuinely included WordPress tools."
+    },
+    {
+      "route": "/hosting/cloud",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93017,
+      "gzipBytes": 21901,
+      "mobileHeight": 11966,
+      "desktopHeight": 6693,
+      "visibleMainWords": 1060,
+      "recommendation": "Clarify the exact service model and whether redundancy/availability is documented. A cloud label alone does not establish an outcome."
+    },
+    {
+      "route": "/hosting/reseller",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93670,
+      "gzipBytes": 21848,
+      "mobileHeight": 12304,
+      "desktopHeight": 6726,
+      "visibleMainWords": 1047,
+      "recommendation": "Compare customer-account limits, white labelling, licence/billing tools, support boundaries and migration scope."
+    },
+    {
+      "route": "/hosting/windows",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 89839,
+      "gzipBytes": 21250,
+      "mobileHeight": 10827,
+      "desktopHeight": 6042,
+      "visibleMainWords": 949,
+      "recommendation": "Lead with required application/runtime compatibility, OS/panel licensing and update responsibility."
+    },
+    {
+      "route": "/hosting/applications",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 100375,
+      "gzipBytes": 22600,
+      "mobileHeight": 12178,
+      "desktopHeight": 6864,
+      "visibleMainWords": 1054,
+      "recommendation": "Use specific deployment, runtime, background-job, database and recovery requirements instead of a broad software list."
+    },
+    {
+      "route": "/hosting/gaming",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 88037,
+      "gzipBytes": 21090,
+      "mobileHeight": 10086,
+      "desktopHeight": 5576,
+      "visibleMainWords": 932,
+      "recommendation": "Organize by game/version/mod requirements, player workload, location and useful measured latency/tick-rate evidence where available."
+    },
+    {
+      "route": "/hosting/email",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93259,
+      "gzipBytes": 21821,
+      "mobileHeight": 11954,
+      "desktopHeight": 6652,
+      "visibleMainWords": 1040,
+      "recommendation": "Compare mailbox storage, aliases, spam controls, migration and domain-authentication setup; distinguish hosted email from forwarding."
+    },
+    {
+      "route": "/hosting/domains",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 96047,
+      "gzipBytes": 21928,
+      "mobileHeight": 12877,
+      "desktopHeight": 7175,
+      "visibleMainWords": 1070,
+      "recommendation": "Make registration, renewal, transfer, privacy and recovery responsibilities separately visible, with confirmed term-specific costs."
+    },
+    {
+      "route": "/hosting/builders",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 95046,
+      "gzipBytes": 21923,
+      "mobileHeight": 12400,
+      "desktopHeight": 7096,
+      "visibleMainWords": 1069,
+      "recommendation": "Explain portability/export, plan limits and later charges. Add a concrete example of what happens when a site grows."
+    },
+    {
+      "route": "/hosting/security",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 94824,
+      "gzipBytes": 21979,
+      "mobileHeight": 12405,
+      "desktopHeight": 6828,
+      "visibleMainWords": 1063,
+      "recommendation": "Separate scanning, prevention, cleanup and restore services. Explain included work and limits without implying complete protection."
+    },
+    {
+      "route": "/hosting/professional",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 97662,
+      "gzipBytes": 22322,
+      "mobileHeight": 13159,
+      "desktopHeight": 7141,
+      "visibleMainWords": 1079,
+      "recommendation": "Use deliverables, acceptance criteria, revision limits, ownership and ongoing charges for design/marketing/migration services."
+    },
+    {
+      "route": "/hosting/storage",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 89183,
+      "gzipBytes": 21351,
+      "mobileHeight": 10554,
+      "desktopHeight": 5872,
+      "visibleMainWords": 983,
+      "recommendation": "Differentiate storage, backup and recovery; compare retention, versions, access/restore process and confirmed extra charges."
+    },
+    {
+      "route": "/hosting/performance",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 90279,
+      "gzipBytes": 21481,
+      "mobileHeight": 10922,
+      "desktopHeight": 5964,
+      "visibleMainWords": 983,
+      "recommendation": "Separate CDN, caching and compression. Link the sample lab and explain what real measurements would establish."
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93469,
+      "gzipBytes": 22463,
+      "mobileHeight": 13171,
+      "desktopHeight": 7220,
+      "visibleMainWords": 1300,
+      "recommendation": "Keep the guide’s single-provider scope explicit. Add a broker-location/latency test checklist, terminal/resource example and Windows licence questions."
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 99153,
+      "gzipBytes": 23750,
+      "mobileHeight": 16069,
+      "desktopHeight": 8701,
+      "visibleMainWords": 1706,
+      "recommendation": "Keep the /24, allocation history and reputation distinctions. Add a dated verification checklist/sample evidence and explain the one-provider scope."
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93862,
+      "gzipBytes": 22710,
+      "mobileHeight": 13043,
+      "desktopHeight": 7257,
+      "visibleMainWords": 1287,
+      "recommendation": "Add a workflow-concurrency/resource example and a credential/recovery/upgrade checklist. Keep product-page facts distinct from an actual deployment test."
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 94521,
+      "gzipBytes": 22536,
+      "mobileHeight": 13629,
+      "desktopHeight": 7415,
+      "visibleMainWords": 1312,
+      "recommendation": "Keep the marketing-versus-written-policy conflict near the top. Describe verified provider coverage precisely and avoid implying unlimited content permission."
+    },
+    {
+      "route": "/hosting/magento",
+      "localStatus": 200,
+      "publicStatus": 404,
+      "htmlBytes": 93539,
+      "gzipBytes": 22515,
+      "mobileHeight": 13272,
+      "desktopHeight": 7309,
+      "visibleMainWords": 1275,
+      "recommendation": "Add a dated compatibility matrix checked against official requirements and the selected provider tier; include recovery/staging/resource questions."
+    }
+  ]
+}

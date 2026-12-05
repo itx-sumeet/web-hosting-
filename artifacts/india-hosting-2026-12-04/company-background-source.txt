@@ -1,0 +1,452 @@
+About Us | MilesWeb India (https://www.milesweb.in/about-us)
+citeturn55view0 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://www.milesweb.in/about-us","lineno":null}); Total lines: 272
+L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】
+L1: 
+L2: 【2†Image】
+L3: 
+L4: Year-End Sale  ·  Up to 85% 80% 80% Off Hosting + Free Domain
+L5: 
+L6: 15 d 23 h 59 m 59 s
+L7: 
+L8: · View Deals
+L9: 
+L10: 【2†Image】
+L11: 
+L12: 【3†Image: India】
+L13: 
+L14:   * Hosting
+L15: 
+L16:     * 【4†Web Hosting】 85% OFF
+L17: 
+L18: For new and business websites
+L19: 
+L20:     * 【5†Cloud Hosting】 PREMIUM
+L21: 
+L22: For growing and scalable websites
+L23: 
+L24:     * 【6†AI Builder】 Free Credits
+L25: 
+L26: Build websites with simple AI prompts
+L27: 
+L28:     * 【7†cPanel Hosting】 80% OFF
+L29: 
+L30: cPanel-powered Linux hosting
+L31:     * 【8†Node.js Hosting】
+L32: 
+L33: Run modern JavaScript apps
+L34: 
+L35:   * WordPress
+L36: 
+L37:     * 【9†WordPress Hosting】 85% OFF
+L38: 
+L39: Get your website online today
+L40: 
+L41:     * 【10†Managed WordPress】 PREMIUM
+L42: 
+L43: Built for business WordPress sites
+L44: 
+L45:   * VPS & Dedicated
+L46: 
+L47:     * 【11†VPS Hosting】 70% OFF
+L48: 
+L49: For more power and control
+L50: 
+L51:     * 【12†Managed VPS Hosting】 50% OFF
+L52: 
+L53: We manage your VPS for you
+L54: 
+L55:     * 【13†Windows VPS】 69% OFF
+L56: 
+L57: Ideal for ASP.NET and Windows apps
+L58: 
+L59:     * 【14†Dedicated Server】
+L60: 
+L61: Built for large-scale projects
+L62: 
+L63:     * 【15†n8n VPS】
+L64: Scalable VPS for n8n users
+L65: 
+L66:   * Domain & Email
+L67: 
+L68:     * 【16†Domain】
+L69: 
+L70: Register your domain name
+L71: 
+L72:     * 【17†Business Email】 83% OFF
+L73: 
+L74: Professional email for startups
+L75: 
+L76:     * 【18†Google Workspace】
+L77: 
+L78: Smart tools for everyday work
+L79: 
+L80:     * 【19†SSL Certificate】
+L81: 
+L82: Encrypt data & protect users
+L83: 
+L84:   * Support
+L85: 
+L86:     * 【20†Knowledge Base】
+L87: 
+L88: Find instant answers and solutions
+L89: 
+L90:     * 【21†Tutorials†www.youtube.com】
+L91: 
+L92: Easy how-to videos
+L93: 
+L94:     * 【22†Contact Us】
+L95: 
+L96: Reach our support team anytime
+L97:   * 【23†Pricing】
+L98:   * 【24†Sign In†my.milesweb.com】
+L99:   * 【3†Image: India】 India
+L100: 
+L101:     * 【25†India (हिंदी)†hi.milesweb.in】
+L102:     * 【26†United States†www.milesweb.com】
+L103:     * 【27†United Kingdom†www.milesweb.co.uk】
+L104: 
+L105:   * 【25†India (हिंदी)†hi.milesweb.in】
+L106:   * 【26†United States†www.milesweb.com】
+L107:   * 【27†United Kingdom†www.milesweb.co.uk】
+L108: 
+L109:   * Pricing
+L110: 
+L111:   * 【24†Sign In†my.milesweb.com】
+L112: 
+L113: 【28†Company】 【29†Culture】 【30†Founders】 【31†Our Team】
+L114: # About MilesWeb
+L115: 
+L116: Launched in 2012, MilesWeb is among the fast-paced and leading providers of web hosting services from India.
+L117: At MilesWeb, we aim to fulfill all business needs with perfectly crafted hosting plans and endless customer service day in, and day out! We promise to deliver above and beyond the expectations of our clients! In our journey, we are accompanied by a talented workforce that helps us stay ahead of the competition. Get started with a trusted and reliable hosting partner for your business!
+L118: ## The MilesWeb Story
+L119: 
+L120: The journey started back in the year 2012, and we’re still going strong! The creators of MilesWeb, Deepak Kori, Chetan Mahale, and Chinmay Dingore with the vision of becoming the leader in the web hosting industry have taken MilesWeb to new growth horizons.
+L121: We got through the glitches customers faced in the market and strategically planned premium hosting plans and domains for small website owners and big businesses alike. We help customers boost their online presence to experience game-changing results! Right from day one, we have aimed to be reliable and deliver solutions at the best price proposition. With all the benefits, MilesWeb truly stands tall in the industry with the most amazing journey!
+L122: 【32†Image: Founders of MilesWeb - Chinmay Dingore, Deepak Kori and Chetan Mahale | MilesWeb India】
+L123: ## What Do You Get?
+L124: 
+L125: ## MilesWeb ensures all our users get the most stable hosting solutions, unparalleled features, and rock-solid performance.
+L126: 
+L127: 【33†Image: 24/7 Support | MilesWeb India】
+L128: 
+L129: 24/7 Support
+L130: 
+L131: We strive to solve all your issues at the earliest.
+L132: 
+L133: 【34†Image: 99.9% Guaranteed Uptime | MilesWeb India】
+L134: 
+L135: 99.9% Guaranteed Uptime
+L136: 
+L137: We offer you a guaranteed uptime of 99.9%.
+L138: 
+L139: 【35†Image: 30-Days Money-Back Guarantee | MilesWeb India】
+L140: 
+L141: 30-Days Money-Back Guarantee
+L142: 
+L143: Try our hosting services risk-free!
+L144: ## MilesWeb Fosters a Positive Work Environment
+L145: 
+L146: 【36†Image: MilesWeb's Positive Work Environment | MilesWeb India】
+L147: 
+L148: 【37†Image: MilesWeb's Positive Work Environment | MilesWeb India】
+L149: 
+L150: 【38†Image: MilesWeb's Positive Work Environment | MilesWeb India】
+L151: 
+L152: 【39†Image: MilesWeb's Positive Work Environment | MilesWeb India】
+L153: 
+L154: 【40†Image: MilesWeb's Positive Work Environment | MilesWeb India】
+L155: 
+L156: 【41†Image: MilesWeb's Positive Work Environment | MilesWeb India】
+L157: ## Recognition of Our Remarkable Feats
+L158: 
+L159: 【42†Image: Fastest Implementation Small Business Winter by G2 | MilesWeb India】
+L160: 
+L161: 【43†Image: Fastest Implementation Winter by G2 | MilesWeb India】
+L162: 
+L163: 【44†Image: High Performer Asia Pacific by G2 | MilesWeb India】
+L164: 
+L165: 【45†Image: High Performer Asia Pacific Winter by G2 | MilesWeb India】
+L166: 
+L167: 【46†Image: High Performer Asia Winter by G2 | MilesWeb India】
+L168: 
+L169: 【47†Image: High Performer India Winter by G2 | MilesWeb India】
+L170: 【48†Image: High Performer Small Business Winter by G2 | MilesWeb India】
+L171: 
+L172: 【49†Image: High Performer Winter by G2 | MilesWeb India】
+L173: 
+L174: 【50†Image: Momentum Leader Winter by G2 | MilesWeb India】
+L175: 
+L176: 【51†Image: Small Business Asia Winter by G2 | MilesWeb India】
+L177: 
+L178: 【52†Image: Small Business India Winter by G2 | MilesWeb India】
+L179: 
+L180: 【53†Image: Best Joomla Hosting Award 2020 by Hostingtribunal | MilesWeb India】
+L181: 
+L182: 【54†Image: Best SSD Hosting Award 2020 by Hostingtribunal | MilesWeb India】
+L183: 【55†Image: Best VPS Hosting Award 2020 by Hostingtribunal | MilesWeb India】
+L184: 
+L185: Founded in 2012, MilesWeb is an Indian web hosting company that helps businesses, developers, and startups host their websites reliably in India and globally.
+L186: 
+L187: 【56†Image: Leader Small Business Winter | MilesWeb】
+L188: 
+L189: 【57†Image: High Performer India Winter | MilesWeb】
+L190: 
+L191: 【58†Image: High Performer Mid Market Winter | MilesWeb】
+L192: 
+L193: Secure Payment Options
+L194: 
+L195: 【59†Image: VISA Payment Method | MilesWeb India】
+L196: 【60†Image: Mastercard Payment Method | MilesWeb India】
+L197: 
+L198: 【61†Image: Rupay Payment Method | MilesWeb India】
+L199: 
+L200: 【62†Image: UPI Payment Method | MilesWeb India】
+L201: 
+L202: 【63†Image: Gpay Payment Method | MilesWeb India】
+L203: 
+L204: 【64†Image: PhonePe Payment Method | MilesWeb India】
+L205: 
+L206: And 【65†more payment options】.
+L207: 
+L208:   * Hosting
+L209:   * 【4†Web Hosting】
+L210:   * 【9†WordPress Hosting】
+L211:   * 【66†Hosting for WooCommerce】
+L212:   * 【67†Hosting for Agencies】
+L213:   * 【68†Windows Hosting】
+L214:   * 【69†Shared Hosting】
+L215:   * 【8†Node.js Hosting】
+L216:   * Domains
+L217:   * 【16†Domains】
+L218:   * 【70†Free Domain】
+L219:   * 【71†Cheap Domains】
+L220:   * 【72†Domain Transfer】
+L221:   * 【19†SSL Certificates】
+L222: 
+L223:   * Servers
+L224:   * 【11†VPS Hosting】
+L225:   * 【13†Windows VPS】
+L226:   * 【12†Managed VPS】
+L227:   * 【15†n8n VPS】
+L228:   * 【73†OpenClaw VPS】
+L229:   * 【74†cPanel VPS】
+L230:   * 【14†Dedicated Server】
+L231:   * 【75†GPU Server】
+L232:   * 【76†Bare Metal Server】
+L233: 
+L234:   * Application
+L235:   * 【77†Odoo Hosting】
+L236:   * 【78†Ghost Hosting】
+L237:   * 【79†Supabase Hosting】
+L238:   * 【80†Nextcloud Hosting】
+L239:   * Cloud
+L240:   * 【5†Cloud Hosting】
+L241:   * 【81†Managed AWS】
+L242:   * 【82†Cloud VPS】
+L243:   * 【83†GPU Cloud】
+L244:   * 【18†Google Workspace】
+L245: 
+L246:   * Tools
+L247:   * 【6†AI Website Builder】
+L248:   * 【84†AI Business Name Generator】
+L249:   * 【85†Smart Web Tools†tools.milesweb.com】
+L250: 
+L251:   * Affiliate
+L252:   * 【86†Refer & Earn】
+L253: 
+L254:   * Company
+L255:   * 【28†About MilesWeb】
+L256:   * 【87†Customer Reviews】
+L257:   * 【88†Success Stories】
+L258:   * 【89†Brand Assets】
+L259:   * 【90†Blog】
+L260:   * 【20†Knowledge Base】
+L261:   * 【21†Video Tutorials†www.youtube.com】
+L262:   * 【22†Contact Us】
+L263:   * 【91†Sitemap】
+L264:   * Legal
+L265:   * 【92†Privacy Policy】
+L266:   * 【93†Terms of Service】
+L267:   * 【94†SLA】
+L268: 
+L269: © Copyright 2012 - 2026 MilesWeb Internet Services Pvt Ltd - Best Web Hosting Provider in India. Company Registration No. 269947. GSTIN 27AAKCM0202D1Z2.
+L270: 
+L271: ×
+--------------------------------------------------------------------------------
+About Us - NameHero® (https://www.namehero.com/about-us)
+citeturn55view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.namehero.com/about-us","lineno":null}); Total lines: 174
+L0: 【0†iframe†www.googletagmanager.com】 【1†Image†www.facebook.com】
+L1: 
+L2: ## Best-In-Class Hosting Leader
+L3: 
+L4: NameHero offers best-in-class cloud web hosting, reseller hosting, VPS hosting, WordPress hosting, WooCommerce hosting, and enterprise hosting.
+L5: Built using proprietary technology, NameHero operates a private cloud with solid state drives, high availability bandwidth, and powerful Intel processors. Customers enjoy increased page load and 99.99% uptime with LiteSpeed web server and MariaDB.
+L6: ## A Truly Experienced Team
+L7: Built by an experienced entrepreneur and grown by a global team with deep experience in the web hosting industry, NameHero has made a name for itself by focusing on the areas that we found frustrating as consumers ourselves. We aim to offer the best combination of support, speed and pricing possible.
+L8: Founded in 2015, NameHero has rapidly grown to become a leader throughout the industry for offering cutting edge web hosting from our Lenexa, Kansas datacenter paired with superior support from team members that have been with us since the very beginning.
+L9: ## Our Global Data Centers
+L10: 
+L11: Our three datacenters are outfitted with top equipment and cutting edge security in Lenexa, Kansas; London, United Kingdom; and Toronto, Canada.
+L12: 
+L13: ### Lenexa, Kansas
+L14: 
+L15: ### Network
+L16: 
+L17:   * 20Gbps fully-redundant fiber uplinks with diverse paths to maximize uptime
+L18:   * Providors include Cox, Level 3, Comcast, AT&T, Century Link, Megaport and Cogent
+L19: 
+L20: 【2†Test Speed†kcdc-speedtest.namehero.com】
+L21: ### Power & Cooling
+L22: 
+L23:   * Redundant primary power
+L24:   * 2N UPS with Flywheel
+L25:   * N+1 diesel generator redundancy with 36 hours of on-site fuel
+L26:   * Highly efficient CRAC (computer-room air conditioning) N+1 units
+L27: ### Security
+L28: 
+L29:   * 100% underground
+L30:   * NameHero prioritizes offline and online security with state-of-the-art surveillance and detection
+L31:   * Cutting-edge biometrics and facial recognition; seamless link to existing HID and Key code systems
+L32:   * Dual-authentication, dual-login, in-room motion sensors and PTZ cameras
+L33: 
+L34: ### Certifications
+L35: 
+L36:   * SOC 1, SOC 2, SOC 3
+L37:   * PCI
+L38:   * ISO 27001
+L39:   * NIST 800-53
+L40: 
+L41: ### London, United Kingdom
+L42: ### Network
+L43: 
+L44:   * Multiple Tier-1 providers with over 20 Tbps of global capacity
+L45:   * Fully redundant proprietary global network
+L46:   * Providers include Equinix
+L47: 
+L48: ### Power & Cooling
+L49: 
+L50:   * Direct liquid cooling (DLC) and proprietary water-cooling technology
+L51:   * Multiple redundant power sources, including uninterruptible power supplies (UPS) and on-site generators
+L52:   * Cooling systems use recycled water and environmentally friendly cooling techniques
+L53: ### Security
+L54: 
+L55:   * 24/7 on-site security teams, reinforced perimeters, and multi-layered physical security measures
+L56:   * Access to data centers is controlled via biometric authentication, personal ID verification, and RFID security badges
+L57:   * Strict data sovereignty and compliance standards to ensure legal and regulatory compliance, including GDPR
+L58: 
+L59: ### Certifications
+L60: 
+L61:   * SOC 1, SOC 2
+L62:   * PCI DSS, HDS, CISPE
+L63:   * ISO/IEC 27001, 27017, 27018
+L64:   * SecNumCloud
+L65: 
+L66: ### Toronto, Canada
+L67: ### Network
+L68: 
+L69:   * Multiple Tier-1 providers with over 20 Tbps of global capacity
+L70:   * Fully redundant proprietary global network
+L71:   * Providers include Equinix, Megaport, Digital Realty, Orange
+L72: 
+L73: ### Power & Cooling
+L74: 
+L75:   * 2 MW power capacity, scalable within Ascent TOR1's 60 MW infrastructure.
+L76:   * Proprietary water-cooling tech used at scale for energy efficiency and low PUE.
+L77:   * Powered by Ontario’s 90%+ low-carbon energy grid for sustainability.
+L78: ### Security
+L79: 
+L80:   * 24/7 on-site security with cameras, access control, and biometric checks.
+L81:   * Physical barriers, secure cages, and strict entry protocols.
+L82:   * Strict data sovereignty and compliance standards to ensure legal and regulatory compliance
+L83:   * Fully GDPR compliant, ensuring the highest standards for data protection and privacy for all our customers
+L84: 
+L85: ### Certifications
+L86: 
+L87:   * ISO 27001, 27017, 27018, 27701
+L88:   * SOC 1 Type II, SOC 2 Type II
+L89:   * CSA STAR, PCI DSS
+L90: ## Careers With NameHero
+L91: 
+L92: NameHero is an equal opportunity employer. We're rapidly growing and always looking for "top talent" to join our amazing team! Click and see currently open positions.
+L93: 
+L94: 【3†See All Positions】
+L95: 
+L96: ## NameHero Contact Info
+L97: 
+L98: ### Name Hero, LLC
+L99: 
+L100:   * General Feedback:
+L101: 【4†Contact Form】
+L102:   * Abuse/DMCA: 【5†[email protected]】
+L103:   * Subpoena/Law Enforcement: 【6†[email protected]】
+L104:   * Tech Support: 【7†[email protected]】
+L105:   * Sales: 【8†[email protected]】
+L106: ### Mailing Address:
+L107: 
+L108:   * NameHero, LLC
+L109:   * 680 S Cache Street, Suite 100-12679
+L110:   * Jackson, Wyoming 83002
+L111: 
+L112: ### Media Resources
+L113: 
+L114:   * Press Inquiries: 【9†[email protected]】
+L115: 
+L116:   * Official Logos:
+L117:   * 【10†NameHero Main Logo White BG†cdn.namehero.com】
+L118:   * 【11†NameHero Main Logo Dark BG†cdn.namehero.com】
+L119:   * 【12†NameHero Icon†cdn.namehero.com】
+L120: ## NameHero Customers Reviews
+L121: 
+L122: 4.8 Out of 5 based on 10678 reviews
+L123: 
+L124: 【13†Jamie G. They always know how to help! View Review 2 months ago†www.trustpilot.com】
+L125: 
+L126: 【14†Kato Mitsuhiro Very good View Review 2 months ago†www.trustpilot.com】
+L127: 
+L128: 【15†Kari The support team is amazing View Review 1 month ago†www.trustpilot.com】
+L129: 
+L130: 【16†Martin R. Excellent Support View Review 1 month ago†www.trustpilot.com】
+L131: 
+L132: 【17†Armonia Energy Outstanding Technical Support & Professional Expertise View Review 6 days ago†www.trustpilot.com】
+L133: 【18†Firas Abilmona Arunkumar was very helpful and patient… View Review 1 week ago†www.trustpilot.com】
+L134: 
+L135: 【19†Leslie Angeles responsive and professional View Review 3 weeks ago†www.trustpilot.com】
+L136: 
+L137: 【20†Quais Quick responses from great staff! View Review 2 months ago†www.trustpilot.com】
+L138: 
+L139: 【21†Leonard Gane I have used NameHero for over 6 years… View Review 1 week ago†www.trustpilot.com】
+L140: 
+L141: 【22†Syed Termezy Finclude Heroes do not always live in stories! View Review 1 month ago†www.trustpilot.com】
+L142: 【23†Read More Reviews】
+L143: ## Our SuperHero Support Team Is Happy To Help 24/7, 365
+L144: 
+L145: 【24†Rapid Response Level III Support ready Submit A Ticket】
+L146: 
+L147: 【25†Live Chat Chat with a SuperHero now Chat With Us】
+L148: 
+L149: ### Call Us
+L150: 
+L151: A SuperHero is standing by! (9 AM - 5 PM CST)
+L152: 
+L153: 1-855-984-6263
+L154: 
+L155: NameHero® proudly provides web hosting to over 40,000 customers with 99.9% uptime to over 750,000 websites.
+L156: 
+L157:   *   *   *   *   *   * 【26†Image: Master Card】
+L158:   * 【27†Image: Visa】
+L159:   * 【28†Image: American Express】
+L160:   * 【29†Image: Discover】
+L161:   * 【30†Image: Paypal】
+L162: ###### Products
+L163: 
+L164: ###### Gaming Products
+L165: 
+L166: ###### Help & Support
+L167: 
+L168: ###### Company
+L169: 
+L170: Copyright © 2026 Name Hero, LLC. All rights reserved.
+L171: NameHero® is a registered trademark.
+L172: 
+L173: Please ensure Javascript is enabled for purposes of 【31†website accessibility†userway.org】
+

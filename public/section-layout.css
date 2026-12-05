@@ -1,0 +1,83 @@
+/* Shared content surfaces. Loaded after page-specific styles so every route
+   uses the same modest radius, including the regional comparison pages. */
+#hosting-glass-page.pg-premium {
+  --pg-surface-radius: 10px;
+  --pg-inset-radius: 8px;
+}
+
+/* Keep controls, circular icons and brand marks independent of panel shapes. */
+#hosting-glass-page.pg-premium.pg-authority [data-page] :is(
+  .pg-glass, .pg-card, .pg-card-copy, .pg-research-card,
+  .provider-card, .provider-product-panel, .plan-card, .plans-pending,
+  .directory-toolbar, .directory-empty,
+  .guide-card, .story-card, .feedback-card, .floating-provider,
+  .hero-visual, .company-brand-art, .perspective-section,
+  .pg-start-here, .pg-review-summary, .pg-utility-aside, .pg-guide-summary,
+  .pg-company-facts, .pg-standout-card, .pg-operation-card,
+  .pg-editorial-take, .pg-pros-cons > article, .pg-compact-pros-cons,
+  .pg-review-caution, .pg-review-media-row-plans, .pg-review-feature-visual,
+  .pg-provider-image-frame, .pg-review-photo img, .pg-review-disclosure,
+  .pg-plan-family, .pg-plan-analysis, .pg-fit-band, .pg-compare,
+  .pg-table-frame, .pg-market-summary, .pg-feature-facts,
+  .pg-entry-example, .pg-billing-alternative, .pg-plain-terms,
+  .pg-plan-table-toggle, .pg-pay-checks > div,
+  .pg-category-provider, .pg-category-guide, .pg-category-sidebar > div,
+  .pg-all-hosting-types > a, .pg-related-guide-links > a,
+  .pg-guide-directory-card, .pg-service-directory-card, .pg-service-groups,
+  .pg-service-definition, .pg-service-reasons, .pg-use-case,
+  .pg-service-consideration, .pg-use-case-check, .pg-learning-card,
+  .pg-guide-buying, .pg-reading-note, .pg-specialist-card,
+  .pg-specialist-facts > article, .pg-guide-vocabulary,
+  .pg-guide-alternatives > article, .pg-guide-mistake,
+  .pg-purchase-policy, .pg-editorial-alternatives > article,
+  .pg-faq-introduction, .pg-faq-panel, .pg-faq-help,
+  .tl-feature-card, .us-hero-note, .us-sidebar-note, .us-host-row,
+  .us-no-results, .us-company-plan, .us-fit-caution, .us-plan-facts > aside,
+  .us-review-closing, .us-more-review-grid > article
+) {
+  border-radius: var(--pg-surface-radius);
+}
+
+#hosting-glass-page.pg-premium.pg-authority .pg-category-hero.pg-category-hero-layout.pg-hero-surface,
+#hosting-glass-page.pg-premium.pg-authority .pg-inner-hero.pg-glass.pg-utility-hero {
+  border-radius: var(--pg-surface-radius);
+}
+
+#hosting-glass-page.pg-premium.pg-authority [data-page] :is(
+  .provider-facts, .pg-provider-actions, .pg-standout-check,
+  .pg-specialist-check, .pg-compact-scope-panel
+) {
+  border-radius: var(--pg-inset-radius);
+}
+
+/* Connected rows share one rounded outside edge rather than four corners
+   on every internal row. Scrolling tables retain their own scroll container. */
+#hosting-glass-page.pg-premium.pg-authority [data-page] :is(.pg-product-columns,.pg-directory-columns,.pg-hosting-tabs) {
+  border-radius: var(--pg-surface-radius) var(--pg-surface-radius) 0 0;
+}
+#hosting-glass-page.pg-premium.pg-authority [data-page] :is(.pg-product-rows,.pg-directory,.pg-category-spotlight) {
+  border-radius: 0 0 var(--pg-surface-radius) var(--pg-surface-radius);
+}
+
+/* Every FAQ is a full-width section inside the same shell as its neighbours. */
+#hosting-glass-page.pg-premium.pg-authority .pg-questions-section > .pg-faq {
+  width: 100%;
+  margin-inline: auto;
+  padding-block: var(--pg-section-space);
+}
+#hosting-glass-page.pg-premium.pg-authority .pg-faq-panel .pg-faq-question:focus-visible {
+  border-radius: var(--pg-inset-radius);
+}
+#hosting-glass-page.pg-premium.pg-authority .pg-review-disclosure > summary {
+  border-radius: var(--pg-surface-radius);
+}
+#hosting-glass-page.pg-premium.pg-authority .pg-review-disclosure[open] > summary {
+  border-radius: var(--pg-surface-radius) var(--pg-surface-radius) 0 0;
+}
+
+@media (max-width: 800px) {
+  /* The product heading row is hidden at this breakpoint. */
+  #hosting-glass-page.pg-premium.pg-authority [data-page] .pg-product-rows {
+    border-radius: var(--pg-surface-radius);
+  }
+}

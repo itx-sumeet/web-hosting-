@@ -1,0 +1,316 @@
+{
+  "updated": "2026-12-04",
+  "scope": "Every company review now has eight provider-specific FAQs. Existing answers and purchase-policy notes are retained. New answers use the plan facts already documented in the reviews; original source-check dates and protected facts are unchanged.",
+  "added": 101,
+  "totalCompanyAnswers": 176,
+  "companies": [
+    {
+      "id": "hostinger",
+      "count": 8,
+      "questions": [
+        "Is US$1.99 a monthly subscription?",
+        "Do the outside reviews test this exact Premium plan?",
+        "What other hosting services does Hostinger offer?",
+        "Do these prices apply to every service?",
+        "How many websites can the reviewed Premium plan host?",
+        "How do backups differ between the Hostinger plans?",
+        "Are Hostinger’s included domain and mailboxes permanent?",
+        "Which reviewed Hostinger plans include a CDN?"
+      ]
+    },
+    {
+      "id": "bigcloudy",
+      "count": 8,
+      "questions": [
+        "Which BigCloudy Essential plan do you compare?",
+        "What does the backup policy cover?",
+        "What other hosting services does BigCloudy offer?",
+        "Do these prices apply to every service?",
+        "Can BigCloudy Essential host several websites?",
+        "How do BigCloudy’s mailbox allowances change by plan?",
+        "Does a crossed-out BigCloudy price confirm the renewal cost?",
+        "Do the listed developer tools make a shared plan a VPS?"
+      ]
+    },
+    {
+      "id": "bluehost",
+      "count": 8,
+      "questions": [
+        "Does managed WordPress handle every website task?",
+        "What should I check about free trials?",
+        "What other hosting services does Bluehost offer?",
+        "Do these prices apply to every service?",
+        "Do Starter’s ten websites each receive 10 GB of storage?",
+        "Which reviewed Bluehost plans include phone support?",
+        "What should be checked about Bluehost’s weekly backups?",
+        "Does Starter include the same selling tools as eCommerce Essentials?"
+      ]
+    },
+    {
+      "id": "dreamhost",
+      "count": 8,
+      "questions": [
+        "What happens to email after the free period?",
+        "Do the older 97-day refund rules apply to these plans?",
+        "What other hosting services does DreamHost offer?",
+        "Do these prices apply to every service?",
+        "What are the website and storage limits of DreamHost Launch?",
+        "Does a daily DreamHost backup remove the need for other copies?",
+        "Is DreamPress the same service as standard DreamHost web hosting?",
+        "How is a DreamHost account managed?"
+      ]
+    },
+    {
+      "id": "hosting",
+      "count": 8,
+      "questions": [
+        "Are cPanel Starter and Hosting Panel Starter the same plan?",
+        "Which price should I budget for?",
+        "What other hosting services does Hosting.com offer?",
+        "Do these prices apply to every service?",
+        "What does the reviewed Hosting Panel Starter account include?",
+        "What recovery coverage is described for Hosting Panel plans?",
+        "Which development tools distinguish Pro from Starter?",
+        "What extra support features are listed on Hosting Panel Max?"
+      ]
+    },
+    {
+      "id": "namecheap",
+      "count": 8,
+      "questions": [
+        "Is a free trial the same as a free year of hosting?",
+        "Are Stellar shared hosting and EasyWP the same service?",
+        "What other hosting services does Namecheap offer?",
+        "Do these prices apply to every service?",
+        "What is the difference between Stellar backups and AutoBackup?",
+        "How many mailboxes are listed on Namecheap shared hosting?",
+        "Which number should be used for the first Namecheap annual payment?",
+        "What should be checked about the included Namecheap SSL certificates?"
+      ]
+    },
+    {
+      "id": "godaddy",
+      "count": 8,
+      "questions": [
+        "Will I have to pay for SSL after the first year?",
+        "Can I restore just one website file?",
+        "What other hosting services does GoDaddy offer?",
+        "Do these prices apply to every service?",
+        "How much room does the reviewed GoDaddy Economy plan provide?",
+        "Which dashboard is used for the reviewed GoDaddy hosting range?",
+        "How are Node.js app slots described in the reviewed GoDaddy offer?",
+        "Which support channels are documented for GoDaddy hosting?"
+      ]
+    },
+    {
+      "id": "ultahost",
+      "count": 8,
+      "questions": [
+        "Can I choose any server city the company announces?",
+        "Does a VPS review show how this shared plan will run?",
+        "What other hosting services does UltaHost offer?",
+        "Do these prices apply to every service?",
+        "How do the reviewed UltaHost shared tiers differ?",
+        "What backup details still need confirmation for UltaHost?",
+        "Are UltaHost’s mailbox limits confirmed in this review?",
+        "Does Shared Starter offer the same control as an UltaHost VPS?"
+      ]
+    },
+    {
+      "id": "bigrock",
+      "count": 8,
+      "questions": [
+        "Why is no global price shown?",
+        "What should the provider confirm?",
+        "What other hosting services does BigRock offer?",
+        "Do these prices apply to every service?",
+        "How should Linux and Windows BigRock hosting be compared?",
+        "What should a reseller ask BigRock before buying?",
+        "Can BigRock migration assistance be assumed to cover email too?",
+        "Does a BigRock company rating verify a particular hosting plan?"
+      ]
+    },
+    {
+      "id": "siteground",
+      "count": 8,
+      "questions": [
+        "Does StartUp include staging?",
+        "Can StartUp host several websites?",
+        "Which cancellation and refund terms apply?",
+        "How much storage does the reviewed SiteGround StartUp account provide?",
+        "What should be checked about StartUp’s daily backups?",
+        "Which WordPress management tools are listed for StartUp?",
+        "Can a SiteGround buyer select any listed U.S. location?",
+        "How should StartUp’s introductory and renewal terms be compared?"
+      ]
+    },
+    {
+      "id": "inmotion-hosting",
+      "count": 8,
+      "questions": [
+        "Are backups included in the Launch price?",
+        "Does Launch include phone support?",
+        "Which cancellation and refund terms apply?",
+        "Do Launch’s two websites share the storage allowance?",
+        "What mailbox limits are documented for InMotion Launch?",
+        "Is InMotion Launch a server account with full administrative control?",
+        "Which U.S. server regions are listed for InMotion hosting?",
+        "Does the Launch offer require a three-year payment?"
+      ]
+    },
+    {
+      "id": "hostgator",
+      "count": 8,
+      "questions": [
+        "Does each Hatchling website get its own storage allowance?",
+        "Is the displayed offer a confirmed price quote?",
+        "Which cancellation and refund terms apply?",
+        "Is Professional Email permanently included with Hatchling?",
+        "Does the reviewed Hatchling account include phone support?",
+        "Which WordPress tools are listed with Hatchling?",
+        "Should HostGator courtesy backups be the only recovery plan?",
+        "Is Hatchling guaranteed to use a particular U.S. city?"
+      ]
+    },
+    {
+      "id": "wp-engine",
+      "count": 8,
+      "questions": [
+        "Does WP Engine include mailbox hosting?",
+        "Does the visit allowance mean unlimited usage?",
+        "Which cancellation and refund terms apply?",
+        "What kind of website is WP Engine Essential designed around?",
+        "What backup options are documented for Essential?",
+        "How can staging help with a WP Engine website?",
+        "Which U.S. locations are documented for WP Engine?",
+        "Does Essential’s monthly label mean monthly billing?"
+      ]
+    },
+    {
+      "id": "greengeeks",
+      "count": 8,
+      "questions": [
+        "Is Lite unlimited in every resource?",
+        "Does the environmental program prove a website is carbon neutral?",
+        "Which cancellation and refund terms apply?",
+        "Who might consider GreenGeeks Lite?",
+        "What recovery details should a GreenGeeks buyer confirm?",
+        "Which security and management tools are listed on Lite?",
+        "Is the Lite introductory rate the ongoing price?",
+        "What support coverage should be checked for GreenGeeks Lite?"
+      ]
+    },
+    {
+      "id": "kinsta",
+      "count": 8,
+      "questions": [
+        "Does Kinsta Launch include business email?",
+        "Does the first free month remove ongoing charges?",
+        "Which cancellation and refund terms apply?",
+        "How many websites does the reviewed Kinsta Launch plan cover?",
+        "How long are daily backups kept on the reviewed Launch offer?",
+        "Is staging included in the Kinsta Launch review?",
+        "Does the estimated visit figure guarantee website performance?",
+        "When is the hosting region chosen for Kinsta?"
+      ]
+    },
+    {
+      "id": "scalahosting",
+      "count": 8,
+      "questions": [
+        "Does Mini include every feature advertised for ScalaHosting VPS?",
+        "Can Mini host several websites?",
+        "Which cancellation and refund terms apply?",
+        "Does the reviewed Mini offer always use the same control panel?",
+        "What is known about Mini’s backup arrangement?",
+        "Is Mini’s introductory card a confirmed complete invoice?",
+        "Are Mini’s email limits established by the storage allowance?",
+        "Can Mini be placed in every listed ScalaHosting location?"
+      ]
+    },
+    {
+      "id": "liquid-web",
+      "count": 8,
+      "questions": [
+        "Does the VPS base price include every management task?",
+        "Is this VPS directly comparable with a shared hosting account?",
+        "Which cancellation and refund terms apply?",
+        "What resources are listed on the VPS reviewed here?",
+        "How many websites can the selected Liquid Web VPS run?",
+        "Can the same VPS quote be used for Linux and Windows?",
+        "Are backups established by the Liquid Web VPS base rate?",
+        "Is every Liquid Web server location available on this VPS?"
+      ]
+    },
+    {
+      "id": "cloudways",
+      "count": 8,
+      "questions": [
+        "Does stopping a server end all charges?",
+        "Does the base monthly cap include email and all backups?",
+        "Which cancellation and refund terms apply?",
+        "How is Cloudways Flexible usage billed?",
+        "Does an unlimited application allowance mean unlimited capacity?",
+        "How should a U.S. Cloudways server region be selected?",
+        "What are staging and cloning useful for on Cloudways?",
+        "Does a managed Cloudways dashboard cover all website maintenance?"
+      ]
+    },
+    {
+      "id": "hostwinds",
+      "count": 8,
+      "questions": [
+        "Does unlimited space allow any kind of file storage?",
+        "Are nightly backups included in the base price?",
+        "Which cancellation and refund terms apply?",
+        "How many primary domains does the reviewed Hostwinds Basic account cover?",
+        "Does unlimited Hostwinds email remove mailbox and sending limits?",
+        "Which locations are documented for Hostwinds shared hosting?",
+        "How is the reviewed Hostwinds shared account managed?",
+        "Is the Hostwinds starting rate enough to calculate the full bill?"
+      ]
+    },
+    {
+      "id": "ionos",
+      "count": 8,
+      "questions": [
+        "Does a one-year term mean the whole year is charged immediately?",
+        "Is the Essential mailbox unlimited?",
+        "Which cancellation and refund terms apply?",
+        "Do unlimited IONOS websites each receive 100 GB of storage?",
+        "What should be checked about Essential’s daily backups?",
+        "How does the IONOS introductory year relate to renewal?",
+        "Does the personal consultant service replace a website developer?",
+        "Is the IONOS account location established by its Kansas facility?"
+      ]
+    },
+    {
+      "id": "milesweb",
+      "count": 8,
+      "questions": [
+        "Is the monthly equivalent a month-to-month payment?",
+        "Does the free domain last for the full hosting term?",
+        "Which cancellation and refund terms apply?",
+        "What kind of site fits the reviewed MilesWeb Starter plan?",
+        "How much business email is listed with MilesWeb Starter?",
+        "Does MilesWeb Starter have a confirmed Indian server city?",
+        "What should be checked about MilesWeb’s daily backups?",
+        "What support languages are advertised for MilesWeb hosting?"
+      ]
+    },
+    {
+      "id": "namehero",
+      "count": 8,
+      "questions": [
+        "Does inclusion in the India shortlist mean an Indian server is included?",
+        "Is the headline rate the complete invoice?",
+        "Which cancellation and refund terms apply?",
+        "How much storage is listed on NameHero Starter Cloud?",
+        "Which management tools are listed with Starter Cloud?",
+        "What backup arrangement is advertised for NameHero hosting?",
+        "Are NameHero’s mailbox limits confirmed by the reviewed offer?",
+        "What does Starter Cloud’s listed 1 GB RAM mean for a busy site?"
+      ]
+    }
+  ]
+}

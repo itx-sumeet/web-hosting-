@@ -1,0 +1,94 @@
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & Overview -->
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link" aria-label="Web Hosting Compressions Home">
+            <img src="/logo/review-logo.png" alt="Web Hosting Compressions Logo" class="footer-brand-logo" onerror="this.style.display='none'" />
+          </a>
+          <p class="footer-description">
+            Hosting plan research with dated pricing, clear limits and attributed customer and expert findings. Open each review for its official sources and verification date.
+          </p>
+          <div class="footer-badges">
+            <span class="footer-badge">Dated pricing snapshots</span>
+            <span class="footer-badge">Linked sources</span>
+          </div>
+        </div>
+
+        <!-- Top Hosting Reviews -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Popular Reviews</h3>
+          <ul class="footer-links">
+            <li><a href="/bigcloudy">BigCloudy Review</a></li>
+            <li><a href="/hostinger">Hostinger Review</a></li>
+            <li><a href="/bluehost">BlueHost Review</a></li>
+            <li><a href="/dreamhost">DreamHost Review</a></li>
+            <li><a href="/namecheap">NameCheap Review</a></li>
+          </ul>
+        </div>
+
+        <!-- More Hosting Providers -->
+        <div class="footer-col">
+          <h3 class="footer-heading">More Providers</h3>
+          <ul class="footer-links">
+            <li><a href="/godaddy">GoDaddy Review</a></li>
+            <li><a href="/ultahost">UltaHost Review</a></li>
+            <li><a href="/hosting">Hosting.com Review</a></li>
+            <li><a href="/bigrock">BigRock Review</a></li>
+          </ul>
+        </div>
+
+        <!-- Site Navigation & Guides -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/compare">Compare Hosting Plans</a></li>
+            <li><a href="/#pg-method-title">Review Methodology</a></li>
+            <li><a href="/#pg-buying-title">Hosting Buying Guide</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <%= new Date().getFullYear() %> Web Hosting Compressions. All rights reserved.</p>
+        <div class="footer-bottom-meta">
+          <span>Research and published plan comparisons</span>
+          <a href="#" class="footer-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;" aria-label="Scroll back to top">
+            Back to top &uarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var dropdown = document.querySelector('.nav-dropdown');
+      if (!dropdown) return;
+
+      var toggle = dropdown.querySelector('.nav-dropdown-toggle');
+
+      toggle.addEventListener('click', function (event) {
+        event.stopPropagation();
+        var isOpen = dropdown.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      document.addEventListener('click', function (event) {
+        if (!dropdown.contains(event.target)) {
+          dropdown.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      dropdown.querySelectorAll('.nav-dropdown-content a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          dropdown.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+{
+  "checkedOn": "2026-12-04",
+  "reference": "/bigcloudy",
+  "status": "complete",
+  "publication": "Local workspace; not deployed",
+  "scope": {
+    "companyPages": 20,
+    "routes": [
+      {
+        "route": "/hostinger",
+        "compact": true
+      },
+      {
+        "route": "/bigcloudy",
+        "compact": true
+      },
+      {
+        "route": "/bluehost",
+        "compact": true
+      },
+      {
+        "route": "/dreamhost",
+        "compact": true
+      },
+      {
+        "route": "/hosting",
+        "compact": true
+      },
+      {
+        "route": "/namecheap",
+        "compact": true
+      },
+      {
+        "route": "/godaddy",
+        "compact": true
+      },
+      {
+        "route": "/ultahost",
+        "compact": true
+      },
+      {
+        "route": "/bigrock",
+        "compact": true
+      },
+      {
+        "route": "/siteground",
+        "compact": true
+      },
+      {
+        "route": "/inmotion-hosting",
+        "compact": true
+      },
+      {
+        "route": "/hostgator",
+        "compact": true
+      },
+      {
+        "route": "/wp-engine",
+        "compact": true
+      },
+      {
+        "route": "/greengeeks",
+        "compact": true
+      },
+      {
+        "route": "/kinsta",
+        "compact": true
+      },
+      {
+        "route": "/scalahosting",
+        "compact": true
+      },
+      {
+        "route": "/liquid-web",
+        "compact": true
+      },
+      {
+        "route": "/cloudways",
+        "compact": true
+      },
+      {
+        "route": "/hostwinds",
+        "compact": true
+      },
+      {
+        "route": "/ionos",
+        "compact": true
+      }
+    ]
+  },
+  "implementation": {
+    "sharedRenderer": "scripts/compact-company-review.js",
+    "referenceRenderer": "scripts/compact-bigcloudy-review.js",
+    "stylesheet": "public/premium-content.css",
+    "referenceArticleUnchanged": true,
+    "referenceArticleSha256": "eef377bf57e665b8658fd974112a0b2e7f295cd652397fe8667ecbd6a7c44abd",
+    "readingOrder": [
+      "Verdict",
+      "Plans and pricing",
+      "Features and support",
+      "Existing customer feedback and FAQs",
+      "More details",
+      "Compare other providers"
+    ],
+    "retained": [
+      "Provider-specific plan prices and payment terms",
+      "Feature scope, source links and research dates",
+      "Existing FAQs and customer-review evidence",
+      "Matching official company screenshots and logos",
+      "Historical section bookmarks"
+    ],
+    "pagesWithoutScreenshots": "Use the company’s own plan and location context. No substitute company images or invented plans."
+  },
+  "desktop": {
+    "viewportWidth": 1440,
+    "companyPagesChecked": 20,
+    "sectionPaddingPx": 32,
+    "featureColumns": 2,
+    "documentOverflow": [],
+    "visualChecks": [
+      "BigCloudy reference and Hostinger feature pairing",
+      "SiteGround one-plan pricing and billing context"
+    ]
+  },
+  "mobile": {
+    "viewportWidth": 320,
+    "companyPagesChecked": 20,
+    "sectionPaddingPx": 24,
+    "featureColumns": 1,
+    "documentOverflow": [],
+    "visualChecks": [
+      "InMotion long heading and stacked hero",
+      "SiteGround readable feature labels and dated source line"
+    ],
+    "featureLabelColumnPercent": 38
+  },
+  "navigation": {
+    "historicalAboutBookmarkOpensDisclosure": true,
+    "bookmarkHeadingBelowStickyHeader": true,
+    "moreDetailsSingleOpen": true,
+    "featureNotesIndependent": true
+  },
+  "validation": {
+    "contentRefresh": "passed",
+    "npmTest": "passed",
+    "seoAudit": "passed",
+    "publicRoutes": 52,
+    "internalLinks": 2642,
+    "checks": [
+      "All 20 compact review structures",
+      "Protected prices, company facts and FAQ copy",
+      "Official logos and screenshot provenance",
+      "Section anchors and initially closed supporting details",
+      "HTTP routes, metadata, sitemap and crawler policy"
+    ]
+  }
+}

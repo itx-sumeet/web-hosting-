@@ -1,0 +1,30 @@
+{
+  "checked": "2026-12-03",
+  "pageCount": 52,
+  "previousPageCount": 40,
+  "note": "Other site work added USA pages and updated shared navigation while source captures were collected. Scope comparison checks the retained review bodies separately.",
+  "bigcloudyUnchanged": true,
+  "bigrockUnchanged": true,
+  "newStaticScreenshots": 21,
+  "providers": [
+    "bluehost",
+    "dreamhost",
+    "godaddy",
+    "hosting",
+    "hostinger",
+    "namecheap",
+    "ultahost"
+  ],
+  "responsiveWidths": [
+    320,
+    390,
+    768,
+    1280,
+    1440
+  ],
+  "browserChecks": 35,
+  "noHorizontalOverflow": true,
+  "allImagesLoaded": true,
+  "staticImageClickUnchanged": true,
+  "testResult": "npm test passed: all 52 pages, 2604 internal links, protected plan facts, static screenshot provenance and HTTP/SEO checks."
+}

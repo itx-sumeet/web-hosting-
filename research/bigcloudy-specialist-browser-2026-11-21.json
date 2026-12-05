@@ -1,0 +1,549 @@
+{
+  "checked": "2026-11-21",
+  "environment": "Local Express preview at http://localhost:3000; browser-rendered DOM and screenshots.",
+  "routes": [
+    "/bigcloudy",
+    "/hosting/forex-vps",
+    "/hosting/seo-vps",
+    "/hosting/n8n-vps",
+    "/hosting/dmca-ignored-vps",
+    "/hosting/magento"
+  ],
+  "widths": [
+    1280,
+    1024,
+    390,
+    320
+  ],
+  "layoutChecks": [
+    {
+      "documentWidth": 1265,
+      "gridColumns": "361.297px 361.297px 361.312px",
+      "h1": "BigCloudyin perspective.",
+      "highlightCards": 6,
+      "openFaq": 1,
+      "priceRows": 0,
+      "route": "/bigcloudy",
+      "tableFrames": [],
+      "title": "BigCloudy Review: Hosting Plans, Features & Pricing",
+      "width": 1280
+    },
+    {
+      "documentWidth": 1265,
+      "gridColumns": null,
+      "h1": "Forex VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/forex-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 1130,
+          "width": 1130
+        }
+      ],
+      "title": "Forex VPS Hosting: MT4/MT5 Plans & Buying Guide",
+      "width": 1280
+    },
+    {
+      "documentWidth": 1265,
+      "gridColumns": null,
+      "h1": "SEO VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/seo-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 1130,
+          "width": 1130
+        }
+      ],
+      "title": "SEO VPS Hosting: Features, Costs & Ranking Limits",
+      "width": 1280
+    },
+    {
+      "documentWidth": 1265,
+      "gridColumns": null,
+      "h1": "n8n VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/n8n-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 1130,
+          "width": 1130
+        }
+      ],
+      "title": "n8n VPS Hosting: Self-Hosting, Plans & Resource Guide",
+      "width": 1280
+    },
+    {
+      "documentWidth": 1265,
+      "gridColumns": null,
+      "h1": "DMCA-ignored VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/dmca-ignored-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 1130,
+          "width": 1130
+        }
+      ],
+      "title": "DMCA-Ignored VPS Hosting: Policies, Plans & Limits",
+      "width": 1280
+    },
+    {
+      "documentWidth": 1265,
+      "gridColumns": null,
+      "h1": "Magento hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 3,
+      "route": "/hosting/magento",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 1130,
+          "width": 1130
+        }
+      ],
+      "title": "Magento Hosting: Plans, Requirements & Backup Checks",
+      "width": 1280
+    },
+    {
+      "documentWidth": 1009,
+      "gridColumns": "439.266px 439.266px",
+      "h1": "BigCloudyin perspective.",
+      "highlightCards": 6,
+      "openFaq": 1,
+      "priceRows": 0,
+      "route": "/bigcloudy",
+      "tableFrames": [],
+      "title": "BigCloudy Review: Hosting Plans, Features & Pricing",
+      "width": 1024
+    },
+    {
+      "documentWidth": 1009,
+      "gridColumns": null,
+      "h1": "Forex VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/forex-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 901,
+          "width": 901
+        }
+      ],
+      "title": "Forex VPS Hosting: MT4/MT5 Plans & Buying Guide",
+      "width": 1024
+    },
+    {
+      "documentWidth": 1009,
+      "gridColumns": null,
+      "h1": "SEO VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/seo-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 901,
+          "width": 901
+        }
+      ],
+      "title": "SEO VPS Hosting: Features, Costs & Ranking Limits",
+      "width": 1024
+    },
+    {
+      "documentWidth": 1009,
+      "gridColumns": null,
+      "h1": "n8n VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/n8n-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 901,
+          "width": 901
+        }
+      ],
+      "title": "n8n VPS Hosting: Self-Hosting, Plans & Resource Guide",
+      "width": 1024
+    },
+    {
+      "documentWidth": 1009,
+      "gridColumns": null,
+      "h1": "DMCA-ignored VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/dmca-ignored-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 901,
+          "width": 901
+        }
+      ],
+      "title": "DMCA-Ignored VPS Hosting: Policies, Plans & Limits",
+      "width": 1024
+    },
+    {
+      "documentWidth": 1009,
+      "gridColumns": null,
+      "h1": "Magento hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 3,
+      "route": "/hosting/magento",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 901,
+          "width": 901
+        }
+      ],
+      "title": "Magento Hosting: Plans, Requirements & Backup Checks",
+      "width": 1024
+    },
+    {
+      "documentWidth": 375,
+      "gridColumns": "328.219px",
+      "h1": "BigCloudyin perspective.",
+      "highlightCards": 6,
+      "openFaq": 1,
+      "priceRows": 0,
+      "route": "/bigcloudy",
+      "tableFrames": [],
+      "title": "BigCloudy Review: Hosting Plans, Features & Pricing",
+      "width": 390
+    },
+    {
+      "documentWidth": 375,
+      "gridColumns": null,
+      "h1": "Forex VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/forex-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 326
+        }
+      ],
+      "title": "Forex VPS Hosting: MT4/MT5 Plans & Buying Guide",
+      "width": 390
+    },
+    {
+      "documentWidth": 375,
+      "gridColumns": null,
+      "h1": "SEO VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/seo-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 326
+        }
+      ],
+      "title": "SEO VPS Hosting: Features, Costs & Ranking Limits",
+      "width": 390
+    },
+    {
+      "documentWidth": 375,
+      "gridColumns": null,
+      "h1": "n8n VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/n8n-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 326
+        }
+      ],
+      "title": "n8n VPS Hosting: Self-Hosting, Plans & Resource Guide",
+      "width": 390
+    },
+    {
+      "documentWidth": 375,
+      "gridColumns": null,
+      "h1": "DMCA-ignored VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/dmca-ignored-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 326
+        }
+      ],
+      "title": "DMCA-Ignored VPS Hosting: Policies, Plans & Limits",
+      "width": 390
+    },
+    {
+      "documentWidth": 375,
+      "gridColumns": null,
+      "h1": "Magento hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 3,
+      "route": "/hosting/magento",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 326
+        }
+      ],
+      "title": "Magento Hosting: Plans, Requirements & Backup Checks",
+      "width": 390
+    },
+    {
+      "documentWidth": 305,
+      "gridColumns": "266.625px",
+      "h1": "BigCloudyin perspective.",
+      "highlightCards": 6,
+      "openFaq": 1,
+      "priceRows": 0,
+      "route": "/bigcloudy",
+      "tableFrames": [],
+      "title": "BigCloudy Review: Hosting Plans, Features & Pricing",
+      "width": 320
+    },
+    {
+      "documentWidth": 305,
+      "gridColumns": null,
+      "h1": "Forex VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/forex-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 265
+        }
+      ],
+      "title": "Forex VPS Hosting: MT4/MT5 Plans & Buying Guide",
+      "width": 320
+    },
+    {
+      "documentWidth": 305,
+      "gridColumns": null,
+      "h1": "SEO VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/seo-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 265
+        }
+      ],
+      "title": "SEO VPS Hosting: Features, Costs & Ranking Limits",
+      "width": 320
+    },
+    {
+      "documentWidth": 305,
+      "gridColumns": null,
+      "h1": "n8n VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/n8n-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 265
+        }
+      ],
+      "title": "n8n VPS Hosting: Self-Hosting, Plans & Resource Guide",
+      "width": 320
+    },
+    {
+      "documentWidth": 305,
+      "gridColumns": null,
+      "h1": "DMCA-ignored VPS hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 4,
+      "route": "/hosting/dmca-ignored-vps",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 265
+        }
+      ],
+      "title": "DMCA-Ignored VPS Hosting: Policies, Plans & Limits",
+      "width": 320
+    },
+    {
+      "documentWidth": 305,
+      "gridColumns": null,
+      "h1": "Magento hosting",
+      "highlightCards": 0,
+      "openFaq": 1,
+      "priceRows": 3,
+      "route": "/hosting/magento",
+      "tableFrames": [
+        {
+          "keyboardFocusable": true,
+          "overflow": "auto",
+          "scrollWidth": 760,
+          "width": 265
+        }
+      ],
+      "title": "Magento Hosting: Plans, Requirements & Backup Checks",
+      "width": 320
+    }
+  ],
+  "searchChecks": [
+    {
+      "query": "forex",
+      "results": [
+        {
+          "href": "/hosting/forex-vps",
+          "text": "Forex VPS hostingService guide"
+        },
+        {
+          "href": "/bigcloudy",
+          "text": "BigCloudy reviewCompany review"
+        }
+      ]
+    },
+    {
+      "query": "SEO VPS",
+      "results": [
+        {
+          "href": "/hosting/seo-vps",
+          "text": "SEO VPS hostingService guide"
+        },
+        {
+          "href": "/bigcloudy",
+          "text": "BigCloudy reviewCompany review"
+        }
+      ]
+    },
+    {
+      "query": "n8n",
+      "results": [
+        {
+          "href": "/hosting/n8n-vps",
+          "text": "n8n VPS hostingService guide"
+        },
+        {
+          "href": "/bigcloudy",
+          "text": "BigCloudy reviewCompany review"
+        },
+        {
+          "href": "/hosting/applications",
+          "text": "Applications and automationService guide"
+        }
+      ]
+    },
+    {
+      "query": "DMCA",
+      "results": [
+        {
+          "href": "/hosting/dmca-ignored-vps",
+          "text": "DMCA-ignored VPS hostingService guide"
+        },
+        {
+          "href": "/bigcloudy",
+          "text": "BigCloudy reviewCompany review"
+        }
+      ]
+    },
+    {
+      "query": "Magento",
+      "results": [
+        {
+          "href": "/hosting/magento",
+          "text": "Magento hostingService guide"
+        },
+        {
+          "href": "/bigcloudy",
+          "text": "BigCloudy reviewCompany review"
+        },
+        {
+          "href": "/hosting/ecommerce",
+          "text": "eCommerce hostingService guide"
+        }
+      ]
+    },
+    {
+      "query": "offshore",
+      "results": [
+        {
+          "href": "/bigcloudy",
+          "text": "BigCloudy reviewCompany review"
+        },
+        {
+          "href": "/hosting/dmca-ignored-vps",
+          "text": "DMCA-ignored VPS hostingService guide"
+        }
+      ]
+    }
+  ],
+  "interactionChecks": {
+    "keyboardSuggestionNavigation": "ArrowDown then Enter opened /hosting/n8n-vps.",
+    "mobileFaq": "Opening the RAM question closed the first answer and kept one FAQ answer open without adding a URL fragment.",
+    "pricingFrames": "All five pricing tables have a labelled, keyboard-focusable scroll region. Narrow layouts contain horizontal scrolling inside that region.",
+    "navigation": "The BigCloudy Specialist products link and the guide Plans and pricing links reached their headings."
+  },
+  "screenshots": [
+    "artifacts/bigcloudy-specialist-products.jpg",
+    "artifacts/bigcloudy-specialist-mobile.jpg",
+    "artifacts/bigcloudy-n8n-plans.jpg",
+    "artifacts/bigcloudy-magento-mobile.jpg"
+  ],
+  "limitations": "No purchase, checkout invoice, deployment, Google indexing or provider performance test was performed."
+}

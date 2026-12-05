@@ -1,0 +1,227 @@
+[
+  {
+    "height": 19510,
+    "scrollWidth": 1265,
+    "sections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 1516
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 1822
+      },
+      {
+        "id": "review-bigcloudy-analysis",
+        "y": 4098
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 4460
+      },
+      {
+        "id": "review-bigcloudy-buying",
+        "y": 5361
+      },
+      {
+        "id": "review-bigcloudy-about",
+        "y": 6038
+      },
+      {
+        "id": "review-bigcloudy-specialists",
+        "y": 6600
+      },
+      {
+        "id": "review-bigcloudy-standouts",
+        "y": 8712
+      },
+      {
+        "id": "review-bigcloudy-products",
+        "y": 9720
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 11376
+      },
+      {
+        "id": "review-bigcloudy-operations",
+        "y": 13465
+      },
+      {
+        "id": "review-bigcloudy-services",
+        "y": 14115
+      },
+      {
+        "id": "review-bigcloudy-fit",
+        "y": 16307
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 16788
+      },
+      {
+        "id": "review-bigcloudy-evidence",
+        "y": 17588
+      },
+      {
+        "id": "review-bigcloudy-guides",
+        "y": 18265
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 18613
+      }
+    ],
+    "width": 1280
+  },
+  {
+    "height": 36958,
+    "scrollWidth": 375,
+    "sections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 2547
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 3208
+      },
+      {
+        "id": "review-bigcloudy-analysis",
+        "y": 7088
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 7810
+      },
+      {
+        "id": "review-bigcloudy-buying",
+        "y": 9748
+      },
+      {
+        "id": "review-bigcloudy-about",
+        "y": 10958
+      },
+      {
+        "id": "review-bigcloudy-specialists",
+        "y": 12113
+      },
+      {
+        "id": "review-bigcloudy-standouts",
+        "y": 17839
+      },
+      {
+        "id": "review-bigcloudy-products",
+        "y": 19941
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 23539
+      },
+      {
+        "id": "review-bigcloudy-operations",
+        "y": 26328
+      },
+      {
+        "id": "review-bigcloudy-services",
+        "y": 27545
+      },
+      {
+        "id": "review-bigcloudy-fit",
+        "y": 31501
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 32428
+      },
+      {
+        "id": "review-bigcloudy-evidence",
+        "y": 33485
+      },
+      {
+        "id": "review-bigcloudy-guides",
+        "y": 34517
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 35296
+      }
+    ],
+    "width": 390
+  },
+  {
+    "height": 41797,
+    "scrollWidth": 305,
+    "sections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 2846
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 3685
+      },
+      {
+        "id": "review-bigcloudy-analysis",
+        "y": 7857
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 8736
+      },
+      {
+        "id": "review-bigcloudy-buying",
+        "y": 10906
+      },
+      {
+        "id": "review-bigcloudy-about",
+        "y": 12290
+      },
+      {
+        "id": "review-bigcloudy-specialists",
+        "y": 13567
+      },
+      {
+        "id": "review-bigcloudy-standouts",
+        "y": 19979
+      },
+      {
+        "id": "review-bigcloudy-products",
+        "y": 22504
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 26467
+      },
+      {
+        "id": "review-bigcloudy-operations",
+        "y": 29595
+      },
+      {
+        "id": "review-bigcloudy-services",
+        "y": 30994
+      },
+      {
+        "id": "review-bigcloudy-fit",
+        "y": 35497
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 36559
+      },
+      {
+        "id": "review-bigcloudy-evidence",
+        "y": 37843
+      },
+      {
+        "id": "review-bigcloudy-guides",
+        "y": 39090
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 39965
+      }
+    ],
+    "width": 320
+  }
+]

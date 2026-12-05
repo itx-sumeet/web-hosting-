@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "scope": "Shared header on all 39 public editorial pages",
+  "behavior": [
+    "Mobile search icon sits between the logo and Menu",
+    "Search bar hidden initially on mobile when JavaScript is available",
+    "Opening search focuses the input and shows existing suggestions",
+    "Close icon, Escape and outside interaction collapse mobile search",
+    "Escape restores focus to the search icon",
+    "Search and mobile menu close each other",
+    "ArrowDown and Enter successfully open the selected SEO VPS guide",
+    "Tablet and desktop retain visible inline search",
+    "16px mobile input avoids the small-font focus zoom trigger",
+    "No-JavaScript markup retains the existing search form"
+  ],
+  "responsive": [
+    {
+      "clientWidth": 305,
+      "controlOverflow": [],
+      "fieldVisible": false,
+      "headerWidth": 305,
+      "iconVisible": true,
+      "width": 320
+    },
+    {
+      "clientWidth": 360,
+      "controlOverflow": [],
+      "fieldVisible": false,
+      "headerWidth": 360,
+      "iconVisible": true,
+      "width": 375
+    },
+    {
+      "clientWidth": 375,
+      "controlOverflow": [],
+      "fieldVisible": false,
+      "headerWidth": 375,
+      "iconVisible": true,
+      "width": 390
+    },
+    {
+      "clientWidth": 745,
+      "controlOverflow": [],
+      "fieldVisible": false,
+      "headerWidth": 745,
+      "iconVisible": true,
+      "width": 760
+    },
+    {
+      "clientWidth": 753,
+      "controlOverflow": [],
+      "fieldVisible": true,
+      "headerWidth": 753,
+      "iconVisible": false,
+      "width": 768
+    },
+    {
+      "clientWidth": 1085,
+      "controlOverflow": [],
+      "fieldVisible": true,
+      "headerWidth": 1085,
+      "iconVisible": false,
+      "width": 1100
+    },
+    {
+      "clientWidth": 1265,
+      "controlOverflow": [],
+      "fieldVisible": true,
+      "headerWidth": 1265,
+      "iconVisible": false,
+      "width": 1280
+    }
+  ],
+  "validation": "npm test passed for all 39 pages",
+  "screenshots": [
+    "artifacts/mobile-search-closed.jpg",
+    "artifacts/mobile-search-open.jpg"
+  ]
+}

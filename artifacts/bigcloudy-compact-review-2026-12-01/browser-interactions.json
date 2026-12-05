@@ -1,0 +1,14 @@
+{
+  "checked": "2026-12-01",
+  "checks": [
+    "Hero screenshot stays visible; plan and feature screenshots start collapsed and expand.",
+    "Four shared-hosting plan cards remain visible at desktop and mobile widths.",
+    "Legacy service section link opens its enclosing disclosure and keeps nested service groups closed.",
+    "Keyboard Enter opens Sources and closes the previous More details item.",
+    "All six specialist products remain available, with price and requirements expandable.",
+    "Phone service catalogue and first nested service group expand without document overflow.",
+    "Phone detailed plan table scrolls inside its frame without document overflow.",
+    "FAQ keyboard Enter opens the selected answer with one answer open."
+  ],
+  "result": "passed"
+}

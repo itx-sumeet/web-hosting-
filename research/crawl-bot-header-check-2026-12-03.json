@@ -1,0 +1,25 @@
+{
+  "scope": "Public requests using crawler user-agent names; these do not originate from crawler-provider IPs.",
+  "results": [
+    {
+      "userAgent": "OAI-SearchBot",
+      "status": 200,
+      "robots": null
+    },
+    {
+      "userAgent": "GPTBot",
+      "status": 200,
+      "robots": null
+    },
+    {
+      "userAgent": "ClaudeBot",
+      "status": 200,
+      "robots": null
+    },
+    {
+      "userAgent": "PerplexityBot",
+      "status": 200,
+      "robots": null
+    }
+  ]
+}

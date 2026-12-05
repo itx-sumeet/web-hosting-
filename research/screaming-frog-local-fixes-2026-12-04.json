@@ -1,0 +1,59 @@
+{
+  "checked": "2026-12-04",
+  "productionEvidence": "research/screaming-frog-live-audit-2026-12-04.json",
+  "production": {
+    "internalUrlsChecked": 161,
+    "externalUrlsChecked": 416,
+    "internal4xx": [
+      {
+        "url": "https://www.topwebhostingreviews101.com/cdn-cgi/l/email-protection",
+        "status": 404,
+        "inlinks": [
+          "https://www.topwebhostingreviews101.com/namecheap",
+          "https://www.topwebhostingreviews101.com/about",
+          "https://www.topwebhostingreviews101.com/hosting/email"
+        ]
+      }
+    ],
+    "externalStatuses": {
+      "200": 295,
+      "403": 121
+    },
+    "canonicalisedComparisonUrls": 22,
+    "missingAltAttributes": 0
+  },
+  "localFixes": {
+    "securityHeaders": {
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Content-Security-Policy": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'"
+    },
+    "httpsHsts": "max-age=63072000",
+    "edgeHeadersBeforeFilesystem": true,
+    "emailExceptionPages": [
+      "/namecheap",
+      "/about",
+      "/hosting/email"
+    ]
+  },
+  "verification": {
+    "npmTest": "passed",
+    "pages": 55,
+    "browser": {
+      "contactLinks": true,
+      "search": true,
+      "faqKeyboard": true,
+      "noBrokenImagesInCheckedGuide": true,
+      "consoleErrors": []
+    }
+  },
+  "disposition": {
+    "decorativeAlt": "22 company logos beside visible names and one decorative background use empty alt intentionally.",
+    "comparisonParameters": "22 functional comparison presets retain /compare as their canonical.",
+    "multipleH2": "Section headings are intentional; one H1 and the heading hierarchy pass the structure audit.",
+    "external4xx": "The requests returned 403 access denials, not 404 missing pages. No citations were removed based only on a crawler access denial.",
+    "externalOutlinks": "Provider and research citations remain visible."
+  },
+  "pending": "Deploy source changes and run a fresh Screaming Frog crawl. The Cloudflare-managed URL can still return 404 directly; the correction prevents source pages from linking to it."
+}

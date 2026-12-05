@@ -1,0 +1,28 @@
+{
+  "name": "reviews",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "content:refresh": "node scripts/refresh-editorial.js",
+    "icons:build": "node scripts/build-favicons.js",
+    "content:review": "node scripts/reader-content-audit.js",
+    "test": "node scripts/verify-editorial.js",
+    "seo:audit": "node scripts/audit-seo.js",
+    "seo:check": "node scripts/audit-seo-structure.js",
+    "seo:live": "node scripts/audit-live-seo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

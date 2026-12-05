@@ -1,0 +1,14 @@
+{
+  "provider": "ultahost",
+  "section": "hero",
+  "source": "https://ultahost.com/shared-hosting",
+  "requested": "https://ultahost.com/shared-hosting",
+  "captureApi": "https://image.thum.io/get/width/1440/crop/1100/noanimate/png/?url=https%3A%2F%2Fultahost.com%2Fshared-hosting",
+  "captured": "2026-12-03",
+  "status": 200,
+  "type": "image/png",
+  "bytes": 10417,
+  "sha256": "20a16e6cee8c5438ceae1bd65fb44ff5dffc50c69c4181bdd63ea8d1159b2fae",
+  "width": 1440,
+  "height": 1320
+}

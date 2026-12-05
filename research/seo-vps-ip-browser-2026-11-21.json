@@ -1,0 +1,101 @@
+{
+  "checked": "2026-11-21",
+  "environment": "Local preview at http://localhost:3000",
+  "layoutChecks": [
+    {
+      "definitionCount": 3,
+      "faqCount": 7,
+      "ipSections": 1,
+      "pageWidth": 1265,
+      "providerQuestions": 5,
+      "route": "/hosting/seo-vps",
+      "seoHighlight": null,
+      "width": 1280
+    },
+    {
+      "definitionCount": 0,
+      "faqCount": 4,
+      "ipSections": 0,
+      "pageWidth": 1265,
+      "providerQuestions": 0,
+      "route": "/bigcloudy",
+      "seoHighlight": "Websites and SEO tools\n\nSEO VPS hosting\n\nA VPS for websites and SEO tools, with advertised C-Class Clean IP and configurable server resources.\n\nAdvertised from\nUS$40/mo\n12 months prepaid\nC-Class Clean IP listed on all four plans\nMultiple dedicated IPv4 ranges advertised\nNVMe tiers, OS choices and control-panel options\n\nBefore you choose\nConfirm IP counts, distinct /24 ranges, dated reputation checks and replacement terms. Fresh allocation does not prove an unused history.\n\nRead the SEO VPS hosting guide\nOfficial product details",
+      "width": 1280
+    },
+    {
+      "definitionCount": 3,
+      "faqCount": 7,
+      "ipSections": 1,
+      "pageWidth": 375,
+      "providerQuestions": 5,
+      "route": "/hosting/seo-vps",
+      "seoHighlight": null,
+      "width": 390
+    },
+    {
+      "definitionCount": 0,
+      "faqCount": 4,
+      "ipSections": 0,
+      "pageWidth": 375,
+      "providerQuestions": 0,
+      "route": "/bigcloudy",
+      "seoHighlight": "Websites and SEO tools\n\nSEO VPS hosting\n\nA VPS for websites and SEO tools, with advertised C-Class Clean IP and configurable server resources.\n\nAdvertised from\nUS$40/mo\n12 months prepaid\nC-Class Clean IP listed on all four plans\nMultiple dedicated IPv4 ranges advertised\nNVMe tiers, OS choices and control-panel options\n\nBefore you choose\nConfirm IP counts, distinct /24 ranges, dated reputation checks and replacement terms. Fresh allocation does not prove an unused history.\n\nRead the SEO VPS hosting guide\nOfficial product details",
+      "width": 390
+    },
+    {
+      "definitionCount": 3,
+      "faqCount": 7,
+      "ipSections": 1,
+      "pageWidth": 305,
+      "providerQuestions": 5,
+      "route": "/hosting/seo-vps",
+      "seoHighlight": null,
+      "width": 320
+    },
+    {
+      "definitionCount": 0,
+      "faqCount": 4,
+      "ipSections": 0,
+      "pageWidth": 305,
+      "providerQuestions": 0,
+      "route": "/bigcloudy",
+      "seoHighlight": "Websites and SEO tools\n\nSEO VPS hosting\n\nA VPS for websites and SEO tools, with advertised C-Class Clean IP and configurable server resources.\n\nAdvertised from\nUS$40/mo\n12 months prepaid\nC-Class Clean IP listed on all four plans\nMultiple dedicated IPv4 ranges advertised\nNVMe tiers, OS choices and control-panel options\n\nBefore you choose\nConfirm IP counts, distinct /24 ranges, dated reputation checks and replacement terms. Fresh allocation does not prove an unused history.\n\nRead the SEO VPS hosting guide\nOfficial product details",
+      "width": 320
+    }
+  ],
+  "searchChecks": [
+    {
+      "query": "Class C IP",
+      "results": [
+        {
+          "href": "/hosting/seo-vps",
+          "text": "SEO VPS hostingService guide"
+        }
+      ]
+    },
+    {
+      "query": "clean IP VPS",
+      "results": [
+        {
+          "href": "/hosting/seo-vps",
+          "text": "SEO VPS hostingService guide"
+        }
+      ]
+    },
+    {
+      "query": "fresh IP hosting",
+      "results": [
+        {
+          "href": "/hosting/seo-vps",
+          "text": "SEO VPS hostingService guide"
+        }
+      ]
+    }
+  ],
+  "faqInteraction": "The clean-versus-fresh FAQ opened alone at 320px and retained the clean page URL.",
+  "sources": "Published primary references linked in the guide; actual customer IP addresses were not tested.",
+  "screenshots": [
+    "artifacts/seo-vps-ip-quality.jpg",
+    "artifacts/seo-vps-ip-quality-mobile.jpg"
+  ]
+}

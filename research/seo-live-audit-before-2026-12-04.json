@@ -1,0 +1,760 @@
+{
+  "origin": "https://www.topwebhostingreviews101.com",
+  "capturedAt": "2026-12-03T13:11:28.227Z",
+  "endpoints": [
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/robots.txt",
+      "title": null,
+      "description": null,
+      "canonical": null,
+      "h1": [],
+      "structuredData": false,
+      "words": 6,
+      "htmlBytes": 84
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/sitemap.xml",
+      "title": null,
+      "description": null,
+      "canonical": null,
+      "h1": [],
+      "structuredData": false,
+      "words": 39,
+      "htmlBytes": 3142
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/",
+      "title": "Web Hosting Reviews, Plans &amp; Features Compared",
+      "description": "Find web hosting that fits your website. Compare 9 companies by plans, prices, storage, backups and support, with clear reviews and simple buying guides.",
+      "canonical": "https://www.topwebhostingreviews101.com/",
+      "h1": [
+        "Web hosting reviews to help you choose."
+      ],
+      "structuredData": true,
+      "words": 4429,
+      "htmlBytes": 174522
+    },
+    {
+      "route": "/top-10-hosting",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/top-10-hosting",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/top-10-web-hosting-providers-in-usa",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/top-10-web-hosting-providers-in-usa",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/reviews",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/reviews",
+      "title": "Web Hosting Company Reviews: Compare 9 Providers",
+      "description": "Read web hosting company reviews in plain English. Compare features, pricing and customer feedback for 9 providers, then find plans that fit your website.",
+      "canonical": "https://www.topwebhostingreviews101.com/reviews",
+      "h1": [
+        "Web hosting reviews made clear"
+      ],
+      "structuredData": true,
+      "words": 2764,
+      "htmlBytes": 134215
+    },
+    {
+      "route": "/hosting-types",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting-types",
+      "title": "Hosting Guides: Find the Right Service for Your Website",
+      "description": "Not sure which hosting you need? Explore 23 plain-English guides to hosting, email, domains and website tools, with links to relevant provider reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting-types",
+      "h1": [
+        "Find the right kind of hosting"
+      ],
+      "structuredData": true,
+      "words": 1212,
+      "htmlBytes": 107015
+    },
+    {
+      "route": "/bigcloudy",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/bigcloudy",
+      "title": "BigCloudy Review: Hosting Plans, Features &amp; Pricing",
+      "description": "BigCloudy hosting review: shared plans, website and email limits, full payments and the backup details to check, plus its other hosting services.",
+      "canonical": "https://www.topwebhostingreviews101.com/bigcloudy",
+      "h1": [
+        "BigCloudy hosting review."
+      ],
+      "structuredData": true,
+      "words": 4454,
+      "htmlBytes": 146057
+    },
+    {
+      "route": "/bigrock",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/bigrock",
+      "title": "BigRock Review: Hosting Options &amp; Buying Guide",
+      "description": "Considering BigRock? Read about its hosting options and the global prices and plan details that need a confirmed quote before you choose.",
+      "canonical": "https://www.topwebhostingreviews101.com/bigrock",
+      "h1": [
+        "BigRock hosting review."
+      ],
+      "structuredData": true,
+      "words": 3277,
+      "htmlBytes": 120719
+    },
+    {
+      "route": "/bluehost",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/bluehost",
+      "title": "Bluehost Review: Hosting Plans, Features &amp; Pricing",
+      "description": "Our Bluehost review explains Starter, Business and eCommerce Essentials, including storage, support, email trials, backups and payment terms.",
+      "canonical": "https://www.topwebhostingreviews101.com/bluehost",
+      "h1": [
+        "Bluehost hosting review."
+      ],
+      "structuredData": true,
+      "words": 4036,
+      "htmlBytes": 144586
+    },
+    {
+      "route": "/dreamhost",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/dreamhost",
+      "title": "DreamHost Review: Hosting Plans, Features &amp; Pricing",
+      "description": "Read our DreamHost review for Launch, Growth and Scale plan details, storage, email terms and backups, with DreamPress and server offers kept separate.",
+      "canonical": "https://www.topwebhostingreviews101.com/dreamhost",
+      "h1": [
+        "DreamHost hosting review."
+      ],
+      "structuredData": true,
+      "words": 3749,
+      "htmlBytes": 136398
+    },
+    {
+      "route": "/godaddy",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/godaddy",
+      "title": "GoDaddy Review: Hosting Plans, Features &amp; Pricing",
+      "description": "Explore GoDaddy Economy, Deluxe and Ultimate in our hosting review. Understand website limits, certificates, backups and costs after the first offer.",
+      "canonical": "https://www.topwebhostingreviews101.com/godaddy",
+      "h1": [
+        "GoDaddy hosting review."
+      ],
+      "structuredData": true,
+      "words": 3753,
+      "htmlBytes": 133928
+    },
+    {
+      "route": "/hosting",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting",
+      "title": "Hosting.com Review: Plans, Features &amp; Pricing",
+      "description": "Read our Hosting.com review for Starter, Pro and Max with Hosting Panel, including website tools, payment terms and backup recovery.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting",
+      "h1": [
+        "Hosting.com hosting review."
+      ],
+      "structuredData": true,
+      "words": 3818,
+      "htmlBytes": 136648
+    },
+    {
+      "route": "/hostinger",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hostinger",
+      "title": "Hostinger Review: Hosting Plans, Features &amp; Pricing",
+      "description": "Our Hostinger review looks at Premium, Unlimited and Cloud Startup, the tools included and the long upfront term behind the advertised prices.",
+      "canonical": "https://www.topwebhostingreviews101.com/hostinger",
+      "h1": [
+        "Hostinger hosting review."
+      ],
+      "structuredData": true,
+      "words": 4121,
+      "htmlBytes": 143756
+    },
+    {
+      "route": "/namecheap",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/namecheap",
+      "title": "Namecheap Review: Shared Hosting Plans &amp; Features",
+      "description": "Read our Namecheap hosting review for the Stellar range. Explore website limits, storage, email, backups and displayed payments before choosing.",
+      "canonical": "https://www.topwebhostingreviews101.com/namecheap",
+      "h1": [
+        "Namecheap hosting review."
+      ],
+      "structuredData": true,
+      "words": 3719,
+      "htmlBytes": 136403
+    },
+    {
+      "route": "/ultahost",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/ultahost",
+      "title": "UltaHost Review: Shared Hosting Plans &amp; Features",
+      "description": "Considering UltaHost shared hosting? Read our review of website allowances, storage, backups and billing details, including terms that need clarification.",
+      "canonical": "https://www.topwebhostingreviews101.com/ultahost",
+      "h1": [
+        "UltaHost hosting review."
+      ],
+      "structuredData": true,
+      "words": 3954,
+      "htmlBytes": 139519
+    },
+    {
+      "route": "/compare",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/compare",
+      "title": "Compare Web Hosting Plans, Prices &amp; Features",
+      "description": "Compare web hosting plans side by side. Check prices, website limits, storage, email and backups, then see the payment terms and costs that need confirmation.",
+      "canonical": "https://www.topwebhostingreviews101.com/compare",
+      "h1": [
+        "Compare hosting plans and features"
+      ],
+      "structuredData": true,
+      "words": 1108,
+      "htmlBytes": 118797
+    },
+    {
+      "route": "/compression",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/compression",
+      "title": "Gzip &amp; Brotli in Hosting Reviews: What to Compare",
+      "description": "Understand compression claims in hosting reviews. Compare evidence by file size, tested plan, CDN path and conditions, using an illustrative sample.",
+      "canonical": "https://www.topwebhostingreviews101.com/compression",
+      "h1": [
+        "Gzip and Brotli in hosting reviews"
+      ],
+      "structuredData": true,
+      "words": 660,
+      "htmlBytes": 78947
+    },
+    {
+      "route": "/how-we-review",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/how-we-review",
+      "title": "How We Research Hosting Providers &amp; Plans",
+      "description": "See how we check hosting prices and features, use outside reviews and show missing facts. Find our sources, dates and the limits of our research.",
+      "canonical": "https://www.topwebhostingreviews101.com/how-we-review",
+      "h1": [
+        "How we check hosting plans and reviews"
+      ],
+      "structuredData": true,
+      "words": 1179,
+      "htmlBytes": 81700
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/about",
+      "title": "About top web hosting reviews. &amp; Contact",
+      "description": "Learn about top web hosting reviews., our hosting comparison approach, contact details and how to report a possible content error.",
+      "canonical": "https://www.topwebhostingreviews101.com/about",
+      "h1": [
+        "About top web hosting reviews."
+      ],
+      "structuredData": true,
+      "words": 417,
+      "htmlBytes": 74578
+    },
+    {
+      "route": "/hosting/vps",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/vps",
+      "title": "VPS Hosting Guide: Plans, Costs &amp; Provider Reviews",
+      "description": "Need more control over your website? Learn what VPS plans include, who manages the server and which costs to check, with links to provider reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/vps",
+      "h1": [
+        "Choosing the right VPS hosting"
+      ],
+      "structuredData": true,
+      "words": 1720,
+      "htmlBytes": 105037
+    },
+    {
+      "route": "/hosting/dedicated",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/dedicated",
+      "title": "Dedicated Hosting Guide: Servers, Support &amp; Costs",
+      "description": "Explore dedicated hosting, from hardware and server locations to maintenance, backups and full costs. Find relevant hosting provider reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/dedicated",
+      "h1": [
+        "Finding the right dedicated server"
+      ],
+      "structuredData": true,
+      "words": 1520,
+      "htmlBytes": 96481
+    },
+    {
+      "route": "/hosting/cpanel",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/cpanel",
+      "title": "cPanel Hosting Guide: Features, Plans &amp; Provider Reviews",
+      "description": "Looking for cPanel hosting? Understand account limits, email, backups and licence costs, then explore the providers that offer it.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/cpanel",
+      "h1": [
+        "What to know about cPanel hosting"
+      ],
+      "structuredData": true,
+      "words": 1713,
+      "htmlBytes": 101137
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/ecommerce",
+      "title": "eCommerce Hosting Guide: Store Features, Support &amp; Costs",
+      "description": "Find hosting for your online store. Learn what to ask about platform support, checkout resources, order backups and costs before choosing a provider.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/ecommerce",
+      "h1": [
+        "Choosing hosting for your online store"
+      ],
+      "structuredData": true,
+      "words": 1531,
+      "htmlBytes": 99145
+    },
+    {
+      "route": "/hosting/shared",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/shared",
+      "title": "Shared Hosting Guide: Plan Limits, Costs &amp; Reviews",
+      "description": "Choosing shared hosting? Understand website limits, storage, email, backups and renewal prices, with links to hosting company reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/shared",
+      "h1": [
+        "Choosing a shared hosting plan"
+      ],
+      "structuredData": true,
+      "words": 1565,
+      "htmlBytes": 99323
+    },
+    {
+      "route": "/hosting/wordpress",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/wordpress",
+      "title": "WordPress Hosting Guide: Features, Costs &amp; Reviews",
+      "description": "Explore WordPress hosting plans, update support, staging and backups. Find out what managed hosting includes and read relevant provider reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/wordpress",
+      "h1": [
+        "Finding the right WordPress hosting"
+      ],
+      "structuredData": true,
+      "words": 1544,
+      "htmlBytes": 103214
+    },
+    {
+      "route": "/hosting/cloud",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/cloud",
+      "title": "Cloud Hosting Guide: Scaling, Billing &amp; Provider Reviews",
+      "description": "Understand cloud hosting before choosing a provider. Learn how plans differ in scaling, management, usage charges and recovery.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/cloud",
+      "h1": [
+        "Making sense of cloud hosting"
+      ],
+      "structuredData": true,
+      "words": 1542,
+      "htmlBytes": 98068
+    },
+    {
+      "route": "/hosting/reseller",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/reseller",
+      "title": "Reseller Hosting Guide: Client Accounts, Support &amp; Costs",
+      "description": "Explore reseller hosting for client websites. Learn about separate accounts, branding, licences, backups and support before choosing a provider.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/reseller",
+      "h1": [
+        "Choosing hosting for your clients"
+      ],
+      "structuredData": true,
+      "words": 1525,
+      "htmlBytes": 99505
+    },
+    {
+      "route": "/hosting/windows",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/windows",
+      "title": "Windows Hosting Guide: Web Plans, VPS Access &amp; Costs",
+      "description": "Find the right Windows hosting for your website or application. Understand software support, VPS access, licences, backups and provider support.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/windows",
+      "h1": [
+        "Which Windows hosting do you need?"
+      ],
+      "structuredData": true,
+      "words": 1534,
+      "htmlBytes": 95672
+    },
+    {
+      "route": "/hosting/applications",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/applications",
+      "title": "App Hosting Guide: Runtimes, Data, Support &amp; Costs",
+      "description": "Choosing hosting for a web app or automation? Check runtime support, saved data, background jobs, deployment limits and costs in our provider guides.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/applications",
+      "h1": [
+        "Finding a home for your web app"
+      ],
+      "structuredData": true,
+      "words": 1620,
+      "htmlBytes": 105589
+    },
+    {
+      "route": "/hosting/gaming",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/gaming",
+      "title": "Game Hosting Guide: Servers, Locations &amp; Provider Reviews",
+      "description": "Find hosting for your multiplayer server. Check game support, resources, server locations, saved-world backups and the help each provider offers.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/gaming",
+      "h1": [
+        "Choosing a host for your game server"
+      ],
+      "structuredData": true,
+      "words": 1336,
+      "htmlBytes": 90645
+    },
+    {
+      "route": "/hosting/email",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/email",
+      "title": "Business Email Guide: Mailboxes, Migration &amp; Costs",
+      "description": "Find email hosting for your business. Learn what to check about mailboxes, storage, shared access, migration and prices after a trial ends.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/email",
+      "h1": [
+        "Choosing email hosting for your business"
+      ],
+      "structuredData": true,
+      "words": 1439,
+      "htmlBytes": 96145
+    },
+    {
+      "route": "/hosting/domains",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/domains",
+      "title": "Domain Provider Guide: Renewals, Transfers &amp; DNS",
+      "description": "Choosing where to register a domain? Understand renewal costs, DNS settings, account access and transfers alongside hosting provider reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/domains",
+      "h1": [
+        "Where should you register your domain?"
+      ],
+      "structuredData": true,
+      "words": 1472,
+      "htmlBytes": 98556
+    },
+    {
+      "route": "/hosting/builders",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/builders",
+      "title": "Website Builder Guide: Features, Costs &amp; Hosting Reviews",
+      "description": "Explore website builders sold by hosting companies. Check publishing features, shop tools, subscriptions and export options before choosing.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/builders",
+      "h1": [
+        "Choosing a website builder"
+      ],
+      "structuredData": true,
+      "words": 1496,
+      "htmlBytes": 98725
+    },
+    {
+      "route": "/hosting/security",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/security",
+      "title": "Website Security Guide: Hosting Features &amp; Extra Costs",
+      "description": "Understand security features in hosting plans. Learn what SSL, filters, scans and cleanup cover, who responds to problems and which services cost extra.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/security",
+      "h1": [
+        "Understanding website security offers"
+      ],
+      "structuredData": true,
+      "words": 1465,
+      "htmlBytes": 99306
+    },
+    {
+      "route": "/hosting/professional",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/professional",
+      "title": "Website Services Guide: Scope, Ownership &amp; Fees",
+      "description": "Looking at design, migration or maintenance from a hosting company? Check the work included, account ownership, ongoing help and full fees.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/professional",
+      "h1": [
+        "Choosing help with your website"
+      ],
+      "structuredData": true,
+      "words": 1531,
+      "htmlBytes": 101915
+    },
+    {
+      "route": "/hosting/storage",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/storage",
+      "title": "Website Backup Guide: Coverage, Restores &amp; Costs",
+      "description": "Find out what hosting backups include. Check saved files and databases, retention, restore access and charges, with links to provider reviews.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/storage",
+      "h1": [
+        "Choosing backups you can rely on"
+      ],
+      "structuredData": true,
+      "words": 1384,
+      "htmlBytes": 93430
+    },
+    {
+      "route": "/hosting/performance",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/performance",
+      "title": "CDN &amp; Performance Guide: Features, Tests &amp; Costs",
+      "description": "Understand CDN and speed tools in hosting plans. Check included features, cache controls, test conditions and extra charges before choosing.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/performance",
+      "h1": [
+        "Making sense of CDN and speed tools"
+      ],
+      "structuredData": true,
+      "words": 1389,
+      "htmlBytes": 95821
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/forex-vps",
+      "title": "Forex VPS Guide: Setup, Connection, Support &amp; Costs",
+      "description": "Read forex VPS offers with the details in mind: terminal support, broker connection tests, server resources, management and billing terms.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/forex-vps",
+      "h1": [
+        "What to look for in a forex VPS"
+      ],
+      "structuredData": true,
+      "words": 1706,
+      "htmlBytes": 96417
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/seo-vps",
+      "title": "SEO VPS Guide: Resources, IP Details &amp; Running Costs",
+      "description": "Understand SEO VPS offers before buying. Check server resources, included tools, IP allocation, licences and management costs behind the label.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/seo-vps",
+      "h1": [
+        "Understanding SEO VPS offers"
+      ],
+      "structuredData": true,
+      "words": 2311,
+      "htmlBytes": 103755
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/n8n-vps",
+      "title": "n8n VPS Guide: Hosting, Maintenance, Backups &amp; Costs",
+      "description": "Choosing a VPS for n8n? Check who maintains it, how workflows and credentials are recovered, resource limits and the full cost of running it.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/n8n-vps",
+      "h1": [
+        "Choosing a VPS for n8n"
+      ],
+      "structuredData": true,
+      "words": 1745,
+      "htmlBytes": 98167
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/dmca-ignored-vps",
+      "title": "DMCA-Ignored VPS Guide: Policies, Hosting Terms &amp; Costs",
+      "description": "Understand DMCA-ignored VPS advertising. Read written policies, provider details, complaint procedures and ordinary server terms before choosing.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/dmca-ignored-vps",
+      "h1": [
+        "Reading DMCA-ignored VPS offers"
+      ],
+      "structuredData": true,
+      "words": 1708,
+      "htmlBytes": 96155
+    },
+    {
+      "route": "/hosting/magento",
+      "status": 200,
+      "url": "https://www.topwebhostingreviews101.com/hosting/magento",
+      "title": "Magento Hosting Guide: Compatibility, Support &amp; Costs",
+      "description": "Find hosting for your Magento store. Check supported releases, server resources, search, maintenance, staging and recovery before choosing a plan.",
+      "canonical": "https://www.topwebhostingreviews101.com/hosting/magento",
+      "h1": [
+        "Finding hosting for your Magento store"
+      ],
+      "structuredData": true,
+      "words": 1700,
+      "htmlBytes": 96710
+    },
+    {
+      "route": "/siteground",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/siteground",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/inmotion-hosting",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/inmotion-hosting",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/hostgator",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hostgator",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/wp-engine",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/wp-engine",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/greengeeks",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/greengeeks",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/kinsta",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/kinsta",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/scalahosting",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/scalahosting",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/liquid-web",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/liquid-web",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/cloudways",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/cloudways",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/hostwinds",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/hostwinds",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    },
+    {
+      "route": "/ionos",
+      "status": 404,
+      "url": "https://www.topwebhostingreviews101.com/ionos",
+      "title": "Page not found",
+      "description": null,
+      "canonical": null,
+      "h1": [
+        "Page not found"
+      ],
+      "structuredData": false,
+      "words": 9,
+      "htmlBytes": 211
+    }
+  ]
+}

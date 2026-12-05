@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "route": "/bigcloudy",
+  "status": "implemented locally; not deployed",
+  "revises": ["bigcloudy-official-screenshots-2026-12-01.json", "bigcloudy-visible-images-2026-12-01.json"],
+  "request": "Remove the regional website captures with dollar prices and all image enlargement actions.",
+  "changes": [
+    "Removed all three regional screenshots from the rendered review.",
+    "Replaced the hero with BigCloudy's panel demonstration, labelled as sample data with plan-dependent availability.",
+    "Replaced the plan screenshot with original cPanel product artwork, without prices in the image.",
+    "Replaced the feature screenshot with website-builder, backup, NVMe and CDN product illustrations.",
+    "Kept the visible side-by-side sections on desktop and stacked sections on mobile.",
+    "Removed clickable image wrappers, full-size links, browser-style frames and enlargement indicators.",
+    "Removed the regional-source exception from the website verification rules and added static-image checks."
+  ],
+  "provenance": {
+    "currentArtwork": "Six original assets returned HTTP 200 directly from www.bigcloudy.com with hashes matching the saved local files.",
+    "sourceChecks": "artifacts/bigcloudy-global-images-2026-12-01/source-checks.json",
+    "regionalPage": "The global homepage redirected to bigcloudy.in during source checking; no screenshot of that destination is used.",
+    "data": "data/bigcloudy-images.json"
+  },
+  "verification": {
+    "npmTest": "passed; all 39 routes, 2188 internal links, protected facts and SEO checks",
+    "viewportWidths": [1280, 768, 390, 320],
+    "browser": "Six images loaded across three visible sections, no linked images or enlargement controls, no regional screenshot labels and no horizontal document overflow.",
+    "clickChecks": "Hero, plan and backup images retained their size, kept the same URL and opened no dialog or new tab. The backup image was also checked on a phone viewport.",
+    "pricing": "Existing checked global plan facts, amounts and billing terms were preserved; regional captures were removed.",
+    "artifacts": "artifacts/bigcloudy-global-images-2026-12-01/"
+  }
+}

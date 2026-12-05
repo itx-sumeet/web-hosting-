@@ -1,0 +1,4548 @@
+{
+  "checked": "2026-11-21",
+  "environment": "Local preview at http://localhost:3000",
+  "directoryChecks": [
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 1599,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 1467,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 1599,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 1467,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 1599,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 1467,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 2321,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 2153,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 2321,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 2153,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 2321,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 2153,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/",
+      "status": "Showing 6 of 10 companies",
+      "width": 1280
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 1620,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 1467,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 1620,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 1467,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 1620,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 1467,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 2332,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2178,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 2332,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 2178,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 2332,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 2178,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 3078,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 2925,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 3078,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 2925,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 3078,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 2925,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 3785,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 3631,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/",
+      "status": "10 companies with WordPress offers",
+      "width": 1280
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 1649,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 1495,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 1649,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 1495,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 1649,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 1495,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 2390,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 2236,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 2390,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 2236,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 2390,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 2236,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 3143,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 2990,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 3143,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 2990,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 3143,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 2990,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 3815,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 3661,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/",
+      "status": "10 companies with VPS offers",
+      "width": 1280
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 1649,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 1495,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 1649,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 1495,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 1649,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 1495,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 2447,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2293,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 2447,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 2293,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 2447,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 2293,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/",
+      "status": "6 companies with WooCommerce offers",
+      "width": 1280
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 1321,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 1189,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 1321,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 1189,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 1321,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 1189,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 2044,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 1876,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 2044,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 1876,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 2044,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 1876,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/reviews",
+      "status": "Showing 6 of 10 companies",
+      "width": 1280
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 1343,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 1189,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 1343,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 1189,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 1343,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 1189,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 2055,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 1901,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 2055,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 1901,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 2055,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 1901,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 2801,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 2647,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 2801,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 2647,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 2801,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 2647,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 3507,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 3353,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/reviews",
+      "status": "10 companies with WordPress offers",
+      "width": 1280
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 1372,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 1218,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 1372,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 1218,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 1372,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 1218,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 2112,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 1958,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 2112,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 1958,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 2112,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 1958,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 2866,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 2712,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 2866,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 2712,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 2866,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 2712,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 3538,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 3384,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/reviews",
+      "status": "10 companies with VPS offers",
+      "width": 1280
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 1372,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 1218,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 1372,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 1218,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 1372,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 1218,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 2169,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2015,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 2169,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 2015,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 2169,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 2015,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 1265,
+      "route": "/reviews",
+      "status": "6 companies with WooCommerce offers",
+      "width": 1280
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 1970,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 1838,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 1970,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 1838,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 2679,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 2547,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 2679,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 2547,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 3453,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 3285,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 3453,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 3285,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/",
+      "status": "Showing 6 of 10 companies",
+      "width": 768
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 2021,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 1867,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 2021,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 1867,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 2783,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 2608,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 2783,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2608,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 3579,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 3426,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 3579,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 3426,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 4286,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 4132,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 4286,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 4132,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 5013,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 4859,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 5013,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 4859,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/",
+      "status": "10 companies with WordPress offers",
+      "width": 768
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 2021,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 1867,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 2021,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 1867,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 2761,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 2608,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 2761,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 2608,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 3515,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 3361,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 3515,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 3361,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 4221,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 4067,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 4221,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 4067,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 4893,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 4739,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 4893,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 4739,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/",
+      "status": "10 companies with VPS offers",
+      "width": 768
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 2021,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 1867,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 2021,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 1867,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 2910,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 2735,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 2910,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2735,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 3799,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 3624,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 3799,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 3624,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/",
+      "status": "6 companies with WooCommerce offers",
+      "width": 768
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 1635,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 1503,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 1635,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 1503,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 2344,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 2212,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 2344,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 2212,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 3118,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 2950,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 3118,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 2950,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/reviews",
+      "status": "Showing 6 of 10 companies",
+      "width": 768
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 1686,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 1532,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 1686,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 1532,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 2448,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 2272,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 2448,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2272,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 3244,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 3091,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 3244,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 3091,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 3951,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 3797,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 3951,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 3797,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 4678,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 4524,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 4678,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 4524,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/reviews",
+      "status": "10 companies with WordPress offers",
+      "width": 768
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 1686,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 1532,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 1686,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 1532,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 2426,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 2272,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 2426,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 2272,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 3180,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 3026,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 3180,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 3026,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 3886,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 3732,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 3886,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 3732,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 4558,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 4404,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 4558,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 4404,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/reviews",
+      "status": "10 companies with VPS offers",
+      "width": 768
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 1686,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 1532,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 1686,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 1532,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 2575,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 2400,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 2575,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 2400,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 3464,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 3289,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 3464,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 3289,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 753,
+      "route": "/reviews",
+      "status": "6 companies with WooCommerce offers",
+      "width": 768
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 2336,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 2171,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 3070,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 2905,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 3759,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 3594,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 4493,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 4328,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 5182,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 5017,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 5928,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 5728,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/",
+      "status": "Showing 6 of 10 companies",
+      "width": 390
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 2301,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 2171,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 2969,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 2817,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 3628,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 3498,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 4373,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 4199,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 5050,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 4897,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 5696,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 5565,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 6363,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 6211,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 6915,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 6784,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 7604,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 7452,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 8237,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 8085,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/",
+      "status": "10 companies with WordPress offers",
+      "width": 390
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 2301,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 2171,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 2969,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 2817,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 3671,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 3519,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 4356,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 4225,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 5032,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 4879,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 5643,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 5513,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 6290,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 6137,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 6841,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 6710,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 7500,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 7347,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 8133,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 7981,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/",
+      "status": "10 companies with VPS offers",
+      "width": 390
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 2348,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 2196,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 3105,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 2974,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 3905,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 3753,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 4670,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 4496,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 5517,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 5343,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 6364,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 6190,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/",
+      "status": "6 companies with WooCommerce offers",
+      "width": 390
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 2047,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 1882,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 2781,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 2616,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 3470,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 3305,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 4204,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 4038,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 4893,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 4728,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 5639,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 5439,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/reviews",
+      "status": "Showing 6 of 10 companies",
+      "width": 390
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 2012,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 1882,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 2680,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 2528,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 3339,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 3208,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 4084,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 3910,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 4760,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 4608,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 5407,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 5276,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 6074,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 5922,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 6626,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 6495,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 7315,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 7162,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 7948,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 7796,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/reviews",
+      "status": "10 companies with WordPress offers",
+      "width": 390
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 2012,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 1882,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 2680,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 2528,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 3382,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 3230,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 4066,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 3936,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 4743,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 4590,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 5354,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 5224,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 6001,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 5848,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 6552,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 6421,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 7210,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 7058,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 7844,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 7691,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/reviews",
+      "status": "10 companies with VPS offers",
+      "width": 390
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 2059,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 1907,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 2816,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 2685,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 3616,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 3464,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 4381,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 4207,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 5228,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 5054,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 6075,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 5901,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 375,
+      "route": "/reviews",
+      "status": "6 companies with WooCommerce offers",
+      "width": 390
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 2384,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 2219,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 3263,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 3098,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 4164,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 3977,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 5018,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 4852,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 5897,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 5731,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 6810,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 6610,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/",
+      "status": "Showing 6 of 10 companies",
+      "width": 320
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 2375,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 2244,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 3142,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 2990,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 3923,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 3771,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 4768,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 4572,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 5522,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 5369,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 6289,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 6137,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 7056,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 6904,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 7730,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 7599,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 8519,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 8345,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 9252,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 9099,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/",
+      "status": "10 companies with WordPress offers",
+      "width": 320
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 2375,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 2244,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 3142,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 2990,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 3943,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 3791,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 4702,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 4571,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 5452,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 5279,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 6142,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 6011,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 6888,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 6735,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 7562,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 7431,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 8317,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 8165,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 9051,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 8898,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/",
+      "status": "10 companies with VPS offers",
+      "width": 320
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 2418,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 2244,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 3343,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 3191,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 4290,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 4117,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 5225,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 5029,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 6197,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 6023,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 7148,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 6974,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/",
+      "status": "6 companies with WooCommerce offers",
+      "width": 320
+    },
+    {
+      "active": "all",
+      "cards": [
+        {
+          "features": [
+            "Web, WordPress, cloud and VPS hosting",
+            "AI website-building and app products",
+            "SSD and NVMe depend on the tier",
+            "Weekly or daily backups by plan",
+            "CDN included on Unlimited and Cloud Startup"
+          ],
+          "featuresTop": 2136,
+          "id": "hostinger",
+          "price": "US$1.99–US$7.99/month",
+          "priceTop": 1970,
+          "term": "48-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared, WordPress and reseller hosting",
+            "VPS and dedicated server options",
+            "LiteSpeed on the shared range",
+            "20–120 GB NVMe on global shared tiers",
+            "Website builder and migration service"
+          ],
+          "featuresTop": 3015,
+          "id": "bigcloudy",
+          "price": "US$1.79–US$3.29/month",
+          "priceTop": 2849,
+          "term": "36-month advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Web hosting and managed WordPress tools",
+            "WooCommerce and commerce features",
+            "Cloud, agency and server offerings",
+            "NVMe storage and CDN on web tiers",
+            "Chat support; phone on higher tiers"
+          ],
+          "featuresTop": 3915,
+          "id": "bluehost",
+          "price": "US$4.24–US$15.99/month",
+          "priceTop": 3728,
+          "term": "12-month advertised offers · taxes extra",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Launch, Growth and Scale web hosting",
+            "DreamPress managed WordPress",
+            "Managed and self-managed VPS",
+            "Dedicated servers and website tools",
+            "Daily backups on web-hosting tiers"
+          ],
+          "featuresTop": 4769,
+          "id": "dreamhost",
+          "price": "US$2.89–US$9.99/month",
+          "priceTop": 4604,
+          "term": "First-year advertised offers",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Starter, Pro and Max shared hosting",
+            "Cloud servers and dedicated hardware",
+            "Hosting Panel; separate cPanel offers",
+            "Managed migration, SSL and daily backups",
+            "Staging and Node.js listed on Pro"
+          ],
+          "featuresTop": 5648,
+          "id": "hosting",
+          "price": "US$1.49–US$5.99/month",
+          "priceTop": 5483,
+          "term": "One-year promotional cards",
+          "views": [
+            "all"
+          ]
+        },
+        {
+          "features": [
+            "Shared hosting and EasyWP WordPress",
+            "Reseller, VPS and dedicated servers",
+            "cPanel and website-building tools",
+            "Mailboxes included on shared tiers",
+            "AutoBackup on Stellar Plus and Business"
+          ],
+          "featuresTop": 6562,
+          "id": "namecheap",
+          "price": "US$2.28–US$4.98/month advertised",
+          "priceTop": 6362,
+          "term": "12-month US data-centre offers",
+          "views": [
+            "all"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/reviews",
+      "status": "Showing 6 of 10 companies",
+      "width": 320
+    },
+    {
+      "active": "wordpress",
+      "cards": [
+        {
+          "features": [
+            "3 websites",
+            "20 GB SSD",
+            "weekly backups"
+          ],
+          "featuresTop": 2126,
+          "id": "hostinger",
+          "price": "US$1.99/mo",
+          "priceTop": 1996,
+          "term": "48 months; US$95.52 upfront",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "20 GB NVMe",
+            "1 mailbox",
+            "LiteSpeed and Cloudflare listed"
+          ],
+          "featuresTop": 2893,
+          "id": "bigcloudy",
+          "price": "US$1.79/mo",
+          "priceTop": 2741,
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 websites",
+            "10 GB NVMe",
+            "Managed WordPress updates",
+            "staging"
+          ],
+          "featuresTop": 3674,
+          "id": "bluehost",
+          "price": "US$3.99/mo",
+          "priceTop": 3522,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "1 website",
+            "15 GB NVMe",
+            "Staging",
+            "Bunny CDN",
+            "daily backups"
+          ],
+          "featuresTop": 4519,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 4324,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging",
+            "daily backups kept for 14 days"
+          ],
+          "featuresTop": 5273,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 5121,
+          "term": "Monthly/yearly options; exact rate not readable",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup",
+            "CDN and SSL"
+          ],
+          "featuresTop": 6040,
+          "id": "namecheap",
+          "price": "US$1.48/mo",
+          "priceTop": 5888,
+          "term": "Yearly; US$17.76 first payment",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm update responsibilities",
+            "Confirm staging and recovery tools"
+          ],
+          "featuresTop": 6808,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 6655,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates",
+            "daily backups"
+          ],
+          "featuresTop": 7482,
+          "id": "godaddy",
+          "price": "US$6.99/mo",
+          "priceTop": 7351,
+          "term": "First 12 months",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "featuresTop": 8270,
+          "id": "ultahost",
+          "price": "US$2.57/mo",
+          "priceTop": 8097,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "wordpress"
+          ]
+        },
+        {
+          "features": [
+            "Confirm WordPress website and storage limits",
+            "Confirm updates, backups and restore tools"
+          ],
+          "featuresTop": 9003,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 8851,
+          "term": "Request the global plan, billing term and full invoice",
+          "views": [
+            "wordpress"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/reviews",
+      "status": "10 companies with WordPress offers",
+      "width": 320
+    },
+    {
+      "active": "vps",
+      "cards": [
+        {
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe",
+            "4 TB transfer"
+          ],
+          "featuresTop": 2126,
+          "id": "hostinger",
+          "price": "US$6.49/mo",
+          "priceTop": 1996,
+          "term": "24 months; US$155.76 upfront",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB RAM",
+            "50 GB NVMe",
+            "root access listed"
+          ],
+          "featuresTop": 2893,
+          "id": "bigcloudy",
+          "price": "US$5.99/mo",
+          "priceTop": 2741,
+          "term": "12 months prepaid; confirm panel and management charges",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 vCPU",
+            "2 GB DDR5 RAM",
+            "50 GB NVMe",
+            "root access"
+          ],
+          "featuresTop": 3695,
+          "id": "bluehost",
+          "price": "US$4.49/mo",
+          "priceTop": 3543,
+          "term": "24 months; advertised initial total US$107.76; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "2 cores",
+            "2 GB RAM",
+            "60 GB NVMe",
+            "Daily backups",
+            "email included"
+          ],
+          "featuresTop": 4453,
+          "id": "dreamhost",
+          "price": "US$10.00/mo",
+          "priceTop": 4323,
+          "term": "First 36 months; taxes extra",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "featuresTop": 5204,
+          "id": "hosting",
+          "price": "US$6.49/mo",
+          "priceTop": 5030,
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD",
+            "1000 GB bandwidth"
+          ],
+          "featuresTop": 5894,
+          "id": "namecheap",
+          "price": "US$3.88/mo",
+          "priceTop": 5763,
+          "term": "Yearly; US$46.56 first payment",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm OS, resources and licences",
+            "Confirm the management agreement"
+          ],
+          "featuresTop": 6639,
+          "id": "milesweb",
+          "price": "Quote required",
+          "priceTop": 6487,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "featuresTop": 7313,
+          "id": "godaddy",
+          "price": "US$8.99/mo",
+          "priceTop": 7183,
+          "term": "First 36 months",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "featuresTop": 8069,
+          "id": "ultahost",
+          "price": "US$4.69/mo",
+          "priceTop": 7916,
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "views": [
+            "vps"
+          ]
+        },
+        {
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "featuresTop": 8802,
+          "id": "bigrock",
+          "price": "Quote required",
+          "priceTop": 8650,
+          "term": "Global billing term and full invoice need confirmation",
+          "views": [
+            "vps"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/reviews",
+      "status": "10 companies with VPS offers",
+      "width": 320
+    },
+    {
+      "active": "woocommerce",
+      "cards": [
+        {
+          "features": [
+            "50 GB NVMe on the Unlimited card",
+            "Daily backups and restore tools",
+            "CDN included",
+            "One-click WooCommerce installation",
+            "Automatic updates and vulnerability scanning"
+          ],
+          "featuresTop": 2170,
+          "id": "hostinger",
+          "price": "US$2.79/mo",
+          "priceTop": 1996,
+          "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 email accounts",
+            "Managed WooCommerce and one-click installer",
+            "LiteSpeed and Cloudflare CDN",
+            "SSL and Storefront theme support listed"
+          ],
+          "featuresTop": 3095,
+          "id": "bigcloudy",
+          "price": "US$3.47/mo",
+          "priceTop": 2943,
+          "term": "36 months prepaid",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "Subscriptions and recurring payments",
+            "Memberships and gated content",
+            "Courses and digital downloads",
+            "Secure checkout and payment tools",
+            "Commerce tools pre-installed; built-in SEO tools"
+          ],
+          "featuresTop": 4042,
+          "id": "bluehost",
+          "price": "US$14.99/mo",
+          "priceTop": 3868,
+          "term": "36-month advertised term; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "WooCommerce setup through the WordPress installer",
+            "DreamPress 1: 1 website; 15 GB NVMe",
+            "Staging environment",
+            "Bunny CDN and daily backups",
+            "Third-party themes and extensions supported"
+          ],
+          "featuresTop": 4977,
+          "id": "dreamhost",
+          "price": "US$14.99/mo",
+          "priceTop": 4781,
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging, WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "featuresTop": 5949,
+          "id": "hosting",
+          "price": "Quote required",
+          "priceTop": 5775,
+          "term": "Monthly or yearly options; current price requires confirmation",
+          "views": [
+            "woocommerce"
+          ]
+        },
+        {
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "featuresTop": 6900,
+          "id": "ultahost",
+          "price": "US$4.39/mo",
+          "priceTop": 6726,
+          "term": "Monthly card; advertised renewal US$4.39/month",
+          "views": [
+            "woocommerce"
+          ]
+        }
+      ],
+      "pageWidth": 305,
+      "route": "/reviews",
+      "status": "6 companies with WooCommerce offers",
+      "width": 320
+    }
+  ],
+  "comparisonChecks": [
+    {
+      "heading": "Compare WordPress hosting offers",
+      "pageWidth": 1265,
+      "prices": [
+        "US$1.99/mo",
+        "US$1.79/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 1130,
+        "width": 1130
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=wordpress",
+      "width": 1280
+    },
+    {
+      "heading": "Compare VPS hosting offers",
+      "pageWidth": 1265,
+      "prices": [
+        "US$6.49/mo",
+        "US$5.99/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 1130,
+        "width": 1130
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=vps",
+      "width": 1280
+    },
+    {
+      "heading": "Compare WooCommerce hosting offers",
+      "pageWidth": 1265,
+      "prices": [
+        "US$2.79/mo",
+        "US$3.47/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 1130,
+        "width": 1130
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=woocommerce",
+      "width": 1280
+    },
+    {
+      "heading": "Compare hosting plans and features",
+      "pageWidth": 1265,
+      "prices": [
+        "US$1.99/mo",
+        "US$1.79/mo"
+      ],
+      "productVisible": false,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 0,
+        "width": 0
+      },
+      "standardVisible": 5,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy",
+      "width": 1280
+    },
+    {
+      "heading": "Compare WordPress hosting offers",
+      "pageWidth": 375,
+      "prices": [
+        "US$1.99/mo",
+        "US$1.79/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 680,
+        "width": 326
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=wordpress",
+      "width": 390
+    },
+    {
+      "heading": "Compare VPS hosting offers",
+      "pageWidth": 375,
+      "prices": [
+        "US$6.49/mo",
+        "US$5.99/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 680,
+        "width": 326
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=vps",
+      "width": 390
+    },
+    {
+      "heading": "Compare WooCommerce hosting offers",
+      "pageWidth": 375,
+      "prices": [
+        "US$2.79/mo",
+        "US$3.47/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 680,
+        "width": 326
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=woocommerce",
+      "width": 390
+    },
+    {
+      "heading": "Compare hosting plans and features",
+      "pageWidth": 375,
+      "prices": [
+        "US$1.99/mo",
+        "US$1.79/mo"
+      ],
+      "productVisible": false,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 0,
+        "width": 0
+      },
+      "standardVisible": 5,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy",
+      "width": 390
+    },
+    {
+      "heading": "Compare WordPress hosting offers",
+      "pageWidth": 305,
+      "prices": [
+        "US$1.99/mo",
+        "US$1.79/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 680,
+        "width": 265
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=wordpress",
+      "width": 320
+    },
+    {
+      "heading": "Compare VPS hosting offers",
+      "pageWidth": 305,
+      "prices": [
+        "US$6.49/mo",
+        "US$5.99/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 680,
+        "width": 265
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=vps",
+      "width": 320
+    },
+    {
+      "heading": "Compare WooCommerce hosting offers",
+      "pageWidth": 305,
+      "prices": [
+        "US$2.79/mo",
+        "US$3.47/mo"
+      ],
+      "productVisible": true,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 680,
+        "width": 265
+      },
+      "standardVisible": 0,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy&type=woocommerce",
+      "width": 320
+    },
+    {
+      "heading": "Compare hosting plans and features",
+      "pageWidth": 305,
+      "prices": [
+        "US$1.99/mo",
+        "US$1.79/mo"
+      ],
+      "productVisible": false,
+      "scrollFrame": {
+        "keyboardFocusable": true,
+        "scrollWidth": 0,
+        "width": 0
+      },
+      "standardVisible": 5,
+      "url": "http://localhost:3000/compare?first=hostinger&second=bigcloudy",
+      "width": 320
+    }
+  ],
+  "interactions": [
+    "Each filter revealed exactly one matching product panel per visible company.",
+    "An unmatched company search showed an empty state; clearing it restored the directory.",
+    "Searching Hostinger and changing WooCommerce to WordPress changed its price from US$2.79/mo to US$1.99/mo.",
+    "Explore all 10 companies revealed all ten cards.",
+    "Switching a Namecheap/Bluehost VPS selection to WooCommerce removed the unavailable Namecheap selection and disabled comparison until another company was chosen.",
+    "The Compare selected button carried VPS and WooCommerce types into /compare and showed the matching products.",
+    "Choosing Hosting.com in a WooCommerce comparison displayed Quote required and its actual WooCommerce features.",
+    "The comparison hero link targeted the visible product comparison section.",
+    "The compare control wrapped cleanly beneath company identity at 320px."
+  ],
+  "screenshots": [
+    "artifacts/directory-woocommerce.jpg",
+    "artifacts/directory-products-mobile.jpg"
+  ],
+  "consoleErrors": []
+}

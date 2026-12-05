@@ -1,0 +1,147 @@
+{
+  "checked": "2026-12-03",
+  "scope": "Official company artwork with original colors and proportions; India additions checked 4 December 2026.",
+  "companies": {
+    "siteground": {
+      "file": "/logo/official/siteground.png",
+      "width": 180,
+      "height": 180,
+      "shape": "square",
+      "sourcePage": "https://www.siteground.com/",
+      "sourceAsset": "https://www.siteground.com/img/apple-touch-icon.png",
+      "checked": "2026-12-03",
+      "sha256": "da8fdb285b913a2b5ace020caeecce0d06ba6572011f5dd87bdabc082c4de81b"
+    },
+    "wp-engine": {
+      "file": "/logo/official/wp-engine.png",
+      "width": 192,
+      "height": 192,
+      "shape": "square",
+      "sourcePage": "https://wpengine.com/",
+      "sourceAsset": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+      "checked": "2026-12-03",
+      "sha256": "d9ead2c7f1d35db4731e4284772ca035751cd429f8e3e2bae5b5efcafba4f3ec"
+    },
+    "greengeeks": {
+      "file": "/logo/official/greengeeks.svg",
+      "width": 32.318,
+      "height": 35.7241,
+      "shape": "square",
+      "sourcePage": "https://www.greengeeks.com/",
+      "sourceAsset": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+      "checked": "2026-12-03",
+      "sha256": "a272a0cdcb62de77618d3123d2caad5336a1c56b1177b689faad870f61bb949b"
+    },
+    "kinsta": {
+      "file": "/logo/official/kinsta.png",
+      "width": 192,
+      "height": 192,
+      "shape": "square",
+      "sourcePage": "https://kinsta.com/",
+      "sourceAsset": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+      "checked": "2026-12-03",
+      "sha256": "fff2d2ef0c02b9ddeba141204258ab787b029d5b1b4af564546ab3415698389c"
+    },
+    "scalahosting": {
+      "file": "/logo/official/scalahosting.png",
+      "width": 192,
+      "height": 192,
+      "shape": "square",
+      "sourcePage": "https://www.scalahosting.com/",
+      "sourceAsset": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+      "checked": "2026-12-03",
+      "sha256": "a543b07cb86a98d6caabdf348bdf7d8d46ba460a6924db8d9dbde42aceeb6cd4"
+    },
+    "hostwinds": {
+      "file": "/logo/official/hostwinds.png",
+      "width": 180,
+      "height": 180,
+      "shape": "square",
+      "sourcePage": "https://www.hostwinds.com/",
+      "sourceAsset": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+      "checked": "2026-12-03",
+      "sha256": "36a431b343b376f05f053df2696530421a871a87667ce273a5ae3160e70236f1"
+    },
+    "ionos": {
+      "file": "/logo/official/ionos.svg",
+      "width": 32,
+      "height": 32,
+      "shape": "square",
+      "sourcePage": "https://www.ionos.com/",
+      "sourceAsset": "https://www.ionos.com/favicon.svg",
+      "checked": "2026-12-03",
+      "sha256": "97da294e25287b9ae1b8a598e6469f07c5ee5795c5330d144d9563e6a596ea56"
+    },
+    "inmotion-hosting": {
+      "file": "/logo/official/inmotion-hosting.webp",
+      "width": 300,
+      "height": 82,
+      "shape": "wide",
+      "sourcePage": "https://www.inmotionhosting.com/press",
+      "sourceAsset": "https://www.inmotionhosting.com/wp-content/uploads/2022/07/imh-logo-all-colors-300x82.png",
+      "checked": "2026-12-03",
+      "sha256": "7123dc3925b794e523e5d3106ed000a30ad308aa03a722a88b8782c783e13f88"
+    },
+    "cloudways": {
+      "file": "/logo/official/cloudways.svg",
+      "width": 93,
+      "height": 51,
+      "shape": "wide",
+      "sourcePage": "https://www.cloudways.com/en/media-kit.php",
+      "sourceAsset": "https://www.cloudways.com/wp-content/uploads/2022/11/cw-logo-without-text-blue.svg",
+      "checked": "2026-12-03",
+      "sha256": "9f9ff0e81791b41084eee71482bef9c65dd4f9d5ce5bb1896aa515545c3b07ca"
+    },
+    "bigrock": {
+      "file": "/logo/official/bigrock.svg",
+      "width": 246,
+      "height": 43,
+      "shape": "wide",
+      "sourcePage": "https://www.bigrock.com/",
+      "sourceAsset": "https://www.bigrock.in/_next/image?url=https%3A%2F%2Fassets.bigrock.in%2Fui%2Fresellerdata%2F240000_269999%2F247133%2Fassets.bigrock.in%2Fbigrock%2Fthemes%2FClassicBlue-MyTheme%2Fimages%2FmyUploadedImages%2Fphx_br_logo.svg&w=256&q=75",
+      "checked": "2026-12-03",
+      "sha256": "d3f08e0f6290c5a39388bc8998ab816171f3bbeee4a503d71dea766c6225db28"
+    },
+    "liquid-web": {
+      "file": "/logo/official/liquid-web.svg",
+      "width": 1376,
+      "height": 300,
+      "shape": "wide",
+      "sourcePage": "https://www.liquidweb.com/",
+      "sourceAsset": "https://res.cloudinary.com/lwcom/images/f_svg,q_auto/fl_sanitize/v1776857540/prod/lw-logotype/lw-logotype.svg?_i=AA",
+      "checked": "2026-12-03",
+      "sha256": "851bee947f4bb2fef157f3d9ea9502fe5a9d2a531efd00ed5aa5f97659feb76e"
+    },
+    "hostgator": {
+      "file": "/logo/official/hostgator.svg",
+      "width": 29,
+      "height": 39,
+      "shape": "square",
+      "sourcePage": "https://www.hostgator.com/web-hosting",
+      "sourceAsset": "https://www.hostgator.com/web-hosting",
+      "checked": "2026-12-03",
+      "sha256": "f2ea8262b0847e8153aadfd1d0475bdfdf806a9c3013f98c5d6f2d9c0caf0d60",
+      "extraction": "Original Snappy-Default SVG group; paths and colors preserved. ViewBox limited to the mascot."
+    },
+    "milesweb": {
+      "file": "/logo/official/milesweb.svg",
+      "width": 190,
+      "height": 61,
+      "shape": "wide",
+      "sourcePage": "https://www.milesweb.in/",
+      "sourceAsset": "https://www.milesweb.in/assets/img/home/mw-logo.svg",
+      "checked": "2026-12-04",
+      "sha256": "9f1d7d915f8606f91f02a53285babb69d038f0d24c664e07e698059526bbec23"
+    },
+    "namehero": {
+      "file": "/logo/official/namehero.png",
+      "width": 192,
+      "height": 192,
+      "shape": "square",
+      "sourcePage": "https://www.namehero.com/",
+      "sourceAsset": "https://www.namehero.com/templates/lagom2/assets/img/favicons/favicon-192.png",
+      "checked": "2026-12-04",
+      "sha256": "6463659b080d9dd431ab2eba57554f15f6aee285ef5958b93c5b4b10d5699f69"
+    }
+  }
+}

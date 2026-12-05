@@ -1,0 +1,190 @@
+{
+  "scope": 23,
+  "pages": [
+    {
+      "slug": "vps",
+      "title": "VPS hosting: uses, features and buying guide",
+      "description": "What is VPS hosting, and when do you need it? Learn about managed plans, server control, backups and costs, then compare companies that offer VPS.",
+      "summary": "A virtual server gives you more control over your website’s software, with limits set by your plan.",
+      "related": []
+    },
+    {
+      "slug": "dedicated",
+      "title": "Dedicated hosting: uses, features and buying guide",
+      "description": "What is dedicated hosting? Find out when a whole server makes sense, which hardware and support to compare, and what to ask before choosing a provider.",
+      "summary": "Rent a whole physical server for your project, with hardware and support chosen for the work you need to do.",
+      "related": []
+    },
+    {
+      "slug": "cpanel",
+      "title": "cPanel hosting: uses, features and buying guide",
+      "description": "What is cPanel hosting? Learn what the dashboard does, which hosting types can use it, and how to compare backups, support and licence costs.",
+      "summary": "Manage website files, domains, databases and email through a dashboard, with limits set by your hosting plan.",
+      "related": []
+    },
+    {
+      "slug": "ecommerce",
+      "title": "eCommerce hosting: uses, features and buying guide",
+      "description": "What does an online store need from hosting? Compare shop software, backups, checkout needs and support, then explore eCommerce hosting providers.",
+      "summary": "Hosting for an online shop, chosen around its store software, customer orders and day-to-day needs.",
+      "related": []
+    },
+    {
+      "slug": "shared",
+      "title": "Shared hosting: uses, features and buying guide",
+      "description": "How does shared hosting work? Learn who it suits, what plan limits mean and how to compare storage, email, backups and prices before choosing.",
+      "summary": "A hosting account on a server shared with other customers, often used for smaller websites.",
+      "related": []
+    },
+    {
+      "slug": "wordpress",
+      "title": "WordPress hosting: uses, features and buying guide",
+      "description": "What is WordPress hosting? Compare setup tools, managed help, updates, backups and test sites, then find plans that fit your WordPress website.",
+      "summary": "Hosting for WordPress sites, with setup, updates and other tools that vary between plans.",
+      "related": []
+    },
+    {
+      "slug": "cloud",
+      "title": "Cloud hosting: uses, features and buying guide",
+      "description": "What is cloud hosting? Learn how website plans, virtual servers and app platforms differ. Compare upgrades, costs, backups and support before buying.",
+      "summary": "Website and app hosting on a provider’s computing system, with different levels of control and support.",
+      "related": []
+    },
+    {
+      "slug": "reseller",
+      "title": "Reseller and agency hosting: uses, features and buying guide",
+      "description": "What is reseller hosting, and how does agency hosting differ? Compare client accounts, control panels, backups, support and costs before choosing.",
+      "summary": "Hosting and tools for looking after client websites, with account setups that vary by product.",
+      "related": []
+    },
+    {
+      "slug": "windows",
+      "title": "Windows hosting: uses, features and buying guide",
+      "description": "Do you need Windows hosting? Learn when it helps, how shared plans and Windows VPS differ, and which software, licences and support to check.",
+      "summary": "Hosting for websites or apps that need Windows Server software.",
+      "related": []
+    },
+    {
+      "slug": "applications",
+      "title": "Applications and automation: uses, features and buying guide",
+      "description": "Where should you host a web app or automation tool? Learn about managed app hosting, VPS setups, software needs, data storage and usage costs.",
+      "summary": "Services for running web apps, background tasks and tools that carry out repeated jobs.",
+      "related": []
+    },
+    {
+      "slug": "gaming",
+      "title": "Game server hosting: uses, features and buying guide",
+      "description": "How does game server hosting work? Compare supported games, mods, player needs, server control and backups before choosing a game hosting service.",
+      "summary": "Hosting for a supported multiplayer game, chosen around the game, players and tools you need.",
+      "related": []
+    },
+    {
+      "slug": "email",
+      "title": "Business email: uses, features and buying guide",
+      "description": "What is business email? Compare mailboxes at your own domain, storage, team tools, moving support and ongoing costs before choosing an email provider.",
+      "summary": "Email addresses that use your own domain name, with storage and team tools that vary by plan.",
+      "related": []
+    },
+    {
+      "slug": "domains",
+      "title": "Domains and DNS: uses, features and buying guide",
+      "description": "What are domains and DNS? Learn how website names, registration, transfers and renewal costs work, and what to check when choosing a domain service.",
+      "summary": "Register a website name and use DNS settings to connect it to your website and email.",
+      "related": []
+    },
+    {
+      "slug": "builders",
+      "title": "Website builders: uses, features and buying guide",
+      "description": "How do website builders work? Compare editing tools, online-store features, publishing costs and export options before choosing a website builder.",
+      "summary": "Tools for building and editing a website through visual controls, AI prompts or both.",
+      "related": []
+    },
+    {
+      "slug": "security",
+      "title": "Website security: uses, features and buying guide",
+      "description": "Which website security tools do you need? Learn how SSL, malware scanning, firewalls and cleanup differ, then compare coverage, support and costs.",
+      "summary": "Tools and services for protecting website connections, finding problems and helping a site recover.",
+      "related": []
+    },
+    {
+      "slug": "professional",
+      "title": "Website and marketing services: uses, features and buying guide",
+      "description": "Need help with your website? Compare design, migration, maintenance and marketing services. Learn what work, ownership, support and costs to agree.",
+      "summary": "Help with designing, moving, maintaining or promoting a website, plus tools for business tasks.",
+      "related": []
+    },
+    {
+      "slug": "storage",
+      "title": "Backups and cloud storage: uses, features and buying guide",
+      "description": "Are cloud storage and website backups the same? Learn what each does, how restores work, and which data, saved dates and charges to compare.",
+      "summary": "Storage keeps files; backups keep copies you can use to recover after a mistake or problem.",
+      "related": []
+    },
+    {
+      "slug": "performance",
+      "title": "CDN and performance tools: uses, features and buying guide",
+      "description": "What does a CDN do? Learn how caching, image tools and compression can help a website, then compare setup, plan limits, tests and ongoing costs.",
+      "summary": "CDNs and other tools can change how your website saves, prepares and delivers pages to visitors.",
+      "related": []
+    },
+    {
+      "slug": "forex-vps",
+      "title": "Forex VPS Hosting: MT4/MT5 Plans & Buying Guide",
+      "description": "Learn how forex VPS hosting supports MT4 and MT5 terminals. Compare BigCloudy plans, server resources, billing terms, latency and Windows checks.",
+      "summary": "Run supported trading terminals on a remote server, with resources and a network location chosen for the applications you actually use.",
+      "related": [
+        "vps",
+        "windows",
+        "applications"
+      ]
+    },
+    {
+      "slug": "seo-vps",
+      "title": "SEO VPS Hosting: Class C IPs, Clean IPs & Plans",
+      "description": "Compare SEO VPS hosting, Class C IP claims and clean IP checks. See BigCloudy plans, billing, IP allocation questions and limits of fresh-IP promises.",
+      "summary": "Compare SEO VPS resources, Class C IP allocation and clean IP claims, with practical checks for reputation, software, support and total cost.",
+      "related": [
+        "vps",
+        "performance",
+        "domains",
+        "security"
+      ]
+    },
+    {
+      "slug": "n8n-vps",
+      "title": "n8n VPS Hosting: Self-Hosting, Plans & Resource Guide",
+      "description": "Plan a self-hosted n8n deployment. Review BigCloudy VPS resources and billing, workflow capacity, server management, credential backups and support.",
+      "summary": "Run n8n workflows on your own server, with capacity, updates and recovery planned around the jobs and connections your business depends on.",
+      "related": [
+        "applications",
+        "vps",
+        "storage",
+        "security"
+      ]
+    },
+    {
+      "slug": "dmca-ignored-vps",
+      "title": "DMCA-Ignored VPS Hosting: Policies, Plans & Limits",
+      "description": "Understand the DMCA-ignored VPS label. Review BigCloudy plans, copyright-policy conflicts, server jurisdiction, acceptable use and backup questions.",
+      "summary": "Examine the written notice-handling and acceptable-use rules behind a DMCA-ignored VPS label before comparing the advertised server resources.",
+      "related": [
+        "vps",
+        "security",
+        "storage"
+      ]
+    },
+    {
+      "slug": "magento",
+      "title": "Magento Hosting: Plans, Requirements & Backup Checks",
+      "description": "Compare Magento hosting requirements with BigCloudy’s published plans. Check PHP, database and search compatibility, store resources, billing and backups.",
+      "summary": "Choose hosting around your exact Magento release, store workload and recovery needs, then compare the provider’s published plans and management scope.",
+      "related": [
+        "ecommerce",
+        "vps",
+        "cloud",
+        "cpanel"
+      ]
+    }
+  ],
+  "note": "Search metadata, summaries and related-guide mappings captured before the 30 November guide rewrite."
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "hostinger",
+    "name": "Hostinger",
+    "official": "https://www.hostinger.com/web-hosting",
+    "source": "https://www.hostinger.com/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Premium",
+    "price": "US$1.99/mo",
+    "term": "48 months prepaid",
+    "firstPayment": "US$95.52 advertised upfront",
+    "renewal": "US$10.99/month for 12 months",
+    "websites": "3",
+    "storage": "20 GB SSD",
+    "email": "2/site; free first year",
+    "backups": "Weekly",
+    "support": "24/7 chat support",
+    "usLocation": "Phoenix, Boston and Asheville are listed for web and cloud hosting; confirm capacity at setup.",
+    "usLocationSource": "https://www.hostinger.com/support/1583267-where-are-hostinger-servers-located/",
+    "summary": "Premium combines hosting, WordPress and website-building tools for a small set of sites.",
+    "fit": "A first website or a small portfolio with predictable storage needs.",
+    "tradeoff": "The introductory rate requires four years upfront. The current card renews for 12 months, and domain and mailbox offers last one year.",
+    "features": [
+      "3 websites",
+      "20 GB SSD storage",
+      "Weekly backups",
+      "2 mailboxes per site free for one year"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.hostinger.com/web-hosting"
+      },
+      {
+        "label": "Location information",
+        "url": "https://www.hostinger.com/support/1583267-where-are-hostinger-servers-located/"
+      }
+    ]
+  },
+  {
+    "id": "bigcloudy",
+    "name": "BigCloudy",
+    "official": "https://www.bigcloudy.com/",
+    "source": "https://www.bigcloudy.com/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Essential",
+    "price": "US$1.79/mo",
+    "term": "36 months prepaid",
+    "firstPayment": "US$64.44 calculated base",
+    "renewal": "Written quote required",
+    "websites": "1",
+    "storage": "20 GB NVMe",
+    "email": "1 account",
+    "backups": "Daily databases / weekly website; media and email exclusions",
+    "support": "24/7 support advertised",
+    "usLocation": "USA appears in the global location list. Confirm the shared-plan location with the order.",
+    "usLocationSource": "https://www.bigcloudy.com/",
+    "summary": "Essential is a one-site shared plan with NVMe storage, an email account and website-building tools.",
+    "fit": "One small website whose owner wants a modest account and migration help.",
+    "tradeoff": "The complimentary backup terms exclude media and email, despite broader JetBackup marketing. Confirm the full renewal invoice.",
+    "features": [
+      "1 website",
+      "20 GB NVMe storage",
+      "1 email account",
+      "SSL and migration assistance"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Global hosting offer",
+        "url": "https://www.bigcloudy.com/"
+      },
+      {
+        "label": "Backup terms and exclusions",
+        "url": "https://www.bigcloudy.com/terms-of-service"
+      }
+    ]
+  },
+  {
+    "id": "bluehost",
+    "name": "Bluehost",
+    "official": "https://www.bluehost.com/web-hosting",
+    "source": "https://www.bluehost.com/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Starter",
+    "price": "US$4.24/mo",
+    "term": "12 months prepaid",
+    "firstPayment": "US$50.88 calculated base",
+    "renewal": "US$13.79/month advertised",
+    "websites": "10",
+    "storage": "10 GB NVMe",
+    "email": "Pro Email trial",
+    "backups": "Weekly",
+    "support": "24/7 chat; phone not included on Starter",
+    "usLocation": "The web page lists global data centers. Ask for U.S. placement on Starter; server and cloud location choices have separate terms.",
+    "usLocationSource": "https://www.bluehost.com/web-hosting",
+    "summary": "Starter provides WordPress updates, staging and a CDN within a shared storage allowance.",
+    "fit": "Several lightweight WordPress sites that fit within the combined storage limit.",
+    "tradeoff": "All ten sites share 10 GB. Backups are weekly on the named card, and phone support starts above Starter.",
+    "features": [
+      "10 websites",
+      "10 GB NVMe storage",
+      "Weekly website backups",
+      "WordPress staging and CDN"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.bluehost.com/web-hosting"
+      }
+    ]
+  },
+  {
+    "id": "dreamhost",
+    "name": "DreamHost",
+    "official": "https://www.dreamhost.com/hosting/web-hosting/",
+    "source": "https://www.dreamhost.com/hosting/web-hosting/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Launch",
+    "price": "US$2.89/mo",
+    "term": "First 12 months prepaid",
+    "firstPayment": "US$34.68 calculated base",
+    "renewal": "US$10.99/month after year one",
+    "websites": "25",
+    "storage": "25 GB NVMe",
+    "email": "20 mailboxes; first 3 months",
+    "backups": "Daily",
+    "support": "24/7 chat and email support",
+    "usLocation": "U.S. East in Ashburn, Virginia, and U.S. West in Hillsboro, Oregon are documented. Confirm the account assignment.",
+    "usLocationSource": "https://help.dreamhost.com/hc/en-us/articles/360003842672-Data-center-FAQs",
+    "summary": "Web Hosting Launch offers daily backups and space for a collection of modest websites.",
+    "fit": "Creators and small businesses managing more than one lightweight site.",
+    "tradeoff": "The selected offer is annual. Email is free for three months, then a paid email plan is added to continue service.",
+    "features": [
+      "25 websites",
+      "25 GB NVMe storage",
+      "Daily automated backups",
+      "20 mailboxes free for three months"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.dreamhost.com/hosting/web-hosting/"
+      },
+      {
+        "label": "Location information",
+        "url": "https://help.dreamhost.com/hc/en-us/articles/360003842672-Data-center-FAQs"
+      }
+    ]
+  },
+  {
+    "id": "godaddy",
+    "name": "GoDaddy",
+    "official": "https://www.godaddy.com/hosting/web-hosting",
+    "source": "https://www.godaddy.com/hosting/web-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Economy",
+    "price": "US$5.99/mo",
+    "term": "First 36 months prepaid",
+    "firstPayment": "US$215.64 calculated base",
+    "renewal": "Written quote required",
+    "websites": "1",
+    "storage": "25 GB NVMe",
+    "email": "Free email listed; check term",
+    "backups": "Daily account rollback",
+    "support": "24/7 phone and chat advertised",
+    "usLocation": "North American data centers are advertised. Confirm the exact U.S. assignment before ordering.",
+    "usLocationSource": "https://www.godaddy.com/hosting/web-hosting",
+    "summary": "Economy pairs cPanel with a one-site account and a published Node.js app slot.",
+    "fit": "A single business site or a supported app that fits the plan’s resource limits.",
+    "tradeoff": "The offer requires three years upfront. Confirm email trial terms and the included AutoSSL option separately from paid certificate offers.",
+    "features": [
+      "1 website",
+      "25 GB NVMe storage",
+      "cPanel and Node.js support",
+      "Daily whole-account rollback"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.godaddy.com/hosting/web-hosting"
+      }
+    ]
+  },
+  {
+    "id": "namecheap",
+    "name": "Namecheap",
+    "official": "https://www.namecheap.com/hosting/shared/",
+    "source": "https://www.namecheap.com/hosting/shared/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Stellar",
+    "price": "US$2.28/mo",
+    "term": "US data center; 12 months prepaid",
+    "firstPayment": "US$26.88 advertised upfront",
+    "renewal": "US$55.88/year",
+    "websites": "3",
+    "storage": "20 GB SSD",
+    "email": "30 mailboxes",
+    "backups": "Best-effort internal copies",
+    "support": "24/7 live chat",
+    "usLocation": "The selected shared-hosting card explicitly uses the US data center.",
+    "usLocationSource": "https://www.namecheap.com/hosting/shared/",
+    "summary": "Stellar offers a cPanel account with room for three sites and included mailboxes.",
+    "fit": "A small site owner who wants website and email management in one account.",
+    "tradeoff": "The card’s US$2.28 monthly label does not multiply to its stated annual payment. Use the displayed total. Stellar internal backups are not guaranteed.",
+    "features": [
+      "3 websites",
+      "20 GB SSD storage",
+      "30 mailboxes",
+      "cPanel dashboard"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://www.namecheap.com/hosting/shared/"
+      }
+    ]
+  },
+  {
+    "id": "ultahost",
+    "name": "UltaHost",
+    "official": "https://ultahost.com/shared-hosting",
+    "source": "https://ultahost.com/shared-hosting",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Shared Starter",
+    "price": "US$2.75/mo",
+    "term": "24 months; selected two-year card",
+    "firstPayment": "US$65.99 advertised upfront",
+    "renewal": "US$3.44/month for 24 months",
+    "websites": "1 domain",
+    "storage": "30 GB NVMe",
+    "email": "Confirm mailbox limits",
+    "backups": "Daily; retention unspecified",
+    "support": "24/7 chat and tickets",
+    "usLocation": "Seattle, Dallas, Los Angeles, New York and Chicago are listed. Confirm availability for shared hosting.",
+    "usLocationSource": "https://ultahost.com/data-center",
+    "summary": "Shared Starter is a one-domain NVMe plan with included SSL and advertised account backups.",
+    "fit": "A small website whose owner wants managed shared hosting and a named U.S. location.",
+    "tradeoff": "Use the card’s US$65.99 two-year invoice rather than multiplying the rounded monthly label. Confirm mailbox limits and backup retention.",
+    "features": [
+      "1 domain",
+      "30 GB NVMe storage",
+      "SSL included",
+      "Account backups advertised"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://ultahost.com/shared-hosting"
+      },
+      {
+        "label": "Location information",
+        "url": "https://ultahost.com/data-center"
+      }
+    ]
+  },
+  {
+    "id": "hosting",
+    "name": "Hosting.com",
+    "official": "https://hosting.com/hosting/",
+    "source": "https://hosting.com/black-friday/",
+    "checked": "2026-12-03",
+    "category": "shared",
+    "plan": "Starter",
+    "price": "US$1.49/mo",
+    "term": "12 months prepaid; Cyber Week offer",
+    "firstPayment": "US$17.88 advertised upfront",
+    "renewal": "US$13.99/month",
+    "websites": "5",
+    "storage": "15 GB NVMe",
+    "email": "5 mailboxes",
+    "backups": "Daily",
+    "support": "24/7 chat, email and phone",
+    "usLocation": "Confirm U.S. placement for the Hosting Panel shared plan before migration.",
+    "usLocationSource": "https://hosting.com/hosting/",
+    "summary": "Starter uses the Hosting Panel for a small multi-site account with daily backups and migration help.",
+    "fit": "A small business or creator who wants several sites on a one-year introductory offer.",
+    "tradeoff": "The separate cPanel Starter allows a different site count. The campaign says Marketing Suite is added at checkout; inspect its charge.",
+    "features": [
+      "5 websites",
+      "15 GB NVMe storage",
+      "Daily backups",
+      "Free managed migration"
+    ],
+    "strengths": [],
+    "considerations": [],
+    "sections": [],
+    "sources": [
+      {
+        "label": "Official plan and feature page",
+        "url": "https://hosting.com/black-friday/"
+      },
+      {
+        "label": "Location information",
+        "url": "https://hosting.com/hosting/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "bluehost",
+    "name": "Bluehost",
+    "source": "https://www.bluehost.com/",
+    "finalUrl": "https://www.bluehost.com/",
+    "status": 403,
+    "title": "Cloudflare Captcha Page | Bluehost.com",
+    "images": [],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "bigrock",
+    "name": "BigRock",
+    "source": "https://www.bigrock.com/",
+    "finalUrl": "https://www.bigrock.in/?location=IN",
+    "status": 403,
+    "title": "Just a moment...",
+    "images": [],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "bigcloudy",
+    "name": "BigCloudy",
+    "source": "https://www.bigcloudy.com/",
+    "finalUrl": "https://www.bigcloudy.in/",
+    "status": 200,
+    "title": "Cyber Monday Web Hosting Deals in India | 80% Off",
+    "images": [
+      {
+        "url": "https://www.bigcloudy.in/static/images/home-page-logo.svg",
+        "alt": "BigCloudy India logo",
+        "class": "block md:hidden pb-0 h-9 sm:h-10 w-auto"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/home-page-logo.svg",
+        "alt": "BigCloudy India logo",
+        "class": "hidden md:block h-10 sm:h-12"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/slider-image/egr_logo.webp",
+        "alt": "EGR Logo",
+        "class": "h-full w-auto max-w-[140px] object-contain",
+        "width": "100",
+        "height": "50"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/slider-image/gbd-logo.webp",
+        "alt": "GBD",
+        "class": "h-full w-auto max-w-[140px] object-contain",
+        "width": "100",
+        "height": "50"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/slider-image/egr_logo.webp",
+        "alt": "EGR Logo",
+        "class": "h-full w-auto max-w-[140px] object-contain",
+        "width": "100",
+        "height": "50"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/slider-image/gbd-logo.webp",
+        "alt": "GBD",
+        "class": "h-full w-auto max-w-[140px] object-contain",
+        "width": "100",
+        "height": "50"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/com/award/award-2.png",
+        "alt": "Fastest Growing Brand Award 2023",
+        "class": "w-full max-w-[95px] sm:max-w-none sm:w-auto h-auto object-contain drop-shadow-md",
+        "width": "88",
+        "height": "88"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/bigcloudy-compare.png",
+        "alt": "BigCloudy Web Hosting Logo - Best Hosting Service in India",
+        "class": "mx-auto object-contain w-full max-w-[168px] lg:max-w-[190px]",
+        "width": "207",
+        "height": "46"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hostinger.svg",
+        "alt": "Hostinger Web Hosting Logo",
+        "class": "mx-auto object-contain w-full max-w-[136px] h-8 lazy-image",
+        "width": "136",
+        "height": "32"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hosttripples.svg",
+        "alt": "HostRipples Web Hosting Logo",
+        "class": "mx-auto object-contain w-full max-w-[136px] h-8 lazy-image",
+        "width": "136",
+        "height": "32"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hostingraja.svg",
+        "alt": "HostingRaja Web Hosting Logo",
+        "class": "mx-auto object-contain w-full max-w-[136px] h-8 lazy-image",
+        "width": "136",
+        "height": "32"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/netspaceindia.svg",
+        "alt": "Netspace India Web Hosting Logo",
+        "class": "mx-auto object-contain w-full max-w-[136px] h-8 lazy-image",
+        "width": "136",
+        "height": "32"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hostinger.svg",
+        "alt": "Hostinger Web Hosting Logo",
+        "class": "h-7 w-auto object-contain lazy-image",
+        "width": "80",
+        "height": "28"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hosttripples.svg",
+        "alt": "HostRipples Web Hosting Logo",
+        "class": "h-7 w-auto object-contain lazy-image",
+        "width": "80",
+        "height": "28"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hostingraja.svg",
+        "alt": "HostingRaja Web Hosting Logo",
+        "class": "h-7 w-auto object-contain lazy-image",
+        "width": "80",
+        "height": "28"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/netspaceindia.svg",
+        "alt": "Netspace India Web Hosting Logo",
+        "class": "h-7 w-auto object-contain lazy-image",
+        "width": "80",
+        "height": "28"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/bigcloudy-compare.png",
+        "alt": "BigCloudy Web Hosting Logo - Best Hosting Service in India",
+        "class": "h-7 w-auto object-contain",
+        "width": "96",
+        "height": "28"
+      },
+      {
+        "url": "https://www.bigcloudy.in/static/images/competitor/hostinger.svg",
+        "alt": "Hostinger Web Hosting Logo",
+        "class": "h-7 w-auto object-contain lazy-image",
+        "width": "96",
+        "height": "28"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://www.bigcloudy.in/static/images/bgc_favicon_s_50x50.webp",
+        "rel": "icon"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "hosting",
+    "name": "Hosting.com",
+    "source": "https://hosting.com/hosting/",
+    "finalUrl": "https://hosting.com/hosting/",
+    "status": 200,
+    "title": "Web Hosting Plans That Grow With You",
+    "images": [
+      {
+        "url": "https://hosting.com/assets/brand/hosting-logo-on-dark.svg",
+        "alt": "hosting.com, Launch yourself",
+        "class": "h-logoHeight w-logoWidth",
+        "width": "191",
+        "height": "45"
+      },
+      {
+        "url": "https://hdccdn.com/intro/bf-logo-left-v3.png",
+        "alt": "",
+        "class": "w-auto h-14 mb-icon mr-auto",
+        "width": "56",
+        "height": "56"
+      },
+      {
+        "url": "https://hdccdn.com/brands/joomla.png",
+        "alt": "",
+        "class": "h-auto object-contain max-w-36",
+        "width": "180",
+        "height": "50"
+      },
+      {
+        "url": "https://hdccdn.com/brands/wordpress-grey-box.svg",
+        "alt": "",
+        "class": "h-auto object-contain max-w-36",
+        "width": "180",
+        "height": "50"
+      },
+      {
+        "url": "https://hdccdn.com/brands/magneto.png",
+        "alt": "",
+        "class": "h-auto object-contain max-w-36",
+        "width": "180",
+        "height": "50"
+      },
+      {
+        "url": "https://hdccdn.com/brands/drupal.png",
+        "alt": "",
+        "class": "h-auto object-contain max-w-36",
+        "width": "180",
+        "height": "50"
+      },
+      {
+        "url": "https://hdccdn.com/brands/woo.png",
+        "alt": "",
+        "class": "h-auto object-contain max-w-36",
+        "width": "180",
+        "height": "50"
+      },
+      {
+        "url": "https://hdccdn.com/intro/trustpilot-1_wo5.svg",
+        "alt": "truspilot logo",
+        "class": "w-auto h-14 mb-icon mx-auto",
+        "width": "56",
+        "height": "56"
+      },
+      {
+        "url": "https://hosting.com/assets/brand/hosting-logo-white-text.svg",
+        "alt": "hosting.com, Launch yourself",
+        "class": "h-logoHeightFooter w-logoWidthFooter",
+        "width": "185",
+        "height": "40"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://hosting.com/assets/brand/favicons/favicon.ico",
+        "rel": "icon"
+      },
+      {
+        "url": "https://hosting.com/assets/brand/favicons/48x48.png",
+        "rel": "icon",
+        "sizes": "48x48"
+      },
+      {
+        "url": "https://hosting.com/assets/brand/favicons/32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://hosting.com/assets/brand/favicons/16x16.png",
+        "rel": "icon",
+        "sizes": "16x16"
+      },
+      {
+        "url": "https://hosting.com/assets/brand/favicons/apple-touch-icon.png",
+        "rel": "apple-touch-icon",
+        "sizes": "180x180"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "hostinger",
+    "name": "Hostinger",
+    "source": "https://www.hostinger.com/",
+    "finalUrl": "https://www.hostinger.com/",
+    "status": 200,
+    "title": "Hostinger: AI-Powered Platform for Your Business Growth",
+    "images": [
+      {
+        "url": "https://www.hostinger.com/cdn-cgi/imagedelivery/LqiWLm-3MGbYHtFuUbcBtA/d5b4724e-7d8c-426a-007a-fda91ed10300/public",
+        "alt": "Beauty brand",
+        "class": ""
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://www.hostinger.com/favicon.ico",
+        "rel": "icon"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "namecheap",
+    "name": "Namecheap",
+    "source": "https://www.namecheap.com/",
+    "finalUrl": "https://www.namecheap.com/",
+    "status": 403,
+    "title": "Just a moment...",
+    "images": [],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "godaddy",
+    "name": "GoDaddy",
+    "source": "https://www.godaddy.com/hosting/web-hosting",
+    "finalUrl": "https://www.godaddy.com/en-in/hosting/web-hosting",
+    "status": 200,
+    "title": "Web Hosting | Lightning Fast Hosting &amp; One Click Setup - GoDaddy",
+    "images": [],
+    "icons": [
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-57x57.png",
+        "rel": "apple-touch-icon",
+        "sizes": "57x57"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-60x60.png",
+        "rel": "apple-touch-icon",
+        "sizes": "60x60"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-72x72.png",
+        "rel": "apple-touch-icon",
+        "sizes": "72x72"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-76x76.png",
+        "rel": "apple-touch-icon",
+        "sizes": "76x76"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-114x114.png",
+        "rel": "apple-touch-icon",
+        "sizes": "114x114"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-120x120.png",
+        "rel": "apple-touch-icon",
+        "sizes": "120x120"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-144x144.png",
+        "rel": "apple-touch-icon",
+        "sizes": "144x144"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-152x152.png",
+        "rel": "apple-touch-icon",
+        "sizes": "152x152"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/apple-icon-180x180.png",
+        "rel": "apple-touch-icon",
+        "sizes": "180x180"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/android-icon-192x192.png",
+        "rel": "icon",
+        "sizes": "192x192"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/favicon-16x16.png",
+        "rel": "icon",
+        "sizes": "16x16"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/favicon-96x96.png",
+        "rel": "icon",
+        "sizes": "96x96"
+      },
+      {
+        "url": "https://img6.wsimg.com/ux-assets/favicon/safari-pinned-tab.svg",
+        "rel": "mask-icon"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "ultahost",
+    "name": "UltaHost",
+    "source": "https://ultahost.com/",
+    "finalUrl": "https://ultahost.com/",
+    "status": 200,
+    "title": "Best Web Hosting - Secure & Cheap Built For Speed | UltaHost",
+    "images": [
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/logo-light-en.webp",
+        "alt": "Client area domain and hosting options overview",
+        "width": "144",
+        "height": "30"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Cloudflare.svg",
+        "alt": "Cloudflare logo on blue background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Cybernews.svg",
+        "alt": "CyberNews logo on digital background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Google%20Cloud.svg",
+        "alt": "Google logo on white background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Wordpress.svg",
+        "alt": "WordPress website dashboard with analytics graphs displayed",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/jetpack-logo-vector.svg",
+        "alt": "jetpack flying in the sky",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Forbes_logo%202.svg",
+        "alt": "Forbes logo icon",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/litespeed-logo.svg",
+        "alt": "litespeed logo text",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Hostadvise.svg",
+        "alt": "Hostadvise logo text",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Planet_Labs_logo%202.svg",
+        "alt": "Planet Labs logo blue and white design",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/jetpack-logo-vector.svg",
+        "alt": "jetpack flying in the sky",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/tech-radar%202.svg",
+        "alt": "Tech Radar 2 logo on digital interface background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Cloudflare.svg",
+        "alt": "Cloudflare logo on blue background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Cybernews.svg",
+        "alt": "CyberNews logo on digital background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Google%20Cloud.svg",
+        "alt": "Google logo on white background",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Wordpress.svg",
+        "alt": "WordPress website dashboard with analytics graphs displayed",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/jetpack-logo-vector.svg",
+        "alt": "jetpack flying in the sky",
+        "class": "img-fluid"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/logos/Forbes_logo%202.svg",
+        "alt": "Forbes logo icon",
+        "class": "img-fluid"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/favicon.ico",
+        "rel": "icon"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/favicon.ico",
+        "rel": "shortcut icon"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/favicon-16x16.png",
+        "rel": "icon",
+        "sizes": "16x16"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/favicon-96x96.png",
+        "rel": "icon",
+        "sizes": "96x96"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/android-icon-36x36.png",
+        "rel": "icon",
+        "sizes": "36x36"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/android-icon-48x48.png",
+        "rel": "icon",
+        "sizes": "48x48"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/android-icon-72x72.png",
+        "rel": "icon",
+        "sizes": "72x72"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/android-icon-96x96.png",
+        "rel": "icon",
+        "sizes": "96x96"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/android-icon-144x144.png",
+        "rel": "icon",
+        "sizes": "144x144"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/android-icon-192x192.png",
+        "rel": "icon",
+        "sizes": "192x192"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/icons/apple-icon-57x57.png",
+        "rel": "apple-touch-icon",
+        "sizes": "57x57"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-60x60.png",
+        "rel": "apple-touch-icon",
+        "sizes": "60x60"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-72x72.png",
+        "rel": "apple-touch-icon",
+        "sizes": "72x72"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-76x76.png",
+        "rel": "apple-touch-icon",
+        "sizes": "76x76"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-114x114.png",
+        "rel": "apple-touch-icon",
+        "sizes": "114x114"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-120x120.png",
+        "rel": "apple-touch-icon",
+        "sizes": "120x120"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-144x144.png",
+        "rel": "apple-touch-icon",
+        "sizes": "144x144"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-152x152.png",
+        "rel": "apple-touch-icon",
+        "sizes": "152x152"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-180x180.png",
+        "rel": "apple-touch-icon",
+        "sizes": "180x180"
+      },
+      {
+        "url": "https://ultahost.com/themes/default/images/icons/apple-icon-114x114.png",
+        "rel": "apple-touch-icon-precomposed"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "inmotion-hosting",
+    "name": "InMotion Hosting",
+    "source": "https://www.inmotionhosting.com/",
+    "finalUrl": "https://www.inmotionhosting.com/",
+    "status": 403,
+    "title": "Attention Required! | Cloudflare",
+    "images": [],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "hostgator",
+    "name": "HostGator",
+    "source": "https://www.hostgator.com/",
+    "finalUrl": "https://www.hostgator.com/",
+    "status": 403,
+    "title": "Hostgator.com ",
+    "images": [],
+    "icons": [
+      {
+        "url": "https://www.hostgator.com/hg_files/favicon.ico",
+        "rel": "shortcut icon"
+      },
+      {
+        "url": "https://www.hostgator.com/hg_files/apple-touch-icon.png",
+        "rel": "apple-touch-icon",
+        "sizes": "180x180"
+      },
+      {
+        "url": "https://www.hostgator.com/hg_files/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://www.hostgator.com/hg_files/favicon-16x16.png",
+        "rel": "icon",
+        "sizes": "16x16"
+      },
+      {
+        "url": "https://www.hostgator.com/hg_files/safari-pinned-tab.svg",
+        "rel": "mask-icon"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "dreamhost",
+    "name": "DreamHost",
+    "source": "https://www.dreamhost.com/hosting/",
+    "finalUrl": "https://www.dreamhost.com/hosting/",
+    "status": 200,
+    "title": "Web Hosting Plans — 100% Uptime, 24/7 Support | DreamHost",
+    "images": [
+      {
+        "url": "https://www.dreamhost.com/images/svgs/dh/dh-logo.white.svg",
+        "alt": "DreamHost Logo Footer",
+        "class": "h-full w-auto",
+        "width": "168",
+        "height": "32"
+      },
+      {
+        "url": "https://www.dreamhost.com/images/svgs/logos/x.svg",
+        "alt": "X",
+        "class": "min-w-2.5",
+        "width": "20",
+        "height": "20"
+      },
+      {
+        "url": "https://www.dreamhost.com/images/svgs/logos/youtube.svg",
+        "alt": "YouTube",
+        "class": "min-w-[25px]",
+        "width": "25",
+        "height": "18"
+      },
+      {
+        "url": "https://www.dreamhost.com/images/svgs/logos/facebook.svg",
+        "alt": "Facebook",
+        "class": "min-w-[30px]",
+        "width": "30",
+        "height": "30"
+      },
+      {
+        "url": "https://www.dreamhost.com/images/svgs/logos/instagram.svg",
+        "alt": "Instagram",
+        "class": "min-w-[22px]",
+        "width": "22",
+        "height": "22"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://www.dreamhost.com/icon.svg?icon.003t-algmmvru.svg",
+        "rel": "icon",
+        "sizes": "any"
+      }
+    ],
+    "inlineCount": 1
+  },
+  {
+    "id": "siteground",
+    "name": "SiteGround",
+    "source": "https://www.siteground.com/",
+    "finalUrl": "https://www.siteground.com/",
+    "status": 200,
+    "title": "SiteGround Web Hosting Company: Trusted by 3M+ Domains",
+    "images": [],
+    "icons": [
+      {
+        "url": "https://www.siteground.com/img/favicon.ico",
+        "rel": "shortcut icon"
+      },
+      {
+        "url": "https://www.siteground.com/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "wp-engine",
+    "name": "WP Engine",
+    "source": "https://wpengine.com/",
+    "finalUrl": "https://wpengine.com/",
+    "status": 200,
+    "title": "Trusted Website Hosting Platform | WP Engine®",
+    "images": [
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2025/10/WPEngine_Logo_White_R.svg",
+        "alt": "WP Engine",
+        "class": "_1ez47ib0",
+        "width": "150",
+        "height": "28"
+      },
+      {
+        "url": "https://wpengine.com/_next/image/?url=https%3A%2F%2Fwpmktgatlas.wpengine.com%2Fwp-content%2Fuploads%2F2026%2F11%2FNav-APP.jpg&w=3840&q=80",
+        "alt": "Laptop displaying a dashboard with overlay of WP Engine Agency Partner Program logo",
+        "class": "vihyrj4",
+        "width": "423",
+        "height": "528"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Tiffany.svg",
+        "alt": "Tiffany & Co Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Stanford.svg",
+        "alt": "Stanford University Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_ThomsonReuters.svg",
+        "alt": "Thomson Reuters Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_AMD.svg",
+        "alt": "AMD Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_SleepNumber.svg",
+        "alt": "Sleep Number Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Yelp.svg",
+        "alt": "Yelp Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Petco.svg",
+        "alt": "Petco Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_CMAs.svg",
+        "alt": "CMA Awards Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Pandora.svg",
+        "alt": "Pandora Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Instacart.svg",
+        "alt": "Instacart Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_WarbyParker.svg",
+        "alt": "Warby Parker Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_WorldMarket.svg",
+        "alt": "World Market Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Tiffany.svg",
+        "alt": "Tiffany & Co Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_Stanford.svg",
+        "alt": "Stanford University Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_ThomsonReuters.svg",
+        "alt": "Thomson Reuters Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      },
+      {
+        "url": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2023/03/LogoTicker_Logo_AMD.svg",
+        "alt": "AMD Logo",
+        "class": "_7sb7ff2",
+        "width": "16",
+        "height": "9"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://wpengine.com/assets/manifest/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/favicon-48x48.png",
+        "rel": "icon",
+        "sizes": "48x48"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/favicon-64x64.png",
+        "rel": "icon",
+        "sizes": "64x64"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/favicon-96x96.png",
+        "rel": "icon",
+        "sizes": "96x96"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/favicon-144x144.png",
+        "rel": "icon",
+        "sizes": "144x144"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+        "rel": "icon",
+        "sizes": "192x192"
+      },
+      {
+        "url": "https://wpengine.com/assets/manifest/safari-pinned-tab.svg",
+        "rel": "mask-icon"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "scalahosting",
+    "name": "ScalaHosting",
+    "source": "https://www.scalahosting.com/",
+    "finalUrl": "https://www.scalahosting.com/",
+    "status": 200,
+    "title": "Cloud Hosting Services That Adapt to Your Needs | ScalaHosting",
+    "images": [
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/trustpilot-logo.svg",
+        "alt": "Trustpilot logo",
+        "class": " logo",
+        "width": "112",
+        "height": "27"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/g2-logo.svg",
+        "alt": "g2.com logo",
+        "class": " logo",
+        "width": "110",
+        "height": "32"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/google-logo.svg",
+        "alt": "Google logo",
+        "class": " logo",
+        "width": "103",
+        "height": "34"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/awards/top-line/PCMag_logo.svg",
+        "alt": "PCMag logo",
+        "class": " img",
+        "width": "50",
+        "height": "50"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/awards/top-line/forbes-logo.svg",
+        "alt": "Forbes logo",
+        "class": " img",
+        "width": "135",
+        "height": "36"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/awards/top-line/techradar-vector-logo.svg",
+        "alt": "Techradar logo",
+        "class": " img",
+        "width": "150",
+        "height": "25"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/awards/top-line/ha-logo.png",
+        "alt": "HostingAdvice logo",
+        "class": " img",
+        "width": "133",
+        "height": "62"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/trustpilot-logo.svg",
+        "alt": "trustpilot logo",
+        "class": " logo",
+        "width": "110",
+        "height": "32"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/reviews/trustpilot-logo.svg",
+        "alt": "trustpilot logo",
+        "class": " logo",
+        "width": "110",
+        "height": "32"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/wordpresshostingvps/support/g2-logo.svg",
+        "alt": "g2 logo",
+        "class": " logo",
+        "width": "110",
+        "height": "32"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/businessemailhosting/top-line/techradar-vector-logo.svg",
+        "alt": "Techradar logo",
+        "class": " img",
+        "width": "150",
+        "height": "25"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/businessemailhosting/top-line/forbes-logo.svg",
+        "alt": "Forbes logo",
+        "class": " img",
+        "width": "135",
+        "height": "36"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/businessemailhosting/top-line/ha-logo.png",
+        "alt": "HostingAdvice logo",
+        "class": " img",
+        "width": "133",
+        "height": "62"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/businessemailhosting/top-line/neilpatel.jpg",
+        "alt": "Neil Patel logo",
+        "class": " img neilpatel",
+        "width": "165",
+        "height": "68"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/pages/businessemailhosting/top-line/hostadvice-logo.svg",
+        "alt": "HostAdvice logo",
+        "class": " img",
+        "width": "150",
+        "height": "43"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/logo.svg",
+        "alt": "ScalaHosting",
+        "class": "",
+        "width": "168",
+        "height": "23"
+      },
+      {
+        "url": "https://seal-dallas.bbb.org/logo/ruhzbum/scala-hosting-91222833.png",
+        "alt": "Scala Hosting LLC, Web Hosting, Dallas, TX",
+        "width": "300",
+        "height": "68"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/favicon.ico",
+        "rel": "shortcut icon"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-57x57.png",
+        "rel": "apple-touch-icon",
+        "sizes": "57x57"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-60x60.png",
+        "rel": "apple-touch-icon",
+        "sizes": "60x60"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-72x72.png",
+        "rel": "apple-touch-icon",
+        "sizes": "72x72"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-76x76.png",
+        "rel": "apple-touch-icon",
+        "sizes": "76x76"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-114x114.png",
+        "rel": "apple-touch-icon",
+        "sizes": "114x114"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-120x120.png",
+        "rel": "apple-touch-icon",
+        "sizes": "120x120"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-144x144.png",
+        "rel": "apple-touch-icon",
+        "sizes": "144x144"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-152x152.png",
+        "rel": "apple-touch-icon",
+        "sizes": "152x152"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/apple-icon-180x180.png",
+        "rel": "apple-touch-icon",
+        "sizes": "180x180"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+        "rel": "icon",
+        "sizes": "192x192"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/favicon-96x96.png",
+        "rel": "icon",
+        "sizes": "96x96"
+      },
+      {
+        "url": "https://www.scalahosting.com/asset/images/favicons/favicon-16x16.png",
+        "rel": "icon",
+        "sizes": "16x16"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "liquid-web",
+    "name": "Liquid Web",
+    "source": "https://www.liquidweb.com/",
+    "finalUrl": "https://www.liquidweb.com/",
+    "status": 200,
+    "title": "Web Hosting Solutions | Managed Hosting Built for Reliability, Speed, and Scalability",
+    "images": [
+      {
+        "url": "https://res.cloudinary.com/lwcom/images/f_svg,q_auto/fl_sanitize/v1776857540/prod/lw-logotype/lw-logotype.svg?_i=AA",
+        "alt": "Liquid Web",
+        "class": "custom-logo wp-image-426244"
+      },
+      {
+        "url": "https://res.cloudinary.com/lwcom/images/f_svg,q_auto/fl_sanitize/v1776857540/prod/lw-logotype/lw-logotype.svg?_i=AA",
+        "alt": "Liquid Web",
+        "class": "custom-logo wp-image-426244"
+      },
+      {
+        "url": "https://res.cloudinary.com/lwcom/images/c_fill,g_auto/f_auto,q_auto/v1776862922/prod/Liquid-Web-Logotype-Light_431991863f9/Liquid-Web-Logotype-Light_431991863f9.png?_i=AA",
+        "class": "kb-img wp-image-431991"
+      },
+      {
+        "url": "https://res.cloudinary.com/lwcom/images/w_80,h_104,c_scale/f_auto,q_auto/v1776922436/prod/HIPAA/HIPAA.png?_i=AA",
+        "alt": "HIPAA logo.",
+        "class": "kb-img wp-image-315561"
+      },
+      {
+        "url": "https://res.cloudinary.com/lwcom/images/w_224,h_104,c_scale/f_auto,q_auto/v1776922425/prod/RedHat/RedHat.png?_i=AA",
+        "alt": "RedHat logo",
+        "class": "kb-img wp-image-315563"
+      },
+      {
+        "url": "https://res.cloudinary.com/lwcom/images/w_114,h_196,c_scale/f_auto,q_auto/v1776922439/prod/bbb_315558348a1/bbb_315558348a1.png?_i=AA",
+        "alt": "BBB Accredited Business logo with A+ rating.",
+        "class": "kb-img wp-image-315558"
+      }
+    ],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "cloudways",
+    "name": "Cloudways",
+    "source": "https://www.cloudways.com/",
+    "finalUrl": "https://www.cloudways.com/en",
+    "status": 403,
+    "title": "Just a moment...",
+    "images": [],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "greengeeks",
+    "name": "GreenGeeks",
+    "source": "https://www.greengeeks.com/",
+    "finalUrl": "https://www.greengeeks.com/",
+    "status": 200,
+    "title": "Web Hosting: Fast, Scalable &amp; Eco-friendly",
+    "images": [
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+        "class": "h-9 w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-text.svg",
+        "alt": "GreenGeeks logotype",
+        "class": "h-4.25 w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+        "alt": "GreenGeeks logotype",
+        "class": "hidden h-[32.15px] w-[29.09px] lg:block"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-text.svg",
+        "alt": "GreenGeeks logotype",
+        "class": "h-[16.22px] w-[116.39px]"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+        "alt": "GreenGeeks logotype",
+        "class": "h-8 w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-text.svg",
+        "alt": "GreenGeeks logotype",
+        "class": "h-4 w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/partner-bef.png",
+        "alt": "Bonneville Environmental Foundation logo",
+        "class": "h-full w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/partner-otp.png",
+        "alt": "One Tree Planted logo",
+        "class": "h-full w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/partner-epa.png",
+        "alt": "US Environmental Protection Agency logo",
+        "class": "h-full w-auto"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+        "class": "h-6.5 w-6.5"
+      },
+      {
+        "url": "https://www.greengeeks.com/_ipx/_/img/logo-text-white.svg",
+        "alt": "GreenGeeks",
+        "class": "h-4.75 w-auto"
+      }
+    ],
+    "icons": [],
+    "inlineCount": 0
+  },
+  {
+    "id": "hostwinds",
+    "name": "Hostwinds",
+    "source": "https://www.hostwinds.com/",
+    "finalUrl": "https://www.hostwinds.com/",
+    "status": 200,
+    "title": "Web Hosting, VPS, Cloud &amp; Dedicated Servers | Hostwinds",
+    "images": [],
+    "icons": [
+      {
+        "url": "https://www.hostwinds.com/images/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+        "rel": "apple-touch-icon",
+        "sizes": "180x180"
+      }
+    ],
+    "inlineCount": 0
+  },
+  {
+    "id": "kinsta",
+    "name": "Kinsta",
+    "source": "https://kinsta.com/",
+    "finalUrl": "https://kinsta.com/",
+    "status": 200,
+    "title": "Kinsta® - Simply better hosting for WordPress",
+    "images": [
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/tripadvisor.svg?v=2026-02-23",
+        "alt": "TripAdvisor company logo",
+        "class": "logos__logo",
+        "width": "275",
+        "height": "50"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/calm.svg?v=2026-02-23",
+        "alt": "Calm company logo",
+        "class": "logos__logo logos__logo--has-shades",
+        "width": "50",
+        "height": "50"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/clickup.svg?v=2026-02-23",
+        "alt": "ClickUp company logo",
+        "class": "logos__logo",
+        "width": "201",
+        "height": "50"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/nasa.svg?v=2026-02-23",
+        "alt": "NASA company logo",
+        "class": "logos__logo logos__logo--has-shades",
+        "width": "62",
+        "height": "51"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/hootsuite.svg?v=2026-02-23",
+        "alt": "Hootsuite company logo",
+        "class": "logos__logo",
+        "width": "225",
+        "height": "74"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/client-logos/konica-minolta.svg?v=2026-02-23",
+        "alt": "Konica Minolta company logo",
+        "class": "logos__logo logos__logo--has-shades",
+        "width": "240",
+        "height": "50"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/components/homepage-hero-badges/icon-g2.svg?2024-08-28",
+        "alt": "G2 logo",
+        "class": "homepage-hero-badges__img",
+        "width": "41",
+        "height": "40"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/themes/kinsta/images/sevalla-by-kinsta-logo-light.svg",
+        "alt": "Sevalla Logo"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+        "rel": "icon",
+        "sizes": "192x192"
+      },
+      {
+        "url": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-180x180.png",
+        "rel": "apple-touch-icon"
+      }
+    ],
+    "inlineCount": 2
+  },
+  {
+    "id": "ionos",
+    "name": "IONOS",
+    "source": "https://www.ionos.com/",
+    "finalUrl": "https://www.ionos.com/",
+    "status": 200,
+    "title": "IONOS » Hosting Provider | Websites. Domains. Server.",
+    "images": [
+      {
+        "url": "https://www.ionos.com/_astro/ionos.Bw92jskw.svg",
+        "alt": "IONOS",
+        "width": "96",
+        "height": "28"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/c/images/user_upload/Icons/on-light/icon-logo-nextcloud.svg",
+        "alt": "",
+        "class": "tw--mr-1 tw-ml-1 tw-mt-1",
+        "width": "32",
+        "height": "32"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/c/images/user_upload/Icons/on-light/icon-logo-nextcloud.svg",
+        "alt": "",
+        "class": "tw--mr-1 tw-ml-1 tw-mt-1",
+        "width": "32",
+        "height": "32"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      },
+      {
+        "url": "https://www.ionos.com/_img/i/9d25e3e555186bfa-4c870ce0/public",
+        "alt": "IONOS Momentum AI logo",
+        "class": "!tw-relative tw-transition tw-duration-1000 tw-ease-in-out hover:tw-scale-105"
+      }
+    ],
+    "icons": [
+      {
+        "url": "https://www.ionos.com/favicon.ico?v2",
+        "rel": "shortcut icon",
+        "sizes": "16x16 24x24 32x32 48x48 64x64 72x72 96x96"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-16x16.png",
+        "rel": "icon",
+        "sizes": "16x16"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-24x24.png",
+        "rel": "icon",
+        "sizes": "24x24"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-32x32.png",
+        "rel": "icon",
+        "sizes": "32x32"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-48x48.png",
+        "rel": "icon",
+        "sizes": "48x48"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-64x64.png",
+        "rel": "icon",
+        "sizes": "64x64"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-72x72.png",
+        "rel": "icon",
+        "sizes": "72x72"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-96x96.png",
+        "rel": "icon",
+        "sizes": "96x96"
+      },
+      {
+        "url": "https://www.ionos.com/favicon-256x256.png",
+        "rel": "icon",
+        "sizes": "256x256"
+      },
+      {
+        "url": "https://www.ionos.com/favicon.svg",
+        "rel": "icon",
+        "sizes": "any"
+      },
+      {
+        "url": "https://www.ionos.com/apple-touch-icon-180x180.png",
+        "rel": "apple-touch-icon"
+      }
+    ],
+    "inlineCount": 0
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "captured": "2026-12-01",
+  "source": "https://www.bigcloudy.in/",
+  "requestedSource": "https://www.bigcloudy.com/",
+  "currency": "USD",
+  "location": "India",
+  "term": "36 months",
+  "viewport": {
+    "width": 1440,
+    "height": 1350
+  },
+  "hero": {
+    "width": 1425,
+    "height": 925
+  },
+  "plans": {
+    "height": 950,
+    "width": 1266,
+    "x": 73,
+    "y": 160
+  },
+  "features": {
+    "height": 740,
+    "width": 1410,
+    "x": 0,
+    "y": 150
+  }
+}

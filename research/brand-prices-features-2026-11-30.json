@@ -1,0 +1,1777 @@
+{
+  "checked": "2026-11-30",
+  "scope": "All 9 retained brands: 26 main tiers, 52 additional product offers, 6 WooCommerce directory offers and 23 BigCloudy specialist tiers.",
+  "method": [
+    "Read official product pages and relevant backup, billing and refund terms.",
+    "Used a browser for JavaScript-rendered Hosting.com cards and to verify the USD view for DreamPress, GoDaddy WordPress/email and Bluehost email.",
+    "Selected billing periods are recorded with each offer; stated first payments take precedence over monthly multiplication.",
+    "No order was submitted. Taxes, optional licences, coupon checkout totals, eligibility and stock remain subject to the provider."
+  ],
+  "preserved": {
+    "reviewSnapshot": "2026-11-19",
+    "originalServices": "2026-11-20",
+    "companyBackground": "2026-11-21",
+    "historicalFactLock": "research/plain-english-fact-lock-2026-11-21.json"
+  },
+  "providers": {
+    "bigcloudy": {
+      "summary": "Confirmed the global USD shared cards, five additional offers and all 23 specialist tiers. The initial .com regional redirect was resolved through the non-www global URL. Retained the written backup-policy conflict.",
+      "sources": [
+        "https://www.bigcloudy.com/",
+        "https://www.bigcloudy.com/wordpress-hosting",
+        "https://www.bigcloudy.com/woocommerce-hosting",
+        "https://www.bigcloudy.com/reseller-hosting",
+        "https://www.bigcloudy.com/vps-hosting",
+        "https://www.bigcloudy.com/windows-vps-hosting",
+        "https://www.bigcloudy.com/forex-vps-hosting",
+        "https://www.bigcloudy.com/seo-vps-hosting",
+        "https://www.bigcloudy.com/offshore-vps-hosting",
+        "https://www.bigcloudy.com/n8n-vps-hosting",
+        "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+        "https://www.bigcloudy.com/magento-hosting",
+        "https://www.bigcloudy.com/terms-of-service",
+        "https://www.bigcloudy.com/policy-aup"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://www.bigcloudy.com/",
+        "note": "The global USD cards retain their 36-month prices and 1/20/100/unlimited website limits, with 20/50/80/120 GB NVMe. Regional redirection was resolved by opening the global .com page; regional prices were not substituted. JetBackup marketing still conflicts with the terms excluding media and email from complimentary backups."
+      },
+      "plans": [
+        {
+          "name": "Essential",
+          "intro": "US$1.79/mo",
+          "renewal": "Quote required",
+          "websites": "1",
+          "storage": "20 GB NVMe",
+          "email": "1 account",
+          "backups": "Policy exclusions apply",
+          "extra": "LiteSpeed; Cloudflare; AI builder",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$64.44 calculated"
+        },
+        {
+          "name": "Business",
+          "intro": "US$2.19/mo",
+          "renewal": "Quote required",
+          "websites": "20",
+          "storage": "50 GB NVMe",
+          "email": "50 accounts",
+          "backups": "Policy exclusions apply",
+          "extra": "Larger multi-site allowance",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$78.84 calculated"
+        },
+        {
+          "name": "Premium",
+          "intro": "US$2.49/mo",
+          "renewal": "Quote required",
+          "websites": "100",
+          "storage": "80 GB NVMe",
+          "email": "Unlimited accounts",
+          "backups": "Policy exclusions apply",
+          "extra": "More sites and storage",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$89.64 calculated"
+        },
+        {
+          "name": "Premium Cloud",
+          "intro": "US$3.29/mo",
+          "renewal": "Quote required",
+          "websites": "Unlimited",
+          "storage": "120 GB NVMe",
+          "email": "Unlimited accounts",
+          "backups": "Policy exclusions apply",
+          "extra": "Largest storage tier in this range",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$118.44 calculated"
+        }
+      ],
+      "products": [
+        {
+          "name": "Managed WordPress",
+          "plan": "Essential",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$1.79/mo",
+          "term": "36 months prepaid; confirm bonus-month eligibility",
+          "features": [
+            "1 website; 20 GB NVMe",
+            "1 mailbox; LiteSpeed and Cloudflare listed"
+          ],
+          "source": "https://www.bigcloudy.com/wordpress-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "This WordPress offer has its own order and plan limits."
+        },
+        {
+          "name": "WooCommerce hosting",
+          "plan": "Essential",
+          "category": "ecommerce",
+          "purpose": "For an online shop that needs product pages, selling tools and checkout.",
+          "price": "US$3.47/mo",
+          "term": "36 months prepaid",
+          "features": [
+            "10 websites; 150 GB disk storage",
+            "20 mailboxes; managed WooCommerce"
+          ],
+          "source": "https://www.bigcloudy.com/woocommerce-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Check the storage type and limits when ordering. WooCommerce Essential has different space from the shared Essential plan."
+        },
+        {
+          "name": "Reseller hosting",
+          "plan": "Essential",
+          "category": "reseller",
+          "purpose": "For agencies and designers who manage hosting for their clients.",
+          "price": "US$4.12/mo",
+          "term": "36 months prepaid",
+          "features": [
+            "10 cPanel accounts; 15 GB NVMe",
+            "WHM access; private nameservers"
+          ],
+          "source": "https://www.bigcloudy.com/reseller-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The product page lists daily JetBackup, but the general terms give different backup details. Ask which rules apply to your account."
+        },
+        {
+          "name": "Linux VPS",
+          "plan": "Starter",
+          "category": "vps",
+          "purpose": "For a website or app that needs its own virtual server and control over the software.",
+          "price": "US$5.99/mo",
+          "term": "12 months prepaid; confirm panel and management charges",
+          "features": [
+            "1 vCPU; 2 GB RAM",
+            "50 GB NVMe; root access listed"
+          ],
+          "source": "https://www.bigcloudy.com/vps-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The terms recommend paid backups for VPS. Ask which backup service, if any, comes with your server."
+        },
+        {
+          "name": "Windows VPS",
+          "plan": "Windows Basic",
+          "category": "windows",
+          "purpose": "For apps whose software needs Windows Server.",
+          "price": "US$53.25/mo",
+          "term": "12 months prepaid",
+          "features": [
+            "3 CPU cores; 8 GB RAM",
+            "75 GB NVMe; RDP and administrator access"
+          ],
+          "source": "https://www.bigcloudy.com/windows-vps-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Ask whether the Windows licence is included and who will look after the server."
+        }
+      ]
+    },
+    "bigrock": {
+      "summary": "Retried the .com homepage; it redirected to the .in storefront. Global offers and capacity remain unverified; no regional prices were imported.",
+      "sources": [
+        "https://www.bigrock.com/"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "global-unconfirmed",
+        "source": "https://www.bigrock.com/",
+        "note": "The .com homepage again redirects to the regional .in store. Current global prices, product availability and allocations remain unverified. No regional rates or converted amounts are presented as global offers."
+      },
+      "plans": [],
+      "products": [
+        {
+          "name": "Linux shared hosting",
+          "plan": null,
+          "category": "shared",
+          "purpose": "For blogs and business websites that fit the limits of a shared hosting account.",
+          "price": null,
+          "term": "Global billing term and full invoice need confirmation",
+          "features": [
+            "Confirm website and storage limits",
+            "Confirm cPanel and backup entitlement"
+          ],
+          "source": "https://www.bigrock.com/press.php",
+          "checked": "2026-11-30",
+          "status": "global-unconfirmed",
+          "note": null
+        },
+        {
+          "name": "Windows shared hosting",
+          "plan": null,
+          "category": "windows",
+          "purpose": "For apps whose software needs Windows Server.",
+          "price": null,
+          "term": "Global billing term and full invoice need confirmation",
+          "features": [
+            "Confirm application versions",
+            "Confirm Plesk and licence terms"
+          ],
+          "source": "https://www.bigrock.com/press.php",
+          "checked": "2026-11-30",
+          "status": "global-unconfirmed",
+          "note": null
+        },
+        {
+          "name": "Reseller hosting",
+          "plan": null,
+          "category": "reseller",
+          "purpose": "For agencies and designers who manage hosting for their clients.",
+          "price": null,
+          "term": "Global billing term and full invoice need confirmation",
+          "features": [
+            "Confirm client-account structure",
+            "Confirm panel and account limits"
+          ],
+          "source": "https://www.bigrock.com/press.php",
+          "checked": "2026-11-30",
+          "status": "global-unconfirmed",
+          "note": null
+        },
+        {
+          "name": "VPS hosting",
+          "plan": null,
+          "category": "vps",
+          "purpose": "For a website or app that needs its own virtual server and control over the software.",
+          "price": null,
+          "term": "Global billing term and full invoice need confirmation",
+          "features": [
+            "Confirm resources and management",
+            "Confirm current global availability"
+          ],
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+          "checked": "2026-11-30",
+          "status": "global-unconfirmed",
+          "note": null
+        },
+        {
+          "name": "Business email",
+          "plan": null,
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": null,
+          "term": "Global billing term and full invoice need confirmation",
+          "features": [
+            "Confirm mailbox capacity",
+            "Confirm account and renewal charges"
+          ],
+          "source": "https://www.bigrock.com/press.php",
+          "checked": "2026-11-30",
+          "status": "global-unconfirmed",
+          "note": null
+        },
+        {
+          "name": "Domain registration",
+          "plan": null,
+          "category": "domains",
+          "purpose": "For registering a website address and linking it to your website or email.",
+          "price": null,
+          "term": "Global billing term and full invoice need confirmation",
+          "features": [
+            "Confirm the domain extension",
+            "Confirm registration and renewal terms"
+          ],
+          "source": "https://www.bigrock.com/press.php",
+          "checked": "2026-11-30",
+          "status": "global-unconfirmed",
+          "note": null
+        }
+      ]
+    },
+    "bluehost": {
+      "summary": "Corrected all three 12-month web-plan renewals. Confirmed separate 36-month WordPress/WooCommerce offers and added the browser-visible one-user email offer.",
+      "sources": [
+        "https://www.bluehost.com/web-hosting",
+        "https://www.bluehost.com/wordpress-hosting",
+        "https://www.bluehost.com/woocommerce-hosting",
+        "https://www.bluehost.com/vps-hosting",
+        "https://www.bluehost.com/cloud-hosting",
+        "https://www.bluehost.com/dedicated-hosting",
+        "https://www.bluehost.com/professional-email"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://www.bluehost.com/web-hosting",
+        "note": "The 12-month web-hosting cards retain their introductory rates and capacities. Advertised monthly renewals are now US$13.79 for Starter, US$18.29 for Business and US$27.49 for eCommerce Essentials. Separate WordPress and WooCommerce offers use 36-month terms."
+      },
+      "plans": [
+        {
+          "name": "Starter",
+          "intro": "US$4.24/mo",
+          "renewal": "US$13.79/mo",
+          "websites": "10",
+          "storage": "10 GB NVMe",
+          "email": "Pro Email trial",
+          "backups": "Weekly",
+          "extra": "24/7 chat; no phone support",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$50.88 calculated"
+        },
+        {
+          "name": "Business",
+          "intro": "US$6.79/mo",
+          "renewal": "US$18.29/mo",
+          "websites": "50",
+          "storage": "50 GB NVMe",
+          "email": "Pro Email trial",
+          "backups": "Weekly",
+          "extra": "Phone support; WAF and DDoS listed",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$81.48 calculated"
+        },
+        {
+          "name": "eCommerce Essentials",
+          "intro": "US$15.99/mo",
+          "renewal": "US$27.49/mo",
+          "websites": "100",
+          "storage": "100 GB NVMe",
+          "email": "Pro Email trial",
+          "backups": "Weekly",
+          "extra": "Commerce tools; subscriptions and memberships",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$191.88 calculated"
+        }
+      ],
+      "products": [
+        {
+          "name": "WordPress hosting",
+          "plan": "Starter",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$3.99/mo",
+          "term": "36 months; US$143.64 calculated base; renews at US$9.99/month; taxes extra",
+          "features": [
+            "10 websites; 10 GB NVMe",
+            "Managed WordPress updates; staging; weekly backups"
+          ],
+          "source": "https://www.bluehost.com/wordpress-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The named Starter card lists weekly backups, while the general FAQ describes daily copies. Confirm the plan-specific schedule and retention."
+        },
+        {
+          "name": "WooCommerce hosting",
+          "plan": "eCommerce Essentials",
+          "category": "ecommerce",
+          "purpose": "For an online shop that needs product pages, selling tools and checkout.",
+          "price": "US$14.99/mo",
+          "term": "36 months; US$539.64 calculated base; renews at US$21.99/month; taxes extra",
+          "features": [
+            "Subscriptions and memberships",
+            "Courses and digital downloads"
+          ],
+          "source": "https://www.bluehost.com/woocommerce-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": null
+        },
+        {
+          "name": "Self-managed VPS",
+          "plan": "NVMe 2",
+          "category": "vps",
+          "purpose": "For people who want to set up and maintain their own virtual server.",
+          "price": "US$4.49/mo",
+          "term": "24 months; US$107.76 advertised upfront; renews at US$5.69/month; taxes extra",
+          "features": [
+            "1 vCPU; 2 GB DDR5 RAM",
+            "50 GB NVMe; root access"
+          ],
+          "source": "https://www.bluehost.com/vps-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "NVMe 2 is self-managed. Root SSH and API access are included; cPanel and priority support are not included."
+        },
+        {
+          "name": "WordPress cloud hosting",
+          "plan": "Cloud 10",
+          "category": "cloud",
+          "purpose": "For WordPress sites that need the storage and tools in Bluehost’s cloud plans.",
+          "price": "US$65.00/mo",
+          "term": "36-month advertised term; taxes extra",
+          "features": [
+            "Up to 10 websites; 125 GB NVMe",
+            "One-click staging; priority support"
+          ],
+          "source": "https://www.bluehost.com/cloud-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Cloud 10 is one option. Cloud 25 and Cloud 50 have larger limits and different prices. Ask the company about a custom setup."
+        },
+        {
+          "name": "Dedicated servers",
+          "plan": "Standard NVMe 32",
+          "category": "dedicated",
+          "purpose": "For projects that need a whole physical server to themselves.",
+          "price": "US$144.19/mo",
+          "term": "36 months; US$5,190.84 calculated base; renews at US$191.79/month; taxes extra",
+          "features": [
+            "8 CPU cores; 32 GB DDR5 RAM",
+            "1,000 GB NVMe; three dedicated IPs"
+          ],
+          "source": "https://www.bluehost.com/dedicated-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": null
+        },
+        {
+          "name": "Professional Email",
+          "plan": "Professional Email (1 user)",
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": "US$1.67/mailbox/mo",
+          "term": "12 months; US$20.04 calculated base per mailbox; renews at US$2.89/mailbox/month",
+          "features": [
+            "1 mailbox; 10 GB email storage",
+            "Webmail; calendar and contacts"
+          ],
+          "source": "https://www.bluehost.com/professional-email",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The source selector is set to one user. Its monthly total changes with team size; Professional Email Plus and Ultra have different storage and prices."
+        }
+      ]
+    },
+    "dreamhost": {
+      "summary": "Replaced the first-year shared example with the selected four-year Black Friday offer. Updated Stack 4 VPS and Remixer Build. Removed an obsolete alternate four-year offer. DreamPress USD was confirmed in the browser after the text reader returned EUR.",
+      "sources": [
+        "https://www.dreamhost.com/hosting/web-hosting/",
+        "https://www.dreamhost.com/wordpress/managed/",
+        "https://www.dreamhost.com/hosting/managed-vps/",
+        "https://www.dreamhost.com/hosting/vps/",
+        "https://www.dreamhost.com/hosting/dedicated/",
+        "https://www.dreamhost.com/products/email/",
+        "https://www.dreamhost.com/remixer-website-builder/",
+        "https://www.dreamhost.com/hosting/online-store/",
+        "https://help.dreamhost.com/hc/en-us/articles/41728738370068-Web-Hosting-overview",
+        "https://www.dreamhost.com/legal/terms-of-service/"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://www.dreamhost.com/hosting/web-hosting/",
+        "note": "The current Black Friday selector is four years. Launch, Growth and Scale list US$1.79, US$2.79 and US$6.79/month, with renewals of US$7.99, US$8.99 and US$19.99/month after four years. Capacity remains 25/50/100 websites and 25/50/100 GB NVMe."
+      },
+      "plans": [
+        {
+          "name": "Launch",
+          "intro": "US$1.79/mo",
+          "renewal": "US$7.99/mo",
+          "websites": "25",
+          "storage": "25 GB NVMe",
+          "email": "20 mailboxes; first 3 months",
+          "backups": "Daily",
+          "extra": "SSL; Liftoff builder",
+          "priceChecked": "2026-11-30",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$85.92 calculated"
+        },
+        {
+          "name": "Growth",
+          "intro": "US$2.79/mo",
+          "renewal": "US$8.99/mo",
+          "websites": "50",
+          "storage": "50 GB NVMe",
+          "email": "40 mailboxes; first 3 months",
+          "backups": "Daily",
+          "extra": "Higher site and storage allowances",
+          "priceChecked": "2026-11-30",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$133.92 calculated"
+        },
+        {
+          "name": "Scale",
+          "intro": "US$6.79/mo",
+          "renewal": "US$19.99/mo",
+          "websites": "100",
+          "storage": "100 GB NVMe",
+          "email": "60 mailboxes; first 3 months",
+          "backups": "Daily",
+          "extra": "Largest shared tier in this range",
+          "priceChecked": "2026-11-30",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$325.92 calculated"
+        }
+      ],
+      "products": [
+        {
+          "name": "DreamPress managed WordPress",
+          "plan": "DreamPress 1",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$14.99/mo",
+          "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "features": [
+            "1 website; 15 GB NVMe",
+            "Staging; Bunny CDN; daily backups"
+          ],
+          "source": "https://www.dreamhost.com/wordpress/managed/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": null
+        },
+        {
+          "name": "Managed VPS",
+          "plan": "Business",
+          "category": "vps",
+          "purpose": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+          "price": "US$10.00/mo",
+          "term": "36 months; US$360.00 calculated base; renews at US$24.99/month; taxes extra",
+          "features": [
+            "2 cores; 2 GB RAM; 60 GB NVMe",
+            "Daily backups; email included"
+          ],
+          "source": "https://www.dreamhost.com/hosting/managed-vps/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "SSH is included, but root and sudo access are not. Choose a self-managed server for software that needs full system access."
+        },
+        {
+          "name": "Self-managed VPS",
+          "plan": "Stack 4",
+          "category": "vps",
+          "purpose": "For people who want to set up and maintain their own virtual server.",
+          "price": "US$3.99/mo",
+          "term": "24 months; US$95.76 calculated base; renews at US$10.99/month; taxes extra",
+          "features": [
+            "2 vCPU; 4 GB RAM; 75 GB NVMe",
+            "Root access; Linux; Docker and KVM"
+          ],
+          "source": "https://www.dreamhost.com/hosting/vps/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Black Friday offer advertised through 30 November 2026. Stack 4 remains a self-managed Linux server; you handle software, security and backups."
+        },
+        {
+          "name": "Managed dedicated server",
+          "plan": "Standard",
+          "category": "dedicated",
+          "purpose": "For projects that need a whole physical server to themselves.",
+          "price": "US$119.99/mo",
+          "term": "First 12 months; advertised renewal US$165/month; taxes extra",
+          "features": [
+            "6-core CPU; 16 GB RAM",
+            "Managed operating system; RAID1"
+          ],
+          "source": "https://www.dreamhost.com/hosting/dedicated/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": null
+        },
+        {
+          "name": "Professional Email",
+          "plan": "Professional Email",
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": "US$1.49/mo per mailbox",
+          "term": "24-month plan; taxes extra",
+          "features": [
+            "25 GB per mailbox",
+            "IMAP; webmail; spam filtering"
+          ],
+          "source": "https://www.dreamhost.com/products/email/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "This mailbox price requires a two-year plan. Paying monthly or yearly gives you a different price."
+        },
+        {
+          "name": "Remixer website and app builder",
+          "plan": "Remixer Build",
+          "category": "builders",
+          "purpose": "For creating website pages with visual editing tools or AI prompts.",
+          "price": "US$6.49/mo",
+          "term": "First 12 months; US$77.88 calculated base; renews at US$9.99/month; taxes extra",
+          "features": [
+            "1,000 monthly AI credits; 1,000 bonus credits in the first month",
+            "Hosting, CDN, SSL and chat/email support"
+          ],
+          "source": "https://www.dreamhost.com/remixer-website-builder/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The Black Friday card advertises this price through 30 November 2026. The free trial lasts 30 days; publishing requires a paid plan."
+        }
+      ]
+    },
+    "godaddy": {
+      "summary": "Retained 36-month web cards and Linux-only entry VPS. Confirmed USD WordPress and Microsoft email in the browser after regional redirects. Explained Node.js app slots as part of eligible Web Hosting subscriptions.",
+      "sources": [
+        "https://www.godaddy.com/hosting/web-hosting",
+        "https://www.godaddy.com/hosting/wordpress-hosting",
+        "https://www.godaddy.com/hosting/vps-hosting",
+        "https://www.godaddy.com/email/professional-business-email",
+        "https://www.godaddy.com/hosting/nodejs",
+        "https://www.godaddy.com/websites/website-builder"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://www.godaddy.com/hosting/web-hosting",
+        "note": "Economy, Deluxe and Ultimate retain their US 36-month offers and 25/50/75 GB NVMe limits. cPanel and Node.js are listed; published-app allowances are 1/10/25. Included AutoSSL is distinct from the one-year paid-certificate promotion. Crossed-out amounts remain reference prices, not verified renewal quotes."
+      },
+      "plans": [
+        {
+          "name": "Economy",
+          "intro": "US$5.99/mo",
+          "renewal": "Quote required",
+          "websites": "1",
+          "storage": "25 GB NVMe",
+          "email": "Free email listed; check term",
+          "backups": "Daily account rollback",
+          "extra": "One-year SSL offer; AutoSSL alternative",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$215.64 calculated"
+        },
+        {
+          "name": "Deluxe",
+          "intro": "US$7.99/mo",
+          "renewal": "Quote required",
+          "websites": "10",
+          "storage": "50 GB NVMe",
+          "email": "Free email listed; check term",
+          "backups": "Daily account rollback",
+          "extra": "Unlimited SSL for hosted sites listed",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$287.64 calculated"
+        },
+        {
+          "name": "Ultimate",
+          "intro": "US$12.99/mo",
+          "renewal": "Quote required",
+          "websites": "25",
+          "storage": "75 GB NVMe",
+          "email": "Free email listed; check term",
+          "backups": "Daily account rollback",
+          "extra": "Unlimited SSL for hosted sites listed",
+          "priceChecked": "2026-11-30",
+          "billing": "36 months prepaid",
+          "firstPayment": "US$467.64 calculated"
+        }
+      ],
+      "products": [
+        {
+          "name": "Managed WordPress",
+          "plan": "Hosting for WordPress Basic",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$6.99/mo",
+          "term": "12 months; US$83.88 calculated base; confirm renewal quote",
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates; daily backups"
+          ],
+          "source": "https://www.godaddy.com/hosting/wordpress-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "WordPress Basic is also listed at US$5.99/month for a three-year first period. Compare the full payments when choosing between the offers."
+        },
+        {
+          "name": "Self-managed VPS",
+          "plan": "1 vCPU / 2GB RAM",
+          "category": "vps",
+          "purpose": "For people who want to set up and maintain their own virtual server.",
+          "price": "US$8.99/mo",
+          "term": "36 months; US$323.64 calculated base; confirm renewal quote",
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "source": "https://www.godaddy.com/hosting/vps-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Windows Server is available on setups with 2 vCPU / 4 GB and above. Ask for the matching Windows price."
+        },
+        {
+          "name": "Microsoft 365 Email Essentials",
+          "plan": "Email Essentials",
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": "US$1.99/mailbox/mo",
+          "term": "12 months; US$23.88 calculated base per mailbox; confirm renewal quote",
+          "features": [
+            "10 GB mailbox",
+            "Own-domain address"
+          ],
+          "source": "https://www.godaddy.com/email/professional-business-email",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": null
+        },
+        {
+          "name": "Node.js hosting",
+          "plan": "Economy app slot",
+          "category": "applications",
+          "purpose": "For running Node.js web apps using GoDaddy’s supported setup and publishing tools.",
+          "price": "US$5.99/mo",
+          "term": "Eligible Economy web-hosting plan; first 36 months; US$215.64 calculated base",
+          "features": [
+            "1 published app on Economy; GitHub or ZIP deployment",
+            "CLI/API; SSL, CDN and firewall"
+          ],
+          "source": "https://www.godaddy.com/hosting/nodejs",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Private preview is free. Publishing uses an available app slot on an eligible paid Web Hosting plan: Economy includes 1, Deluxe 10 and Ultimate 25. This is the hosting-plan price, not an additional standalone Node.js subscription."
+        },
+        {
+          "name": "Website builder / Airo",
+          "plan": null,
+          "category": "builders",
+          "purpose": "For creating website pages with visual editing tools or AI prompts.",
+          "price": null,
+          "term": "Free starting allowance advertised; paid subscription terms differ",
+          "features": [
+            "Visual/AI creation",
+            "Code export; credit-based operation"
+          ],
+          "source": "https://www.godaddy.com/websites/website-builder",
+          "checked": "2026-11-30",
+          "status": "price-unconfirmed",
+          "note": "Ask for the paid price, AI credits included and cost of publishing your website."
+        }
+      ]
+    },
+    "hosting": {
+      "summary": "Used browser-rendered US/global cards and explicit annual or triennial selectors. Added previously missing cPanel, managed WordPress, WooCommerce, managed VPS, dedicated and reseller rates. Replaced the outdated unmanaged VPS headline with Linux VPS 2GB at US$3.49 for 36 months.",
+      "sources": [
+        "https://hosting.com/black-friday/",
+        "https://hosting.com/hosting/cpanel-hosting/",
+        "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+        "https://hosting.com/hosting/vps-hosting/managed/linux/",
+        "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+        "https://hosting.com/hosting/dedicated-servers/",
+        "https://hosting.com/hosting/resellers/",
+        "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://hosting.com/black-friday/",
+        "note": "The browser-rendered US/global Black Friday cards confirm Starter at US$1.49, Pro at US$3.49 and Max at US$5.99/month for 12 months, with US$17.88/41.88/71.88 upfront and US$13.99/19.99/27.99 monthly renewal. Separate cPanel, managed WordPress, WooCommerce and server selectors were checked independently."
+      },
+      "plans": [
+        {
+          "name": "Starter",
+          "intro": "US$1.49/mo",
+          "renewal": "US$13.99/mo",
+          "websites": "5",
+          "storage": "15 GB NVMe",
+          "email": "5 mailboxes",
+          "backups": "Daily",
+          "extra": "Hosting Panel; AI builder; OpenAPI and MCP Server",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$17.88 calculated"
+        },
+        {
+          "name": "Pro",
+          "intro": "US$3.49/mo",
+          "renewal": "US$19.99/mo",
+          "websites": "10",
+          "storage": "50 GB NVMe",
+          "email": "20 mailboxes",
+          "backups": "Daily",
+          "extra": "Staging; preview URLs; Node.js; Claude Skills Pack; Orbi 20 conversations/mo",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$41.88 calculated"
+        },
+        {
+          "name": "Max",
+          "intro": "US$5.99/mo",
+          "renewal": "US$27.99/mo",
+          "websites": "50",
+          "storage": "100 GB NVMe",
+          "email": "40 mailboxes",
+          "backups": "Daily",
+          "extra": "Premium SSL; priority support; SLA; Orbi 90 conversations/mo",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$71.88 calculated"
+        }
+      ],
+      "products": [
+        {
+          "name": "cPanel shared hosting",
+          "plan": "Starter",
+          "category": "cpanel",
+          "purpose": "For managing website files, databases and email through the cPanel dashboard.",
+          "price": "US$1.49/mo",
+          "term": "12 months; US$17.88 advertised upfront; renews at US$13.99/month",
+          "features": [
+            "Starter: 1 site, 15 GB NVMe",
+            "Daily backups; 30-day restore"
+          ],
+          "source": "https://hosting.com/hosting/cpanel-hosting/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "This separate cPanel Starter plan allows one website. The Hosting Panel Starter plan allows five; match the panel as well as the price."
+        },
+        {
+          "name": "Managed WordPress",
+          "plan": "Small plan for WordPress",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$4.49/mo",
+          "term": "12 months; US$53.87 advertised upfront; renews at US$9.99/month",
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging; daily backups kept for 14 days"
+          ],
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The displayed US$53.87 upfront total differs by one cent from US$4.49 multiplied by 12. Use the stated payment and confirm the final invoice."
+        },
+        {
+          "name": "Managed Linux VPS",
+          "plan": "Managed cPanel 4GB",
+          "category": "vps",
+          "purpose": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+          "price": "US$29.00/mo",
+          "term": "12 months; US$348.00 advertised upfront; renews at US$58.00/month",
+          "features": [
+            "Entry: 2 cores, 4 GB RAM, 100 GB NVMe",
+            "Managed cPanel/WHM stack"
+          ],
+          "source": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Includes cPanel Solo for one account. Additional cPanel accounts use paid autoscale licensing."
+        },
+        {
+          "name": "Unmanaged Linux VPS",
+          "plan": "Linux VPS 2GB",
+          "category": "vps",
+          "purpose": "For people who want to set up and maintain their own virtual server.",
+          "price": "US$3.49/mo",
+          "term": "36 months; US$125.64 advertised upfront; renews at US$8.99/month",
+          "features": [
+            "1 CPU core; 2 GB RAM; 40 GB NVMe",
+            "Root access; Ubuntu, Debian or AlmaLinux"
+          ],
+          "source": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The Triennial selector supplies this offer. Annual billing shows US$4.49/month and US$53.88 upfront. Backups and an optional cPanel licence are separate."
+        },
+        {
+          "name": "Unmanaged dedicated servers",
+          "plan": "Dedicated 1",
+          "category": "dedicated",
+          "purpose": "For projects that need a whole physical server to themselves.",
+          "price": "US$189.00/mo",
+          "term": "12 months; US$2,268.00 advertised upfront; annual renewal; confirm next invoice",
+          "features": [
+            "AMD EPYC 4245P; 6 cores / 12 threads; 32 GB DDR5 ECC RAM",
+            "1 × 480 GB boot drive plus 2 × 960 GB NVMe; root access"
+          ],
+          "source": "https://hosting.com/hosting/dedicated-servers/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The annual card says From US$189/month. Configuration, location and stock can change the price; request a renewal quote."
+        },
+        {
+          "name": "Enhance reseller hosting",
+          "plan": "Reseller E30",
+          "category": "reseller",
+          "purpose": "For agencies and designers who manage hosting for their clients.",
+          "price": "US$18.25/mo",
+          "term": "12 months; US$219.00 advertised upfront; annual renewal; confirm next invoice",
+          "features": [
+            "30 Enhance accounts; 100 GB NVMe",
+            "White-label panel; WordPress staging and cloning"
+          ],
+          "source": "https://hosting.com/hosting/resellers/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The yearly product card shows this rate. The lower comparison section displays a different starting rate, so use the selected card and confirm the invoice. WHMCS is an optional paid item."
+        },
+        {
+          "name": "Managed WooCommerce",
+          "plan": "Small plan for WordPress",
+          "category": "ecommerce",
+          "purpose": "For an online shop that needs managed WordPress hosting and WooCommerce tools.",
+          "price": "US$4.49/mo",
+          "term": "12 months; US$53.87 advertised upfront; renews at US$9.99/month",
+          "features": [
+            "1 WordPress install; 20 GB NVMe",
+            "Automatic WordPress and WooCommerce updates",
+            "Daily backups; 14-day retention",
+            "Staging; WP Rocket and Object Cache Pro",
+            "Cloudflare Enterprise CDN and firewall"
+          ],
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Use the displayed US$53.87 first payment; it differs by one cent from multiplying the monthly label. This offer is separate from Hosting Panel shared hosting."
+        }
+      ]
+    },
+    "hostinger": {
+      "summary": "Confirmed existing web, WordPress, VPS, cloud, builder, email and WooCommerce offers. Added explicit renewal terms and made the WooCommerce company offer feed the directory.",
+      "sources": [
+        "https://www.hostinger.com/web-hosting",
+        "https://www.hostinger.com/wordpress-hosting",
+        "https://www.hostinger.com/vps-hosting",
+        "https://www.hostinger.com/cloud-hosting",
+        "https://www.hostinger.com/business-email",
+        "https://www.hostinger.com/website-builder",
+        "https://www.hostinger.com/woocommerce-hosting"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://www.hostinger.com/web-hosting",
+        "note": "Premium, Unlimited and Cloud Startup retain their 48-month prices, first payments and capacities. Premium lists weekly backups; Unlimited daily; Cloud Startup daily and on-demand copies. Domain and mailbox offers last one year. CDN is explicitly included on Unlimited and Cloud Startup."
+      },
+      "plans": [
+        {
+          "name": "Premium",
+          "intro": "US$1.99/mo",
+          "renewal": "US$10.99/mo",
+          "websites": "3",
+          "storage": "20 GB SSD",
+          "email": "2/site; free first year",
+          "backups": "Weekly",
+          "extra": "First-year domain offer",
+          "priceChecked": "2026-11-30",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$95.52 calculated"
+        },
+        {
+          "name": "Unlimited",
+          "intro": "US$2.79/mo",
+          "renewal": "US$16.99/mo",
+          "websites": "Unlimited",
+          "storage": "50 GB NVMe",
+          "email": "Unlimited/site; free first year",
+          "backups": "Daily",
+          "extra": "CDN included",
+          "priceChecked": "2026-11-30",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$133.92 calculated"
+        },
+        {
+          "name": "Cloud Startup",
+          "intro": "US$7.99/mo",
+          "renewal": "US$25.99/mo",
+          "websites": "Unlimited",
+          "storage": "100 GB NVMe",
+          "email": "Unlimited/site; free first year",
+          "backups": "Daily and on demand",
+          "extra": "CDN; cloud resources",
+          "priceChecked": "2026-11-30",
+          "billing": "48 months prepaid",
+          "firstPayment": "US$383.52 calculated"
+        }
+      ],
+      "products": [
+        {
+          "name": "Managed WordPress",
+          "plan": "Premium",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$1.99/mo",
+          "term": "48 months; US$95.52 advertised upfront; renews at US$10.99/month",
+          "features": [
+            "3 websites",
+            "20 GB SSD; weekly backups"
+          ],
+          "source": "https://www.hostinger.com/wordpress-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Premium is also offered in the web-hosting range. Higher plans have different space and WordPress tools."
+        },
+        {
+          "name": "VPS hosting",
+          "plan": "KVM 1",
+          "category": "vps",
+          "purpose": "For a website or app that needs its own virtual server and control over the software.",
+          "price": "US$6.49/mo",
+          "term": "24 months; US$155.76 advertised upfront; renews at US$11.99/month",
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe; 4 TB transfer"
+          ],
+          "source": "https://www.hostinger.com/vps-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "This virtual server gives you root access, meaning full control, and weekly backups. You must plan for server and app updates."
+        },
+        {
+          "name": "Managed cloud hosting",
+          "plan": "Cloud Startup",
+          "category": "cloud",
+          "purpose": "For websites that need more resources while using a managed website-hosting service.",
+          "price": "US$7.99/mo",
+          "term": "48 months; US$383.52 advertised upfront; renews at US$25.99/month",
+          "features": [
+            "4 CPU cores and 4 GB RAM",
+            "100 GB NVMe; dedicated IP"
+          ],
+          "source": "https://www.hostinger.com/cloud-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Ask how you can upgrade and which limits apply to this managed website plan."
+        },
+        {
+          "name": "Business email",
+          "plan": "Starter",
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": "US$0.39/mailbox/mo",
+          "term": "48 months; US$18.72 per mailbox upfront; renews at US$1.59/mailbox/month",
+          "features": [
+            "1 mailbox",
+            "5 GB per mailbox"
+          ],
+          "source": "https://www.hostinger.com/business-email",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "This email service is sold on its own. Standard and Premium have different mailbox storage."
+        },
+        {
+          "name": "Website builder",
+          "plan": "Premium",
+          "category": "builders",
+          "purpose": "For creating website pages with visual editing tools or AI prompts.",
+          "price": "US$1.99/mo",
+          "term": "48 months; US$95.52 advertised upfront; renews at US$10.99/month",
+          "features": [
+            "Up to 3 websites",
+            "First-year custom-domain and email offers"
+          ],
+          "source": "https://www.hostinger.com/website-builder",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Premium combines builder and hosting tools. Check how many sites you can publish and what your domain and email cost later."
+        },
+        {
+          "name": "Managed WooCommerce",
+          "plan": "Unlimited",
+          "category": "ecommerce",
+          "purpose": "For a WooCommerce store with daily backups, a CDN and managed WordPress tools.",
+          "price": "US$2.79/mo",
+          "term": "48 months; US$133.92 advertised upfront; renews at US$16.99/month",
+          "features": [
+            "Unlimited websites; 50 GB NVMe",
+            "Daily backups and restore tools",
+            "CDN included; one-click WooCommerce setup",
+            "Unlimited mailboxes per website free for one year"
+          ],
+          "source": "https://www.hostinger.com/woocommerce-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Unlimited allowances follow fair-use terms. The domain, mailboxes and ecommerce introductory benefits have time limits; confirm their separate renewal charges."
+        }
+      ]
+    },
+    "namecheap": {
+      "summary": "Confirmed all three yearly US shared totals, capacities and renewals. Kept published annual totals where monthly labels differ. Added the sale coupon and refund exclusion without inventing a checkout discount.",
+      "sources": [
+        "https://www.namecheap.com/hosting/shared/",
+        "https://www.namecheap.com/wordpress/",
+        "https://www.namecheap.com/hosting/vps/",
+        "https://www.namecheap.com/hosting/dedicated-servers/",
+        "https://www.namecheap.com/hosting/reseller/",
+        "https://www.namecheap.com/hosting/email/"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://www.namecheap.com/hosting/shared/",
+        "note": "The US yearly cards still show first payments of US$26.88, US$34.88 and US$58.88 and annual renewals of US$55.88, US$85.44 and US$128.88. Monthly labels do not multiply to those first payments. An additional Black Friday coupon changes checkout pricing; its final amount is unverified. Sale-price purchases are excluded from the usual hosting money-back guarantee."
+      },
+      "plans": [
+        {
+          "name": "Stellar",
+          "intro": "US$2.28/mo",
+          "renewal": "US$55.88/year",
+          "websites": "3",
+          "storage": "20 GB SSD",
+          "email": "30 mailboxes",
+          "backups": "Best-effort internal copies",
+          "extra": "cPanel; website-building tools",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$26.88 advertised"
+        },
+        {
+          "name": "Stellar Plus",
+          "intro": "US$2.98/mo",
+          "renewal": "US$85.44/year",
+          "websites": "Unlimited",
+          "storage": "Unmetered SSD",
+          "email": "Unlimited mailboxes",
+          "backups": "AutoBackup",
+          "extra": "Daily / weekly / monthly recovery tools",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$34.88 advertised"
+        },
+        {
+          "name": "Stellar Business",
+          "intro": "US$4.98/mo",
+          "renewal": "US$128.88/year",
+          "websites": "Unlimited",
+          "storage": "50 GB storage",
+          "email": "Unlimited mailboxes",
+          "backups": "AutoBackup",
+          "extra": "Different storage tier",
+          "priceChecked": "2026-11-30",
+          "billing": "12 months prepaid",
+          "firstPayment": "US$58.88 advertised"
+        }
+      ],
+      "products": [
+        {
+          "name": "Managed WordPress",
+          "plan": "EasyWP Starter",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$1.48/mo",
+          "term": "12 months; US$17.76 advertised upfront; renews at US$68.88/year",
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup; CDN and SSL"
+          ],
+          "source": "https://www.namecheap.com/wordpress/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "A separate first-month-free offer renews monthly at US$9.88. That trial has different payment terms from this yearly offer."
+        },
+        {
+          "name": "VPS hosting",
+          "plan": "Spark",
+          "category": "vps",
+          "purpose": "For a website or app that needs its own virtual server and control over the software.",
+          "price": "US$3.88/mo",
+          "term": "12 months; US$46.56 advertised upfront; renews at US$58.56/year",
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD; 1000 GB bandwidth"
+          ],
+          "source": "https://www.namecheap.com/hosting/vps/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "A paid control panel or extra server management can add to the base price."
+        },
+        {
+          "name": "Dedicated servers",
+          "plan": "Xeon E-2236",
+          "category": "dedicated",
+          "purpose": "For projects that need a whole physical server to themselves.",
+          "price": "US$37.33/mo",
+          "term": "12 months; US$447.94 advertised upfront; renews at US$895.88/year",
+          "features": [
+            "6 cores; 32 GB DDR4 RAM",
+            "2 × 480 GB SSD"
+          ],
+          "source": "https://www.namecheap.com/hosting/dedicated-servers/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "This discounted server depends on stock. Check that it is available and ask for the full yearly payment."
+        },
+        {
+          "name": "Reseller hosting",
+          "plan": "Nebula",
+          "category": "reseller",
+          "purpose": "For agencies and designers who manage hosting for their clients.",
+          "price": "US$25.88/mo",
+          "term": "Monthly; renews at US$25.88/month",
+          "features": [
+            "25 cPanel accounts",
+            "30 GB SSD; cPanel/WHM"
+          ],
+          "source": "https://www.namecheap.com/hosting/reseller/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "Other payment periods are offered. Check the period you choose and the cost of extra software."
+        },
+        {
+          "name": "Business email",
+          "plan": "Launch",
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": "US$14.88/year after trial",
+          "term": "30-day trial; displayed annual continuation",
+          "features": [
+            "1 mailbox",
+            "5 GB email storage"
+          ],
+          "source": "https://www.namecheap.com/hosting/email/",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The first-month trial costs US$0. Check the next yearly payment and any discount before starting."
+        }
+      ]
+    },
+    "ultahost": {
+      "summary": "Confirmed all shared cards and separate product offers. Added WordPress website/mailbox limits and dedicated SSD type. Preserved uncertain initial terms instead of treating renewal periods as initial commitments.",
+      "sources": [
+        "https://ultahost.com/shared-hosting",
+        "https://ultahost.com/wordpress-hosting",
+        "https://ultahost.com/vps-hosting",
+        "https://ultahost.com/dedicated-hosting",
+        "https://ultahost.com/reseller-hosting",
+        "https://ultahost.com/email-hosting",
+        "https://ultahost.com/ecommerce-hosting"
+      ],
+      "planCheck": {
+        "checked": "2026-11-30",
+        "status": "confirmed",
+        "source": "https://ultahost.com/shared-hosting",
+        "note": "The four named shared cards retain their prices, 30/60/80/110 GB NVMe limits and 24-month renewals. The page offers several initial terms without a reliably identified selected term in the text; keep the initial invoice unconfirmed. The ecommerce SHARED Starter card is separately priced at US$4.39 monthly."
+      },
+      "plans": [
+        {
+          "name": "Shared Starter",
+          "intro": "US$2.75/mo",
+          "renewal": "US$3.44/mo",
+          "websites": "1 domain",
+          "storage": "30 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "Included SSL; cPanel",
+          "priceChecked": "2026-11-30",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        },
+        {
+          "name": "Shared Basic",
+          "intro": "US$4.14/mo",
+          "renewal": "US$5.18/mo",
+          "websites": "4 domains",
+          "storage": "60 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "More domains and storage",
+          "priceChecked": "2026-11-30",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        },
+        {
+          "name": "Shared Business",
+          "intro": "US$8.27/mo",
+          "renewal": "US$10.35/mo",
+          "websites": "Unlimited domains",
+          "storage": "80 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "Larger website collection",
+          "priceChecked": "2026-11-30",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        },
+        {
+          "name": "Shared Pro",
+          "intro": "US$10.58/mo",
+          "renewal": "US$13.23/mo",
+          "websites": "Unlimited domains",
+          "storage": "110 GB NVMe",
+          "email": "Confirm mailbox limits",
+          "backups": "Daily; retention unspecified",
+          "extra": "Largest storage tier in this range",
+          "priceChecked": "2026-11-30",
+          "billing": "Initial term needs confirmation",
+          "firstPayment": "Confirm initial invoice"
+        }
+      ],
+      "products": [
+        {
+          "name": "Managed WordPress",
+          "plan": "Ulta WordPress",
+          "category": "wordpress",
+          "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+          "price": "US$2.57/mo",
+          "term": "Displayed card; renews at US$3.22/month for 24 months; confirm initial term",
+          "features": [
+            "1 website; 30 GB NVMe",
+            "1 email account; 2 databases; WordPress Manager"
+          ],
+          "source": "https://ultahost.com/wordpress-hosting",
+          "checked": "2026-11-30",
+          "status": "term-unconfirmed",
+          "note": "This price is for the named Ulta WordPress plan. Ask how long the first payment covers and how much you pay."
+        },
+        {
+          "name": "Managed VPS",
+          "plan": "VPS Basic",
+          "category": "vps",
+          "purpose": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+          "price": "US$4.69/mo",
+          "term": "Displayed card; renews at US$5.52/month for 24 months; confirm initial term",
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "source": "https://ultahost.com/vps-hosting",
+          "checked": "2026-11-30",
+          "status": "term-unconfirmed",
+          "note": "A paid control panel can add to the bill. Ask whether your setup uses a free panel or a paid one."
+        },
+        {
+          "name": "Dedicated servers",
+          "plan": "Ulta-X1",
+          "category": "dedicated",
+          "purpose": "For projects that need a whole physical server to themselves.",
+          "price": "US$93.50/mo",
+          "term": "Displayed card; initial billing period requires confirmation",
+          "features": [
+            "4 cores; 16 GB DDR3 RAM",
+            "1 × 256 GB SSD; 300 Mbit/s port"
+          ],
+          "source": "https://ultahost.com/dedicated-hosting",
+          "checked": "2026-11-30",
+          "status": "term-unconfirmed",
+          "note": "Check the drive setup and who will manage the Ulta-X1 server."
+        },
+        {
+          "name": "Reseller hosting",
+          "plan": "Ulta 25",
+          "category": "reseller",
+          "purpose": "For agencies and designers who manage hosting for their clients.",
+          "price": "US$23.40/mo",
+          "term": "Displayed card; renews at US$23.40/month for 24 months; confirm initial term",
+          "features": [
+            "25 cPanel accounts",
+            "20 GB NVMe; cPanel/WHM"
+          ],
+          "source": "https://ultahost.com/reseller-hosting",
+          "checked": "2026-11-30",
+          "status": "term-unconfirmed",
+          "note": "Ask for the full first bill and the limits for client accounts."
+        },
+        {
+          "name": "Business email",
+          "plan": "UltaMail Business",
+          "category": "email",
+          "purpose": "For email addresses that use your own business domain name.",
+          "price": "US$2.09/mo",
+          "term": "Displayed card; renews at US$2.46/month for 24 months; confirm initial term",
+          "features": [
+            "5 email accounts",
+            "5 GB mailbox storage label"
+          ],
+          "source": "https://ultahost.com/email-hosting",
+          "checked": "2026-11-30",
+          "status": "term-unconfirmed",
+          "note": "A separate free plan gives you one account, 300 MB and webmail access. Ask whether the paid storage limit applies to each mailbox or the whole plan."
+        },
+        {
+          "name": "WooCommerce on eCommerce hosting",
+          "plan": "SHARED Starter",
+          "category": "ecommerce",
+          "purpose": "For a WooCommerce store using the shared plan on UltaHost’s ecommerce page.",
+          "price": "US$4.39/mo",
+          "term": "Monthly; renews at US$4.39/month",
+          "features": [
+            "1 domain; 30 GB NVMe",
+            "WooCommerce platform support",
+            "LiteSpeed WordPress module",
+            "SSL and DDoS protection listed",
+            "WP-CLI, SSH and PHP version controls"
+          ],
+          "source": "https://ultahost.com/ecommerce-hosting",
+          "checked": "2026-11-30",
+          "status": "confirmed",
+          "note": "The same page also lists VPS and dedicated products. This offer is only the monthly SHARED Starter card."
+        }
+      ]
+    }
+  },
+  "specialist": {
+    "checked": "2026-11-30",
+    "products": [
+      {
+        "key": "forex-vps-hosting",
+        "url": "https://www.bigcloudy.com/forex-vps-hosting",
+        "checked": "2026-11-30",
+        "label": "Forex VPS hosting",
+        "guide": "/hosting/forex-vps",
+        "audience": "Trading platforms",
+        "summary": "Keep MT4, MT5 and other supported trading terminals on a remote server with administrative access.",
+        "features": [
+          "MT4, MT5, cTrader and NinjaTrader listed",
+          "Full administrator and remote-desktop access advertised",
+          "One dedicated IP and 32 TB traffic listed per plan"
+        ],
+        "check": "Confirm the Windows licence, broker-server latency and backup cost. A VPS does not guarantee trading returns.",
+        "scope": "The page lists both Linux options and Windows-based setups. Confirm the exact operating system before ordering.",
+        "plans": [
+          {
+            "name": "Forex Basic",
+            "advertised": "US$29.17/mo",
+            "reference": "US$32.99",
+            "billingMonths": 12,
+            "cpu": "3 CPU Cores",
+            "ram": "8 GB RAM",
+            "storage": "75 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Forex Business",
+            "advertised": "US$44/mo",
+            "reference": "US$49.99",
+            "billingMonths": 12,
+            "cpu": "6 CPU Cores",
+            "ram": "12 GB RAM",
+            "storage": "100 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Forex Premium",
+            "advertised": "US$91.58/mo",
+            "reference": "US$99",
+            "billingMonths": 12,
+            "cpu": "8 CPU Cores",
+            "ram": "24 GB RAM",
+            "storage": "200 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Forex Enterprise",
+            "advertised": "US$131.58/mo",
+            "reference": "US$149",
+            "billingMonths": 12,
+            "cpu": "12 CPU Cores",
+            "ram": "48 GB RAM",
+            "storage": "250 GB NVMe",
+            "websites": null,
+            "email": null
+          }
+        ]
+      },
+      {
+        "key": "seo-vps-hosting",
+        "url": "https://www.bigcloudy.com/seo-vps-hosting",
+        "checked": "2026-11-30",
+        "label": "SEO VPS hosting",
+        "guide": "/hosting/seo-vps",
+        "audience": "Websites and SEO tools",
+        "summary": "A VPS for websites and SEO tools, with advertised C-Class Clean IP and configurable server resources.",
+        "features": [
+          "C-Class Clean IP listed on all four plans",
+          "Multiple dedicated IPv4 ranges advertised",
+          "NVMe tiers, OS choices and control-panel options"
+        ],
+        "check": "Confirm IP counts, distinct /24 ranges, dated reputation checks and replacement terms. Fresh allocation does not prove an unused history.",
+        "scope": "The actual IP allocation and reputation need confirmation. A clear blocklist check does not prove an unused history, and IP diversity does not guarantee better Google rankings.",
+        "plans": [
+          {
+            "name": "Basic",
+            "advertised": "US$40/mo",
+            "reference": "US$49.99",
+            "billingMonths": 12,
+            "cpu": "3 vCPU Cores",
+            "ram": "8 GB RAM",
+            "storage": "75 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Business",
+            "advertised": "US$53.83/mo",
+            "reference": "US$66.99",
+            "billingMonths": 12,
+            "cpu": "6 vCPU Cores",
+            "ram": "12 GB RAM",
+            "storage": "100 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Premium",
+            "advertised": "US$80/mo",
+            "reference": "US$99.99",
+            "billingMonths": 12,
+            "cpu": "8 vCPU Cores",
+            "ram": "24 GB RAM",
+            "storage": "200 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Enterprise",
+            "advertised": "US$144/mo",
+            "reference": "US$180",
+            "billingMonths": 12,
+            "cpu": "12 vCPU Cores",
+            "ram": "48 GB RAM",
+            "storage": "250 GB NVMe",
+            "websites": null,
+            "email": null
+          }
+        ]
+      },
+      {
+        "key": "offshore-vps-hosting",
+        "url": "https://www.bigcloudy.com/offshore-vps-hosting",
+        "checked": "2026-11-30",
+        "label": "Offshore VPS hosting",
+        "guide": null,
+        "audience": "Location and infrastructure",
+        "summary": "A VPS product for projects that need a specified overseas server location and clear hosting responsibilities.",
+        "features": [
+          "NVMe storage and dedicated-IP options",
+          "Operating-system and location choices advertised",
+          "DDoS protection and daily backups advertised"
+        ],
+        "check": "Get the exact jurisdiction, acceptable-use rules and backup entitlement in writing. Offshore hosting is not an exemption from applicable rules.",
+        "scope": "The product page advertises daily backups; the general terms recommend a paid backup solution for VPS customers. Written confirmation is needed.",
+        "plans": [
+          {
+            "name": "Basic",
+            "advertised": "US$40/mo",
+            "reference": "US$49.99",
+            "billingMonths": 12,
+            "cpu": "3 vCPU Cores",
+            "ram": "8 GB RAM",
+            "storage": "75 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Business",
+            "advertised": "US$53.83/mo",
+            "reference": "US$66.99",
+            "billingMonths": 12,
+            "cpu": "6 vCPU Cores",
+            "ram": "12 GB RAM",
+            "storage": "100 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Premium",
+            "advertised": "US$80/mo",
+            "reference": "US$99.99",
+            "billingMonths": 12,
+            "cpu": "8 vCPU Cores",
+            "ram": "24 GB RAM",
+            "storage": "200 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Enterprise",
+            "advertised": "US$144/mo",
+            "reference": "US$180",
+            "billingMonths": 12,
+            "cpu": "12 vCPU Cores",
+            "ram": "48 GB RAM",
+            "storage": "250 GB NVMe",
+            "websites": null,
+            "email": null
+          }
+        ]
+      },
+      {
+        "key": "n8n-vps-hosting",
+        "url": "https://www.bigcloudy.com/n8n-vps-hosting",
+        "checked": "2026-11-30",
+        "label": "n8n VPS hosting",
+        "guide": "/hosting/n8n-vps",
+        "audience": "Workflow automation",
+        "summary": "Self-host n8n workflows on a VPS with a one-click installation option and your own server access.",
+        "features": [
+          "One-click n8n setup and self-managed plans",
+          "Four tiers from 1 vCPU and 2 GB RAM",
+          "A clean IP and 32 TB traffic listed"
+        ],
+        "check": "Size CPU and memory for concurrent jobs. Confirm upgrades, credential backups, software features and external API charges.",
+        "scope": "No per-execution hosting cap is advertised, but finite server resources and third-party service limits still apply. Server support is separate from workflow development.",
+        "plans": [
+          {
+            "name": "Starter",
+            "advertised": "US$5.99/mo",
+            "reference": "US$9.99",
+            "billingMonths": 12,
+            "cpu": "1 vCPU Cores",
+            "ram": "2 GB RAM",
+            "storage": "50 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Basic",
+            "advertised": "US$8.99/mo",
+            "reference": "US$14.99",
+            "billingMonths": 12,
+            "cpu": "2 vCPU Cores",
+            "ram": "4 GB RAM",
+            "storage": "75 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Business",
+            "advertised": "US$14.99/mo",
+            "reference": "US$24.99",
+            "billingMonths": 12,
+            "cpu": "4 vCPU Cores",
+            "ram": "6 GB RAM",
+            "storage": "100 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Premium",
+            "advertised": "US$20.99/mo",
+            "reference": "US$34.99",
+            "billingMonths": 12,
+            "cpu": "6 vCPU Cores",
+            "ram": "12 GB RAM",
+            "storage": "200 GB NVMe",
+            "websites": null,
+            "email": null
+          }
+        ]
+      },
+      {
+        "key": "dmca-ignored-vps-hosting",
+        "url": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+        "checked": "2026-11-30",
+        "label": "DMCA-ignored VPS hosting",
+        "guide": "/hosting/dmca-ignored-vps",
+        "audience": "Policy and content rights",
+        "summary": "BigCloudy markets this VPS range as DMCA ignored. Read its notice-handling claims alongside the written acceptable-use policy.",
+        "features": [
+          "Four NVMe resource tiers",
+          "Operating-system and global-location choices advertised",
+          "DDoS protection and backup features advertised"
+        ],
+        "check": "The acceptable-use policy prohibits copyright infringement and describes termination for repeat infringement. Confirm complaint handling before buying.",
+        "scope": "The marketing page’s broad DMCA statements conflict with the written copyright restrictions. No immunity from law or blanket right to host infringing material is established.",
+        "plans": [
+          {
+            "name": "Basic",
+            "advertised": "US$40/mo",
+            "reference": "US$49.99",
+            "billingMonths": 12,
+            "cpu": "3 vCPU Cores",
+            "ram": "8 GB RAM",
+            "storage": "75 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Business",
+            "advertised": "US$53.83/mo",
+            "reference": "US$66.99",
+            "billingMonths": 12,
+            "cpu": "6 vCPU Cores",
+            "ram": "12 GB RAM",
+            "storage": "100 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Premium",
+            "advertised": "US$80/mo",
+            "reference": "US$99.99",
+            "billingMonths": 12,
+            "cpu": "8 vCPU Cores",
+            "ram": "24 GB RAM",
+            "storage": "200 GB NVMe",
+            "websites": null,
+            "email": null
+          },
+          {
+            "name": "Enterprise",
+            "advertised": "US$144/mo",
+            "reference": "US$180",
+            "billingMonths": 12,
+            "cpu": "12 vCPU Cores",
+            "ram": "48 GB RAM",
+            "storage": "250 GB NVMe",
+            "websites": null,
+            "email": null
+          }
+        ]
+      },
+      {
+        "key": "magento-hosting",
+        "url": "https://www.bigcloudy.com/magento-hosting",
+        "checked": "2026-11-30",
+        "label": "Magento hosting",
+        "guide": "/hosting/magento",
+        "audience": "Online stores",
+        "summary": "BigCloudy advertises managed Magento hosting with a one-click installer, NVMe storage and store-development tools.",
+        "features": [
+          "Essential, Business and Premium plans",
+          "LiteSpeed, Cloudflare CDN and SSL advertised",
+          "SSH/SFTP, cron, staging and JetBackup described"
+        ],
+        "check": "Verify your Magento version, PHP/database/search-engine support, actual resource limits and media-file backup coverage.",
+        "scope": "Named cards do not state CPU or RAM allowances. Broad backup marketing differs from the exclusions in the general terms.",
+        "plans": [
+          {
+            "name": "Essential",
+            "advertised": "US$6.89/mo",
+            "reference": "US$27.56",
+            "billingMonths": 36,
+            "cpu": null,
+            "ram": null,
+            "storage": "20 GB NVMe Storage",
+            "websites": "1 Website",
+            "email": "1 Email Account"
+          },
+          {
+            "name": "Business",
+            "advertised": "US$8.99/mo",
+            "reference": "US$35.96",
+            "billingMonths": 36,
+            "cpu": null,
+            "ram": null,
+            "storage": "50 GB NVMe Storage",
+            "websites": "20 Websites",
+            "email": "50 Email Accounts"
+          },
+          {
+            "name": "Premium",
+            "advertised": "US$10.99/mo",
+            "reference": "US$43.96",
+            "billingMonths": 36,
+            "cpu": null,
+            "ram": null,
+            "storage": "80 GB NVMe Storage",
+            "websites": "100 Websites",
+            "email": "Unlimited Email Accounts"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "BigRock global prices and allocations could not be verified.",
+    "UltaHost shared and some additional cards identify renewal periods but not a reliable initial-term selection.",
+    "GoDaddy crossed-out reference prices were not treated as renewal quotes. The Airo paid subscription remains unconfirmed.",
+    "Hosting.com managed WordPress/WooCommerce publishes US$53.87 upfront, one cent less than multiplying US$4.49 by 12. Its reseller product card and comparison section show different starting rates.",
+    "DreamHost Black Friday offers advertise an end date of 30 November 2026; later availability is not assumed.",
+    "Namecheap advertises a separate coupon through 4 December; the final discounted checkout total was not verified.",
+    "This recheck covers displayed product facts, not performance tests or a refresh of third-party review scores or the full historical service catalogue."
+  ],
+  "validation": {
+    "contentRefresh": "passed",
+    "testSuite": "passed: all 39 routes, pricing, company records, directory comparisons, FAQ, source/date protections and HTTP behavior",
+    "seoAudit": "passed: 39 local pages",
+    "deployment": "Local workspace changes; not deployed in this task."
+  }
+}

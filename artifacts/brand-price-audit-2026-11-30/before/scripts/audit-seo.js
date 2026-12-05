@@ -1,0 +1,118 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const {settings, metadata} = require('../seo-site');
+const pages = require('../editorial-site')();
+const catalogue = require('../data/provider-catalogue');
+const faqContent = require('../data/faq-content.json');
+const {categories} = require('../data/hosting-categories');
+const baseline = require('../data/seo-baseline');
+const live = require('../data/seo-live-audit');
+const plain = html => html.replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/g, '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+const kb = n => (n / 1000).toFixed(1) + ' KB';
+const beforeHome = baseline.pages.find(page => page.route === '/');
+const currentHome = pages.get('/');
+const rows = [...pages].map(([route, html]) => ({
+  route, title: metadata[route].title, description: metadata[route].description,
+  intent: metadata[route].intent || 'Evaluate ' + metadata[route].label.replace(' review', '') + ' hosting plans, features and buying considerations',
+  words: plain(html).split(/\s+/).length, bytes: Buffer.byteLength(html), gzip: zlib.gzipSync(html).length
+}));
+const report = [
+  '# Website SEO audit and implementation', '',
+  'Local audit refreshed: 25 November 2026. Research-source dates remain displayed on the pages. Canonical domain: ' + settings.origin + '/. Local project: `D:\\web-hosting-reviews-main`.', '',
+  '**Deployment status:** the changes in this report are implemented and tested locally. They have not been published to the live domain in this task. The live snapshot below records the older deployment, not the local fixes.', '',
+  '## Scope and evidence', '',
+  `- Inspected all ${pages.size} local public pages: homepage, review directory, service-guide directory, nine company reviews, ${Object.keys(categories).length} service guides, comparison, compression guide, research method and author/contact page.`,
+  '- Read the live homepage, ten existing company pages and four new route candidates over HTTPS. Separately checked the live robots and sitemap endpoints. Snapshot: `' + live.capturedAt + '` in `data/seo-live-audit.json`.',
+  '- Checked titles, descriptions, headings, canonical URLs, internal links, image paths, structured data, HTML size, HTTP status, indexing controls, compression and cache headers.',
+  '- Ran `npm test`, including local HTTP checks. JSON-LD was parsed and checked for consistency; Google Rich Results and Search Console validation have not been run against a deployed version.', '',
+  '## Priority findings', '',
+  '| Priority | Finding on the live site / earlier local version | Implemented locally | Remaining action |',
+  '| --- | --- | --- | --- |',
+  '| Critical | Live `/robots.txt` and `/sitemap.xml` return HTTP 500. | Explicit working endpoints; sitemap lists canonical public routes. | Deploy, then confirm HTTP 200 on the public domain. |',
+  '| High | No canonical links found in the live page snapshot. Query variants and URL casing were not consolidated locally. | One absolute HTTPS canonical per page, clean query canonicals, 308 redirects for known uppercase/trailing-slash variants. | Confirm public HTTPS and www/non-www domain redirects at the hosting layer after deployment. |',
+  '| High | Live descriptions claim real speed/uptime testing; supporting first-party test records were not found in this project. | Sourced research descriptions, clear product scope and a public research-method page. No invented test results or copied review-star schema. | Publish actual test methodology and evidence before making first-hand performance claims. |',
+  '| High | Live comparison, compression, research-method and about routes return 404. | All four routes render complete content; crawlable links connect them to company pages and the footer. | Deploy the new routes and verify status and content. |',
+  '| Medium | Earlier local titles ran 50–73 characters, with repeated branding. Some descriptions were long summaries. | Unique concise titles and page-specific descriptions. This is a presentation budget, not a fixed Google ranking rule. | Monitor real search snippets after indexing. |',
+  '| Medium | Earlier local homepage embedded image bytes in HTML. | Existing images moved unchanged to cacheable files; dimensions retained, async decoding and lazy archived screenshots. The homepage now leads with provider/category search. Gzip/Brotli and Vary negotiation added. | Measure deployed Core Web Vitals; image and HTML changes alone do not establish field performance. |',
+  '| Medium | Local pages lacked breadcrumbs, social metadata and structured data. | Visible breadcrumbs, WebSite/WebPage/CollectionPage/Person/ItemList/BreadcrumbList data, Open Graph and social-image tags. | Validate deployed markup and social previews. |',
+  '| Medium | Author identity and research limits were hard to assess. | Editorial attribution to top web hosting reviews., owner-provided email, About/contact and research-method pages. | Confirm any relevant qualifications and commercial relationships before adding claims. |', '',
+  '## Editorial presentation update', '',
+  '- Rewrote the main pages, all nine company reviews, all 18 service guides and all 115 FAQ answers in simpler English. Each page has a reader question and a clear purpose. Company introductions answer who the service may suit; plan tables have short explanations of technical terms. The checked facts and dates pass a protected-snapshot comparison. See CONTENT-REVIEW.md for the intent map and writing review.',
+  '- Standardised layout spacing across the site: shared content width and responsive gutters, consistent section/card padding, 16-pixel provider-card gaps, aligned header/footer edges, and readable section-navigation gaps. Review headers use one set of element margins instead of adding grid gaps on top. Repeated summary/status text was removed from the compact introductory panels.',
+  '- Navigation uses separate pages at /reviews, /hosting-types and the nine company URLs. Cross-page links do not append section IDs. Old company/category paths redirect permanently, and old fragment bookmarks resolve to clean page URLs in the browser. In-page links move to the requested section while retaining the clean address.',
+  '- Rewrote the homepage, all nine company summaries and assessments, guide introductions, comparison explanations, research-method and author/contact copy in simpler English. Kept dated plan facts, platform attribution and unverified global details explicit. Revised page descriptions to reflect each page’s actual content.',
+  '- The local site uses the owner-domain identity Top Web Hosting Reviews 101 and the established cobalt/teal/amber palette. The refined design uses consistent sans-serif headings, a simpler masthead, a soft blue search introduction, aligned comparison rows, a navy coverage strip and compact mobile navigation.',
+  '- Company and service-category heroes use a consistent light-blue surface with navy summaries. Company names, review labels, metadata and actions have distinct sizes and spacing. Review-directory, service-directory, comparison, compression, method and about heroes have page-specific summary panels and useful next links. The home hero has an original server/globe illustration and clearer service shortcuts. The site stays in fixed light mode, with dark sections providing contrast.',
+  '- Rebuilt the three homepage learning cards with original decorative SVG illustrations, readable linked headings, distinct descriptions, specific topic labels and aligned guide links. The illustrations explain a control panel, a publishing editor and an online store; they are not provider screenshots or product-test evidence. Hero and card styles are kept in public/hero-design.css.',
+  `- Home, company, guide and method FAQs share a navy introduction and framed answer cards. All ${Object.values(faqContent).reduce((n,entries)=>n+entries.length,0)} answers contain 50–60 words and use one shared source, data/faq-content.json. Each group initially shows its first answer; opening another closes the previous answer. Named native details provide that behaviour, with a JavaScript fallback for older browsers. FAQ navigation retains clean URLs. Official plan information was separately rechecked on 21 November; third-party feedback retains its original date.`,
+  '- The provider directory combines search and service filters, clearly attributed Trustpilot snapshots and direct review/compare links. Review totals are never represented as native site reviews.',
+  '- All nine company pages now include a provider-specific editorial assessment, strengths, considerations and an explanation of the plan choices. This is interpretation of linked published features, not a claim of first-hand testing.',
+  `- The homepage lists the actual research coverage: nine providers, ${Object.values(catalogue).reduce((n,c)=>n+c.plans.length,0)} plan tiers, ${Object.keys(categories).length} service guides and three review platforms. Pending global quotes remain labelled.`,
+  '- Reviewed the HostingSeekers homepage, cPanel/VPS category, company-profile and comparison templates as layout references. The service tabs, research note and guide structure contain original content; competitor provider counts, verification badges and customer reviews were not imported.',
+  `- ${Object.keys(categories).length} separate /hosting/ URLs cover hosting, servers, email, domains, builders, security, storage, performance and professional services. Each now explains what the service is, why to choose it and three specific use cases before listing relevant companies. The 54 scenarios include practical checks rather than unsupported provider recommendations. Educational copy is dated 21 November; the original service directory retains its 20 November date, seven Hostinger additions carry 21 November, and plan/review checks have separate dates. Service options, feature questions, buying steps, FAQs and primary references remain available below.`,
+  '- Category ItemList schema is limited to the providers visibly matched on that category page. Category guides link to company products without reusing shared-plan prices as specialist-product quotes.', '',
+  '- On 21 November, checked all 18 updated service guides in the running localhost browser at desktop width and at 320 pixels. Every guide shows three practical scenarios before the matching companies, uses a single column on narrow screens and has no document-level horizontal overflow. Guide section links scroll within the clean page URL.', '',
+  '### Browser verification', '',
+  `- Checked all ${pages.size} current pages at 1440-pixel desktop and 320-pixel mobile widths: no page-level horizontal overflow or clipped cards was observed. Checked the expanded two-group services menu, company service accordions, category product expansion and direct mobile category navigation. Earlier layout checks also covered tablet cards at 884 pixels, company pages at 390 pixels and the desktop footer. Feature and plan tables scroll inside their own frames.`,
+  '- Verified the dedicated provider filter excludes GoDaddy and Hostinger, while agency/reseller filtering includes the documented Hosting.com, Hostinger and GoDaddy services. Category links retain clean URLs. Source and price dates remain separate.',
+  '- Exercised provider search, category-tab keyboard selection, hosting-menu open/Escape behavior and native FAQ keyboard expansion. All 35 pages render a fixed light appearance with no switch. Automated checks reject appearance controls or a restored appearance event binding.',
+  `- Confirmed that the running port-3000 preview matches the generated HTML for all ${pages.size} routes. These checks describe local behavior, not deployed field performance.`, '',
+  '- Browser-checked the current company layouts across all 35 routes at 1280px and 320px, plus five representative company pages at 768px. No document-level horizontal overflow was found. Verified single-open FAQs, section links without URL fragments and Namecheap’s exact US$26.88 first-year payment in the interactive comparison.', '',
+  '- Checked the plain-English version on all 35 routes at desktop and mobile widths. New company reader questions, the nine beginner glossaries and the rewritten FAQs render correctly. The protected-fact check confirms prices, plan limits, source dates, ratings and service matches are unchanged by this wording edit.', '',
+  '## Live deployment snapshot', '',
+  '| Route | HTTP | Canonical found | Observed title |',
+  '| --- | --- | --- | --- |',
+  ...live.pages.filter(page => pages.has(page.route)).map(page => `| ${page.route} | ${page.status || page.error} | ${page.canonical ? 'Yes' : 'No'} | ${(page.title || 'Unavailable').replaceAll('|', '\\|')} |`), '',
+  'The four missing live routes return a homepage-shaped response with HTTP 404; the audit does not treat those responses as published editorial pages. Existing company pages contain structured data, but its mere presence is not proof of eligibility or validity.', '',
+  '## Page-by-page content and search intent', '',
+  'The existing company content is substantial. No minimum word count, keyword-density target or unsupported “best host” ranking has been imposed. Each page has a distinct purpose and links to the sources and next comparison step.', '',
+  '| Route | Primary purpose | Current title | Description characters | Approx. visible words |',
+  '| --- | --- | --- | --- | --- |',
+  ...rows.map(row => `| ${row.route} | ${row.intent} | ${row.title.replaceAll('|', '\\|')} | ${row.description.length} | ${row.words} |`), '',
+  '### Company-content checks', '',
+  '- On 21 November, reviewed all nine company pages and confirmed 26 named global plan cards across eight companies. The current catalogue retains 49 separately scoped product offers, 35 with advertised rates. BigRock global specifications remain unconfirmed. Each review now has company background, company facts, term-specific pricing, product offers, feature rows and support/backup responsibilities. See COMPANY-RECHECK.md for sources and corrections.',
+  '- Added seven official Hostinger services and developer tools with their own dates and category tags. The current service directory contains 246 entries; older records retain their original check dates.',
+  '- All nine company pages retain product-specific features, service categories, source findings, check dates and practical buying considerations. They now include author/method links and contextual links to other company reviews.',
+  '- BigRock current global prices and tier specifications remain unverified. Their review pages explain that limitation; regional figures have not been relabelled as global offers.',
+  '- The requested renewal-rate row remains removed from company plan tables. The visible currency code requested for removal remains absent. Global .com research scope is preserved.',
+  '- Third-party findings remain attributed. Actual customer outcomes, uptime, typical response times and performance are not established by this website’s current research.', '',
+  '## Local HTML delivery measurements', '',
+  baseline.scope, '',
+  `Homepage HTML: ${kb(beforeHome.bytes)} before, ${kb(Buffer.byteLength(currentHome))} after (${(100 * (1 - Buffer.byteLength(currentHome) / beforeHome.bytes)).toFixed(1)}% smaller). Gzip HTML payload: ${kb(beforeHome.gzip)} before, ${kb(zlib.gzipSync(currentHome).length)} after.`, '',
+  '**These are HTML response sizes, not whole-page transfer sizes, load times or Core Web Vitals.** Images are now separate requests and still contribute to the initial page load; repeat visits can reuse cached image files.', '',
+  '| Route | Earlier HTML | Current HTML | Current Gzip HTML |',
+  '| --- | --- | --- | --- |',
+  ...rows.map(row => `| ${row.route} | ${baseline.pages.find(page => page.route === row.route) ? kb(baseline.pages.find(page => page.route === row.route).bytes) : 'New page'} | ${kb(row.bytes)} | ${kb(row.gzip)} |`), '',
+  '## Indexing and structured-data decisions', '',
+  '- The sitemap contains only canonical public editorial URLs. Query parameters and section fragments are excluded. A fabricated current lastmod date is not generated on each request.',
+  '- Public-page HTML permits indexing. Localhost responses and Vercel preview deployments carry noindex protection; robots rules distinguish previews from the public domain. Missing routes return an actual HTTP 404 with noindex.',
+  '- The website’s visible name remains Top Web Hosting Reviews 101, matching the WebSite data. The canonical domain is the domain confirmed by the owner.',
+  '- Structured data describes the actual page, author, provider subject, unordered directory and visible breadcrumb. There are no Product offers, native star ratings or FAQ rich-result claims derived from third-party ratings.',
+  '- The canonical origin is configured centrally in `data/site-settings.js`. Request Host headers are not used to construct canonical or sitemap URLs.', '',
+  '## Remaining work before calling the public site SEO-ready', '',
+  '1. Deploy this reviewed local version to the existing website, including `hosting-demo.html`, the SEO modules/data and generated `public/images` files. Publishing was not performed in this task.',
+  `2. Recheck public robots/sitemap status, all ${pages.size} pages, canonical tags, public indexing headers and domain redirects. Run \`npm run seo:live\` and regenerate this report.`,
+  '3. Confirm Search Console ownership on the exact canonical property, submit `/sitemap.xml`, and inspect representative company pages. Existing verification tags were preserved; ownership was not independently verified.',
+  '4. Use deployed PageSpeed/field data to assess LCP, INP and CLS. No Lighthouse score or search ranking is claimed by this audit.',
+  '5. Resolve BigRock global quote/specification gaps with official evidence.',
+  '6. Confirm affiliate/commercial relationships. The owner provided author and contact details but did not confirm affiliate status; no “affiliate-free” statement or unsupported disclosure has been invented. If referral links are added, document the relationship and qualify those links appropriately.',
+  '7. Review the site’s analytics/privacy explanation for its actual operation. Existing Google tags remain in place. The audit did not determine Tag Manager contents or whether analytics events are duplicated.', '',
+  '## Maintenance and validation', '',
+  '- `npm run content:refresh`: regenerate editorial HTML from provider data and guides; retain dated source facts.',
+  '- `npm test`: content, links, metadata/schema, routes, robots/sitemap, compression, redirects and static assets.',
+  '- `npm run seo:audit`: regenerate this local audit from current pages and the stored live snapshot.',
+  '- `npm run seo:live`: read-only public HTTP audit; updates the timestamped live snapshot. It does not publish or request indexing.',
+  '- Update plan facts only after a new source check. Keep titles/descriptions aligned with visible content. Preserve explicit unknowns rather than implying certainty.', '',
+  '## Primary references', '',
+  '- [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)',
+  '- [Helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)',
+  '- [Canonical URL guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)',
+  '- [Build and submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)',
+  '- [Breadcrumb structured data](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb)',
+  '- [Review-snippet rules, including third-party ratings](https://developers.google.com/search/docs/appearance/structured-data/review-snippet)',
+  '- [MDN HTTP compression](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Compression)',
+  '- [MDN HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)', ''
+].join('\n');
+fs.writeFileSync(path.join(__dirname, '..', 'SEO-AUDIT.md'), report);
+console.log(`Wrote SEO-AUDIT.md: ${rows.length} local pages and the stored live snapshot.`);

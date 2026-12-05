@@ -1,0 +1,351 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Official global .com company descriptions, the existing selected web-hosting tiers, and separately priced major product families. Advertised prices, not completed orders. Third-party review scores were not refreshed.",
+  "providers": {
+    "bluehost": {
+      "company": {
+        "status": "official-page-confirmed",
+        "source": "https://www.bluehost.com/about",
+        "checked": "2026-11-21",
+        "overview": "Bluehost presents itself as a platform for small businesses, combining web hosting, WordPress, online-store tools, AI-assisted creation and professional website services. Its wider catalogue also includes virtual servers, physical dedicated servers, domains and business email.",
+        "scopeNote": "This is a company description, not an independent performance assessment. Do not import the About page’s self-reported customer counts, support times or awards as tested facts."
+      },
+      "sharedPlanCheck": {
+        "status": "official-page-confirmed",
+        "source": "https://www.bluehost.com/web-hosting",
+        "checked": "2026-11-21",
+        "changedExistingFields": [],
+        "billingMonths": 12,
+        "taxes": "VAT/GST extra",
+        "tiers": [
+          {
+            "name": "Starter",
+            "intro": "US$4.24/mo",
+            "renewal": "US$11.99/mo",
+            "websites": "10",
+            "storage": "10 GB NVMe",
+            "email": "Pro Email trial",
+            "backups": "Weekly",
+            "support": "24/7 chat; phone excluded"
+          },
+          {
+            "name": "Business",
+            "intro": "US$6.79/mo",
+            "renewal": "US$15.99/mo",
+            "websites": "50",
+            "storage": "50 GB NVMe",
+            "email": "Pro Email trial",
+            "backups": "Weekly",
+            "support": "Chat and phone"
+          },
+          {
+            "name": "eCommerce Essentials",
+            "intro": "US$15.99/mo",
+            "renewal": "US$23.99/mo",
+            "websites": "100",
+            "storage": "100 GB NVMe",
+            "email": "Pro Email trial",
+            "backups": "Weekly",
+            "support": "Chat and phone"
+          }
+        ],
+        "commonFeatures": [
+          "CDN; managed WordPress updates",
+          "Let's Encrypt SSL; malware scanning",
+          "AI creation and migration tools",
+          "Caching, SSH/WP-CLI and staging listed"
+        ],
+        "tierDifferences": [
+          "Business and eCommerce list WAF/DDoS protection and first-year domain privacy.",
+          "eCommerce adds subscriptions, memberships and courses."
+        ],
+        "caution": "Keep the Standard web-hosting page and 12-month term explicit. WordPress and WooCommerce pages display different 36-month offers. The WordPress FAQ says daily backups while its Standard cards say weekly; use the selected tier card and ask for confirmation."
+      },
+      "productFamilies": [
+        {
+          "key": "web",
+          "name": "Standard web hosting",
+          "plan": "Starter",
+          "price": "US$4.24/mo",
+          "billing": "12 months prepaid; taxes extra",
+          "features": [
+            "10 websites",
+            "10 GB NVMe; weekly backups"
+          ],
+          "source": "https://www.bluehost.com/web-hosting",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed"
+        },
+        {
+          "key": "wordpress",
+          "name": "WordPress hosting",
+          "plan": "Starter",
+          "price": "US$3.99/mo",
+          "billing": "36-month advertised term; taxes extra",
+          "features": [
+            "10 websites; 10 GB NVMe",
+            "Managed WordPress updates; staging"
+          ],
+          "source": "https://www.bluehost.com/wordpress-hosting",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "Distinct term from the 12-month web-hosting comparison. Standard tier cards specify weekly backups; generic FAQ wording differs."
+        },
+        {
+          "key": "woocommerce",
+          "name": "WooCommerce hosting",
+          "plan": "eCommerce Essentials",
+          "price": "US$14.99/mo",
+          "billing": "36-month advertised term; taxes extra",
+          "features": [
+            "Subscriptions and memberships",
+            "Courses and digital downloads"
+          ],
+          "source": "https://www.bluehost.com/woocommerce-hosting",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed"
+        },
+        {
+          "key": "vps",
+          "name": "Self-managed VPS",
+          "plan": "NVMe 2",
+          "price": "US$4.49/mo",
+          "billing": "24 months; advertised initial total US$107.76; taxes extra",
+          "features": [
+            "1 vCPU; 2 GB DDR5 RAM",
+            "50 GB NVMe; root access"
+          ],
+          "source": "https://www.bluehost.com/vps-hosting",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "Use the NVMe 2 tier card. A nearby configurable widget combines NVMe 4 specifications with the lowest headline rate; do not combine them."
+        },
+        {
+          "key": "cloud",
+          "name": "WordPress cloud hosting",
+          "plan": "Cloud 10",
+          "price": "US$65.00/mo",
+          "billing": "36-month advertised term; taxes extra",
+          "features": [
+            "Up to 10 websites; 125 GB NVMe",
+            "One-click staging; priority support"
+          ],
+          "source": "https://www.bluehost.com/cloud-hosting",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "Cloud 10 is the lowest named plan displayed in the fetched catalogue. Cloud 25 is US$140/month and Cloud 50 is US$230/month for 36 months. Custom cloud requires consultation."
+        },
+        {
+          "key": "dedicated",
+          "name": "Dedicated servers",
+          "plan": "Standard NVMe 32",
+          "price": "US$144.19/mo",
+          "billing": "36-month advertised term; taxes extra",
+          "features": [
+            "8 CPU cores; 32 GB DDR5 RAM",
+            "1,000 GB NVMe; three dedicated IPs"
+          ],
+          "source": "https://www.bluehost.com/dedicated-hosting",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed"
+        },
+        {
+          "key": "email",
+          "name": "Professional Email",
+          "plan": "Confirm selected mailbox plan",
+          "price": null,
+          "billing": "Current global mailbox rate and term not confirmed",
+          "features": [
+            "Webmail and mobile apps",
+            "Calendar, contacts and filtering"
+          ],
+          "source": "https://www.bluehost.com/professional-email",
+          "checked": "2026-11-21",
+          "status": "product-confirmed-price-unverified",
+          "note": "The extracted official page lists email features but no identifiable plan-price panel. Unrelated shared-hosting footer amounts must not be reused as email prices."
+        }
+      ]
+    },
+    "dreamhost": {
+      "company": {
+        "status": "official-page-confirmed",
+        "source": "https://www.dreamhost.com/company/",
+        "checked": "2026-11-21",
+        "overview": "DreamHost has operated since 1997 and provides hosting for websites, WordPress projects and applications. Its products range from shared web hosting and DreamPress to managed VPS, self-managed VPS and dedicated servers, alongside domains, email and website services.",
+        "additionalSource": "https://www.dreamhost.com/hosting/web-hosting/",
+        "scopeNote": "The current web-hosting page describes DreamHost as independent and employee-owned. Avoid adding unverified headquarters, ownership history or independent performance claims."
+      },
+      "sharedPlanCheck": {
+        "status": "official-page-confirmed",
+        "source": "https://www.dreamhost.com/hosting/web-hosting/",
+        "checked": "2026-11-21",
+        "changedExistingFields": [],
+        "billingMonths": 12,
+        "taxes": "Full term plus taxes charged at checkout",
+        "tiers": [
+          {
+            "name": "Launch",
+            "intro": "US$2.89/mo",
+            "renewal": "US$10.99/mo",
+            "websites": "25",
+            "storage": "25 GB NVMe",
+            "email": "20 mailboxes; first three months",
+            "backups": "Daily"
+          },
+          {
+            "name": "Growth",
+            "intro": "US$3.99/mo",
+            "renewal": "US$12.99/mo",
+            "websites": "50",
+            "storage": "50 GB NVMe",
+            "email": "40 mailboxes; first three months",
+            "backups": "Daily"
+          },
+          {
+            "name": "Scale",
+            "intro": "US$9.99/mo",
+            "renewal": "US$25.99/mo",
+            "websites": "100",
+            "storage": "100 GB NVMe",
+            "email": "60 mailboxes; first three months",
+            "backups": "Daily"
+          }
+        ],
+        "additionalTerm": {
+          "billingMonths": 48,
+          "tiers": [
+            {
+              "name": "Launch",
+              "intro": "US$1.99/mo",
+              "renewal": "US$7.99/mo"
+            },
+            {
+              "name": "Growth",
+              "intro": "US$3.49/mo",
+              "renewal": "US$8.99/mo"
+            },
+            {
+              "name": "Scale",
+              "intro": "US$7.99/mo",
+              "renewal": "US$19.99/mo"
+            }
+          ],
+          "note": "These are separate four-year offers, not replacements for the annual figures."
+        },
+        "commonFeatures": [
+          "SSL and daily backups",
+          "Liftoff builder; performance scans",
+          "24/7 chat and email support"
+        ],
+        "supportScope": "Hosting, domain and email troubleshooting; website maintenance/custom features are separate services.",
+        "emailPolicySource": "https://help.dreamhost.com/hc/en-us/articles/41728738370068-Web-Hosting-overview",
+        "emailPolicy": "A Professional Email plan is automatically added after the three-month included period to continue email service.",
+        "caution": "Visitor estimates are sizing guidance, not hard caps. Email and eligible-domain first-year inclusions have separate ongoing costs."
+      },
+      "productFamilies": [
+        {
+          "key": "web",
+          "name": "Shared web hosting",
+          "plan": "Launch",
+          "price": "US$2.89/mo",
+          "billing": "First 12 months prepaid; taxes extra",
+          "features": [
+            "25 websites; 25 GB NVMe",
+            "Daily backups; three-month email offer"
+          ],
+          "source": "https://www.dreamhost.com/hosting/web-hosting/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "Launch is separately advertised at US$1.99/month for 48 months. Label the selected term explicitly."
+        },
+        {
+          "key": "wordpress",
+          "name": "DreamPress managed WordPress",
+          "plan": "DreamPress 1",
+          "price": "US$14.99/mo",
+          "billing": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+          "features": [
+            "1 website; 15 GB NVMe",
+            "Staging; Bunny CDN; daily backups"
+          ],
+          "source": "https://www.dreamhost.com/wordpress/managed/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed"
+        },
+        {
+          "key": "managed-vps",
+          "name": "Managed VPS",
+          "plan": "Business",
+          "price": "US$10.00/mo",
+          "billing": "First 36 months; taxes extra",
+          "features": [
+            "2 cores; 2 GB RAM; 60 GB NVMe",
+            "Daily backups; email included"
+          ],
+          "source": "https://www.dreamhost.com/hosting/managed-vps/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "The current Business card specifies 2 GB RAM, 60 GB NVMe and two cores. Do not import the obsolete VPS Basic 1 GB lineup."
+        },
+        {
+          "key": "vps",
+          "name": "Self-managed VPS",
+          "plan": "Stack 4",
+          "price": "US$8.99/mo",
+          "billing": "Monthly offer for the first 3 months; then US$15.99/month; taxes extra",
+          "features": [
+            "2 vCPU; 4 GB RAM; 75 GB NVMe",
+            "Root access; Linux; Docker and KVM"
+          ],
+          "source": "https://www.dreamhost.com/hosting/vps/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed"
+        },
+        {
+          "key": "dedicated",
+          "name": "Managed dedicated server",
+          "plan": "Standard",
+          "price": "US$119.99/mo",
+          "billing": "First 12 months; advertised renewal US$165/month; taxes extra",
+          "features": [
+            "6-core CPU; 16 GB RAM",
+            "Managed operating system; RAID1"
+          ],
+          "source": "https://www.dreamhost.com/hosting/dedicated/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed"
+        },
+        {
+          "key": "email",
+          "name": "Professional Email",
+          "plan": "Professional Email",
+          "price": "US$1.49/mo per mailbox",
+          "billing": "24-month plan; taxes extra",
+          "features": [
+            "25 GB per mailbox",
+            "IMAP; webmail; spam filtering"
+          ],
+          "source": "https://www.dreamhost.com/products/email/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "US$1.49/month and US$4.49/month Plus prices explicitly require a two-year plan. Monthly and yearly billing have separate rates."
+        },
+        {
+          "key": "builder",
+          "name": "Remixer website and app builder",
+          "plan": "Remixer Build",
+          "price": "US$9.99/mo",
+          "billing": "Annual plan; taxes extra",
+          "features": [
+            "1,000 monthly AI credits",
+            "Hosting, CDN, SSL and chat/email support"
+          ],
+          "source": "https://www.dreamhost.com/remixer-website-builder/",
+          "checked": "2026-11-21",
+          "status": "official-page-confirmed",
+          "note": "The card says auto-renewal after one year; the trial is for building/previewing before paid publication."
+        }
+      ]
+    }
+  }
+}

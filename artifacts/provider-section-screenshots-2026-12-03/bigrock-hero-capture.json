@@ -1,0 +1,14 @@
+{
+  "provider": "bigrock",
+  "section": "hero",
+  "source": "https://www.bigrock.com/",
+  "requested": "https://www.bigrock.com/",
+  "captureApi": "https://image.thum.io/get/width/1440/crop/1100/noanimate/png/?url=https%3A%2F%2Fwww.bigrock.com%2F",
+  "captured": "2026-12-03",
+  "status": 200,
+  "type": "image/png",
+  "bytes": 75932,
+  "sha256": "36b95d853882f07b98d52ca834991a871652d5de9f50d5dd99ddc4f1a463364d",
+  "width": 1440,
+  "height": 1320
+}

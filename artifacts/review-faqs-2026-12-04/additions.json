@@ -1,0 +1,450 @@
+{
+  "hostinger": [
+    [
+      "How many websites can the reviewed Premium plan host?",
+      "The reviewed Premium offer allows three websites sharing 20 GB of SSD storage. Check the combined size of website files, databases and other counted data before moving several sites. A three-site allowance does not give each website a separate 20 GB allocation."
+    ],
+    [
+      "How do backups differ between the Hostinger plans?",
+      "Premium lists weekly backups, while Unlimited lists daily backups. Cloud Startup also lists on-demand copies. Choose the recovery frequency your website needs, then confirm retention and restore options for the selected account. A more frequent schedule is useful only if the required files and data can actually be restored."
+    ],
+    [
+      "Are Hostinger’s included domain and mailboxes permanent?",
+      "The reviewed offers include eligible domain and email benefits for the first year. Later charges need a separate check. Premium lists two mailboxes per site during that included period; higher plans have different allowances. Budget for domain and email renewals alongside the hosting subscription."
+    ],
+    [
+      "Which reviewed Hostinger plans include a CDN?",
+      "Unlimited and Cloud Startup list an included CDN. Do not assign those inclusions to Premium simply because all three plans appear in the same comparison. Check the exact plan’s delivery tools, and remember that a CDN and the origin server location are separate parts of the service."
+    ]
+  ],
+  "bigcloudy": [
+    [
+      "Can BigCloudy Essential host several websites?",
+      "Essential is the one-website option in the reviewed global range. Business lists 20 websites, Premium 100 and Premium Cloud an unlimited website allowance, each with its own storage limit. Choose the tier against the combined size and resource use of your sites rather than the website count alone."
+    ],
+    [
+      "How do BigCloudy’s mailbox allowances change by plan?",
+      "Essential lists one email account, Business 50, and Premium and Premium Cloud list unlimited accounts. Unlimited account numbers do not establish unlimited mailbox storage or sending capacity. Confirm those limits, migration coverage and any later email charges for the actual order."
+    ],
+    [
+      "Does a crossed-out BigCloudy price confirm the renewal cost?",
+      "No. A crossed-out comparison price does not establish the amount or billing period of a future renewal. The reviewed global shared plans require a renewal quote. Ask for the complete later invoice, including applicable taxes, optional services and any promotion that expires before the hosting term ends."
+    ],
+    [
+      "Do the listed developer tools make a shared plan a VPS?",
+      "No. Terminal and WP-CLI access are website-management tools; their presence does not establish dedicated server resources or full administrative control. Confirm that the selected shared account includes the access you need. Compare a separate VPS offer if the application requires server-level configuration or a different software environment."
+    ]
+  ],
+  "bluehost": [
+    [
+      "Do Starter’s ten websites each receive 10 GB of storage?",
+      "No. The reviewed Starter offer provides a combined 10 GB NVMe allowance for up to ten websites. Media-heavy sites can reach that shared limit before the website count is used. Business and eCommerce Essentials list larger allocations, but their storage is also tied to the selected account."
+    ],
+    [
+      "Which reviewed Bluehost plans include phone support?",
+      "Starter lists 24/7 chat and excludes phone support. Business and eCommerce Essentials list phone support alongside their other inclusions. Check the channel and availability on the exact regional order, and ask which website problems the team handles before choosing a tier mainly for support."
+    ],
+    [
+      "What should be checked about Bluehost’s weekly backups?",
+      "The reviewed standard plans list weekly website backups. Confirm how many copies are kept, what files and databases they cover, and how restores work. A busy website may need more frequent independent copies of changing data, even when the hosting plan includes a backup service."
+    ],
+    [
+      "Does Starter include the same selling tools as eCommerce Essentials?",
+      "The reviewed eCommerce Essentials plan lists additional commerce tools, including subscriptions, memberships and paid-course features. Do not assume that Starter includes the same bundle simply because it can host WordPress. Match the store platform, extensions and support requirements to the selected offer and its later costs."
+    ]
+  ],
+  "dreamhost": [
+    [
+      "What are the website and storage limits of DreamHost Launch?",
+      "The reviewed Launch offer allows 25 websites sharing 25 GB of NVMe storage. Growth and Scale increase those allowances. Several small sites may fit, while a large image library can use the account’s storage quickly. Check resource limits as well as the number of websites."
+    ],
+    [
+      "Does a daily DreamHost backup remove the need for other copies?",
+      "No. The reviewed web plans list daily automated backups, but retention and restore options still need confirmation. Keep independent copies of important website files and data. Before moving a site, check that a usable backup exists and that the files, database and any required email can be recovered."
+    ],
+    [
+      "Is DreamPress the same service as standard DreamHost web hosting?",
+      "No. DreamPress is a separate managed WordPress product with its own plans and pricing. Its listed tools include staging and Bunny CDN. Those features should not automatically be assigned to Launch, Growth or Scale. Compare the chosen product’s management scope, storage and complete invoice."
+    ],
+    [
+      "How is a DreamHost account managed?",
+      "The documented account tools use DreamHost’s own control panel for domains, users and email. A move from another host may therefore involve a different workflow. Check access for the people managing the website and confirm how the required applications, mailboxes and backups are handled on the selected service."
+    ]
+  ],
+  "hosting": [
+    [
+      "What does the reviewed Hosting Panel Starter account include?",
+      "The reviewed Starter package lists five websites, 15 GB of NVMe storage and five mailboxes. These are account-level allowances, so several sites share the storage. Confirm mailbox limits and resource rules before using every available website slot for a larger business project."
+    ],
+    [
+      "What recovery coverage is described for Hosting Panel plans?",
+      "The documented shared-hosting page describes daily backups stored away from the live server and a 30-day recovery window. Confirm which data the chosen account includes and how a restore is requested. Keep an independent copy before a migration or a major website change."
+    ],
+    [
+      "Which development tools distinguish Pro from Starter?",
+      "The reviewed Pro tier adds staging, preview URLs and Node.js support. These can matter when testing changes or publishing supported applications. Starter’s developer integrations do not establish the same application allowances. Check the exact runtime, resource limits and included tooling before choosing an offer for an app."
+    ],
+    [
+      "What extra support features are listed on Hosting Panel Max?",
+      "Max lists priority support, a premium SSL certificate and a service-level agreement. Those inclusions have their own scope and conditions; a service-level agreement is not a promise that every website will avoid interruptions. Read the support and remedy terms, then compare Max’s full renewal cost."
+    ]
+  ],
+  "namecheap": [
+    [
+      "What is the difference between Stellar backups and AutoBackup?",
+      "The reviewed Stellar plan describes best-effort internal copies. Stellar Plus and Stellar Business list AutoBackup tools with daily, weekly and monthly recovery options. These are different recovery arrangements. Confirm retention and restore access on the selected tier, and keep your own copies of important website data."
+    ],
+    [
+      "How many mailboxes are listed on Namecheap shared hosting?",
+      "Stellar lists 30 mailboxes. Stellar Plus and Stellar Business list unlimited mailboxes subject to usage rules. An account count does not establish unlimited message storage or sending capacity. Check the quotas, migration process and resource limits that apply to the plan you are ordering."
+    ],
+    [
+      "Which number should be used for the first Namecheap annual payment?",
+      "Use the advertised annual payment shown for the reviewed offer rather than assuming the monthly label multiplies exactly to the same figure. Confirm the billing period, data-centre selection and applicable extras. The later annual renewal is a separate amount and should be included when comparing ongoing costs."
+    ],
+    [
+      "What should be checked about the included Namecheap SSL certificates?",
+      "The documented shared-hosting offer lists Standard SSL certificates for one year. Check which websites the allowance covers, how certificates are installed and what happens after that period. Certificate renewal, hosting renewal and domain renewal are separate details, even when they appear within the same account."
+    ]
+  ],
+  "godaddy": [
+    [
+      "How much room does the reviewed GoDaddy Economy plan provide?",
+      "Economy lists one website and 25 GB of NVMe storage. Deluxe and Ultimate add more website slots and larger storage allowances. Check the total files and databases your project needs, then confirm the account’s other resource limits before choosing a plan mainly by website count."
+    ],
+    [
+      "Which dashboard is used for the reviewed GoDaddy hosting range?",
+      "The standard plans documented here use cPanel for hosting management. Managed WordPress and website-builder products have different workflows and inclusions. Match the product and dashboard when comparing a price or requesting migration, since an offer from one service does not establish the features of another."
+    ],
+    [
+      "How are Node.js app slots described in the reviewed GoDaddy offer?",
+      "The documented Node.js offer links publishing to an eligible Web Hosting plan with an available app slot. Economy lists one slot, Deluxe ten and Ultimate 25. Confirm compatibility, runtime requirements and resource limits for the actual application; a slot count alone does not establish that every app can run."
+    ],
+    [
+      "Which support channels are documented for GoDaddy hosting?",
+      "The checked hosting page lists 24/7 phone and chat assistance, with contact options that can vary by location. Confirm the channels on the selected account and ask which tasks are included. Hosting support should not automatically be treated as a service for developing or repairing every website application."
+    ]
+  ],
+  "ultahost": [
+    [
+      "How do the reviewed UltaHost shared tiers differ?",
+      "Shared Starter lists one domain and 30 GB of NVMe storage, while Shared Basic lists four domains and 60 GB. Business and Pro list unlimited domains with fixed storage allowances of 80 GB and 110 GB. More domain slots do not remove the account’s storage and resource limits."
+    ],
+    [
+      "What backup details still need confirmation for UltaHost?",
+      "The reviewed shared plans advertise daily copies and several recovery points, but retention is not established for every order. Ask how far back a restore can go, which data it includes and whether recovery has a charge. Keep a separate backup of important files before changing hosts."
+    ],
+    [
+      "Are UltaHost’s mailbox limits confirmed in this review?",
+      "No complete mailbox allowance is assigned to the reviewed shared range. Ask for the number of accounts, storage per mailbox, sending limits and any separate charges. A hosting plan’s website allowance or unlimited bandwidth claim does not establish the email capacity available to a business."
+    ],
+    [
+      "Does Shared Starter offer the same control as an UltaHost VPS?",
+      "Shared Starter is documented as a cPanel website-hosting account. It should be compared with a VPS only after checking the required access, software and management work. If the project needs server-level changes, request a suitable VPS specification and identify which administration tasks remain with the account owner."
+    ]
+  ],
+  "bigrock": [
+    [
+      "How should Linux and Windows BigRock hosting be compared?",
+      "Start with the website’s software requirements. The recorded guide describes Linux hosting with cPanel and Windows hosting with Plesk, but those listings do not confirm a current global package. Ask for the operating system, supported software versions and licences of the actual offer before choosing a plan."
+    ],
+    [
+      "What should a reseller ask BigRock before buying?",
+      "The documented reseller listing describes WHM for managing client accounts. Current global account limits and terms still need confirmation. Ask how client accounts are separated, who handles support, which licences are included and how backups are recovered. Compare the complete reseller package rather than a basic shared-hosting price."
+    ],
+    [
+      "Can BigRock migration assistance be assumed to cover email too?",
+      "No complete global migration scope is established here. Ask whether the proposed move includes website files, databases, mailboxes and any required settings. Agree on a test process and keep independent backups. Do not cancel the old account until the website and email have been checked after the move."
+    ],
+    [
+      "Does a BigRock company rating verify a particular hosting plan?",
+      "No. Company-wide feedback can include domains, email and several kinds of hosting. It does not establish the current price, specifications or performance of a particular global plan. Read the product scope of outside reviews and match any written provider quote to the service the website actually needs."
+    ]
+  ],
+  "siteground": [
+    [
+      "How much storage does the reviewed SiteGround StartUp account provide?",
+      "StartUp lists 10 GB of storage for one website. Check the total size of website files and databases against that allowance before migrating. A website that needs more capacity should compare another tier’s resource limits and later price, rather than assuming every SiteGround product has the same allocation."
+    ],
+    [
+      "What should be checked about StartUp’s daily backups?",
+      "Daily backups are listed, while on-demand copies require a higher tier in the reviewed range. Confirm retention, included data and restore access for StartUp. A daily schedule does not by itself establish how far back recovery can go or whether every mailbox and uploaded file is included."
+    ],
+    [
+      "Which WordPress management tools are listed for StartUp?",
+      "The reviewed offer lists WordPress updates, SSH and WP-CLI alongside hosting tools. These help with maintenance and command-based tasks, but they do not establish that support will develop the website or fix every plugin problem. Confirm the selected account’s access and the owner’s remaining maintenance responsibilities."
+    ],
+    [
+      "Can a SiteGround buyer select any listed U.S. location?",
+      "The recorded location information lists Virginia, Iowa, Texas and California. Confirm which region is available for the selected StartUp order and how an existing site would be moved there. A company-wide list does not establish availability for every product or guarantee a particular page-loading time."
+    ],
+    [
+      "How should StartUp’s introductory and renewal terms be compared?",
+      "The reviewed offer uses a 12-month prepaid introductory term and a separately advertised renewal rate. Compare the full first invoice with the later bill, including the term each covers. Check any optional services as well, since a low first-year monthly equivalent does not establish the ongoing account cost."
+    ]
+  ],
+  "inmotion-hosting": [
+    [
+      "Do Launch’s two websites share the storage allowance?",
+      "Yes. The reviewed Launch account lists two websites with a combined 100 GB of NVMe storage. The website count does not create two independent storage allocations. Check account-wide resource limits and the size of website files, databases and other counted data before planning a multi-site move."
+    ],
+    [
+      "What mailbox limits are documented for InMotion Launch?",
+      "The reviewed offer lists unlimited email addresses with 5 GB per inbox. Unlimited addresses do not mean each mailbox can grow without limit. Check sending restrictions, archiving needs and the migration process for a larger team, and ask whether a separate email service would be more suitable."
+    ],
+    [
+      "Is InMotion Launch a server account with full administrative control?",
+      "Launch is the shared-hosting product reviewed here. Its listed cPanel, SSH and Git tools should not be treated as a complete VPS specification. Confirm the software and access the project requires, then compare a separately managed or self-managed server offer if server-level changes are needed."
+    ],
+    [
+      "Which U.S. server regions are listed for InMotion hosting?",
+      "The recorded location information lists Virginia and California. Ask which region can be selected for the actual Launch order and whether changing an existing account’s region requires a migration. Choose based on the audience and application, then check the plan’s resources and support alongside location."
+    ],
+    [
+      "Does the Launch offer require a three-year payment?",
+      "The reviewed introductory card uses the three-year selector and 36 months prepaid. It should not be treated as a month-to-month offer at the same rate. Confirm the full first invoice, later renewal and any Backup Manager or other add-on charges before comparing it with a shorter commitment."
+    ]
+  ],
+  "hostgator": [
+    [
+      "Is Professional Email permanently included with Hatchling?",
+      "The recorded offer describes an optional one-month Professional Email trial with a later recurring charge. Check whether the trial is selected, which mailboxes it covers and how to cancel or continue it. A hosting website allowance does not establish that business email remains included for the full term."
+    ],
+    [
+      "Does the reviewed Hatchling account include phone support?",
+      "The documented Hatchling table lists 24/7 chat and excludes phone support. A buyer who needs another support channel should confirm the appropriate product or tier before ordering. Ask which migration, website and email problems the selected support service handles rather than assuming all channels cover the same work."
+    ],
+    [
+      "Which WordPress tools are listed with Hatchling?",
+      "The recorded sales card lists WordPress updates and a migration tool alongside SSL. Those tools do not establish that every plugin, theme or custom application will be maintained for the account owner. Confirm the update settings and migration scope, and test the website before relying on the new environment."
+    ],
+    [
+      "Should HostGator courtesy backups be the only recovery plan?",
+      "No. The reviewed information advertises courtesy copies but does not establish complete retention or free recovery for every order. Confirm which data can be restored, the available dates and any charges. Keep an independent backup of important website files, databases and messages before moving or changing the site."
+    ],
+    [
+      "Is Hatchling guaranteed to use a particular U.S. city?",
+      "The recorded official help information lists Houston and Provo, but the current assigned location should be confirmed for the actual account. A location mentioned in a general help page does not establish a selectable city for every order. Ask how the chosen account is provisioned before planning a move."
+    ]
+  ],
+  "wp-engine": [
+    [
+      "What kind of website is WP Engine Essential designed around?",
+      "The reviewed Essential offer is a managed WordPress service for one website. Compare it with other WordPress plans rather than treating it as a general-purpose server package. Check the required themes, plugins, storage and maintenance responsibilities, and ask about compatibility before moving a customised installation."
+    ],
+    [
+      "What backup options are documented for Essential?",
+      "The reviewed information describes automatic daily and on-demand copies with a stated retention range of 30–60 days. Confirm which retention applies to the actual order and which data can be recovered. Keep an independent copy before a migration or a major update, even when managed backups are included."
+    ],
+    [
+      "How can staging help with a WP Engine website?",
+      "Staging provides a separate place to test website changes before putting them on the live site. It is listed in the reviewed Essential offer. Confirm how changes are copied back and which data can be overwritten, especially for a store where live orders may change while testing is underway."
+    ],
+    [
+      "Which U.S. locations are documented for WP Engine?",
+      "The recorded location information lists Google Cloud regions in Iowa and South Carolina, with availability depending on the plan. Confirm the region available for the selected Essential account before ordering. Platform and location choices should be checked together rather than inferred from a general company infrastructure page."
+    ],
+    [
+      "Does Essential’s monthly label mean monthly billing?",
+      "The reviewed Essential offer is tied to annual billing and first-year terms. The monthly equivalent should be compared with the total annual payment, not treated as a one-month invoice. Request the current annual renewal quote and any overage or add-on charges before deciding on the full budget."
+    ]
+  ],
+  "greengeeks": [
+    [
+      "Who might consider GreenGeeks Lite?",
+      "Lite may suit a collection of smaller websites that fit the reviewed allowance of five sites and 25 GB of web space. Compare the combined storage and resource use of those sites. The provider’s environmental program can be considered separately from whether the selected account fits the technical workload."
+    ],
+    [
+      "What recovery details should a GreenGeeks buyer confirm?",
+      "The reviewed Lite offer lists daily backups. Ask how many copies are kept, which files and databases are covered and how a restore is requested. Check any recovery charges and keep an independent copy of important data, especially before changing software or moving an existing website."
+    ],
+    [
+      "Which security and management tools are listed on Lite?",
+      "The recorded offer lists SSL, cPanel and CDN integration. Check how those tools are enabled and which parts of website maintenance remain with the owner. Their inclusion does not remove the need to update the website’s software, protect account access and maintain a usable recovery copy."
+    ],
+    [
+      "Is the Lite introductory rate the ongoing price?",
+      "No. The reviewed offer has a 12-month prepaid introductory term and a separately advertised renewal rate. Compare both full payments and ask which optional services affect them. A first-year promotion should not be used as the assumed annual cost for the whole time the website stays with the provider."
+    ],
+    [
+      "What support coverage should be checked for GreenGeeks Lite?",
+      "The documented offer lists 24/7 support, but that alone does not define every task the team will handle. Ask about migration, email setup, restore assistance and problems caused by website code or plugins. Confirm the available contact channels for the account before relying on a particular support workflow."
+    ]
+  ],
+  "kinsta": [
+    [
+      "How many websites does the reviewed Kinsta Launch plan cover?",
+      "The reviewed Launch selection covers one WordPress site with 15 GB of storage. Check the size of the existing site and its other resource needs before moving. Another Kinsta tier or pricing selection can have different allowances, so compare the exact product shown in the order."
+    ],
+    [
+      "How long are daily backups kept on the reviewed Launch offer?",
+      "The documented Launch offer lists automatic daily copies kept for 14 days. Confirm the included data, restore process and any additional backup options on the selected order. Keep independent copies of important changes if the website needs a different recovery frequency or a longer history."
+    ],
+    [
+      "Is staging included in the Kinsta Launch review?",
+      "Yes. The reviewed offer lists staging as well as SSL. Check how a test site is created and how changes are applied to production. For an active shop or membership site, plan how live orders and user data will be protected when copying changes back."
+    ],
+    [
+      "Does the estimated visit figure guarantee website performance?",
+      "No. The recorded Launch offer includes an estimated monthly visit allowance, but that does not establish a speed result for every site. Check how usage is counted, which limits apply and how overages are charged. Plugins, uncached requests and other workload details can matter alongside visitor numbers."
+    ],
+    [
+      "When is the hosting region chosen for Kinsta?",
+      "The documented location information describes choosing a region when creating the site, with U.S. options including Ashburn, Chicago, Phoenix and San Jose. Confirm availability for the selected account and any later move. The best choice should be assessed against the audience and application rather than the location name alone."
+    ]
+  ],
+  "scalahosting": [
+    [
+      "Does the reviewed Mini offer always use the same control panel?",
+      "The documented shared-hosting range shows SPanel or cPanel selection. Confirm which panel and licence the actual Mini order includes, since the choice can affect tools and workflow. Do not assign features from a separate ScalaHosting VPS package to a shared account just because the panel name is similar."
+    ],
+    [
+      "What is known about Mini’s backup arrangement?",
+      "The reviewed Mini offer lists daily automated offsite copies. Confirm retention, included data and restore access for the selected account. Offsite storage is useful context, but it does not establish an unlimited recovery history or remove the need for an independent copy before a significant website change."
+    ],
+    [
+      "Is Mini’s introductory card a confirmed complete invoice?",
+      "The source shows multiple billing selectors, so the commitment attached to the introductory figure needs confirmation. Ask for the chosen period, total due today and renewal invoice. Include any panel licence or optional services before comparing Mini with another one-site hosting offer."
+    ],
+    [
+      "Are Mini’s email limits established by the storage allowance?",
+      "No. The documented product lists email tools, but mailbox and sending limits still need a separate check. Ask how messages are counted against the account and whether migration or extra mailboxes cost more. The 10 GB website-storage description should not be treated as a complete email specification."
+    ],
+    [
+      "Can Mini be placed in every listed ScalaHosting location?",
+      "The recorded infrastructure information lists Dallas, New York and Seattle. Confirm that the selected Mini product is available in the desired location before ordering. Company-wide location information does not establish availability for every shared plan, panel selection or existing account."
+    ]
+  ],
+  "liquid-web": [
+    [
+      "What resources are listed on the VPS reviewed here?",
+      "The selected card lists two virtual CPU cores, 4 GB of RAM, 80 GB of SSD storage and 3 TB of transfer. Those figures describe the named VPS selection, not every Liquid Web server. Match them with the operating system, management package and licences in the complete quote."
+    ],
+    [
+      "How many websites can the selected Liquid Web VPS run?",
+      "A fixed website count is not established by the base card. Capacity depends on the applications, server resources and any control-panel licence. Estimate the combined workload and confirm the licensed account limits rather than treating a VPS as an unlimited number of fully resourced hosting accounts."
+    ],
+    [
+      "Can the same VPS quote be used for Linux and Windows?",
+      "Not automatically. The documented range lists Linux and Windows options, but the operating system, panel and software licences must be matched to the selected order. Ask which charges and administration tasks change with that choice before comparing a quoted server with another offer."
+    ],
+    [
+      "Are backups established by the Liquid Web VPS base rate?",
+      "The base card does not establish a complete backup service. Request the backup schedule, retention, storage allowance, restore process and separate charges as part of the server quote. Clarify whether the provider or the account owner will configure and monitor that recovery arrangement."
+    ],
+    [
+      "Is every Liquid Web server location available on this VPS?",
+      "The recorded location information lists Lansing, Southfield, Phoenix, San Jose and Ashburn, with availability varying by server. Confirm the region for the exact VPS configuration and management option. A company facility list alone does not establish that a particular order can be placed in every location."
+    ]
+  ],
+  "cloudways": [
+    [
+      "How is Cloudways Flexible usage billed?",
+      "The reviewed selection uses ongoing usage billing with an hourly figure and a monthly cap for the named server. It is not presented as a separate first-year introductory and renewal offer. Check the bill for the selected infrastructure, stored backups, paid add-ons and applicable taxes."
+    ],
+    [
+      "Does an unlimited application allowance mean unlimited capacity?",
+      "No. The reviewed Flexible selection allows applications subject to the server’s resources. Several websites share the selected CPU, RAM, storage and transfer allowance. Estimate their combined workload and monitor usage before adding more sites; the application count does not create a separate resource allocation for each one."
+    ],
+    [
+      "How should a U.S. Cloudways server region be selected?",
+      "Choose the infrastructure provider and server region together. The recorded DigitalOcean options include New York and San Francisco, but another infrastructure choice can have different locations and prices. Confirm the selected provider, size and region in the actual order before comparing its cost or planning migration."
+    ],
+    [
+      "What are staging and cloning useful for on Cloudways?",
+      "The reviewed offer lists staging and cloning tools for working with website copies. Check the workflow and any additional resource or storage use before creating them. Protect current customer data when applying changes from a test copy, especially if live orders or account updates continue during testing."
+    ],
+    [
+      "Does a managed Cloudways dashboard cover all website maintenance?",
+      "A managed hosting interface does not establish that every application task is handled by the provider. Ask about server care, site updates, plugin conflicts, restores and the support package included with Flexible. Identify which work remains with the website owner before moving a production application."
+    ]
+  ],
+  "hostwinds": [
+    [
+      "How many primary domains does the reviewed Hostwinds Basic account cover?",
+      "The documented Basic Shared Hosting offer is for one domain. Additional website requirements should be checked against another plan rather than inferred from the unlimited-space description. Ask which domain, subdomain and database arrangements the actual account supports before planning a move."
+    ],
+    [
+      "Does unlimited Hostwinds email remove mailbox and sending limits?",
+      "No. The reviewed offer lists unlimited email accounts subject to usage rules. Check storage, message-size and sending restrictions separately, along with recovery and migration options. An unlimited account count is not a complete specification for a large team or a business that sends frequent campaigns."
+    ],
+    [
+      "Which locations are documented for Hostwinds shared hosting?",
+      "The recorded location information lists Seattle and Dallas alongside Amsterdam, with selection during ordering. Confirm that the chosen Basic product is available in the desired region. A U.S. audience should be considered alongside the account’s resource limits and support rather than inferred from the provider’s company address."
+    ],
+    [
+      "How is the reviewed Hostwinds shared account managed?",
+      "The offer lists cPanel and an application installer. Check that the required website software and settings are supported by the selected shared plan. Those management tools should not be treated as proof of full server control or as an included service for maintaining every application installed on the account."
+    ],
+    [
+      "Is the Hostwinds starting rate enough to calculate the full bill?",
+      "No. The billing cycle that qualifies for the starting monthly equivalent needs confirmation, and no separate renewal quote is established here. Request the first invoice, later term and optional services. Include the paid backup arrangement before comparing the total with an account that bundles recovery tools."
+    ]
+  ],
+  "ionos": [
+    [
+      "Do unlimited IONOS websites each receive 100 GB of storage?",
+      "No. The reviewed Essential account lists unlimited websites sharing 100 GB of NVMe storage and the plan’s other resources. The website count does not create an independent storage allocation for each site. Check combined file sizes and workload before moving a larger group of websites."
+    ],
+    [
+      "What should be checked about Essential’s daily backups?",
+      "The documented offer lists daily storage and database backups. Confirm retention, the available recovery dates, included data and any restore conditions for the actual account. A daily schedule alone does not establish a complete email backup or guarantee that every change can be recovered."
+    ],
+    [
+      "How does the IONOS introductory year relate to renewal?",
+      "The reviewed Essential offer uses a one-year introductory commitment followed by a separately advertised monthly rate. Confirm the collection schedule and the complete later invoice before ordering. Also check any domain, security or other service that has its own promotional period and renewal charge."
+    ],
+    [
+      "Does the personal consultant service replace a website developer?",
+      "The documented support offering includes a personal consultant service, but its task coverage should be checked. Ask what help is available for setup, email, migration and technical problems. Do not assume that hosting assistance includes creating a website, maintaining custom code or resolving every third-party plugin issue."
+    ],
+    [
+      "Is the IONOS account location established by its Kansas facility?",
+      "The recorded source documents a Lenexa, Kansas facility used for hosting products. It does not establish the exact location of every Essential account. Confirm the origin region for the selected service before ordering, especially when location matters to the website’s audience or project requirements."
+    ]
+  ],
+  "milesweb": [
+    [
+      "What kind of site fits the reviewed MilesWeb Starter plan?",
+      "Starter lists one website and 10 GB of NVMe storage. Compare those limits with the size and workload of a small business site, portfolio or blog. A media-heavy catalogue or several separate websites may need another tier, with its own resource limits and full payment terms."
+    ],
+    [
+      "How much business email is listed with MilesWeb Starter?",
+      "The reviewed Starter offer lists one email account. Confirm its storage, sending limits and later charges before relying on it for business messages. A team needing several mailboxes should ask for the appropriate hosting or separate email package rather than assuming the website account includes every address required."
+    ],
+    [
+      "Does MilesWeb Starter have a confirmed Indian server city?",
+      "The documented shared-hosting page lists an India data centre, but the selected city and availability for the actual Starter order need confirmation. Ask where the account will be provisioned. Rupee billing and an Indian audience do not by themselves establish the server location."
+    ],
+    [
+      "What should be checked about MilesWeb’s daily backups?",
+      "The reviewed offer lists daily backups, while retention and restore limits need confirmation. Ask which files, databases and messages are included, how copies are recovered and whether restores have a charge. Keep an independent backup before migrating a website or making a significant change."
+    ],
+    [
+      "What support languages are advertised for MilesWeb hosting?",
+      "The documented India offer advertises 24/7 support in English and Hindi. Confirm the available contact channels and which tasks are included with Starter, such as migration or restore assistance. Language availability alone does not establish that the team will develop the website or repair every application problem."
+    ]
+  ],
+  "namehero": [
+    [
+      "How much storage is listed on NameHero Starter Cloud?",
+      "The reviewed Starter Cloud offer lists 25 GB of NVMe storage for one website. Check how website files, databases and other counted data use that allowance. Compare the current site’s size and likely growth before choosing the entry tier, rather than treating the cloud label as unlimited capacity."
+    ],
+    [
+      "Which management tools are listed with Starter Cloud?",
+      "The recorded offer includes cPanel and LiteSpeed alongside SSL and migration. These describe the named website-hosting package, not a separate VPS with arbitrary server configuration. Confirm application compatibility, account access and the migration scope before choosing it for an existing or customised website."
+    ],
+    [
+      "What backup arrangement is advertised for NameHero hosting?",
+      "The documented offer describes daily and weekly offsite backups. Confirm the retention period, included data and restore process for the selected Starter Cloud account. The schedule alone does not establish unlimited recovery history or complete email coverage, so keep independent copies of important data."
+    ],
+    [
+      "Are NameHero’s mailbox limits confirmed by the reviewed offer?",
+      "Email accounts are listed, but mailbox storage and sending limits still need confirmation. Ask which limits apply to Starter Cloud, how existing messages can be migrated and whether additional services carry a charge. A website’s storage allowance is not a complete specification for business email."
+    ],
+    [
+      "What does Starter Cloud’s listed 1 GB RAM mean for a busy site?",
+      "RAM is working memory used while requests and applications run. The reviewed Starter Cloud offer lists 1 GB, but that figure alone does not establish a guaranteed visitor capacity or speed. Compare the software, plugins and uncached workload, then ask how resource usage is monitored and when an upgrade is needed."
+    ]
+  ]
+}

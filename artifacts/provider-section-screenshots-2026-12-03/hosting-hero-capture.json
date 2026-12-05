@@ -1,0 +1,14 @@
+{
+  "provider": "hosting",
+  "section": "hero",
+  "source": "https://hosting.com/hosting/",
+  "requested": "https://hosting.com/hosting/",
+  "captureApi": "https://image.thum.io/get/width/1440/crop/1100/noanimate/png/?url=https%3A%2F%2Fhosting.com%2Fhosting%2F",
+  "captured": "2026-12-03",
+  "status": 200,
+  "type": "image/png",
+  "bytes": 563529,
+  "sha256": "a4b2635b315085b2bdc02c1bf49fe6d53dc1bb6ec38c17a247cb2432dbdc1885",
+  "width": 1440,
+  "height": 1320
+}

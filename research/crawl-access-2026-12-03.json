@@ -1,0 +1,28 @@
+{
+  "checked": "2026-12-03",
+  "origin": "https://www.topwebhostingreviews101.com",
+  "request": "Permit public search-engine, AI search, user-directed retrieval and model-training crawlers.",
+  "implementation": {
+    "policy": "crawler-policy.js",
+    "robots": "Production permits the wildcard user agent and explicitly names OpenAI, Claude, Perplexity and Google-Extended agents. Preview hosts retain their existing disallow policy.",
+    "indexing": "Production HTML and HTTP headers permit indexing, following links and unrestricted snippet, image and video previews. Missing pages and design prototypes retain their existing noindex responses.",
+    "llms": "/llms.txt lists all 52 public editorial pages and links to the sitemap and robots policy. The index is generated from maintained page metadata.",
+    "security": "No authentication, firewall, deployment audience or account permissions were changed."
+  },
+  "liveVerification": {
+    "endpoints": "research/crawl-live-check-2026-12-03.json",
+    "crawlerHeaders": "research/crawl-bot-header-check-2026-12-03.json",
+    "result": "Public homepage, robots.txt and sitemap.xml returned HTTP 200. The live robots file already allows all crawlers. Homepage requests using OAI-SearchBot, GPTBot, ClaudeBot and PerplexityBot names returned HTTP 200.",
+    "scope": "These are ordinary requests using crawler names, not requests from crawler-provider IP ranges. Permission does not guarantee indexing, citations or use in training."
+  },
+  "localVerification": "Full site checks include public/preview robots policies, explicit AI-agent requests, public indexing headers, and complete canonical page coverage in llms.txt. Browser verification also confirmed the local text index contains all 52 pages and the two discovery endpoints.",
+  "logoVerification": "All 20 homepage company logos loaded successfully in the browser. Reviews, the USA comparison and a representative company profile use the shared official-logo catalogue; the USA page contains zero initials placeholders.",
+  "references": [
+    "https://developers.openai.com/api/docs/bots",
+    "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+    "https://developers.google.com/crawling/docs/google-extended",
+    "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+  ],
+  "deployment": "No deployment performed in this chat. The existing live wildcard policy already permits crawling; new explicit rules and llms.txt await the next deployment."
+}

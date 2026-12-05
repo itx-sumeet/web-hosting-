@@ -1,0 +1,158 @@
+[
+  {
+    "height": 6106,
+    "heroVisible": true,
+    "hiddenScreenshots": true,
+    "mainSections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 1037
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 1439
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 2555
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 3351
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 4294
+      },
+      {
+        "id": "review-bigcloudy-more",
+        "y": 5047
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 5565
+      }
+    ],
+    "openOptionalDetails": [],
+    "planCards": 4,
+    "scrollWidth": 1265,
+    "width": 1280
+  },
+  {
+    "height": 11040,
+    "heroVisible": true,
+    "hiddenScreenshots": true,
+    "mainSections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 1593
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 2344
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 5453
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 6597
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 8671
+      },
+      {
+        "id": "review-bigcloudy-more",
+        "y": 9695
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 10186
+      }
+    ],
+    "openOptionalDetails": [],
+    "planCards": 4,
+    "scrollWidth": 375,
+    "width": 390
+  },
+  {
+    "height": 12315,
+    "heroVisible": true,
+    "hiddenScreenshots": true,
+    "mainSections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 1750
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 2555
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 5911
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 7313
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 9645
+      },
+      {
+        "id": "review-bigcloudy-more",
+        "y": 10868
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 11395
+      }
+    ],
+    "openOptionalDetails": [],
+    "planCards": 4,
+    "scrollWidth": 305,
+    "width": 320
+  },
+  {
+    "height": 7796,
+    "heroVisible": true,
+    "hiddenScreenshots": true,
+    "mainSections": [
+      {
+        "id": "review-bigcloudy-overview",
+        "y": 1556
+      },
+      {
+        "id": "review-bigcloudy-prices",
+        "y": 2045
+      },
+      {
+        "id": "review-bigcloudy-plan",
+        "y": 3861
+      },
+      {
+        "id": "review-bigcloudy-research",
+        "y": 4715
+      },
+      {
+        "id": "review-bigcloudy-faq",
+        "y": 5979
+      },
+      {
+        "id": "review-bigcloudy-more",
+        "y": 6743
+      },
+      {
+        "id": "review-bigcloudy-alternatives",
+        "y": 7245
+      }
+    ],
+    "openOptionalDetails": [],
+    "planCards": 4,
+    "scrollWidth": 753,
+    "width": 768
+  }
+]

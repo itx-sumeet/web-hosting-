@@ -1,0 +1,14 @@
+{
+  "provider": "dreamhost",
+  "section": "hero",
+  "source": "https://www.dreamhost.com/hosting/web-hosting/",
+  "requested": "https://www.dreamhost.com/hosting/web-hosting/",
+  "captureApi": "https://image.thum.io/get/width/1440/crop/1100/noanimate/png/?url=https%3A%2F%2Fwww.dreamhost.com%2Fhosting%2Fweb-hosting%2F",
+  "captured": "2026-12-03",
+  "status": 200,
+  "type": "image/png",
+  "bytes": 837623,
+  "sha256": "54b8d2034de35dd482b7782e840202ab25147b010a0e0ccdfe264aa44cfdf6ad",
+  "width": 1440,
+  "height": 1320
+}

@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-01",
+  "checks": [
+    {
+      "height": 6559,
+      "images": [
+        {
+          "fullSizeLink": true,
+          "height": 330,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 508
+        },
+        {
+          "fullSizeLink": true,
+          "height": 404,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 539
+        },
+        {
+          "fullSizeLink": true,
+          "height": 251,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 479
+        }
+      ],
+      "mediaColumns": [
+        "540.984px 500.922px",
+        "577.188px 524.719px"
+      ],
+      "planCards": 4,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "height": 7260,
+      "images": [
+        {
+          "fullSizeLink": true,
+          "height": 267,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 411
+        },
+        {
+          "fullSizeLink": true,
+          "height": 315,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 420
+        },
+        {
+          "fullSizeLink": true,
+          "height": 194,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 370
+        }
+      ],
+      "mediaColumns": [
+        "421.891px 390.641px",
+        "457.031px 415.5px"
+      ],
+      "planCards": 4,
+      "scrollWidth": 1009,
+      "width": 1024
+    },
+    {
+      "height": 9012,
+      "images": [
+        {
+          "fullSizeLink": true,
+          "height": 436,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 671
+        },
+        {
+          "fullSizeLink": true,
+          "height": 469,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 625
+        },
+        {
+          "fullSizeLink": true,
+          "height": 329,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 627
+        }
+      ],
+      "mediaColumns": [
+        "627.156px",
+        "673.156px"
+      ],
+      "planCards": 4,
+      "scrollWidth": 753,
+      "width": 768
+    },
+    {
+      "height": 11929,
+      "images": [
+        {
+          "fullSizeLink": true,
+          "height": 212,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 326
+        },
+        {
+          "fullSizeLink": true,
+          "height": 219,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 292
+        },
+        {
+          "fullSizeLink": true,
+          "height": 154,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 294
+        }
+      ],
+      "mediaColumns": [
+        "294.219px",
+        "328.219px"
+      ],
+      "planCards": 4,
+      "scrollWidth": 375,
+      "width": 390
+    },
+    {
+      "height": 13150,
+      "images": [
+        {
+          "fullSizeLink": true,
+          "height": 172,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 265
+        },
+        {
+          "fullSizeLink": true,
+          "height": 173,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 231
+        },
+        {
+          "fullSizeLink": true,
+          "height": 122,
+          "inDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 233
+        }
+      ],
+      "mediaColumns": [
+        "232.625px",
+        "266.625px"
+      ],
+      "planCards": 4,
+      "scrollWidth": 305,
+      "width": 320
+    }
+  ]
+}

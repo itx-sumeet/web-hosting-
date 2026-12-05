@@ -1,0 +1,70 @@
+[
+  {
+    "id": "siteground",
+    "source": "https://www.siteground.com/img/apple-touch-icon.png",
+    "resolved": "https://www.siteground.com/img/apple-touch-icon.png",
+    "file": "siteground.png",
+    "bytes": 4740,
+    "sha256": "da8fdb285b913a2b5ace020caeecce0d06ba6572011f5dd87bdabc082c4de81b"
+  },
+  {
+    "id": "hostgator",
+    "error": "HTTP 403"
+  },
+  {
+    "id": "wp-engine",
+    "source": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+    "resolved": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+    "file": "wp-engine.png",
+    "bytes": 1714,
+    "sha256": "d9ead2c7f1d35db4731e4284772ca035751cd429f8e3e2bae5b5efcafba4f3ec"
+  },
+  {
+    "id": "greengeeks",
+    "source": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+    "resolved": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+    "file": "greengeeks.svg",
+    "bytes": 2338,
+    "sha256": "a272a0cdcb62de77618d3123d2caad5336a1c56b1177b689faad870f61bb949b"
+  },
+  {
+    "id": "kinsta",
+    "source": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+    "resolved": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+    "file": "kinsta.png",
+    "bytes": 8087,
+    "sha256": "fff2d2ef0c02b9ddeba141204258ab787b029d5b1b4af564546ab3415698389c"
+  },
+  {
+    "id": "scalahosting",
+    "source": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+    "resolved": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+    "file": "scalahosting.png",
+    "bytes": 10547,
+    "sha256": "a543b07cb86a98d6caabdf348bdf7d8d46ba460a6924db8d9dbde42aceeb6cd4"
+  },
+  {
+    "id": "liquid-web",
+    "source": "https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA",
+    "resolved": "https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA",
+    "file": "liquid-web.png",
+    "bytes": 346,
+    "sha256": "6df3dab7b740c4bdf74bdf3af152e468d81eee99af2cb386e078ad060481c7ee"
+  },
+  {
+    "id": "hostwinds",
+    "source": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+    "resolved": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+    "file": "hostwinds.png",
+    "bytes": 9512,
+    "sha256": "36a431b343b376f05f053df2696530421a871a87667ce273a5ae3160e70236f1"
+  },
+  {
+    "id": "ionos",
+    "source": "https://www.ionos.com/favicon.svg",
+    "resolved": "https://www.ionos.com/favicon.svg",
+    "file": "ionos.svg",
+    "bytes": 519,
+    "sha256": "97da294e25287b9ae1b8a598e6469f07c5ee5795c5330d144d9563e6a596ea56"
+  }
+]

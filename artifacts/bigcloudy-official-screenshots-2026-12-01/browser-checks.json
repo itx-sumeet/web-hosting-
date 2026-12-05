@@ -1,0 +1,89 @@
+{
+  "checked": "2026-12-01",
+  "page": "/bigcloudy",
+  "checks": [
+    {
+      "screenshots": [
+        {
+          "aspectError": 0.000033268757821280914,
+          "loaded": true,
+          "overflow": false,
+          "section": "hero"
+        },
+        {
+          "aspectError": 0.000001474273920054614,
+          "loaded": true,
+          "overflow": false,
+          "section": "plans"
+        },
+        {
+          "aspectError": 0.0000014242741896985931,
+          "loaded": true,
+          "overflow": false,
+          "section": "features"
+        }
+      ],
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "screenshots": [
+        {
+          "aspectError": 0.00007621557698866965,
+          "loaded": true,
+          "overflow": false,
+          "section": "hero"
+        },
+        {
+          "aspectError": 0.00007222967712006145,
+          "loaded": true,
+          "overflow": false,
+          "section": "plans"
+        },
+        {
+          "aspectError": 0.00008514364949996356,
+          "loaded": true,
+          "overflow": false,
+          "section": "features"
+        }
+      ],
+      "scrollWidth": 305,
+      "width": 320
+    },
+    {
+      "screenshots": [
+        {
+          "aspectError": 0.00002326406458097452,
+          "loaded": true,
+          "overflow": false,
+          "section": "hero"
+        },
+        {
+          "aspectError": 0.00001920288435153239,
+          "loaded": true,
+          "overflow": false,
+          "section": "plans"
+        },
+        {
+          "aspectError": 0.000019782014192726297,
+          "loaded": true,
+          "overflow": false,
+          "section": "features"
+        }
+      ],
+      "scrollWidth": 753,
+      "width": 768
+    }
+  ],
+  "fullSizeLink": {
+    "opened": true,
+    "image": "features-2026-12-01.jpg",
+    "width": 1410,
+    "height": 740
+  },
+  "otherProvider": {
+    "path": "/hostinger",
+    "screenshotCount": 0,
+    "overflow": false
+  }
+}

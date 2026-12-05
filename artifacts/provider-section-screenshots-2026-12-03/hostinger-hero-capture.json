@@ -1,0 +1,14 @@
+{
+  "provider": "hostinger",
+  "section": "hero",
+  "source": "https://www.hostinger.com/web-hosting",
+  "requested": "https://www.hostinger.com/web-hosting",
+  "captureApi": "https://image.thum.io/get/width/1440/crop/1100/noanimate/png/?url=https%3A%2F%2Fwww.hostinger.com%2Fweb-hosting",
+  "captured": "2026-12-03",
+  "status": 200,
+  "type": "image/png",
+  "bytes": 370845,
+  "sha256": "256b3b44a71c2490b2a2045a7840807f8346d3963eba1072c647f0f502234ca5",
+  "width": 1440,
+  "height": 1320
+}

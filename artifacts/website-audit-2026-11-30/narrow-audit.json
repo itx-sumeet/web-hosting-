@@ -1,0 +1,6098 @@
+{
+  "date": "2026-11-30",
+  "rows": [
+    {
+      "route": "/",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 293,
+      "documentHeight": 20653,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "A better homefor your website.",
+          "y": 188
+        },
+        {
+          "text": "Good hosting startswith a closer look.",
+          "y": 1544
+        },
+        {
+          "text": "More context.Better choices.",
+          "y": 7980
+        },
+        {
+          "text": "A little understandinggoes a long way.",
+          "y": 8856
+        },
+        {
+          "text": "Explore web hosting services",
+          "y": 10557
+        },
+        {
+          "text": "Start with the website you want to run",
+          "y": 12262
+        },
+        {
+          "text": "Compare hosting prices and plan features",
+          "y": 13592
+        },
+        {
+          "text": "Compare the full cost before you pay",
+          "y": 15083
+        },
+        {
+          "text": "How to use our research",
+          "y": 16271
+        },
+        {
+          "text": "Questions before you choose?",
+          "y": 17828
+        },
+        {
+          "text": "Big ideas deservea good foundation.",
+          "y": 19600
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "pg-table pg-company-range-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "TR"
+        },
+        {
+          "box": {
+            "left": 270,
+            "right": 493
+          },
+          "cls": "",
+          "tag": "TH"
+        },
+        {
+          "box": {
+            "left": 493,
+            "right": 717
+          },
+          "cls": "",
+          "tag": "TH"
+        },
+        {
+          "box": {
+            "left": 717,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "TH"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "TBODY"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 12,
+          "text": "Hosting reviews & comparisons"
+        },
+        {
+          "size": 12,
+          "text": "Get to know our research"
+        },
+        {
+          "size": 12,
+          "text": "9 companies explored"
+        },
+        {
+          "size": 12,
+          "text": "26 plan cards compared"
+        },
+        {
+          "size": 12,
+          "text": "23 service guides"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "A place to start"
+        },
+        {
+          "size": 12,
+          "text": "Plans, possibilities, and the fine print"
+        }
+      ],
+      "smallTextCount": 113,
+      "tinyControls": [],
+      "visibleMainWords": 1655,
+      "width": 320
+    },
+    {
+      "route": "/reviews",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 152,
+      "documentHeight": 9128,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Web hosting reviews made clear",
+          "y": 256
+        },
+        {
+          "text": "Find your shortlist",
+          "y": 833
+        },
+        {
+          "text": "Good hosting startswith a closer look.",
+          "y": 1321
+        },
+        {
+          "text": "Turn your shortlist into a clear choice",
+          "y": 7358
+        }
+      ],
+      "overflowElements": [],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting company reviews"
+        },
+        {
+          "size": 13,
+          "text": "Find your next web host"
+        },
+        {
+          "size": 12,
+          "text": "The company shortlist"
+        },
+        {
+          "size": 12,
+          "text": "All companies"
+        },
+        {
+          "size": 12,
+          "text": "WordPress"
+        },
+        {
+          "size": 12,
+          "text": "VPS"
+        },
+        {
+          "size": 12,
+          "text": "WooCommerce"
+        }
+      ],
+      "smallTextCount": 71,
+      "tinyControls": [],
+      "visibleMainWords": 668,
+      "width": 320
+    },
+    {
+      "route": "/bigcloudy",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 677,
+      "documentHeight": 40472,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "BigCloudyin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About BigCloudy",
+          "y": 1838
+        },
+        {
+          "text": "Specialist products from BigCloudy",
+          "y": 3108
+        },
+        {
+          "text": "What stands out about BigCloudy?",
+          "y": 9512
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 11996
+        },
+        {
+          "text": "Which BigCloudy plan fits your website?",
+          "y": 16557
+        },
+        {
+          "text": "More services and prices",
+          "y": 17460
+        },
+        {
+          "text": "Features the company provides",
+          "y": 21415
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 24184
+        },
+        {
+          "text": "Our take on BigCloudy",
+          "y": 25625
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 27251
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 31747
+        },
+        {
+          "text": "Before you buy",
+          "y": 32707
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 33159
+        },
+        {
+          "text": "BigCloudy FAQs",
+          "y": 35419
+        },
+        {
+          "text": "Sources and verification",
+          "y": 36699
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 37938
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 38594
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 226,
+            "right": 318
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 340,
+            "right": 449
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 471,
+            "right": 570
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 592,
+            "right": 648
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 670,
+            "right": 807
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 829,
+            "right": 901
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 923,
+            "right": 1050
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 1072,
+            "right": 1100
+          },
+          "cls": "",
+          "tag": "A"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "BigCloudy review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 109,
+      "tinyControls": [],
+      "visibleMainWords": 3288,
+      "width": 320
+    },
+    {
+      "route": "/bigrock",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 436,
+      "documentHeight": 28675,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "BigRockin perspective.",
+          "y": 232
+        },
+        {
+          "text": "About BigRock",
+          "y": 1778
+        },
+        {
+          "text": "What stands out about BigRock?",
+          "y": 2925
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 4591
+        },
+        {
+          "text": "Which BigRock plan fits your website?",
+          "y": 5769
+        },
+        {
+          "text": "More services and prices",
+          "y": 6702
+        },
+        {
+          "text": "Features the company provides",
+          "y": 11359
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 13755
+        },
+        {
+          "text": "Our take on BigRock",
+          "y": 15143
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 16769
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 20215
+        },
+        {
+          "text": "Before you buy",
+          "y": 21093
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 21545
+        },
+        {
+          "text": "BigRock FAQs",
+          "y": 23715
+        },
+        {
+          "text": "Sources and verification",
+          "y": 24875
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 26085
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 26741
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "BigRock review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 43,
+      "tinyControls": [],
+      "visibleMainWords": 2355,
+      "width": 320
+    },
+    {
+      "route": "/bluehost",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 640,
+      "documentHeight": 33023,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Bluehostin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About Bluehost",
+          "y": 1838
+        },
+        {
+          "text": "What stands out about Bluehost?",
+          "y": 3136
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5793
+        },
+        {
+          "text": "Which Bluehost plan fits your website?",
+          "y": 9726
+        },
+        {
+          "text": "More services and prices",
+          "y": 10659
+        },
+        {
+          "text": "Features the company provides",
+          "y": 15334
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 17727
+        },
+        {
+          "text": "Our take on Bluehost",
+          "y": 19139
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 20795
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 24238
+        },
+        {
+          "text": "Before you buy",
+          "y": 25171
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 25623
+        },
+        {
+          "text": "Bluehost FAQs",
+          "y": 27849
+        },
+        {
+          "text": "Sources and verification",
+          "y": 29092
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 30461
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 31117
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "pg-table pg-tier-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "Bluehost review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 101,
+      "tinyControls": [],
+      "visibleMainWords": 2637,
+      "width": 320
+    },
+    {
+      "route": "/dreamhost",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 554,
+      "documentHeight": 32695,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "DreamHostin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About DreamHost",
+          "y": 1808
+        },
+        {
+          "text": "What stands out about DreamHost?",
+          "y": 2987
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5571
+        },
+        {
+          "text": "Which DreamHost plan fits your website?",
+          "y": 10034
+        },
+        {
+          "text": "More services and prices",
+          "y": 10996
+        },
+        {
+          "text": "Features the company provides",
+          "y": 15373
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 17596
+        },
+        {
+          "text": "Our take on DreamHost",
+          "y": 19099
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 20637
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 23634
+        },
+        {
+          "text": "Before you buy",
+          "y": 24621
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 25102
+        },
+        {
+          "text": "DreamHost FAQs",
+          "y": 27274
+        },
+        {
+          "text": "Sources and verification",
+          "y": 28553
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 30079
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 30735
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "pg-table pg-tier-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "DreamHost review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 114,
+      "tinyControls": [],
+      "visibleMainWords": 2639,
+      "width": 320
+    },
+    {
+      "route": "/godaddy",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 522,
+      "documentHeight": 31246,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "GoDaddyin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About GoDaddy",
+          "y": 1838
+        },
+        {
+          "text": "What stands out about GoDaddy?",
+          "y": 3077
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5587
+        },
+        {
+          "text": "Which GoDaddy plan fits your website?",
+          "y": 9672
+        },
+        {
+          "text": "More services and prices",
+          "y": 10634
+        },
+        {
+          "text": "Features the company provides",
+          "y": 14352
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 17008
+        },
+        {
+          "text": "Our take on GoDaddy",
+          "y": 18425
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 19933
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 22415
+        },
+        {
+          "text": "Before you buy",
+          "y": 23403
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 23855
+        },
+        {
+          "text": "GoDaddy FAQs",
+          "y": 26179
+        },
+        {
+          "text": "Sources and verification",
+          "y": 27396
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 28683
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 29339
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "pg-table pg-tier-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "GoDaddy review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 86,
+      "tinyControls": [],
+      "visibleMainWords": 2547,
+      "width": 320
+    },
+    {
+      "route": "/hosting",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 515,
+      "documentHeight": 33920,
+      "documentWidth": 312,
+      "headingPositions": [
+        {
+          "text": "Hosting.comin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About Hosting.com",
+          "y": 1778
+        },
+        {
+          "text": "What stands out about Hosting.com?",
+          "y": 3082
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5921
+        },
+        {
+          "text": "Which Hosting.com plan fits your website?",
+          "y": 9883
+        },
+        {
+          "text": "More services and prices",
+          "y": 10786
+        },
+        {
+          "text": "Features the company provides",
+          "y": 15716
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 18314
+        },
+        {
+          "text": "Our take on Hosting.com",
+          "y": 19732
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 21328
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 25064
+        },
+        {
+          "text": "Before you buy",
+          "y": 26024
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 26476
+        },
+        {
+          "text": "Hosting.com FAQs",
+          "y": 28682
+        },
+        {
+          "text": "Sources and verification",
+          "y": 29990
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 31360
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 32016
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "company-heading",
+          "tag": "DIV"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "eyebrow",
+          "tag": "P"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "",
+          "tag": "H1"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "",
+          "tag": "P"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "pg-reader-question",
+          "tag": "P"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "hero-actions",
+          "tag": "DIV"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "author-note",
+          "tag": "P"
+        },
+        {
+          "box": {
+            "left": 19,
+            "right": 312
+          },
+          "cls": "company-brand-art",
+          "tag": "FIGURE"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "Hosting.com review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 86,
+      "tinyControls": [],
+      "visibleMainWords": 2704,
+      "width": 320
+    },
+    {
+      "route": "/hostinger",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 622,
+      "documentHeight": 31283,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Hostingerin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About Hostinger",
+          "y": 1778
+        },
+        {
+          "text": "What stands out about Hostinger?",
+          "y": 3003
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5643
+        },
+        {
+          "text": "Which Hostinger plan fits your website?",
+          "y": 9636
+        },
+        {
+          "text": "More services and prices",
+          "y": 10598
+        },
+        {
+          "text": "Features the company provides",
+          "y": 14524
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 16947
+        },
+        {
+          "text": "Our take on Hostinger",
+          "y": 18393
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 19960
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 23261
+        },
+        {
+          "text": "Before you buy",
+          "y": 24193
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 24646
+        },
+        {
+          "text": "Hostinger FAQs",
+          "y": 26297
+        },
+        {
+          "text": "Sources and verification",
+          "y": 27568
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 28748
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 29404
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "pg-table pg-tier-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "Hostinger review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 99,
+      "tinyControls": [],
+      "visibleMainWords": 2552,
+      "width": 320
+    },
+    {
+      "route": "/namecheap",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 533,
+      "documentHeight": 31597,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Namecheapin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About Namecheap",
+          "y": 1808
+        },
+        {
+          "text": "What stands out about Namecheap?",
+          "y": 3103
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5835
+        },
+        {
+          "text": "Which Namecheap plan fits your website?",
+          "y": 10037
+        },
+        {
+          "text": "More services and prices",
+          "y": 11000
+        },
+        {
+          "text": "Features the company provides",
+          "y": 14860
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 17198
+        },
+        {
+          "text": "Our take on Namecheap",
+          "y": 18673
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 20240
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 22756
+        },
+        {
+          "text": "Before you buy",
+          "y": 23771
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 24223
+        },
+        {
+          "text": "Namecheap FAQs",
+          "y": 26484
+        },
+        {
+          "text": "Sources and verification",
+          "y": 27734
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 29038
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 29694
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "pg-table pg-tier-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "Namecheap review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 107,
+      "tinyControls": [],
+      "visibleMainWords": 2550,
+      "width": 320
+    },
+    {
+      "route": "/ultahost",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 579,
+      "documentHeight": 33281,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "UltaHostin perspective.",
+          "y": 262
+        },
+        {
+          "text": "About UltaHost",
+          "y": 1778
+        },
+        {
+          "text": "What stands out about UltaHost?",
+          "y": 3038
+        },
+        {
+          "text": "Plans and pricing",
+          "y": 5864
+        },
+        {
+          "text": "Which UltaHost plan fits your website?",
+          "y": 10488
+        },
+        {
+          "text": "More services and prices",
+          "y": 11450
+        },
+        {
+          "text": "Features the company provides",
+          "y": 15439
+        },
+        {
+          "text": "Who handles support, backups and updates?",
+          "y": 18474
+        },
+        {
+          "text": "Our take on UltaHost",
+          "y": 19982
+        },
+        {
+          "text": "Hosting types and other services",
+          "y": 21460
+        },
+        {
+          "text": "Is this hosting right for you?",
+          "y": 24446
+        },
+        {
+          "text": "Before you buy",
+          "y": 25406
+        },
+        {
+          "text": "What customers and reviewers say",
+          "y": 25888
+        },
+        {
+          "text": "UltaHost FAQs",
+          "y": 28118
+        },
+        {
+          "text": "Sources and verification",
+          "y": 29415
+        },
+        {
+          "text": "Understand the hosting services before you choose",
+          "y": 30719
+        },
+        {
+          "text": "Compare other hosting providers",
+          "y": 31375
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 327,
+            "right": 425
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 447,
+            "right": 503
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 525,
+            "right": 662
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 684,
+            "right": 756
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 778,
+            "right": 905
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 927,
+            "right": 955
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "pg-table pg-tier-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 45,
+            "right": 745
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting reviews"
+        },
+        {
+          "size": 13,
+          "text": "UltaHost review"
+        },
+        {
+          "size": 12,
+          "text": "The company, the plans, the details"
+        },
+        {
+          "size": 12,
+          "text": "Visit official website"
+        },
+        {
+          "size": 12,
+          "text": "Global hosting & website services"
+        },
+        {
+          "size": 12,
+          "text": "Editorial image"
+        },
+        {
+          "size": 12,
+          "text": "Entry offer"
+        }
+      ],
+      "smallTextCount": 103,
+      "tinyControls": [],
+      "visibleMainWords": 2742,
+      "width": 320
+    },
+    {
+      "route": "/compare",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 109,
+      "documentHeight": 8068,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Compare hosting plans and features",
+          "y": 306
+        },
+        {
+          "text": "Look beyond the monthly rate",
+          "y": 902
+        },
+        {
+          "text": "Company plan ranges and features",
+          "y": 1474
+        },
+        {
+          "text": "Compare two basic plans",
+          "y": 2716
+        },
+        {
+          "text": "What will the first payment cover?",
+          "y": 4757
+        },
+        {
+          "text": "What to check before choosing",
+          "y": 5980
+        },
+        {
+          "text": "What these figures mean",
+          "y": 6922
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 244,
+            "right": 346
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 368,
+            "right": 487
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 509,
+            "right": 671
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "pg-table pg-company-range-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 21,
+            "right": 941
+          },
+          "cls": "",
+          "tag": "TR"
+        },
+        {
+          "box": {
+            "left": 270,
+            "right": 493
+          },
+          "cls": "",
+          "tag": "TH"
+        },
+        {
+          "box": {
+            "left": 493,
+            "right": 717
+          },
+          "cls": "",
+          "tag": "TH"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Compare hosting plans"
+        },
+        {
+          "size": 13,
+          "text": "Plan comparison"
+        },
+        {
+          "size": 12,
+          "text": "US$"
+        },
+        {
+          "size": 12,
+          "text": "/month"
+        },
+        {
+          "size": 12,
+          "text": "US$"
+        },
+        {
+          "size": 12,
+          "text": "/month"
+        },
+        {
+          "size": 12,
+          "text": "US$"
+        }
+      ],
+      "smallTextCount": 74,
+      "tinyControls": [],
+      "visibleMainWords": 827,
+      "width": 320
+    },
+    {
+      "route": "/compression",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 59,
+      "documentHeight": 7169,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Gzip and Brotli website compression",
+          "y": 281
+        },
+        {
+          "text": "Understand what changes",
+          "y": 776
+        },
+        {
+          "text": "File size lab",
+          "y": 1392
+        },
+        {
+          "text": "What happens when a page loads",
+          "y": 1776
+        },
+        {
+          "text": "How to compare hosting results",
+          "y": 2701
+        },
+        {
+          "text": "How to read the results",
+          "y": 3379
+        },
+        {
+          "text": "What do Gzip and Brotli do?",
+          "y": 3992
+        },
+        {
+          "text": "What should you ask your host?",
+          "y": 5364
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 229,
+            "right": 310
+          },
+          "cls": "",
+          "tag": "A"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Website compression guide"
+        },
+        {
+          "size": 13,
+          "text": "Website performance"
+        },
+        {
+          "size": 11,
+          "text": "Original"
+        },
+        {
+          "size": 11,
+          "text": "Gzip"
+        },
+        {
+          "size": 11,
+          "text": "Brotli"
+        }
+      ],
+      "smallTextCount": 6,
+      "tinyControls": [],
+      "visibleMainWords": 544,
+      "width": 320
+    },
+    {
+      "route": "/how-we-review",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 57,
+      "documentHeight": 8885,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "How we check hosting plans and reviews",
+          "y": 256
+        },
+        {
+          "text": "Know where the facts come from",
+          "y": 951
+        },
+        {
+          "text": "What do we check?",
+          "y": 1486
+        },
+        {
+          "text": "Where does the information come from?",
+          "y": 2122
+        },
+        {
+          "text": "How do companies enter a service category?",
+          "y": 3368
+        },
+        {
+          "text": "How should you read the prices?",
+          "y": 4862
+        },
+        {
+          "text": "Have we tested these hosting plans ourselves?",
+          "y": 5815
+        },
+        {
+          "text": "Questions about the research",
+          "y": 6992
+        }
+      ],
+      "overflowElements": [],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "How we research hosting"
+        },
+        {
+          "size": 13,
+          "text": "Our research method"
+        },
+        {
+          "size": 13,
+          "text": "Frequently asked questions"
+        },
+        {
+          "size": 12,
+          "text": "4 questions"
+        }
+      ],
+      "smallTextCount": 5,
+      "tinyControls": [],
+      "visibleMainWords": 772,
+      "width": 320
+    },
+    {
+      "route": "/about",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 28,
+      "documentHeight": 4333,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "About top web hosting reviews.",
+          "y": 256
+        },
+        {
+          "text": "Written by top web hosting reviews.",
+          "y": 676
+        },
+        {
+          "text": "top web hosting reviews.",
+          "y": 1273
+        },
+        {
+          "text": "How this website can help",
+          "y": 2171
+        },
+        {
+          "text": "Contact top web hosting reviews.",
+          "y": 2962
+        }
+      ],
+      "overflowElements": [],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "About and contact"
+        },
+        {
+          "size": 13,
+          "text": "About this website"
+        }
+      ],
+      "smallTextCount": 3,
+      "tinyControls": [],
+      "visibleMainWords": 301,
+      "width": 320
+    },
+    {
+      "route": "/hosting-types",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 92,
+      "documentHeight": 11162,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Find the right hosting and website services",
+          "y": 256
+        },
+        {
+          "text": "Start with the service",
+          "y": 874
+        },
+        {
+          "text": "Hosting services",
+          "y": 1350
+        },
+        {
+          "text": "Website and business services",
+          "y": 7233
+        },
+        {
+          "text": "Choose the service before the company",
+          "y": 9816
+        }
+      ],
+      "overflowElements": [],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Hosting types and guides"
+        },
+        {
+          "size": 13,
+          "text": "Plan your website with confidence"
+        }
+      ],
+      "smallTextCount": 3,
+      "tinyControls": [],
+      "visibleMainWords": 665,
+      "width": 320
+    },
+    {
+      "route": "/hosting/vps",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 206,
+      "documentHeight": 14653,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "VPS hosting",
+          "y": 255
+        },
+        {
+          "text": "What is VPS hosting?",
+          "y": 1219
+        },
+        {
+          "text": "Why would you choose a VPS?",
+          "y": 2133
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2704
+        },
+        {
+          "text": "VPS hosting companies",
+          "y": 4297
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8238
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9240
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10066
+        },
+        {
+          "text": "VPS hosting questions",
+          "y": 11124
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 12439
+        },
+        {
+          "text": "Related service guides",
+          "y": 13129
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "VPS hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1123,
+      "width": 320
+    },
+    {
+      "route": "/hosting/dedicated",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 137,
+      "documentHeight": 13742,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Dedicated hosting",
+          "y": 285
+        },
+        {
+          "text": "What is dedicated hosting?",
+          "y": 1298
+        },
+        {
+          "text": "Why use a whole server?",
+          "y": 2367
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2986
+        },
+        {
+          "text": "Dedicated hosting companies",
+          "y": 4465
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7018
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8113
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 8963
+        },
+        {
+          "text": "Dedicated hosting questions",
+          "y": 9991
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11503
+        },
+        {
+          "text": "Related service guides",
+          "y": 12218
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Dedicated hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 16,
+      "tinyControls": [],
+      "visibleMainWords": 1049,
+      "width": 320
+    },
+    {
+      "route": "/hosting/cpanel",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 156,
+      "documentHeight": 15009,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "cPanel hosting",
+          "y": 255
+        },
+        {
+          "text": "What is cPanel hosting?",
+          "y": 1268
+        },
+        {
+          "text": "Why use the cPanel dashboard?",
+          "y": 2269
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2868
+        },
+        {
+          "text": "cPanel hosting companies",
+          "y": 4377
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7252
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9265
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10116
+        },
+        {
+          "text": "cPanel hosting questions",
+          "y": 11234
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 12729
+        },
+        {
+          "text": "Related service guides",
+          "y": 13485
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "cPanel hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 17,
+      "tinyControls": [],
+      "visibleMainWords": 1150,
+      "width": 320
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 141,
+      "documentHeight": 13773,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "eCommerce hosting",
+          "y": 285
+        },
+        {
+          "text": "What is eCommerce hosting?",
+          "y": 1267
+        },
+        {
+          "text": "Why does store hosting need extra care?",
+          "y": 2308
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3003
+        },
+        {
+          "text": "eCommerce hosting companies",
+          "y": 4536
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7153
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8156
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 8983
+        },
+        {
+          "text": "eCommerce hosting questions",
+          "y": 10101
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11533
+        },
+        {
+          "text": "Related service guides",
+          "y": 12248
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "eCommerce hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 14,
+      "tinyControls": [],
+      "visibleMainWords": 1048,
+      "width": 320
+    },
+    {
+      "route": "/hosting/shared",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 148,
+      "documentHeight": 14071,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Shared hosting",
+          "y": 255
+        },
+        {
+          "text": "What is shared hosting?",
+          "y": 1262
+        },
+        {
+          "text": "Why start with shared hosting?",
+          "y": 2206
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2834
+        },
+        {
+          "text": "Shared hosting companies",
+          "y": 4397
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7573
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8546
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9372
+        },
+        {
+          "text": "Shared hosting questions",
+          "y": 10399
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11831
+        },
+        {
+          "text": "Related service guides",
+          "y": 12546
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Shared hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 17,
+      "tinyControls": [],
+      "visibleMainWords": 1066,
+      "width": 320
+    },
+    {
+      "route": "/hosting/wordpress",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 156,
+      "documentHeight": 14421,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "WordPress hosting",
+          "y": 285
+        },
+        {
+          "text": "What is WordPress hosting?",
+          "y": 1267
+        },
+        {
+          "text": "Why choose a WordPress-focused plan?",
+          "y": 2248
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2847
+        },
+        {
+          "text": "WordPress hosting companies",
+          "y": 4381
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7856
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8921
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9747
+        },
+        {
+          "text": "WordPress hosting questions",
+          "y": 10774
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 12206
+        },
+        {
+          "text": "Related service guides",
+          "y": 12896
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "WordPress hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1061,
+      "width": 320
+    },
+    {
+      "route": "/hosting/cloud",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 141,
+      "documentHeight": 13728,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Cloud hosting",
+          "y": 255
+        },
+        {
+          "text": "What is cloud hosting?",
+          "y": 1262
+        },
+        {
+          "text": "Why consider cloud hosting?",
+          "y": 2263
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2853
+        },
+        {
+          "text": "Cloud hosting companies",
+          "y": 4387
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7141
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8174
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9025
+        },
+        {
+          "text": "Cloud hosting questions",
+          "y": 10083
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11489
+        },
+        {
+          "text": "Related service guides",
+          "y": 12204
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Cloud hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1060,
+      "width": 320
+    },
+    {
+      "route": "/hosting/reseller",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 142,
+      "documentHeight": 14145,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Reseller and agency hosting",
+          "y": 285
+        },
+        {
+          "text": "What is reseller and agency hosting?",
+          "y": 1310
+        },
+        {
+          "text": "Why choose hosting for client work?",
+          "y": 2378
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2978
+        },
+        {
+          "text": "Reseller and agency hosting companies",
+          "y": 4626
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7495
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8498
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9374
+        },
+        {
+          "text": "Reseller and agency hosting questions",
+          "y": 10462
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11956
+        },
+        {
+          "text": "Related service guides",
+          "y": 12621
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Reseller and agency hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 16,
+      "tinyControls": [],
+      "visibleMainWords": 1047,
+      "width": 320
+    },
+    {
+      "route": "/hosting/windows",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 124,
+      "documentHeight": 12568,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Windows hosting",
+          "y": 285
+        },
+        {
+          "text": "What is Windows hosting?",
+          "y": 1235
+        },
+        {
+          "text": "Why choose a Windows server?",
+          "y": 2275
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2903
+        },
+        {
+          "text": "Windows hosting companies",
+          "y": 4526
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 6242
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 7275
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 8021
+        },
+        {
+          "text": "Windows hosting questions",
+          "y": 9079
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 10321
+        },
+        {
+          "text": "Related service guides",
+          "y": 11044
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Windows hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 16,
+      "tinyControls": [],
+      "visibleMainWords": 949,
+      "width": 320
+    },
+    {
+      "route": "/hosting/applications",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 213,
+      "documentHeight": 14031,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Applications and automation",
+          "y": 285
+        },
+        {
+          "text": "What are app and automation services?",
+          "y": 1310
+        },
+        {
+          "text": "Why choose hosting around your app?",
+          "y": 2358
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2986
+        },
+        {
+          "text": "Applications and automation companies",
+          "y": 4550
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7687
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8659
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9430
+        },
+        {
+          "text": "Applications and automation questions",
+          "y": 10458
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11784
+        },
+        {
+          "text": "Related service guides",
+          "y": 12507
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Applications and automation"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 14,
+      "tinyControls": [],
+      "visibleMainWords": 1054,
+      "width": 320
+    },
+    {
+      "route": "/hosting/gaming",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 111,
+      "documentHeight": 11826,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Game server hosting",
+          "y": 285
+        },
+        {
+          "text": "What is game server hosting?",
+          "y": 1267
+        },
+        {
+          "text": "Why use a hosted game server?",
+          "y": 2365
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 2964
+        },
+        {
+          "text": "Game server hosting companies",
+          "y": 4561
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 5611
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 6644
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 7390
+        },
+        {
+          "text": "Game server hosting questions",
+          "y": 8388
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 9637
+        },
+        {
+          "text": "Related service guides",
+          "y": 10302
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Game server hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 14,
+      "tinyControls": [],
+      "visibleMainWords": 932,
+      "width": 320
+    },
+    {
+      "route": "/hosting/email",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 145,
+      "documentHeight": 13826,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Business email",
+          "y": 255
+        },
+        {
+          "text": "What is business email?",
+          "y": 1262
+        },
+        {
+          "text": "Why use an address at your own domain?",
+          "y": 2388
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3045
+        },
+        {
+          "text": "Business email companies",
+          "y": 4604
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7389
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8392
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9138
+        },
+        {
+          "text": "Business email questions",
+          "y": 10166
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11430
+        },
+        {
+          "text": "Related service guides",
+          "y": 12277
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Business email"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1040,
+      "width": 320
+    },
+    {
+      "route": "/hosting/domains",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 164,
+      "documentHeight": 14864,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Domains and DNS",
+          "y": 285
+        },
+        {
+          "text": "What are domains and DNS?",
+          "y": 1292
+        },
+        {
+          "text": "Why do domain control and DNS matter?",
+          "y": 2419
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3085
+        },
+        {
+          "text": "Domains and DNS companies",
+          "y": 4733
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8306
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9400
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10147
+        },
+        {
+          "text": "Domains and DNS questions",
+          "y": 11204
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 12468
+        },
+        {
+          "text": "Related service guides",
+          "y": 13316
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Domains and DNS"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1070,
+      "width": 320
+    },
+    {
+      "route": "/hosting/builders",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 156,
+      "documentHeight": 14324,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Website builders",
+          "y": 285
+        },
+        {
+          "text": "What is a website builder?",
+          "y": 1292
+        },
+        {
+          "text": "Why choose a website builder?",
+          "y": 2390
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3018
+        },
+        {
+          "text": "Website builders companies",
+          "y": 4636
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8005
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9068
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9815
+        },
+        {
+          "text": "Website builders questions",
+          "y": 10842
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 12077
+        },
+        {
+          "text": "Related service guides",
+          "y": 12775
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Website builders"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1069,
+      "width": 320
+    },
+    {
+      "route": "/hosting/security",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 154,
+      "documentHeight": 14303,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Website security",
+          "y": 285
+        },
+        {
+          "text": "What do website security services do?",
+          "y": 1298
+        },
+        {
+          "text": "Why choose security tools by the job they do?",
+          "y": 2492
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3129
+        },
+        {
+          "text": "Website security companies",
+          "y": 4722
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 7773
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 8866
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 9613
+        },
+        {
+          "text": "Website security questions",
+          "y": 10640
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 11907
+        },
+        {
+          "text": "Related service guides",
+          "y": 12755
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Website security"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1063,
+      "width": 320
+    },
+    {
+      "route": "/hosting/professional",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 173,
+      "documentHeight": 14929,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Website and marketing services",
+          "y": 285
+        },
+        {
+          "text": "What are website and marketing services?",
+          "y": 1360
+        },
+        {
+          "text": "When is outside help useful?",
+          "y": 2555
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3154
+        },
+        {
+          "text": "Website and marketing services companies",
+          "y": 4743
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8539
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9542
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10288
+        },
+        {
+          "text": "Website and marketing services questions",
+          "y": 11316
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 12682
+        },
+        {
+          "text": "Related service guides",
+          "y": 13405
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Website and marketing services"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 15,
+      "tinyControls": [],
+      "visibleMainWords": 1079,
+      "width": 320
+    },
+    {
+      "route": "/hosting/storage",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 117,
+      "documentHeight": 12280,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Backups and cloud storage",
+          "y": 285
+        },
+        {
+          "text": "What are backups and cloud storage?",
+          "y": 1335
+        },
+        {
+          "text": "Why plan how to recover your data?",
+          "y": 2404
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3004
+        },
+        {
+          "text": "Backups and cloud storage companies",
+          "y": 4542
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 5875
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 6847
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 7593
+        },
+        {
+          "text": "Backups and cloud storage questions",
+          "y": 8591
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 9917
+        },
+        {
+          "text": "Related service guides",
+          "y": 10731
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Backups and cloud storage"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 14,
+      "tinyControls": [],
+      "visibleMainWords": 983,
+      "width": 320
+    },
+    {
+      "route": "/hosting/performance",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 122,
+      "documentHeight": 12643,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "CDN and performance tools",
+          "y": 285
+        },
+        {
+          "text": "What are CDNs and website speed tools?",
+          "y": 1335
+        },
+        {
+          "text": "When can a CDN or speed tool help?",
+          "y": 2442
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3042
+        },
+        {
+          "text": "CDN and performance tools companies",
+          "y": 4635
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 6192
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 7134
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 7880
+        },
+        {
+          "text": "CDN and performance tools questions",
+          "y": 8969
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 10247
+        },
+        {
+          "text": "Related service guides",
+          "y": 11094
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 375
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 397,
+            "right": 495
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 517,
+            "right": 615
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 637,
+            "right": 719
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 741,
+            "right": 769
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "pg-table pg-category-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "THEAD"
+        },
+        {
+          "box": {
+            "left": 44,
+            "right": 694
+          },
+          "cls": "",
+          "tag": "TR"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "CDN and performance tools"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 14,
+      "tinyControls": [],
+      "visibleMainWords": 983,
+      "width": 320
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 129,
+      "documentHeight": 15455,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Forex VPS hosting",
+          "y": 285
+        },
+        {
+          "text": "What is forex VPS hosting?",
+          "y": 1380
+        },
+        {
+          "text": "Why use a separate server for trading software?",
+          "y": 2761
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3629
+        },
+        {
+          "text": "BigCloudy’s published Forex VPS plans",
+          "y": 5305
+        },
+        {
+          "text": "Forex VPS hosting companies",
+          "y": 7223
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8014
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9473
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10397
+        },
+        {
+          "text": "Forex VPS hosting questions",
+          "y": 11638
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 13108
+        },
+        {
+          "text": "Related service guides",
+          "y": 13907
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 410
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 432,
+            "right": 506
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 528,
+            "right": 627
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 649,
+            "right": 746
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 768,
+            "right": 850
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 872,
+            "right": 900
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "pg-table pg-specialist-plan-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Forex VPS hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 23,
+      "tinyControls": [],
+      "visibleMainWords": 1300,
+      "width": 320
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 159,
+      "documentHeight": 18836,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "SEO VPS hosting",
+          "y": 285
+        },
+        {
+          "text": "What is SEO VPS hosting?",
+          "y": 1411
+        },
+        {
+          "text": "Why choose a separate server for website and audit workloads?",
+          "y": 2937
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3814
+        },
+        {
+          "text": "Class C, clean and fresh IPs: what to check",
+          "y": 5486
+        },
+        {
+          "text": "BigCloudy’s published SEO VPS plans",
+          "y": 7797
+        },
+        {
+          "text": "SEO VPS hosting companies",
+          "y": 9744
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 10535
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 11812
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 12890
+        },
+        {
+          "text": "SEO VPS hosting questions",
+          "y": 14361
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 16246
+        },
+        {
+          "text": "Related service guides",
+          "y": 17312
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 360
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 382,
+            "right": 492
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 514,
+            "right": 587
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 609,
+            "right": 708
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 730,
+            "right": 827
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 849,
+            "right": 931
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 953,
+            "right": 981
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "pg-table pg-specialist-plan-table",
+          "tag": "TABLE"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "SEO VPS hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 24,
+      "tinyControls": [],
+      "visibleMainWords": 1706,
+      "width": 320
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 130,
+      "documentHeight": 15402,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "n8n VPS hosting",
+          "y": 285
+        },
+        {
+          "text": "What is n8n VPS hosting?",
+          "y": 1405
+        },
+        {
+          "text": "Why self-host n8n on a VPS?",
+          "y": 2844
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3722
+        },
+        {
+          "text": "BigCloudy’s published n8n VPS plans",
+          "y": 5343
+        },
+        {
+          "text": "n8n VPS hosting companies",
+          "y": 7260
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8052
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9420
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10344
+        },
+        {
+          "text": "n8n VPS hosting questions",
+          "y": 11554
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 13021
+        },
+        {
+          "text": "Related service guides",
+          "y": 13853
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 410
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 432,
+            "right": 506
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 528,
+            "right": 627
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 649,
+            "right": 746
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 768,
+            "right": 850
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 872,
+            "right": 900
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "pg-table pg-specialist-plan-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "n8n VPS hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 23,
+      "tinyControls": [],
+      "visibleMainWords": 1287,
+      "width": 320
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 130,
+      "documentHeight": 16177,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "DMCA-ignored VPS hosting",
+          "y": 285
+        },
+        {
+          "text": "What does DMCA-ignored VPS hosting mean?",
+          "y": 1480
+        },
+        {
+          "text": "Why compare the policy before the server?",
+          "y": 3053
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 4036
+        },
+        {
+          "text": "BigCloudy’s published DMCA-ignored VPS plans",
+          "y": 5679
+        },
+        {
+          "text": "DMCA-ignored VPS hosting companies",
+          "y": 7744
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8603
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9880
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10829
+        },
+        {
+          "text": "DMCA-ignored VPS hosting questions",
+          "y": 12100
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 13796
+        },
+        {
+          "text": "Related service guides",
+          "y": 14653
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 410
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 432,
+            "right": 506
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 528,
+            "right": 627
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 649,
+            "right": 746
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 768,
+            "right": 850
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 872,
+            "right": 900
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "pg-table pg-specialist-plan-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "DMCA-ignored VPS hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 23,
+      "tinyControls": [],
+      "visibleMainWords": 1312,
+      "width": 320
+    },
+    {
+      "route": "/hosting/magento",
+      "brokenImages": [
+        null
+      ],
+      "clientWidth": 305,
+      "contrastCandidateCount": 0,
+      "contrastCandidates": [],
+      "contrastChecked": 129,
+      "documentHeight": 15659,
+      "documentWidth": 305,
+      "headingPositions": [
+        {
+          "text": "Magento hosting",
+          "y": 285
+        },
+        {
+          "text": "What is Magento hosting?",
+          "y": 1437
+        },
+        {
+          "text": "Why choose hosting around your store’s software?",
+          "y": 3061
+        },
+        {
+          "text": "When would you use this service?",
+          "y": 3929
+        },
+        {
+          "text": "BigCloudy’s published Magento plans",
+          "y": 5605
+        },
+        {
+          "text": "Magento hosting companies",
+          "y": 7437
+        },
+        {
+          "text": "Choose the service that fits your website",
+          "y": 8228
+        },
+        {
+          "text": "What should you compare before choosing?",
+          "y": 9536
+        },
+        {
+          "text": "What should you check before paying?",
+          "y": 10485
+        },
+        {
+          "text": "Magento hosting questions",
+          "y": 11755
+        },
+        {
+          "text": "Sources and what we checked",
+          "y": 13303
+        },
+        {
+          "text": "Related service guides",
+          "y": 14134
+        }
+      ],
+      "overflowElements": [
+        {
+          "box": {
+            "left": 301,
+            "right": 410
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 432,
+            "right": 506
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 528,
+            "right": 627
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 649,
+            "right": 746
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 768,
+            "right": 850
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 872,
+            "right": 900
+          },
+          "cls": "",
+          "tag": "A"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "pg-table pg-specialist-plan-table",
+          "tag": "TABLE"
+        },
+        {
+          "box": {
+            "left": 20,
+            "right": 780
+          },
+          "cls": "",
+          "tag": "THEAD"
+        }
+      ],
+      "skipLink": false,
+      "smallText": [
+        {
+          "size": 13,
+          "text": "Home"
+        },
+        {
+          "size": 13,
+          "text": "Service guides"
+        },
+        {
+          "size": 13,
+          "text": "Magento hosting"
+        },
+        {
+          "size": 13,
+          "text": "Hosting & website service guides"
+        },
+        {
+          "size": 13,
+          "text": "top web hosting reviews."
+        },
+        {
+          "size": 13,
+          "text": "21 November 2026"
+        },
+        {
+          "size": 13,
+          "text": "Research method"
+        },
+        {
+          "size": 13,
+          "text": "Keep in mind"
+        }
+      ],
+      "smallTextCount": 21,
+      "tinyControls": [],
+      "visibleMainWords": 1275,
+      "width": 320
+    }
+  ]
+}

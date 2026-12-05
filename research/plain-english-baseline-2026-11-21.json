@@ -1,0 +1,285 @@
+{
+  "scope": "Narrative paragraphs of18wordsormore; a sentence-length proxy, not a school-grade certification.",
+  "rows": [
+    {
+      "route": "/",
+      "paragraphs": 30,
+      "words": 1080,
+      "sentences": 93,
+      "wordsPerSentence": 11.6,
+      "longSentences": 0
+    },
+    {
+      "route": "/reviews",
+      "paragraphs": 8,
+      "words": 198,
+      "sentences": 16,
+      "wordsPerSentence": 12.4,
+      "longSentences": 0
+    },
+    {
+      "route": "/bigcloudy",
+      "paragraphs": 30,
+      "words": 1042,
+      "sentences": 87,
+      "wordsPerSentence": 12,
+      "longSentences": 0
+    },
+    {
+      "route": "/bigrock",
+      "paragraphs": 27,
+      "words": 921,
+      "sentences": 74,
+      "wordsPerSentence": 12.4,
+      "longSentences": 0
+    },
+    {
+      "route": "/bluehost",
+      "paragraphs": 31,
+      "words": 1027,
+      "sentences": 90,
+      "wordsPerSentence": 11.4,
+      "longSentences": 0
+    },
+    {
+      "route": "/dreamhost",
+      "paragraphs": 30,
+      "words": 1019,
+      "sentences": 84,
+      "wordsPerSentence": 12.1,
+      "longSentences": 0
+    },
+    {
+      "route": "/godaddy",
+      "paragraphs": 32,
+      "words": 1052,
+      "sentences": 87,
+      "wordsPerSentence": 12.1,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting",
+      "paragraphs": 30,
+      "words": 1017,
+      "sentences": 85,
+      "wordsPerSentence": 12,
+      "longSentences": 0
+    },
+    {
+      "route": "/hostinger",
+      "paragraphs": 35,
+      "words": 1129,
+      "sentences": 96,
+      "wordsPerSentence": 11.8,
+      "longSentences": 0
+    },
+    {
+      "route": "/milesweb",
+      "paragraphs": 27,
+      "words": 924,
+      "sentences": 75,
+      "wordsPerSentence": 12.3,
+      "longSentences": 0
+    },
+    {
+      "route": "/namecheap",
+      "paragraphs": 29,
+      "words": 1022,
+      "sentences": 86,
+      "wordsPerSentence": 11.9,
+      "longSentences": 0
+    },
+    {
+      "route": "/ultahost",
+      "paragraphs": 32,
+      "words": 1055,
+      "sentences": 90,
+      "wordsPerSentence": 11.7,
+      "longSentences": 0
+    },
+    {
+      "route": "/compare",
+      "paragraphs": 9,
+      "words": 228,
+      "sentences": 20,
+      "wordsPerSentence": 11.4,
+      "longSentences": 0
+    },
+    {
+      "route": "/compression",
+      "paragraphs": 11,
+      "words": 334,
+      "sentences": 30,
+      "wordsPerSentence": 11.1,
+      "longSentences": 0
+    },
+    {
+      "route": "/how-we-review",
+      "paragraphs": 20,
+      "words": 807,
+      "sentences": 65,
+      "wordsPerSentence": 12.4,
+      "longSentences": 0
+    },
+    {
+      "route": "/about",
+      "paragraphs": 11,
+      "words": 293,
+      "sentences": 24,
+      "wordsPerSentence": 12.2,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting-types",
+      "paragraphs": 5,
+      "words": 118,
+      "sentences": 9,
+      "wordsPerSentence": 13.1,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/vps",
+      "paragraphs": 22,
+      "words": 756,
+      "sentences": 60,
+      "wordsPerSentence": 12.6,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/dedicated",
+      "paragraphs": 22,
+      "words": 720,
+      "sentences": 60,
+      "wordsPerSentence": 12,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/cpanel",
+      "paragraphs": 26,
+      "words": 918,
+      "sentences": 73,
+      "wordsPerSentence": 12.6,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "paragraphs": 22,
+      "words": 734,
+      "sentences": 58,
+      "wordsPerSentence": 12.7,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/shared",
+      "paragraphs": 22,
+      "words": 725,
+      "sentences": 58,
+      "wordsPerSentence": 12.5,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/wordpress",
+      "paragraphs": 22,
+      "words": 713,
+      "sentences": 59,
+      "wordsPerSentence": 12.1,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/cloud",
+      "paragraphs": 22,
+      "words": 744,
+      "sentences": 58,
+      "wordsPerSentence": 12.8,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/reseller",
+      "paragraphs": 22,
+      "words": 727,
+      "sentences": 59,
+      "wordsPerSentence": 12.3,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/windows",
+      "paragraphs": 19,
+      "words": 574,
+      "sentences": 50,
+      "wordsPerSentence": 11.5,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/applications",
+      "paragraphs": 20,
+      "words": 600,
+      "sentences": 49,
+      "wordsPerSentence": 12.2,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/gaming",
+      "paragraphs": 20,
+      "words": 593,
+      "sentences": 49,
+      "wordsPerSentence": 12.1,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/email",
+      "paragraphs": 20,
+      "words": 594,
+      "sentences": 50,
+      "wordsPerSentence": 11.9,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/domains",
+      "paragraphs": 20,
+      "words": 594,
+      "sentences": 50,
+      "wordsPerSentence": 11.9,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/builders",
+      "paragraphs": 19,
+      "words": 586,
+      "sentences": 47,
+      "wordsPerSentence": 12.5,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/security",
+      "paragraphs": 21,
+      "words": 616,
+      "sentences": 53,
+      "wordsPerSentence": 11.6,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/professional",
+      "paragraphs": 19,
+      "words": 588,
+      "sentences": 48,
+      "wordsPerSentence": 12.3,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/storage",
+      "paragraphs": 21,
+      "words": 639,
+      "sentences": 54,
+      "wordsPerSentence": 11.8,
+      "longSentences": 0
+    },
+    {
+      "route": "/hosting/performance",
+      "paragraphs": 22,
+      "words": 637,
+      "sentences": 55,
+      "wordsPerSentence": 11.6,
+      "longSentences": 0
+    }
+  ]
+}

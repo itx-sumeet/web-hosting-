@@ -1,0 +1,548 @@
+{
+  "updated": "2026-11-23",
+  "scope": "Price presentation across the homepage, provider directory, ten company reviews, five specialist guides, plan tables and live comparisons. Source price records and research dates remain unchanged.",
+  "presentation": [
+    "Currency and billing unit are smaller than the amount.",
+    "Currency, amount and billing unit have explicit spacing and normal numeric letter spacing.",
+    "Numeric precision and all qualifiers are preserved, with smaller qualifier text.",
+    "Ranges share a currency label visually while retaining the complete source text.",
+    "Featured dark cards retain readable inherited text colours.",
+    "The shared formatter renders on the server and is reused after comparison updates."
+  ],
+  "unitValidation": "191 source strings retain exact source text, amounts, decimals, units and qualifications. Unknown prices remain quote/check placeholders. Existing protected factual snapshot passes.",
+  "browserChecks": [
+    {
+      "invalidAmounts": [],
+      "moneyCount": 62,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 46,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/reviews",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 30,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [
+        {
+          "amount": "36px",
+          "currency": "18px",
+          "period": "17.28px"
+        }
+      ],
+      "route": "/bigcloudy",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 0,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/bigrock",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 25,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/bluehost",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 31,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/dreamhost",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 18,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/godaddy",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 20,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hosting",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 30,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hostinger",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 0,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/milesweb",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 29,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/namecheap",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 21,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/ultahost",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 40,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/compare",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hosting/forex-vps",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hosting/seo-vps",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hosting/n8n-vps",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hosting/dmca-ignored-vps",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 3,
+      "overflowingPrices": 0,
+      "pageWidth": 1265,
+      "priceFonts": [],
+      "route": "/hosting/magento",
+      "width": 1280
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 62,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 46,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/reviews",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 30,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [
+        {
+          "amount": "34px",
+          "currency": "17px",
+          "period": "16.32px"
+        }
+      ],
+      "route": "/bigcloudy",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 0,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/bigrock",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 25,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/bluehost",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 31,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/dreamhost",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 18,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/godaddy",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 20,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hosting",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 30,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hostinger",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 0,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/milesweb",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 29,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/namecheap",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 21,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/ultahost",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 40,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/compare",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hosting/forex-vps",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hosting/seo-vps",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hosting/n8n-vps",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hosting/dmca-ignored-vps",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 3,
+      "overflowingPrices": 0,
+      "pageWidth": 375,
+      "priceFonts": [],
+      "route": "/hosting/magento",
+      "width": 390
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 62,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 46,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/reviews",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 30,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [
+        {
+          "amount": "34px",
+          "currency": "17px",
+          "period": "16.32px"
+        }
+      ],
+      "route": "/bigcloudy",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 0,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/bigrock",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 25,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/bluehost",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 31,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/dreamhost",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 18,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/godaddy",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 20,
+      "overflowingPrices": 0,
+      "pageWidth": 312,
+      "priceFonts": [],
+      "route": "/hosting",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 30,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/hostinger",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 0,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/milesweb",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 29,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/namecheap",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 21,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/ultahost",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 40,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/compare",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/hosting/forex-vps",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/hosting/seo-vps",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/hosting/n8n-vps",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 4,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/hosting/dmca-ignored-vps",
+      "width": 320
+    },
+    {
+      "invalidAmounts": [],
+      "moneyCount": 3,
+      "overflowingPrices": 0,
+      "pageWidth": 305,
+      "priceFonts": [],
+      "route": "/hosting/magento",
+      "width": 320
+    }
+  ],
+  "liveVpsPrices": [
+    {
+      "raw": "US$6.49/mo",
+      "styled": true,
+      "text": "US$6.49/mo"
+    },
+    {
+      "raw": "US$5.99/mo",
+      "styled": true,
+      "text": "US$5.99/mo"
+    },
+    {
+      "raw": "US$4.49/mo",
+      "styled": true,
+      "text": "US$4.49/mo"
+    }
+  ],
+  "comparisonChecks": [
+    "Changing the standard first offer to Hosting.com kept the styled US$1.49/mo offer and its 12-month term.",
+    "Changing the WooCommerce first company to Bluehost kept the styled US$14.99/mo offer.",
+    "Changing the WooCommerce first company to Hosting.com showed Quote required.",
+    "The Namecheap range retained US$2.28–US$4.98/month advertised with a smaller qualifier and no phone overflow."
+  ],
+  "consoleErrors": [],
+  "screenshots": [
+    "artifacts/pricing-display-desktop.jpg",
+    "artifacts/pricing-display-mobile.jpg"
+  ],
+  "checks": "npm test and npm run seo:audit passed for all 40 pages. No new provider-price or performance verification was performed."
+}

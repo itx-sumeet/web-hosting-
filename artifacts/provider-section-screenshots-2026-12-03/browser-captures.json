@@ -1,0 +1,324 @@
+[
+  {
+    "provider": "bluehost",
+    "section": "hero",
+    "source": "https://www.bluehost.com/web-hosting#plan_tableContainer",
+    "file": "bluehost-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 760
+    },
+    "currency": "US dollar",
+    "region": "US site",
+    "term": null
+  },
+  {
+    "provider": "bluehost",
+    "section": "plans",
+    "source": "https://www.bluehost.com/web-hosting#plan_tableContainer",
+    "file": "bluehost-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 1750,
+      "width": 1425,
+      "height": 1150
+    },
+    "currency": "US dollar",
+    "region": "US site",
+    "term": "12 months"
+  },
+  {
+    "provider": "bluehost",
+    "section": "features",
+    "source": "https://www.bluehost.com/web-hosting",
+    "file": "bluehost-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 4888,
+      "width": 1425,
+      "height": 625
+    },
+    "currency": "US dollar",
+    "region": "US site",
+    "term": null
+  },
+  {
+    "provider": "namecheap",
+    "section": "hero",
+    "source": "https://www.namecheap.com/hosting/shared/",
+    "file": "namecheap-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 540
+    },
+    "currency": "US dollar",
+    "region": "US data centre",
+    "term": null
+  },
+  {
+    "provider": "namecheap",
+    "section": "plans",
+    "source": "https://www.namecheap.com/hosting/shared/",
+    "file": "namecheap-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 542,
+      "width": 1425,
+      "height": 851
+    },
+    "currency": "US dollar",
+    "region": "US data centre",
+    "term": "Yearly"
+  },
+  {
+    "provider": "namecheap",
+    "section": "features",
+    "source": "https://www.namecheap.com/hosting/shared/",
+    "file": "namecheap-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 3000,
+      "width": 1425,
+      "height": 1600
+    },
+    "currency": "US dollar",
+    "region": "US data centre",
+    "term": null,
+    "crop": {
+      "x": 0,
+      "y": 560,
+      "width": 1425,
+      "height": 660
+    },
+    "pixelChanges": "Continuous section crop only; website content unchanged."
+  },
+  {
+    "provider": "ultahost",
+    "section": "hero",
+    "source": "https://ultahost.com/shared-hosting",
+    "file": "ultahost-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1000
+    },
+    "currency": "US dollar",
+    "region": "Global site",
+    "term": null
+  },
+  {
+    "provider": "ultahost",
+    "section": "plans",
+    "source": "https://ultahost.com/shared-hosting",
+    "file": "ultahost-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 1053,
+      "width": 1425,
+      "height": 1554
+    },
+    "currency": "US dollar",
+    "region": "Global site",
+    "term": "2 years"
+  },
+  {
+    "provider": "ultahost",
+    "section": "features",
+    "source": "https://ultahost.com/shared-hosting",
+    "file": "ultahost-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 2607,
+      "width": 1425,
+      "height": 976
+    },
+    "currency": "US dollar",
+    "region": "Global site",
+    "term": null
+  },
+  {
+    "provider": "dreamhost",
+    "section": "hero",
+    "source": "https://www.dreamhost.com/hosting/web-hosting/",
+    "file": "dreamhost-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 850
+    },
+    "currency": "US dollar",
+    "region": "Global site",
+    "term": null
+  },
+  {
+    "provider": "dreamhost",
+    "section": "plans",
+    "source": "https://www.dreamhost.com/hosting/web-hosting/",
+    "file": "dreamhost-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 1003,
+      "width": 1425,
+      "height": 1676
+    },
+    "currency": "US dollar",
+    "region": "Global site",
+    "term": "4 years"
+  },
+  {
+    "provider": "dreamhost",
+    "section": "features",
+    "source": "https://www.dreamhost.com/hosting/web-hosting/",
+    "file": "dreamhost-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 7062,
+      "width": 1425,
+      "height": 743
+    },
+    "currency": "US dollar",
+    "region": "Global site",
+    "term": null
+  },
+  {
+    "provider": "hosting",
+    "section": "hero",
+    "source": "https://hosting.com/hosting/",
+    "file": "hosting-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1120
+    },
+    "currency": "US dollar",
+    "region": "United States (Global)",
+    "term": null
+  },
+  {
+    "provider": "hosting",
+    "section": "features",
+    "source": "https://hosting.com/hosting/",
+    "file": "hosting-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 3167,
+      "width": 1425,
+      "height": 1340
+    },
+    "currency": "US dollar",
+    "region": "United States (Global)",
+    "term": null
+  },
+  {
+    "provider": "hosting",
+    "section": "plans",
+    "source": "https://hosting.com/black-friday/",
+    "file": "hosting-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 1508,
+      "width": 1425,
+      "height": 1504
+    },
+    "currency": "US dollar",
+    "region": "United States (Global)",
+    "term": "Check the current selected term"
+  },
+  {
+    "provider": "hostinger",
+    "section": "hero",
+    "source": "https://www.hostinger.com/web-hosting",
+    "file": "hostinger-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 930
+    },
+    "currency": "US dollar",
+    "region": "Global English site",
+    "term": null
+  },
+  {
+    "provider": "hostinger",
+    "section": "plans",
+    "source": "https://www.hostinger.com/web-hosting",
+    "file": "hostinger-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 934,
+      "width": 1425,
+      "height": 2023
+    },
+    "currency": "US dollar",
+    "region": "Global English site",
+    "term": "48 months"
+  },
+  {
+    "provider": "hostinger",
+    "section": "features",
+    "source": "https://www.hostinger.com/web-hosting",
+    "file": "hostinger-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 4633,
+      "width": 1425,
+      "height": 548
+    },
+    "currency": "US dollar",
+    "region": "Global English site",
+    "term": null
+  },
+  {
+    "provider": "godaddy",
+    "section": "hero",
+    "source": "https://www.godaddy.com/hosting/web-hosting",
+    "file": "godaddy-hero-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 645
+    },
+    "currency": "US dollar",
+    "region": "United States — English",
+    "term": null
+  },
+  {
+    "provider": "godaddy",
+    "section": "plans",
+    "source": "https://www.godaddy.com/hosting/web-hosting",
+    "file": "godaddy-plans-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 927,
+      "width": 1425,
+      "height": 1354
+    },
+    "currency": "US dollar",
+    "region": "United States — English",
+    "term": "First 3-year term"
+  },
+  {
+    "provider": "godaddy",
+    "section": "features",
+    "source": "https://www.godaddy.com/hosting/web-hosting",
+    "file": "godaddy-features-browser.jpg",
+    "clip": {
+      "x": 0,
+      "y": 2500,
+      "width": 1425,
+      "height": 1309
+    },
+    "currency": "US dollar",
+    "region": "United States — English",
+    "term": null
+  }
+]

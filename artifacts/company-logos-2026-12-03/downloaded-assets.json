@@ -1,0 +1,79 @@
+[
+  {
+    "id": "siteground",
+    "url": "https://www.siteground.com/img/apple-touch-icon.png",
+    "finalUrl": "https://www.siteground.com/img/apple-touch-icon.png",
+    "type": "image/png",
+    "file": "siteground-official.png",
+    "sha256": "da8fdb285b913a2b5ace020caeecce0d06ba6572011f5dd87bdabc082c4de81b",
+    "bytes": 4740
+  },
+  {
+    "id": "hostgator",
+    "url": "https://www.hostgator.com/hg_files/apple-touch-icon.png",
+    "error": "403 text/html; charset=UTF-8"
+  },
+  {
+    "id": "wp-engine",
+    "url": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+    "finalUrl": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+    "type": "image/png",
+    "file": "wp-engine-official.png",
+    "sha256": "d9ead2c7f1d35db4731e4284772ca035751cd429f8e3e2bae5b5efcafba4f3ec",
+    "bytes": 1714
+  },
+  {
+    "id": "greengeeks",
+    "url": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+    "finalUrl": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+    "type": "image/svg+xml",
+    "file": "greengeeks-official.svg",
+    "sha256": "a272a0cdcb62de77618d3123d2caad5336a1c56b1177b689faad870f61bb949b",
+    "bytes": 2338
+  },
+  {
+    "id": "kinsta",
+    "url": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+    "finalUrl": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+    "type": "image/png",
+    "file": "kinsta-official.png",
+    "sha256": "fff2d2ef0c02b9ddeba141204258ab787b029d5b1b4af564546ab3415698389c",
+    "bytes": 8087
+  },
+  {
+    "id": "scalahosting",
+    "url": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+    "finalUrl": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+    "type": "image/png",
+    "file": "scalahosting-official.png",
+    "sha256": "a543b07cb86a98d6caabdf348bdf7d8d46ba460a6924db8d9dbde42aceeb6cd4",
+    "bytes": 10547
+  },
+  {
+    "id": "liquid-web",
+    "url": "https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA",
+    "finalUrl": "https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA",
+    "type": "image/png",
+    "file": "liquid-web-official.png",
+    "sha256": "6df3dab7b740c4bdf74bdf3af152e468d81eee99af2cb386e078ad060481c7ee",
+    "bytes": 346
+  },
+  {
+    "id": "hostwinds",
+    "url": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+    "finalUrl": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+    "type": "image/png",
+    "file": "hostwinds-official.png",
+    "sha256": "36a431b343b376f05f053df2696530421a871a87667ce273a5ae3160e70236f1",
+    "bytes": 9512
+  },
+  {
+    "id": "ionos",
+    "url": "https://www.ionos.com/favicon.svg",
+    "finalUrl": "https://www.ionos.com/favicon.svg",
+    "type": "image/svg+xml",
+    "file": "ionos-official.svg",
+    "sha256": "97da294e25287b9ae1b8a598e6469f07c5ee5795c5330d144d9563e6a596ea56",
+    "bytes": 519
+  }
+]

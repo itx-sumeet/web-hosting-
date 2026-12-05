@@ -1,0 +1,531 @@
+Web Hosting Plans With Free Domain, NVMe, cPanel (https://www.namehero.com/web-hosting)
+citeturn51view0 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://www.namehero.com/web-hosting","lineno":null}); Total lines: 528
+L0: 【0†iframe†www.googletagmanager.com】 【1†Image†www.facebook.com】
+L1: 
+L2: ## Join +40,000 Happy Customers Already Using NameHero
+L3: 
+L4: 【2†Trustpilot†www.trustpilot.com】
+L5: 
+L6: ## Choose Your Web Hosting Plan
+L7: 
+L8: Locations: 【3†Image】 【4†Image】 【5†Image】
+L9: #### Starter Cloud
+L10: 
+L11: Ideal for beginner/personal websites
+L12: 
+L13: $11.64 Save 85%
+L14: 
+L15: $1.75/mo
+L16: 
+L17: Details
+L18: 
+L19:   * 1 Website
+L20:   * ~10,000 Visits Monthly
+L21:   * 1 GB RAM
+L22:   * 25 GB NVMe Storage NEW
+L23:   * FREE cPanel
+L24:   * FREE & Auto SSL Certificate
+L25:   * FREE Website Migrations
+L26:   * FREE LiteSpeed
+L27:   * 30-Day Money-Back
+L28: 
+L29: 【6†Order Now】 【7†See More Hosting Features】
+L30: #### Plus Cloud
+L31: 
+L32: Best for average-sized websites
+L33: 
+L34: $16.84 Save 80%
+L35: 
+L36: $3.37/mo
+L37: 
+L38: Details
+L39: 
+L40:   * 7 Websites
+L41:   * ~25,000 Visits Monthly
+L42:   * 2 GB RAM
+L43:   * 50 GB NVMe Storage NEW
+L44:   * FREE cPanel
+L45:   * FREE & Auto SSL Certificate
+L46:   * FREE Website Migrations
+L47:   * FREE LiteSpeed
+L48:   * 30-Day Money-Back
+L49: 
+L50: 【8†Order Now】 【7†See More Hosting Features】
+L51: 
+L52: Most Popular
+L53: #### Turbo Cloud
+L54: 
+L55: Most popular package
+L56: 
+L57: $25.94 Save 80%
+L58: 
+L59: $5.19/mo
+L60: 
+L61: Details
+L62: 
+L63:   * Unlimited Websites
+L64:   * ~50,000 Visits Monthly
+L65:   * 3 GB RAM
+L66:   * 75 GB NVMe Storage
+L67:   * FREE Domain Name
+L68:   * FREE cPanel
+L69:   * FREE & Auto SSL Certificate
+L70:   * FREE Website Migrations
+L71:   * FREE Security Suite
+L72:   * FREE LiteSpeed w/Turbo
+L73:   * 30-Day Money-Back
+L74: 
+L75: 【9†Order Now】 【7†See More Hosting Features】
+L76: #### Business Cloud
+L77: 
+L78: Ideal for eCommerce websites
+L79: 
+L80: $38.94 Save 80%
+L81: 
+L82: $7.79/mo
+L83: 
+L84: Details
+L85: 
+L86:   * Unlimited Websites
+L87:   * ~100,000 Visits Monthly
+L88:   * 4 GB RAM
+L89:   * 100 GB NVMe Storage
+L90:   * FREE Domain Name
+L91:   * FREE cPanel
+L92:   * FREE & Auto SSL Certificate
+L93:   * FREE Website Migrations
+L94:   * FREE Security Suite
+L95:   * FREE Email Filtering
+L96:   * FREE LiteSpeed w/Turbo
+L97:   * 30-Day Money-Back
+L98: 
+L99: 【10†Order Now】 【7†See More Hosting Features】
+L100: *Prices reflect a 3-year billing cycle where the discount is only valid for the first invoice.
+L101: 
+L102: Locations: 【3†Image】 【11†Image】 【5†Image】 【12†Image】 【13†Image】
+L103: ### Affordable Power
+L104: 
+L105: Blazing fast premium cloud web hosting services that are easily scaled and affordable.
+L106: 
+L107: ### Complete Control
+L108: 
+L109: Easily build and manage your website to fit your specific needs in a "guru free" control panel.
+L110: 
+L111: ### Unmatched Secure Hosting
+L112: 
+L113: Protect your reputation, business, and brand with our unique Security Shield, included free in our hosting packages.
+L114: ### Supreme Reliability
+L115: 
+L116: Sleep soundly knowing your website is up and running around the clock, with real SuperHeroes monitoring 24/7, 365.
+L117: ## Migrate Your Website For Free
+L118: 
+L119: Switching to a new web hosting service can be stressful, especially if you've been with your current hosting provider for many years. We take the pain out of migrating to a new web hosting provider by providing complimentary website migrations by our Level III team of SuperHeroes. Our quality assurance team ensures successful transfers in just a couple of hours!
+L120: 
+L121: 【14†Migrate to NameHero】
+L122: ## Why Choose NameHero as Your Web Hosting Service Provider
+L123: 
+L124: Did you know that poor loading speeds are one of the main reasons visitors leave websites before viewing them?
+L125: By choosing our web hosting services, you get guaranteed lightning-fast site performance to ensure you create an excellent first impression.
+L126: Our goal is to provide you with the best web hosting services, around-the-clock support, and hosting plans that suit your budget, with a money-back guarantee.
+L127: Boost your sales and internet presence, and improve your bottom line with web hosting features designed for your web project.
+L128: 
+L129: 【15†Get Started Now】
+L130: ## 20x The Speed, Not The Price
+L131: 
+L132: Whether you're selling products or services, generating leads, or simply writing blog posts, a fast website will boost your search engine rankings, enhance your reputation, and generate more revenue. Our pay-as-you-grow hosting packages make this easy and affordable to achieve, regardless of the size of your website.
+L133: 
+L134: 【15†Get Started Now】
+L135: ## Easy, Guru-Free Control
+L136: 
+L137: Building and maintaining your website has never been easier! Our website builder and migration services are simple to use, giving you more time to focus on your business, not your web hosting.
+L138: 
+L139: 【15†Get Started Now】
+L140: ## Up-And-Running 24/7
+L141: 
+L142: Downtime can have huge consequences for your business. You could lose revenue, damage your reputation, and turn customers into complaints. By harnessing the power of our hosting plans and an on-site monitoring team, available 24/7, 365, you can rest assured that your website is always online and available.
+L143: 
+L144: 【15†Get Started Now】
+L145: ## Machine Learning Security
+L146: 
+L147: As part of our secure hosting promise, Security Shield is proactive in protecting your website by using artificial intelligence to identify and mitigate threats before they can do damage. We combine this real-time malware scanning and automated removal to ensure your website is always secure.
+L148: 
+L149: 【15†Get Started Now】
+L150: ## Built For Your Success
+L151: 
+L152: Choosing a NameHero website hosting package means investing in the success of your business or online store. Free and automatic SSL, offsite weekly and daily backups, and a team of SuperHero experts available 24/7, 365 are just some of the features included with our web hosting plans. We provide all the tools you need for a successful website at no cost to you!
+L153: 
+L154: 【15†Get Started Now】
+L155: ## Choose From Our Available Locations
+L156: 
+L157: 【16†Image】
+L158: 
+L159: 【17†Image】
+L160: 
+L161: 【18†Image】
+L162: 
+L163:   * Dashboard
+L164:   * Posts
+L165:   * Media
+L166:   * Pages
+L167:   * Comments
+L168:   * Appearance
+L169:   * Plugins
+L170:   * Users
+L171:   * Tools
+L172:   * Settings
+L173: 
+L174: 【19†Image】
+L175: 
+L176: 【20†Image】
+L177: 
+L178: Your Blog Title
+L179: 
+L180: 【21†Image】 【22†Image】
+L181: 
+L182: Latest Post
+L183: 
+L184: 【23†Image】 【24†Image】
+L185: 
+L186: 【23†Image】 【24†Image】
+L187: 
+L188: 【23†Image】 【24†Image】 【25†Image】
+L189: ## Managed WordPress Hosting On Steroids
+L190: WordPress is the world's most popular content management system (CMS), but not all providers are equal. We provide the power and security for a successful WordPress website while still giving you complete control to develop your website according to your specific needs easily and affordably. Regardless if you're an individual looking to set up a blog or a corporation wanting to sell online, the possibilities are endless with a WordPress site.
+L191: Check out our 【26†WordPress hosting packages】 for even easier and faster WordPress hosting solution.
+L192: ### 1-Click Management
+L193: 
+L194: Develop your existing WordPress site or create a new one in seconds with our website builder and easy-to-use control panel. You can auto-apply updates, create backups, or restore your website’s files with our 1-Click WordPress-managed hosting.
+L195: 
+L196: ### WordPress On LiteSpeed
+L197: 
+L198: The next level of WordPress optimization is completed without editing code or hiring a developer.
+L199: ### WordPress Made Safe
+L200: 
+L201: Think someone got your wp-admin password? Choosing one of our WordPress hosting plans means our AI-driven Security Shield will identify and stop malicious logins, patch security holes, and more.
+L202: 
+L203: 【15†Get Started Now】
+L204: ## Powerful Cloud Hosting Solutions
+L205: 
+L206: A fast website is key to online success. Our virtualized cloud hosting environment deploys your website on its own unique partition with specific system resources allocated and limits. This provides your own file system independent of the rest of the node, resulting in the high performance, supreme reliability, and security you deserve.
+L207: ## Compare Our Web Hosting Packages
+L208: 
+L209: Previous Next
+L210: 
+L211: Storage Space
+L212: 
+L213: Inodes (Website Files) Allowed
+L214: 
+L215: Websites Allowed
+L216: 
+L217: Datacenter Locations
+L218: 
+L219: CPU Cores
+L220: 
+L221: RAM
+L222: 
+L223: Free Domain Name
+L224: 
+L225: SuperHero Optimized
+L226: 
+L227: 1-Click WordPress Hosting
+L228: 
+L229: Free and Auto SSL (https)
+L230: 
+L231: LiteSpeed Cache
+L232: 
+L233: Monthly Bandwidth
+L234: 
+L235: Parked Domains
+L236: 
+L237: Sub Domains
+L238: 
+L239: Email Accounts
+L240: 
+L241: cPanel Mailbox Quota
+L242: 
+L243: Dedicated IP Address
+L244: 
+L245: cPanel
+L246: 
+L247: Jailed SSH Access
+L248: 
+L249: Quic.Cloud CDN
+L250: 
+L251: Unlimited FTP Accounts
+L252: 
+L253: Unlimited Databases
+L254: 
+L255: Multiple PHP Versions
+L256: 
+L257: Perl
+L258: 
+L259: Web Mail
+L260: Nightly/Weekly Backups
+L261: 
+L262: Email Sending Limit
+L263: (Per Hour)
+L264: ### Starter Cloud
+L265: 
+L266: 25GB NVMe RAID 1 (US)
+L267: 
+L268: 250,000
+L269: 
+L270: 1
+L271: 
+L272: US
+L273: 
+L274: 1
+L275: 
+L276: 1GB
+L277: 
+L278: Free LiteSpeed!
+L279: 
+L280: Unlimited
+L281: 
+L282: Unlimited
+L283: 
+L284: Unlimited
+L285: 
+L286: Unlimited
+L287: 
+L288: 1GB
+L289: 
+L290: 50
+L291: 
+L292: $11.64 Save 85%
+L293: 
+L294: $1.75 /mo
+L295: 
+L296: 【6†Order now】
+L297: 
+L298: ### Plus Cloud
+L299: 
+L300: 50GB NVMe RAID 1 (US)
+L301: 
+L302: 250,000
+L303: 
+L304: 7
+L305: 
+L306: US
+L307: 
+L308: 2
+L309: 
+L310: 2GB
+L311: 
+L312: Free LiteSpeed!
+L313: 
+L314: Unlimited
+L315: 
+L316: Unlimited
+L317: 
+L318: Unlimited
+L319: 
+L320: Unlimited
+L321: 
+L322: 2GB
+L323: 
+L324: 50
+L325: 
+L326: $16.84 Save 80%
+L327: 
+L328: $3.37 /mo
+L329: 
+L330: 【8†Order now】
+L331: ### Turbo Cloud
+L332: 
+L333: 75GB NVMe RAID 1 (US)
+L334: 
+L335: 500,000
+L336: 
+L337: Unlimited
+L338: 
+L339: US
+L340: 
+L341: 3
+L342: 
+L343: 3GB
+L344: 
+L345: 24 or 36 month term
+L346: 
+L347: Free LiteSpeed!
+L348: 
+L349: Unlimited
+L350: 
+L351: Unlimited
+L352: 
+L353: Unlimited
+L354: 
+L355: Unlimited
+L356: 
+L357: Unlimited
+L358: 
+L359: 350
+L360: 
+L361: $25.94 Save 80%
+L362: 
+L363: $5.19 /mo
+L364: 
+L365: 【9†Order now】
+L366: ### Business Cloud
+L367: 
+L368: 100GB NVMe RAID 1 (US)
+L369: 
+L370: 500,000
+L371: 
+L372: Unlimited
+L373: 
+L374: US
+L375: 
+L376: 4
+L377: 
+L378: 4GB
+L379: 
+L380: 24 or 36 month term
+L381: 
+L382: Free LiteSpeed!
+L383: 
+L384: Unlimited
+L385: 
+L386: Unlimited
+L387: 
+L388: Unlimited
+L389: 
+L390: Unlimited
+L391: 
+L392: Unlimited
+L393: 
+L394: 350
+L395: 
+L396: $38.94 Save 80%
+L397: 
+L398: $7.79 /mo
+L399: 
+L400: 【10†Order now】
+L401: 
+L402: *The promotional price is for the first term only and renews at the regular rate.
+L403: 
+L404: ## Frequently Asked Questions About Web Hosting
+L405: ### What is website hosting?
+L406: 
+L407: Web hosting is a service is a company that hosts and stores a website to make it available on the Internet. Web hosting allows you to publish your website online by providing the infrastructure and technology needed for a site to be accessed online. A web host gives website owners storage space for their site and a range of other features, often including a free domain and a website builder, as we do at NameHero.
+L408: ### What is a web hosting package?
+L409: 
+L410: A hosting plan is a package of features that you can select for the hosting of your website. Hosting plans vary in price, features, storage, and how many websites they can host. If you need web hosting for multiple sites, for example, you would need to choose a hosting plan that offers this feature. Web hosting providers typically offer a range of packages for you to choose from, including features like dedicated hosting, WordPress hosting, and even a free domain.
+L411: ### What is shared and dedicated hosting?
+L412: Shared hosting and dedicated hosting are two different types of web hosting services offered by providers. Shared hosting is when multiple websites share a single server and its resources, including CPU, RAM, and storage space. Dedicated hosting is when a website is hosted on a dedicated server only used by one client—you’ll have your own server that you can manage. The choice between a dedicated server or a single server depends on the specific needs of your business and your budget.
+L413: ### What is WordPress hosting?
+L414: 
+L415: WordPress hosting is a type of web hosting specifically designed for hosting a WordPress website. This type of web hosting usually includes WordPress software, automatic updates, and caching technology. This is a great option for people who want to create and manage WordPress websites without having to worry about technical aspects such as security and configuration.
+L416: ### What is a virtual private server?
+L417: 
+L418: A virtual private server (VPS) is a type of web hosting that provides a virtualized environment on a shared physical server. As a result, multiple VPS instances can run on a single server, with each VPS having an operating system, CPU, and memory.
+L419: ### What is VPS hosting?
+L420: 
+L421: VPS hosting is when a website is hosted on a virtualized server on a shared physical server. Providers usually offer VPS hosting plans that give clients flexibility and control over dedicated hosting.
+L422: ### What are dedicated servers?
+L423: 
+L424: A dedicated server is a type of web hosting that includes a client leasing an entire physical server that is only meant to host their specific website. Clients are in complete control when they select dedicated hosting, including being able to customize the server settings and manage security.
+L425: ### What is email hosting?
+L426: 
+L427: Email hosting is a type of web hosting designed specifically for hosting email accounts. This type of web hosting includes email storage, spam filtering, backups, and security features.
+L428: 
+L429: ### What is a website builder?
+L430: 
+L431: A website builder is a tool, often provided by a hosting service, that allows clients to create a website from scratch. Many hosting companies include access to a website builder in their hosting plans.
+L432: ### What is cPanel?
+L433: 
+L434: cPanel is a popular web hosting control panel for managing a hosting account. At NameHero, we put our clients in the driver’s seat with a control panel that allows you to manage your account quickly and easily.
+L435: ### What Is LiteSpeed Web Server?
+L436: 
+L437: LiteSpeed web server (LSWS) is a high-performance Apache drop-in replacement. LSWS is the fourth most popular server on the internet and the number one choice in commercial environments. Performance can be up to 20 times faster than Apache, with a small memory footprint and increased scalability.
+L438: ### What Is MariaDB?
+L439: 
+L440: MariaDB is a drop-in replacement for MySQL data, following the same schemas and structure. It is compatible with your current scripts and software that require mySQL. The difference is faster and safer data replication.
+L441: 
+L442: ### What uptime guarantee do you provide?
+L443: 
+L444: We proudly provide a 99.9% website uptime guarantee (not network or server, however). 【27†View The Facts】.
+L445: ### Where are your servers located?
+L446: 
+L447: Our servers are located in Lansing, Michigan, USA and Lenexa, Kansas, USA. Test the speed 【28†here†kcdc-speedtest.namehero.com】.
+L448: ### What are my limits per cPanel?
+L449: 
+L450:   * Disk Space: Unlimited Storage
+L451:   * Bandwidth: Unmetered Bandwidth
+L452:   * Physical Memory: Allocated per package (see comparison table)
+L453:   * Concurrent Connections: 50
+L454:   * Number of Processes: 100
+L455:   * I/O Limit: 8MB/s
+L456:   * I/O operations per second: 1024
+L457:   * Inodes: Allocated per package (see comparison table)
+L458: ### What is unmetered bandwidth?
+L459: 
+L460: When hosting providers include unmetered bandwidth in their packages, they sell unlimited bandwidth or data transfer to their clients. Having unmetered bandwidth means there are no caps or limits on how much data a website can transfer each month without additional costs.
+L461: ### What happens if I need more limits per cPanel?
+L462: 
+L463: We handle this on a case-by-case basis. Sometimes we can upgrade your current package and move to a Managed VPS or Cloud Dedicated Server (we move all the data, you just have to pay the package difference). Scaling with NameHero is easy!
+L464: ### Can you transfer my existing websites from my previous web host?
+L465: 
+L466: We'll transfer your website for free within the first 30 days. If you require transfers outside of this time frame, we will either charge you a fee or provide you with resources to do this yourself.
+L467: 
+L468: ### Do you allow adult content?
+L469: 
+L470: No. We do not allow content that could be considered adult in nature on any package at NameHero.
+L471: ### Do you provide SSH access?
+L472: 
+L473: Yes, we can provide "Jailshelled" SSH access on all our accounts. To enable this on your account, please open a new support ticket, and our team of SuperHeroes will provide further instructions.
+L474: ## NameHero Customer Reviews
+L475: 
+L476: 4.8 Out of 5 based on 10675 reviews
+L477: 
+L478: 【29†Company BuscaCR The support team is very efficient View Review 3 weeks ago†www.trustpilot.com】
+L479: 
+L480: 【30†Mikael Lindecrantz WebSQR Superior and fast live support View Review 2 months ago†www.trustpilot.com】
+L481: 
+L482: 【31†Patrice Greanville The NAMEHERO support people were splendid View Review 1 month ago†www.trustpilot.com】
+L483: 
+L484: 【32†Christina Resolved multiple issues and was a… View Review 1 month ago†www.trustpilot.com】
+L485: 【33†Waddington gorejena Waddie Always friendly and helpful greatly… View Review 1 week ago†www.trustpilot.com】
+L486: 
+L487: 【34†Maria Good hosting and great support. View Review 2 weeks ago†www.trustpilot.com】
+L488: 
+L489: 【35†Gerardo the agent Sam D View Review 2 months ago†www.trustpilot.com】
+L490: 
+L491: 【36†Gilbert Gamez Excellent support — found and fixed the real issue View Review 2 months ago†www.trustpilot.com】
+L492: 
+L493: 【37†Abdullah Server stopped. Support Up. View Review 1 month ago†www.trustpilot.com】
+L494: 【38†Pierre U Quick responses View Review 1 month ago†www.trustpilot.com】
+L495: 
+L496: 【39†Read More Reviews】
+L497: ## Our SuperHero Support Team Is Happy To Help 24/7, 365
+L498: 
+L499: 【40†Rapid Response Level III Support ready Submit A Ticket】
+L500: 
+L501: 【41†Live Chat Chat with a SuperHero now Chat With Us】
+L502: 
+L503: ### Call Us
+L504: 
+L505: A SuperHero is standing by! (9 AM - 5 PM CST)
+L506: 
+L507: 1-855-984-6263
+L508: 
+L509: NameHero® proudly provides web hosting to over 40,000 customers with 99.9% uptime to over 750,000 websites.
+L510: 
+L511:   *   *   *   *   *   * 【42†Image: Master Card】
+L512:   * 【43†Image: Visa】
+L513:   * 【44†Image: American Express】
+L514:   * 【45†Image: Discover】
+L515:   * 【46†Image: Paypal】
+L516: ###### Products
+L517: 
+L518: ###### Gaming Products
+L519: 
+L520: ###### Help & Support
+L521: 
+L522: ###### Company
+L523: 
+L524: Copyright © 2026 Name Hero, LLC. All rights reserved.
+L525: NameHero® is a registered trademark.
+L526: 
+L527: Please ensure Javascript is enabled for purposes of 【47†website accessibility†userway.org】
+

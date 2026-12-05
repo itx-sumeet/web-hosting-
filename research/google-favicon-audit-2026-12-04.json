@@ -1,0 +1,59 @@
+{
+  "checked": "2026-12-04",
+  "origin": "https://www.topwebhostingreviews101.com",
+  "observedProduction": {
+    "declaredFavicon": "/brand-mark-premium.svg",
+    "svgResponse": 200,
+    "conventionalIcoResponse": 404,
+    "homeTitle": "Web Hosting Reviews, Plans & Features Compared",
+    "bluehostTitle": "Bluehost Review: Hosting Plans, Features & Pricing",
+    "siteName": "Top Web Hosting Reviews 101",
+    "robotsAllowPublicCrawling": true
+  },
+  "localFix": {
+    "sourceArtwork": "public/brand-mark-premium.svg",
+    "assets": [
+      {
+        "file": "/favicon.png",
+        "bytes": 6342,
+        "sha256": "e4563df77d573e57e348ca2e924447edd931aa6b04d49d85b9e8a6e41a3ca95b"
+      },
+      {
+        "file": "/favicon.ico",
+        "bytes": 4192,
+        "sha256": "8a7c63507df04b49e79c48fde626160326f1546e62d9bc88f1c55e8f26253439"
+      },
+      {
+        "file": "/apple-touch-icon.png",
+        "bytes": 6102,
+        "sha256": "ffa8aa077ca39f0e09978d13881714877f74afa35564f5115589fc1bfc3018da"
+      }
+    ],
+    "pngSize": [
+      192,
+      192
+    ],
+    "touchIconSize": [
+      180,
+      180
+    ],
+    "icoSizes": [
+      16,
+      32,
+      48
+    ],
+    "pageDeclarations": 55,
+    "publisherLogoStructuredData": true,
+    "rebuildCommand": "npm run icons:build"
+  },
+  "validation": {
+    "fullTestSuite": "passed",
+    "assetFormatDimensions": "passed",
+    "localGooglebotImageRequests": "HTTP 200 with image MIME types and no public noindex header"
+  },
+  "status": "Local changes prepared; deployment and a later Google recrawl are required.",
+  "references": [
+    "https://developers.google.com/search/docs/appearance/favicon-in-search",
+    "https://developers.google.com/search/docs/appearance/site-names"
+  ]
+}

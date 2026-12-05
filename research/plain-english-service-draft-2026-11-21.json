@@ -1,0 +1,1422 @@
+{
+  "vps": {
+    "summary": "A virtual server gives you more control over your website’s software, with limits set by your plan.",
+    "description": "What is VPS hosting, and when do you need it? Learn about managed plans, server control, backups and costs, then compare companies that offer VPS.",
+    "intro": [
+      "A VPS, or virtual private server, is a separate space on a hosting computer. Other customers share the physical machine. Your plan sets its processing power (CPU), working memory (RAM) and storage.",
+      "You can often change more settings than on shared hosting. Someone still needs to update the server, protect it and keep backups. Decide whether your team or the provider will do that work."
+    ],
+    "variants": [
+      [
+        "Managed VPS",
+        "The provider handles the tasks named in its support agreement. These may include server updates and checks for problems. Ask whether help with your website software is included too."
+      ],
+      [
+        "Self-managed VPS",
+        "Your team sets up and looks after the server software. This can suit a developer who needs more control. Budget for that work, backups and any paid control panel."
+      ],
+      [
+        "VPS with an app already installed",
+        "A ready-made setup can help you get started. The app still needs updates and safe access. Find out who maintains it and how you would recover its data."
+      ]
+    ],
+    "criteria": [
+      [
+        "CPU and RAM",
+        "These affect how much work the server can handle.",
+        "What processing power and memory does this plan include?"
+      ],
+      [
+        "Storage and data transfer",
+        "You need space for files and enough data transfer for visitors.",
+        "What storage and transfer limits apply?"
+      ],
+      [
+        "Server care",
+        "You and the provider may handle different tasks.",
+        "Who installs updates and fixes server problems?"
+      ],
+      [
+        "Backups",
+        "A saved copy helps only when you can restore it.",
+        "What is copied, how long is it kept and who restores it?"
+      ],
+      [
+        "Extra costs",
+        "A control panel or other software may cost more.",
+        "Which licences and services are included in the full price?"
+      ]
+    ],
+    "checklist": [
+      "List the software you need and the space it uses.",
+      "Choose who will update and look after the server.",
+      "Check the full price, server location and plan limits.",
+      "Save your own backup and test a restore before moving."
+    ],
+    "education": {
+      "whatTitle": "What is VPS hosting?",
+      "whyTitle": "Why would you choose a VPS?",
+      "why": [
+        "A VPS can help when your website needs settings or software that shared hosting does not allow. You get a separate place to set things up around your project.",
+        "It can also mean more work. Choose a managed plan if you need help with server care. Check exactly which tasks that help covers."
+      ],
+      "consideration": "A bigger server will not fix every slow website. First find out whether the problem is your plan, your code or something else.",
+      "useCases": [
+        {
+          "title": "Run a custom booking app",
+          "text": "A booking app needs particular software and a database to store bookings. A suitable VPS can give a developer the access needed to set it up.",
+          "check": "Required software, database needs and server access."
+        },
+        {
+          "title": "Move a growing website",
+          "text": "A website keeps reaching the limits of its shared plan. Its owner can compare a VPS with enough space and processing power for the work.",
+          "check": "Current usage, upgrade options and help with the move."
+        },
+        {
+          "title": "Test changes away from visitors",
+          "text": "A developer wants to try an update before changing the live website. A separate VPS can hold a test copy with its own settings.",
+          "check": "Private access, safe test data and running costs."
+        }
+      ]
+    }
+  },
+  "dedicated": {
+    "summary": "Rent a whole physical server for your project, with hardware and support chosen for the work you need to do.",
+    "description": "What is dedicated hosting? Find out when a whole server makes sense, which hardware and support to compare, and what to ask before choosing a provider.",
+    "intro": [
+      "Dedicated hosting gives you a whole physical server assigned to your account. A server is a computer that runs your website or app. Other customers do not use that same machine for their hosting.",
+      "Compare its processor, working memory and storage. Then decide who will update its software, protect access and keep backups. Renting the hardware does not automatically include all of that work."
+    ],
+    "variants": [
+      [
+        "Managed dedicated servers",
+        "You rent the machine with an agreed support service. Ask which updates and server problems the provider handles. Help with your own app may have separate limits."
+      ],
+      [
+        "Self-managed dedicated servers",
+        "Your team runs the server software. The provider supplies the machine and its location. Check how you can access it, reinstall software and report a hardware fault."
+      ],
+      [
+        "Servers for different workloads",
+        "A large database may need more working memory. A file-heavy project may need more storage. Choose hardware around your actual work, and keep backups away from the live server."
+      ]
+    ],
+    "criteria": [
+      [
+        "Hardware",
+        "The processor, memory and drives shape what the server can handle.",
+        "What exact machine and drive setup will I get?"
+      ],
+      [
+        "Network limits",
+        "Transfer and connection limits can affect a busy project.",
+        "What data transfer, connection speed and IP addresses are included?"
+      ],
+      [
+        "Server care",
+        "A managed plan covers an agreed set of tasks.",
+        "Who updates the server, control panel and website software?"
+      ],
+      [
+        "Hardware faults",
+        "You need a clear process if a part breaks.",
+        "How do you find and replace faulty hardware?"
+      ],
+      [
+        "Backups and recovery",
+        "A broken or deleted file may need an older saved copy.",
+        "Which backups and restore help are included in the quote?"
+      ]
+    ],
+    "checklist": [
+      "Work out the processing power, memory and storage you need.",
+      "Choose who will manage the server software.",
+      "Get the hardware, extras and full price in writing.",
+      "Test backups and the website move before switching."
+    ],
+    "education": {
+      "whatTitle": "What is dedicated hosting?",
+      "whyTitle": "Why use a whole server?",
+      "why": [
+        "A dedicated server can suit a project that needs particular hardware or a machine used only by its own account. It gives a team clear control over how that machine is set up.",
+        "That control brings work and cost. Compare hardware repairs, software care, backups and support together. The processor name alone does not tell you whether a plan fits."
+      ],
+      "consideration": "One server is still one machine. If it fails, your site may stop. Plan how to recover, and whether another server is needed to keep the service running.",
+      "useCases": [
+        {
+          "title": "Run a large database",
+          "text": "An app stores and searches a lot of information. Its team needs a machine with enough memory and storage for that job.",
+          "check": "Memory, drive setup, growth and backup needs."
+        },
+        {
+          "title": "Host a busy publishing website",
+          "text": "A publisher knows its site needs a steady amount of server power. Its technical team wants to choose and manage the machine’s setup.",
+          "check": "Busy-period demand, data transfer and support."
+        },
+        {
+          "title": "Keep a project on its own hardware",
+          "text": "An organisation has a rule that its hosting machine must not be shared with other customers. A dedicated product may fit that rule.",
+          "check": "The exact hardware arrangement and your organisation’s rules."
+        }
+      ]
+    }
+  },
+  "cpanel": {
+    "summary": "Manage website files, domains, databases and email through a dashboard, with limits set by your hosting plan.",
+    "description": "What is cPanel hosting? Learn what the dashboard does, which hosting types can use it, and how to compare backups, support and licence costs.",
+    "intro": [
+      "cPanel is a dashboard for managing a hosting account. It brings tasks such as uploading files, setting up email and managing domains into one place. It can also help manage databases, which store website information.",
+      "The hosting plan still sets your storage and other limits. Two plans with cPanel can include different backups and support. If you manage separate client accounts, ask about WHM, a tool for managing those accounts."
+    ],
+    "variants": [
+      [
+        "Shared hosting with cPanel",
+        "The provider looks after the server. You manage your hosting account through cPanel. Check the total space available for your website, databases and email."
+      ],
+      [
+        "A VPS with cPanel",
+        "Some virtual servers can run cPanel and WHM. Check the supported setup, the panel’s price and who keeps the server software updated."
+      ],
+      [
+        "A dedicated server with cPanel",
+        "A whole physical server can also use cPanel and WHM. You still need to choose suitable hardware, support and backups. Confirm how many accounts the licence allows."
+      ],
+      [
+        "Cloud servers with cPanel",
+        "Some cloud-server products support cPanel. Check the exact service before buying. A cloud hosting label does not mean the plan uses this dashboard."
+      ],
+      [
+        "Reseller and agency accounts",
+        "A reseller may use WHM to manage separate client accounts. An agency dashboard may work differently. Check client logins, account ownership and individual-site backups."
+      ],
+      [
+        "WordPress and online stores",
+        "A suitable cPanel account can run WordPress or store software. The app still needs the right software versions, updates and backups. The dashboard does not handle every website task."
+      ]
+    ],
+    "criteria": [
+      [
+        "Account type",
+        "A website account and a server-management account give different controls.",
+        "Do I get cPanel alone, reseller access or WHM too?"
+      ],
+      [
+        "Storage and email",
+        "Files, databases and messages can share the same space.",
+        "What are the total storage and mailbox limits?"
+      ],
+      [
+        "Backup access",
+        "A backup button does not promise automatic copies.",
+        "Which backups run automatically, and what can I restore?"
+      ],
+      [
+        "Licence cost",
+        "Server panel licences may have a separate charge.",
+        "Is the licence included, and how many accounts does it allow?"
+      ],
+      [
+        "Website software",
+        "The hosting must support the app you want to run.",
+        "Does this plan support my website’s software and versions?"
+      ]
+    ],
+    "checklist": [
+      "Check which hosting service and dashboard you are buying.",
+      "Add up space for website files, databases and email.",
+      "Confirm licence costs, account limits and backup access.",
+      "Test the website and a restore before moving fully."
+    ],
+    "education": {
+      "whatTitle": "What is cPanel hosting?",
+      "whyTitle": "Why use the cPanel dashboard?",
+      "why": [
+        "cPanel can make everyday hosting jobs easier to find. You can manage many tasks through a screen instead of typing server commands.",
+        "It can also be familiar to a developer who helps with your site. Compare the hosting and support as well as the dashboard, because those decide what the account can do."
+      ],
+      "consideration": "Providers can turn particular tools on or off. Check the features and backup controls available in your chosen plan.",
+      "useCases": [
+        {
+          "title": "Manage a business website",
+          "text": "An owner needs to upload a file, connect a domain and create an email address. A suitable cPanel plan can bring those tasks together.",
+          "check": "Included email, file access and backup tools."
+        },
+        {
+          "title": "Give a developer hosting access",
+          "text": "A developer needs to update files and work with the site’s database. A cPanel account may provide the tools needed for that job.",
+          "check": "Safe access, supported software and account permissions."
+        },
+        {
+          "title": "Manage client hosting accounts",
+          "text": "A reseller wants each client to have a separate login. A product with cPanel and suitable WHM access may provide that setup.",
+          "check": "WHM access, account limits and licence charges."
+        }
+      ]
+    }
+  },
+  "ecommerce": {
+    "summary": "Hosting for an online shop, chosen around its store software, customer orders and day-to-day needs.",
+    "description": "What does an online store need from hosting? Compare shop software, backups, checkout needs and support, then explore eCommerce hosting providers.",
+    "intro": [
+      "eCommerce hosting is hosting used to run an online shop. It may be a shared account, a managed store plan or a server. Start by checking what your chosen store software needs.",
+      "A shop changes as orders arrive and stock is updated. Check how this data is backed up and restored. A test copy of the site can help you try updates before shoppers see them."
+    ],
+    "variants": [
+      [
+        "Managed store hosting",
+        "The provider handles the tasks named in the service. Check which store tools are included and who looks after updates, backups and problems with the shop."
+      ],
+      [
+        "A shop on shared hosting",
+        "A smaller store may run on a suitable shared plan. Check software support and account limits. The needs of your checkout and order data still matter."
+      ],
+      [
+        "A shop on a VPS or cloud server",
+        "A store may need more server control or resources as it grows. Someone must manage the setup, updates and recovery. Compare those jobs with the support offered."
+      ]
+    ],
+    "criteria": [
+      [
+        "Store software",
+        "The hosting must support your chosen shop system.",
+        "Does the plan support my store software and required versions?"
+      ],
+      [
+        "Order backups",
+        "An old copy may miss recent purchases or stock changes.",
+        "How often is order data copied, and how is it restored?"
+      ],
+      [
+        "Safe updates",
+        "A broken update can affect customers and checkout.",
+        "Can I test changes on a separate copy first?"
+      ],
+      [
+        "Busy periods",
+        "Sales events can create extra work for the website.",
+        "Which limits apply, and how can I add resources?"
+      ],
+      [
+        "Help with the shop",
+        "Hosting support and help with custom shop code may differ.",
+        "Which store problems will your support team help fix?"
+      ]
+    ],
+    "checklist": [
+      "Check the needs of your shop software and payment service.",
+      "Plan how to protect orders, stock and customer data.",
+      "Confirm the full cost and help included with the plan.",
+      "Test orders, payments and backups before launch."
+    ],
+    "education": {
+      "whatTitle": "What is eCommerce hosting?",
+      "whyTitle": "Why does store hosting need extra care?",
+      "why": [
+        "Customers need product pages, baskets and checkout to work. Your business also needs accurate records of orders and stock. These jobs make an online shop different from a simple information website.",
+        "Suitable hosting supports the shop software and a clear way to recover data. Choose around how your store works, its busy periods and the person who will maintain it."
+      ],
+      "consideration": "Hosting alone does not prove that your payment setup meets all security rules. Follow the requirements of your payment service and the rules that apply to your business.",
+      "useCases": [
+        {
+          "title": "Open a first online shop",
+          "text": "A retailer wants to sell products through its chosen store software. It needs a hosting plan that supports the shop and its payment setup.",
+          "check": "Software needs, HTTPS and a working checkout."
+        },
+        {
+          "title": "Prepare for a sale",
+          "text": "A shop expects more visitors during a campaign. Its owner needs to check the site’s limits and test the buying process before the sale.",
+          "check": "Busy-period demand, upgrade options and checkout tests."
+        },
+        {
+          "title": "Protect new orders",
+          "text": "A shop receives purchases throughout the day. Its backup plan must consider recent orders and stock changes as well as the website’s pages.",
+          "check": "How often order data is copied and what a restore affects."
+        }
+      ]
+    }
+  },
+  "shared": {
+    "summary": "A hosting account on a server shared with other customers, often used for smaller websites.",
+    "description": "How does shared hosting work? Learn who it suits, what plan limits mean and how to compare storage, email, backups and prices before choosing.",
+    "intro": [
+      "Shared hosting puts several customers’ website accounts on one server. The server is the computer that runs the sites. The provider looks after that machine, while you manage your website.",
+      "Your plan sets limits for storage and other use. If you host several sites in one account, they share those limits. Check their combined needs, along with email, backups and support."
+    ],
+    "variants": [
+      [
+        "Hosting for one website",
+        "A single-site plan can suit a small website when the software and limits fit. Check storage for pictures, website files and the database."
+      ],
+      [
+        "Hosting for several websites",
+        "A multi-site plan lets you manage more than one site in an account. Add up their storage and other needs. Each site does not get a new set of resources."
+      ],
+      [
+        "Shared plans with app tools",
+        "Some shared plans include installers, test copies or other website tools. Check which ones come with the chosen tier and who maintains the app itself."
+      ]
+    ],
+    "criteria": [
+      [
+        "Total storage and resources",
+        "All sites in the account use the same overall allowance.",
+        "What limits apply to the whole account?"
+      ],
+      [
+        "Number of websites",
+        "A site allowance does not show how busy each site can be.",
+        "How many sites can I add, and what other limits apply?"
+      ],
+      [
+        "Email",
+        "Mailboxes may be paid extras or a short introductory offer.",
+        "How many mailboxes are included, and for how long?"
+      ],
+      [
+        "Backups",
+        "You need a way to recover after a mistake or problem.",
+        "What is backed up, how often and for how long?"
+      ],
+      [
+        "Payment period",
+        "A low monthly price may need years paid in advance.",
+        "What is due now, and what will the next payment cover?"
+      ]
+    ],
+    "checklist": [
+      "Check that the plan supports your website software.",
+      "Add up the needs of all sites and mailboxes.",
+      "Read backup, support and payment terms.",
+      "Keep your own backup before moving or changing the site."
+    ],
+    "education": {
+      "whatTitle": "What is shared hosting?",
+      "whyTitle": "Why start with shared hosting?",
+      "why": [
+        "Shared hosting can be a practical choice for a simple website. The provider looks after the server, so you can spend more time on the website itself.",
+        "Choose a plan that supports your software and fits your expected use. If you want several sites, compare their total needs instead of choosing by the website limit alone."
+      ],
+      "consideration": "Shared plans usually give you less control over server software. Check the requirements first if your website needs a custom setup.",
+      "useCases": [
+        {
+          "title": "Create a business information site",
+          "text": "A business needs pages for its services, opening hours and enquiries. A suitable shared plan can run that site without a separate server-management job.",
+          "check": "Contact forms, backups, HTTPS and support."
+        },
+        {
+          "title": "Start a personal blog",
+          "text": "A writer wants to publish articles and pictures. Shared hosting may fit while the blog’s software, storage and visitor needs stay within the plan.",
+          "check": "Blog software, image storage and restore options."
+        },
+        {
+          "title": "Look after a few small websites",
+          "text": "A freelancer runs several modest sites. A multi-site shared plan may work if their combined use fits the account’s limits.",
+          "check": "Total resources, website limits and separate-site recovery."
+        }
+      ]
+    }
+  },
+  "wordpress": {
+    "summary": "Hosting for WordPress sites, with setup, updates and other tools that vary between plans.",
+    "description": "What is WordPress hosting? Compare setup tools, managed help, updates, backups and test sites, then find plans that fit your WordPress website.",
+    "intro": [
+      "WordPress is software for building and updating a website. WordPress hosting provides a place to run it. Some plans offer basic setup tools; others include help with parts of its care.",
+      "Check what that help covers. A theme controls the site’s design, and plugins add features. Those parts may need separate updates. A test copy, often called staging, lets you try changes before publishing."
+    ],
+    "variants": [
+      [
+        "Shared hosting that supports WordPress",
+        "A suitable shared account can run WordPress. It may include an installer, but you may still need to handle updates, backups and website problems."
+      ],
+      [
+        "Managed WordPress",
+        "The provider handles an agreed set of WordPress tasks. Check core updates, plugin help, backups and test sites. The word managed does not cover every possible job."
+      ],
+      [
+        "WordPress on a VPS or server",
+        "A team can install WordPress on its own server setup. This offers more control, but the server and website both need care. Decide who will do that work."
+      ]
+    ],
+    "criteria": [
+      [
+        "Supported software",
+        "WordPress, themes and plugins need compatible software.",
+        "Does the plan meet my site’s current requirements?"
+      ],
+      [
+        "Updates",
+        "Different parts of the website need regular care.",
+        "Who updates WordPress, themes and plugins?"
+      ],
+      [
+        "Testing changes",
+        "A test copy helps protect the live website.",
+        "Does this plan include staging, and how do I publish changes?"
+      ],
+      [
+        "Backups",
+        "You may need to undo a mistake or failed update.",
+        "What is copied, how long is it kept and how do I restore it?"
+      ],
+      [
+        "Help with the site",
+        "Custom code and plugin problems may sit outside support.",
+        "Which website problems will your team help investigate?"
+      ]
+    ],
+    "checklist": [
+      "Check the needs of WordPress, your theme and plugins.",
+      "Choose the update tasks you want help with.",
+      "Compare test-site tools, backups and support.",
+      "Test the site and a restore before completing a move."
+    ],
+    "education": {
+      "whatTitle": "What is WordPress hosting?",
+      "whyTitle": "Why choose a WordPress-focused plan?",
+      "why": [
+        "A WordPress plan may make setup and routine care easier. Its value comes from the tools and help you will actually use, such as backups or a safe place to test updates.",
+        "Read the task list before paying for managed help. Compare what the provider does with the work left to you, then check the full price."
+      ],
+      "consideration": "You still need to check that the website works. Confirm who fixes a problem if a theme, plugin or update breaks it.",
+      "useCases": [
+        {
+          "title": "Publish a regular blog",
+          "text": "A team posts new articles each week. It needs enough room for images and a simple way to recover if an update goes wrong.",
+          "check": "Editor access, backups and update responsibilities."
+        },
+        {
+          "title": "Manage a business website",
+          "text": "A business uses WordPress for service pages and enquiry forms. Suitable tools can make routine changes easier for the person looking after it.",
+          "check": "Test copies, form delivery and the help included."
+        },
+        {
+          "title": "Care for client websites",
+          "text": "An agency looks after several WordPress sites. It needs clear access, updates and backups for each client, even when tools are managed in one place.",
+          "check": "Site limits, individual restores and client handover."
+        }
+      ]
+    }
+  },
+  "cloud": {
+    "summary": "Website and app hosting on a provider’s computing system, with different levels of control and support.",
+    "description": "What is cloud hosting? Learn how website plans, virtual servers and app platforms differ. Compare upgrades, costs, backups and support before buying.",
+    "intro": [
+      "Cloud hosting runs a website or app on a provider’s computing system. You rent the service instead of buying the hardware. It can be a managed website plan, a virtual server or a platform for apps.",
+      "Those products work differently. Some let you change resources easily, while others have fixed limits. Ask what happens when your site gets busier and who looks after its software and backups."
+    ],
+    "variants": [
+      [
+        "Managed cloud website plans",
+        "These focus on running websites with an agreed level of help. Check the storage, site limits and upgrade steps. Cloud does not automatically mean unlimited resources."
+      ],
+      [
+        "Virtual cloud servers",
+        "You rent a virtual server and choose a suitable setup. Depending on the plan, your team may handle the operating system, security, software and backups."
+      ],
+      [
+        "Platforms for apps",
+        "An app platform may handle more of the server work for you. Check supported software, how updates are published and which data stays safe between updates."
+      ]
+    ],
+    "criteria": [
+      [
+        "Type of product",
+        "A website plan and a server involve different jobs.",
+        "Am I buying a managed website account, a server or an app platform?"
+      ],
+      [
+        "Resources and upgrades",
+        "The site needs enough power and storage for its work.",
+        "What are the limits, and how can I change them?"
+      ],
+      [
+        "Charges",
+        "Fixed fees and usage-based charges work differently.",
+        "What is included, and which usage can add to the bill?"
+      ],
+      [
+        "Keeping the site online",
+        "The cloud label alone does not explain failure recovery.",
+        "What happens if the server or another part of the service fails?"
+      ],
+      [
+        "Data recovery",
+        "Your files and settings need usable backup copies.",
+        "What is backed up, and how can I restore or export it?"
+      ]
+    ],
+    "checklist": [
+      "Choose the type of cloud product your project needs.",
+      "Check its limits, upgrade steps and support.",
+      "Add storage, transfer and optional tools to the full cost.",
+      "Test how to publish, export data and restore a backup."
+    ],
+    "education": {
+      "whatTitle": "What is cloud hosting?",
+      "whyTitle": "Why consider cloud hosting?",
+      "why": [
+        "Cloud services let you rent computing resources without owning the hardware. A suitable product may make it easier to add resources or create another website or app setup.",
+        "Choose the service around the work you can manage. A ready-to-use website plan and a server you maintain yourself can have very different costs and support."
+      ],
+      "consideration": "Ask about automatic upgrades and recovery after a fault. A single cloud server does not by itself keep an app running when that server fails.",
+      "useCases": [
+        {
+          "title": "Prepare for changing visitor numbers",
+          "text": "A campaign website has quiet periods and busy weeks. A cloud product may suit it if its upgrade steps and charges fit those changes.",
+          "check": "Upgrade speed, usage charges and spending controls."
+        },
+        {
+          "title": "Publish a web app",
+          "text": "A developer needs somewhere to run an app and its database. The team can compare a managed app platform with a server it sets up itself.",
+          "check": "Supported software, database needs and data storage."
+        },
+        {
+          "title": "Keep testing separate from the live app",
+          "text": "A team wants a safe place to try changes. A suitable cloud service can provide a separate test setup with its own access and costs.",
+          "check": "Private access, safe test data and running costs."
+        }
+      ]
+    }
+  },
+  "reseller": {
+    "summary": "Hosting and tools for looking after client websites, with account setups that vary by product.",
+    "description": "What is reseller hosting, and how does agency hosting differ? Compare client accounts, control panels, backups, support and costs before choosing.",
+    "intro": [
+      "Reseller hosting can let you sell separate hosting accounts to clients. Agency hosting may instead help you manage several websites through one dashboard. Check how the accounts work before comparing the price.",
+      "Decide who owns each account and answers client questions. Also find out how a client can move away later. Check panel costs, account limits and whether one website can be restored on its own."
+    ],
+    "variants": [
+      [
+        "Reseller account plans",
+        "These give you an agreed amount of space and tools for creating client accounts. Check account limits, client logins and which server jobs the provider handles."
+      ],
+      [
+        "Agency website plans",
+        "These may focus on team access, updates and test sites across many projects. They may not create a separate resale account for each client."
+      ],
+      [
+        "Client websites on a server",
+        "An agency can run client sites on a suitable server. It must plan account separation, licences, security and recovery, with a clear support agreement."
+      ]
+    ],
+    "criteria": [
+      [
+        "Account setup",
+        "Separate client accounts and one shared dashboard work differently.",
+        "Will each client have an independent account?"
+      ],
+      [
+        "Limits and licences",
+        "More clients can mean higher storage or panel costs.",
+        "How many accounts, how much storage and which licences are included?"
+      ],
+      [
+        "Client access",
+        "Ownership matters when a client changes supplier.",
+        "Who owns the account, and how can the client move it?"
+      ],
+      [
+        "Individual-site recovery",
+        "One client’s restore should have a clear effect on other sites.",
+        "Can I restore one client without changing everyone else’s data?"
+      ],
+      [
+        "Support duties",
+        "Your agency and the provider may answer different requests.",
+        "Who helps the end client, and which problems must our team handle?"
+      ]
+    ],
+    "checklist": [
+      "Choose separate client accounts or a shared agency workflow.",
+      "Add up storage, account and panel-licence needs.",
+      "Agree client ownership, access and moving arrangements.",
+      "Test a backup and restore for one client website."
+    ],
+    "education": {
+      "whatTitle": "What is reseller and agency hosting?",
+      "whyTitle": "Why choose hosting for client work?",
+      "why": [
+        "Looking after client sites means managing access, resources and support for other people. A suitable service can help you keep those tasks organised.",
+        "Choose the account setup that fits your work. Separate reseller accounts can suit hosting sales, while an agency dashboard may suit a team handling website care."
+      ],
+      "consideration": "The provider may support your agency rather than each client. Agree who answers clients and who handles server or website problems.",
+      "useCases": [
+        {
+          "title": "Offer hosting with website design",
+          "text": "A designer wants to include hosting with a finished site. A suitable reseller plan can give each client a separate login and account limits.",
+          "check": "Resale rules, client ownership and account limits."
+        },
+        {
+          "title": "Maintain several client websites",
+          "text": "An agency handles updates and changes for many sites. A suitable dashboard may help organise that work without creating a separate resale account for each client.",
+          "check": "Team access, per-site tools and individual restores."
+        },
+        {
+          "title": "Make client handovers easier",
+          "text": "A client may later move to another agency or host. Clear account ownership and export tools can help the agency hand over the website.",
+          "check": "Export options, transfer steps and any moving fees."
+        }
+      ]
+    }
+  },
+  "windows": {
+    "summary": "Hosting for websites or apps that need Windows Server software.",
+    "description": "Do you need Windows hosting? Learn when it helps, how shared plans and Windows VPS differ, and which software, licences and support to check.",
+    "intro": [
+      "Windows hosting runs Windows Server, an operating system used by some websites and business apps. You can buy a shared Windows account or a virtual server, depending on the control you need.",
+      "Choose it because your app needs it. Using a Windows laptop does not mean your website needs a Windows server. Check the app’s software versions, paid licences and the work the provider will handle."
+    ],
+    "variants": [
+      [
+        "Windows shared hosting",
+        "The provider runs the server, while you manage a hosting account. Check supported app software, database access and the controls included with the plan."
+      ],
+      [
+        "Windows VPS",
+        "You get a separate virtual server space running Windows. It may give more access and control, but someone must maintain its software, security and backups."
+      ],
+      [
+        "Managed Windows services",
+        "The provider handles the Windows tasks named in the agreement. Ask whether this includes the operating system, control panel, database and your own app."
+      ]
+    ],
+    "criteria": [
+      [
+        "App support",
+        "The server must support the software your app uses.",
+        "Which Windows, framework and database versions are supported?"
+      ],
+      [
+        "Licence charges",
+        "Windows and other software can add paid licences.",
+        "Which licences are included in the full price?"
+      ],
+      [
+        "Access and support",
+        "More control can mean more work for your team.",
+        "What can I change, and which tasks does the provider handle?"
+      ],
+      [
+        "Backups",
+        "Your app needs saved copies of files, settings and data.",
+        "What is copied, and how do I restore the app?"
+      ]
+    ],
+    "checklist": [
+      "List the Windows-specific software your app needs.",
+      "Choose a shared account or a server with enough control.",
+      "Confirm licences, access, support and the full cost.",
+      "Test the app and a backup restore before moving fully."
+    ],
+    "education": {
+      "whatTitle": "What is Windows hosting?",
+      "whyTitle": "Why choose a Windows server?",
+      "why": [
+        "Windows hosting can fit an app that depends on Windows-only software. Start with those needs, rather than choosing a server based on the computer you use at home.",
+        "A shared account and a Windows VPS give different levels of control. Compare supported software, licence costs and the help included with each offer."
+      ],
+      "consideration": "Some modern apps can run on more than one operating system. Ask the developer which parts of your app actually need Windows.",
+      "useCases": [
+        {
+          "title": "Keep an existing Windows app running",
+          "text": "A business website uses software that needs Windows. Its hosting must support those parts and the versions the app expects.",
+          "check": "App requirements, server versions and moving support."
+        },
+        {
+          "title": "Run an app with SQL Server",
+          "text": "An app uses Microsoft SQL Server to store information. The owner needs to check how that database is supplied, protected and paid for.",
+          "check": "Database version, licence, storage and backups."
+        },
+        {
+          "title": "Change Windows server settings",
+          "text": "An administrator needs more control than a shared account gives. A suitable Windows VPS may provide that access, with more maintenance work.",
+          "check": "Administrator access, licence costs and server care."
+        }
+      ]
+    }
+  },
+  "applications": {
+    "summary": "Services for running web apps, background tasks and tools that carry out repeated jobs.",
+    "description": "Where should you host a web app or automation tool? Learn about managed app hosting, VPS setups, software needs, data storage and usage costs.",
+    "intro": [
+      "An app is software that does a job, such as taking bookings or running a member area. App hosting gives that software a place to run. Automation tools carry out repeated tasks, such as sending information between business systems.",
+      "These services are not all the same. Some manage the setup for you; others provide a server you look after. Check the app’s software, database and saved-data needs before comparing prices."
+    ],
+    "variants": [
+      [
+        "Managed app hosting",
+        "The service handles an agreed part of running the app. Check the software it supports, how you publish changes and what happens if a task fails."
+      ],
+      [
+        "Apps on a VPS",
+        "You can set up an app on a suitable virtual server. A ready-made installer may help at the start, but the app and server still need care."
+      ],
+      [
+        "Hosted automation and AI tools",
+        "These may run repeated tasks or AI helpers for you. Check the tools they connect to, usage limits and charges. A tool subscription may not include a hosting server."
+      ]
+    ],
+    "criteria": [
+      [
+        "Software needs",
+        "The service must run the app and the tools it uses.",
+        "Does it support the required software, database and background tasks?"
+      ],
+      [
+        "Saved data",
+        "Important files must remain available after an update.",
+        "Which data is kept when I update or restart the app?"
+      ],
+      [
+        "Ongoing care",
+        "A quick setup does not cover every later problem.",
+        "Who updates the software and handles failed tasks?"
+      ],
+      [
+        "Usage and price",
+        "Requests, AI credits or running time can add costs.",
+        "What usage is included, and what happens at the limits?"
+      ]
+    ],
+    "checklist": [
+      "Write down the app and tools you want to run.",
+      "Check required software, connections and saved data.",
+      "Choose who will maintain the app and server.",
+      "Test updates, failed tasks, backups and the full bill."
+    ],
+    "education": {
+      "whatTitle": "What are app and automation services?",
+      "whyTitle": "Why choose hosting around your app?",
+      "why": [
+        "An app may need a database, scheduled jobs or software that a basic website plan does not support. Checking those needs first can save a difficult move later.",
+        "A managed service may reduce some setup work. A server you manage yourself may give more control. Choose the balance that fits the project and the skills available."
+      ],
+      "consideration": "An installer gets the app started. You still need a plan for updates, passwords, backups and tasks that stop working.",
+      "useCases": [
+        {
+          "title": "Publish a custom web app",
+          "text": "A developer has built an app and needs to put it online. The host must support its software, database and steps for publishing changes.",
+          "check": "Software support, build limits and undoing failed updates."
+        },
+        {
+          "title": "Link business tools together",
+          "text": "A team wants a repeated job to move information between its tools. A suitable automation service or server may run that job on a schedule.",
+          "check": "Supported connections, usage limits and error alerts."
+        },
+        {
+          "title": "Run work in the background",
+          "text": "An app sends messages or processes files after a visitor leaves the page. It needs hosting that allows those jobs to keep running.",
+          "check": "Task time limits, saved data and failure recovery."
+        }
+      ]
+    }
+  },
+  "gaming": {
+    "summary": "Hosting for a supported multiplayer game, chosen around the game, players and tools you need.",
+    "description": "How does game server hosting work? Compare supported games, mods, player needs, server control and backups before choosing a game hosting service.",
+    "intro": [
+      "A game server is a computer service that runs a multiplayer game for players to join. Game hosting provides a place to run it. Some plans include a game dashboard; others give you a server to set up yourself.",
+      "Check the exact game edition and any mods, which are changes or additions to a game. Player activity and world size affect the resources needed. A game-making tool is different from a server that runs multiplayer sessions."
+    ],
+    "variants": [
+      [
+        "Game-specific server plans",
+        "These focus on named games and may include a dashboard for common tasks. Check supported editions, updates, backups and what the support team handles."
+      ],
+      [
+        "A game server on a VPS",
+        "A suitable VPS can run supported game-server software. You may need to install it, protect the server and manage updates yourself."
+      ],
+      [
+        "Servers with mods or custom settings",
+        "A modified game may need extra memory, files or access. Check the exact mod setup and game version rather than choosing only by a player number."
+      ]
+    ],
+    "criteria": [
+      [
+        "Game support",
+        "Different editions and mods can need different software.",
+        "Does the plan support my exact game and mod setup?"
+      ],
+      [
+        "Server resources",
+        "World size and player activity affect the work the server does.",
+        "What processing power, memory and storage are included?"
+      ],
+      [
+        "Control and access",
+        "You may need to change files, settings or game versions.",
+        "Which settings and files can I manage?"
+      ],
+      [
+        "Backups",
+        "A saved world needs a reliable recovery plan.",
+        "How are worlds and settings copied and restored?"
+      ]
+    ],
+    "checklist": [
+      "Choose the game, edition and any required mods.",
+      "Estimate player activity and world size.",
+      "Check server access, location and ongoing care.",
+      "Test importing a world and restoring a backup."
+    ],
+    "education": {
+      "whatTitle": "What is game server hosting?",
+      "whyTitle": "Why use a hosted game server?",
+      "why": [
+        "A hosted server gives players a separate place to join a shared game world. It can keep the game setup separate from one player’s home computer.",
+        "Choose around the game and how your group plays. A game dashboard may simplify common jobs. A general server may offer more control and more work."
+      ],
+      "consideration": "A stated player limit is not a promise about every game setup. Mods, world size and player activity can change how much server power you need.",
+      "useCases": [
+        {
+          "title": "Run a private game world",
+          "text": "Friends want to share a world without relying on one person’s computer being on. A compatible hosted server can provide a separate place to play.",
+          "check": "Game edition, private access and world backups."
+        },
+        {
+          "title": "Host a game with mods",
+          "text": "A community uses extra game features or plugins. Its server must support those additions and have enough memory for the chosen setup.",
+          "check": "Mod support, memory, files and update controls."
+        },
+        {
+          "title": "Move an existing world",
+          "text": "An administrator wants to bring saved worlds and settings to another host. The new service must support that game version and import process.",
+          "check": "World import, version support and server location."
+        }
+      ]
+    }
+  },
+  "email": {
+    "summary": "Email addresses that use your own domain name, with storage and team tools that vary by plan.",
+    "description": "What is business email? Compare mailboxes at your own domain, storage, team tools, moving support and ongoing costs before choosing an email provider.",
+    "intro": [
+      "Business email lets you use an address at your own domain, such as hello@yourbusiness.com. A mailbox is the account that stores your messages. You can buy email on its own, with hosting or through a team suite such as Google Workspace.",
+      "Check how many people need accounts and how much space they need. Website hosting, business mailboxes and email marketing do different jobs. One company may sell all three without including them in the same plan."
+    ],
+    "variants": [
+      [
+        "Email included with hosting",
+        "Some hosting plans include mailboxes or a free period. Check the account limit, storage and price after that period ends."
+      ],
+      [
+        "Email bought separately",
+        "A standalone email plan can work alongside website hosting from another company. Compare mailbox space, account controls and tools for moving old messages."
+      ],
+      [
+        "Team and email tools",
+        "Some services add shared calendars, documents or tools for sending messages through apps. Check what each product does and how its accounts or usage are billed."
+      ]
+    ],
+    "criteria": [
+      [
+        "Mailbox space",
+        "Staff may need different amounts of space for messages.",
+        "How much storage does each mailbox have?"
+      ],
+      [
+        "Setup and moving messages",
+        "Changing email needs a plan for old mail and new delivery.",
+        "Can you move messages and help set up domain records?"
+      ],
+      [
+        "Security and recovery",
+        "Accounts need safe access and a way to recover after a problem.",
+        "Which login protections and recovery tools are included?"
+      ],
+      [
+        "Ongoing price",
+        "A free period or per-person charge can change the bill.",
+        "What will every mailbox cost after any offer ends?"
+      ]
+    ],
+    "checklist": [
+      "Count the mailboxes and shared addresses you need.",
+      "Compare storage, calendars and account controls.",
+      "Plan the move of old messages and delivery settings.",
+      "Check the full cost for every user after any free period."
+    ],
+    "education": {
+      "whatTitle": "What is business email?",
+      "whyTitle": "Why use an address at your own domain?",
+      "why": [
+        "A domain-based address gives customers a clear way to contact your business. It also helps you plan staff accounts and decide who controls them when people join or leave.",
+        "Choose the tools around how your team works. A simple mailbox may be enough for one person. A team suite may add calendars or shared documents at a different price."
+      ],
+      "consideration": "An alias is an extra address that can send mail to an existing mailbox. It is not always a separate account. Check what you are paying for.",
+      "useCases": [
+        {
+          "title": "Create a business contact address",
+          "text": "A sole trader wants an address using the business domain. A separate mailbox may cover that need without extra team tools.",
+          "check": "Domain setup, mailbox space and account recovery."
+        },
+        {
+          "title": "Set up staff email",
+          "text": "A growing team needs individual mailboxes and perhaps shared calendars. Compare useful team features with the price for every person.",
+          "check": "Per-user charges, shared access and removing staff accounts."
+        },
+        {
+          "title": "Move existing mailboxes",
+          "text": "A company wants a new email provider while keeping its domain. It needs to copy old messages and update where new mail is delivered.",
+          "check": "Moving support, old messages, domain records and device setup."
+        }
+      ]
+    }
+  },
+  "domains": {
+    "summary": "Register a website name and use DNS settings to connect it to your website and email.",
+    "description": "What are domains and DNS? Learn how website names, registration, transfers and renewal costs work, and what to check when choosing a domain service.",
+    "intro": [
+      "A domain is a name such as yourbusiness.com. Registration gives you the right to use an available name for a set period. DNS means Domain Name System. Its records tell internet services where to find your website and email.",
+      "Registering a name, moving it to another registrar and buying DNS hosting are different services. A registrar is the company that manages your registration. Check the domain ending, next renewal price and control of the account."
+    ],
+    "variants": [
+      [
+        "Domain registration and renewal",
+        "You register an available name for a stated period and renew it to keep using it. The first offer price and later renewal price can differ."
+      ],
+      [
+        "Transfers and domain sales",
+        "A transfer changes the company managing a registration. A marketplace sells names that already have owners. Check the process, fees and terms for the service you need."
+      ],
+      [
+        "DNS and privacy tools",
+        "DNS records connect a domain to services. Privacy tools can hide some public contact details where allowed. Check the supported settings and rules for your domain ending."
+      ]
+    ],
+    "criteria": [
+      [
+        "Ownership and account access",
+        "Your business needs control of its own name.",
+        "Who holds the registration, and who can access the account?"
+      ],
+      [
+        "Full price",
+        "Later renewals or extra services can cost more.",
+        "What are the registration, renewal and transfer charges?"
+      ],
+      [
+        "DNS settings",
+        "Your website and email may need different records.",
+        "Can I create the records my services require?"
+      ],
+      [
+        "Privacy and account safety",
+        "Privacy rules vary by domain ending.",
+        "Which privacy and login protections are available?"
+      ]
+    ],
+    "checklist": [
+      "Choose the domain name and ending you need.",
+      "Keep registration details and account access under your control.",
+      "Check renewal prices, transfer rules and DNS tools.",
+      "Save existing DNS records before changing services."
+    ],
+    "education": {
+      "whatTitle": "What are domains and DNS?",
+      "whyTitle": "Why do domain control and DNS matter?",
+      "why": [
+        "Your domain is the name people use to find you online. DNS connects that name to the right services. This can let you use one company for the website and another for email.",
+        "Clear ownership and safe account access make changes easier later. Compare renewal terms and controls alongside the first registration price."
+      ],
+      "consideration": "Keep domain contact details current and protect the account login. A DNS change can affect both the website and email, so save the existing settings first.",
+      "useCases": [
+        {
+          "title": "Register a new business name",
+          "text": "A business wants an available domain for its website and email. It needs to choose the ending, read the terms and control the registration account.",
+          "check": "Renewal cost, owner details and login protection."
+        },
+        {
+          "title": "Connect website and email providers",
+          "text": "A business uses different companies for its website and mailboxes. The domain’s DNS records connect both services to the same business name.",
+          "check": "Required records, account access and existing mail settings."
+        },
+        {
+          "title": "Change domain registrar",
+          "text": "A domain owner wants another company to manage the registration. This can be planned separately from moving the website to a new host.",
+          "check": "Transfer rules, approval steps and keeping DNS working."
+        }
+      ]
+    }
+  },
+  "builders": {
+    "summary": "Tools for building and editing a website through visual controls, AI prompts or both.",
+    "description": "How do website builders work? Compare editing tools, online-store features, publishing costs and export options before choosing a website builder.",
+    "intro": [
+      "A website builder lets you create pages through a screen instead of writing every file yourself. Some builders use drag-and-drop editing. Others use AI prompts, which are instructions you type to help create a design or content.",
+      "Check what you can publish with the subscription. A custom domain, email, shop tools and website hosting may have separate terms. Also check whether you can move your finished website to another service."
+    ],
+    "variants": [
+      [
+        "Visual website builders",
+        "You choose layouts and edit pages through visual controls. Try adding real text and images to see how easily you can create the pages you need."
+      ],
+      [
+        "AI website and app builders",
+        "You describe what you want, and the tool helps create it. Review the result carefully. Check usage credits, editing controls and what is needed to publish."
+      ],
+      [
+        "Shop and booking builders",
+        "Some builders include tools for products, payments or appointments. Compare the features with how your business works and check any extra transaction or service charges."
+      ]
+    ],
+    "criteria": [
+      [
+        "Publishing",
+        "A free design tool may require payment to put a site online.",
+        "What can I publish, and can I use my own domain?"
+      ],
+      [
+        "Editing and moving",
+        "You may want to change the design or leave later.",
+        "Can I edit all needed parts and export the finished site?"
+      ],
+      [
+        "Forms and customer data",
+        "Enquiries and orders need working tools and safe access.",
+        "Where do forms, bookings and customer records go?"
+      ],
+      [
+        "Ongoing cost",
+        "Domains, email and extra tools can add to the price.",
+        "What will the complete setup cost after any offer ends?"
+      ]
+    ],
+    "checklist": [
+      "List the pages and tools your website needs.",
+      "Try editing with your own text and images.",
+      "Check forms, mobile pages and any shop features.",
+      "Compare publishing, domain, email and moving costs."
+    ],
+    "education": {
+      "whatTitle": "What is a website builder?",
+      "whyTitle": "Why choose a website builder?",
+      "why": [
+        "A builder can make it easier to create pages and change them yourself. It may suit a team that wants to manage everyday website content without writing code.",
+        "Start with what the finished site must do. Compare layouts, forms and any shop tools. Then check the subscription price and what happens if you move to another platform."
+      ],
+      "consideration": "Read AI-written text and check images before publishing. Ask about export tools too; moving to another builder may mean rebuilding parts of the site.",
+      "useCases": [
+        {
+          "title": "Build a small business website",
+          "text": "An owner needs service pages, contact details and a way for customers to send enquiries. A suitable builder can make those pages easier to update.",
+          "check": "Own-domain support, forms, mobile pages and publishing fees."
+        },
+        {
+          "title": "Show a portfolio",
+          "text": "A creative professional wants to display projects with images and short descriptions. Trying real examples helps reveal how well a builder handles the work.",
+          "check": "Image quality, page controls and easy-to-use layouts."
+        },
+        {
+          "title": "Start a simple online shop",
+          "text": "A seller needs product pages and checkout in one service. The builder must support the required products, payments and delivery methods.",
+          "check": "Product limits, payment options and transaction charges."
+        }
+      ]
+    }
+  },
+  "security": {
+    "summary": "Tools and services for protecting website connections, finding problems and helping a site recover.",
+    "description": "Which website security tools do you need? Learn how SSL, malware scanning, firewalls and cleanup differ, then compare coverage, support and costs.",
+    "intro": [
+      "Website security covers several jobs. An SSL certificate helps enable HTTPS, which protects data travelling between a visitor’s browser and your site. Malware tools look for harmful code. Other services may block unwanted requests or help repair a hacked website.",
+      "Start with the problem you need to solve. A scan may not include cleanup, and a VPN protects a user’s connection rather than fixing a website. Check the job each product does and who responds when it finds a problem."
+    ],
+    "variants": [
+      [
+        "SSL certificates",
+        "A certificate helps your site use an encrypted HTTPS connection. Check the domains covered, installation and renewal. It does not prove that the website is free of harmful code."
+      ],
+      [
+        "Website protection and cleanup",
+        "A service may scan for harmful code, filter requests or repair a hacked site. Those are different jobs. Check what the selected product includes and what costs extra."
+      ],
+      [
+        "Other protection products",
+        "A company may also sell VPNs, insurance or related tools. Read the exact purpose, conditions and limits. These products do not replace website updates, safe access and backups."
+      ]
+    ],
+    "criteria": [
+      [
+        "What is protected",
+        "Each tool covers particular websites, accounts or problems.",
+        "Which parts of my setup does this product cover?"
+      ],
+      [
+        "Actions and limits",
+        "Finding a problem is different from fixing it.",
+        "Does the service scan, block, clean up or provide advice?"
+      ],
+      [
+        "Recovery help",
+        "You need a clear next step after an attack.",
+        "Who helps repair the site, and what is excluded?"
+      ],
+      [
+        "Price and renewal",
+        "Introductory offers and extra sites can change the bill.",
+        "What will it cost now, later and for every website?"
+      ]
+    ],
+    "checklist": [
+      "Identify the security gap you need to close.",
+      "Compare what each tool actually monitors or fixes.",
+      "Agree who will respond to alerts and recover the site.",
+      "Check limits, extra charges and renewal terms."
+    ],
+    "education": {
+      "whatTitle": "What do website security services do?",
+      "whyTitle": "Why choose security tools by the job they do?",
+      "why": [
+        "Protecting a website involves safe logins, software updates, secure connections and a way to handle problems. Different tools help with different parts of that work.",
+        "Choose around the gap in your current setup. Check what the provider will watch, block or fix, then decide which jobs remain with your team."
+      ],
+      "consideration": "HTTPS protects the connection, but a site with HTTPS can still contain harmful code. Keep software, account access and backups in the security plan too.",
+      "useCases": [
+        {
+          "title": "Set up HTTPS",
+          "text": "A website needs a certificate and a correctly set up encrypted connection. The owner must know how it will be installed and renewed.",
+          "check": "Domain coverage, renewal and HTTPS setup."
+        },
+        {
+          "title": "Repair a hacked website",
+          "text": "An owner finds unwanted changes or harmful code. A cleanup service may investigate and repair the site within the work agreed with the provider.",
+          "check": "Cleanup limits, response terms and help after repair."
+        },
+        {
+          "title": "Add alerts or request filtering",
+          "text": "A business wants help spotting suspicious changes or blocking unwanted requests. It needs tools that work with its website and someone to respond to alerts.",
+          "check": "Supported websites, alert handling and the response process."
+        }
+      ]
+    }
+  },
+  "professional": {
+    "summary": "Help with designing, moving, maintaining or promoting a website, plus tools for business tasks.",
+    "description": "Need help with your website? Compare design, migration, maintenance and marketing services. Learn what work, ownership, support and costs to agree.",
+    "intro": [
+      "Website services can provide people to do work for you, such as building pages, moving a site or installing updates. Companies also sell software for marketing and other business tasks. Each listing names the service or tool being offered.",
+      "Decide what result you need before comparing suppliers. A migration moves an existing site; a redesign changes it. A marketing tool may suggest jobs without providing a person to do them. Get the included work and price in writing."
+    ],
+    "variants": [
+      [
+        "Website design and development",
+        "Agree the pages, features, text, images and rounds of changes. Check who owns the finished work and what happens when the site is handed over."
+      ],
+      [
+        "Website moves and maintenance",
+        "A move may cover files, databases and email. Maintenance may cover updates and other regular tasks. Check the included work, tests and backup plan for each service."
+      ],
+      [
+        "Marketing and business tools",
+        "Compare software you use yourself with a team doing work for you. Advertising spend, extra tools and ongoing subscriptions can have separate charges."
+      ]
+    ],
+    "criteria": [
+      [
+        "Included work",
+        "A service name does not describe every task.",
+        "What exact work or tools will I receive?"
+      ],
+      [
+        "Ownership and access",
+        "Your business needs control of its website and accounts.",
+        "Who owns the site, content, domain and logins?"
+      ],
+      [
+        "Checking and handover",
+        "You need to review the work and know how to use it.",
+        "How do changes, testing and handover work?"
+      ],
+      [
+        "Full cost",
+        "Regular fees and outside charges may be separate.",
+        "Are adverts, licences, renewals and later edits included?"
+      ]
+    ],
+    "checklist": [
+      "Write down the work or tools you need.",
+      "Agree the included tasks, price and ownership.",
+      "Confirm testing, handover and later support.",
+      "Separate subscription fees from advertising and outside costs."
+    ],
+    "education": {
+      "whatTitle": "What are website and marketing services?",
+      "whyTitle": "When is outside help useful?",
+      "why": [
+        "Outside help can suit a job your team does not have the time or skills to do. That might be building a new website, moving it or keeping it updated.",
+        "Choose around a clear result. A one-time project, a monthly service and a software subscription include different work. Compare the actual tasks and full cost."
+      ],
+      "consideration": "Keep ownership, account access and handover in the agreement. A marketing subscription cannot promise a particular number of visitors or sales.",
+      "useCases": [
+        {
+          "title": "Have a business website built",
+          "text": "A business wants a team to plan and build its pages. It needs to agree what will be created and who supplies the content.",
+          "check": "Pages, revisions, ownership and ongoing charges."
+        },
+        {
+          "title": "Move a website to another host",
+          "text": "An owner wants help transferring a working site. The service should explain what data moves and how the new setup will be tested.",
+          "check": "Supported software, email, timing and recovery if the move fails."
+        },
+        {
+          "title": "Arrange regular website care",
+          "text": "A business needs ongoing updates or marketing help. It should compare work actually done each month with tools that only give reports or suggestions.",
+          "check": "Included tasks, reports, cancellation and account access."
+        }
+      ]
+    }
+  },
+  "storage": {
+    "summary": "Storage keeps files; backups keep copies you can use to recover after a mistake or problem.",
+    "description": "Are cloud storage and website backups the same? Learn what each does, how restores work, and which data, saved dates and charges to compare.",
+    "intro": [
+      "Cloud storage gives you a place to keep data on a provider’s systems. A backup is a saved copy made so you can recover after a problem. A restore puts that saved data back where you need it.",
+      "Storage alone does not copy your website automatically. Check whether you are buying storage space, scheduled website backups or help with a one-time recovery. Each involves different tools, charges and jobs for your team."
+    ],
+    "variants": [
+      [
+        "Website backup services",
+        "These copy the website data named in the plan. Check how often copies run, how long they are kept and whether email and images are included."
+      ],
+      [
+        "Cloud object storage",
+        "Object storage holds files as separate items reached through software. Your app or backup tool must upload and retrieve them. Check storage, request and transfer charges."
+      ],
+      [
+        "Recovery services",
+        "A recovery service helps restore agreed data after a problem. Ask what copies are available and what can be recovered before depending on it."
+      ]
+    ],
+    "criteria": [
+      [
+        "Covered data",
+        "Missing files or messages can leave a restore incomplete.",
+        "Are website files, databases, email and settings included?"
+      ],
+      [
+        "How long copies are kept",
+        "You may discover a problem days after it starts.",
+        "Which saved dates can I restore, and when are copies deleted?"
+      ],
+      [
+        "Restore steps",
+        "You need to know what a recovery changes.",
+        "Who runs the restore, and which sites or data does it affect?"
+      ],
+      [
+        "Charges and access",
+        "Storing and downloading data may have separate costs.",
+        "What fees, access controls and export options apply?"
+      ]
+    ],
+    "checklist": [
+      "List the files, data and settings you need to recover.",
+      "Check backup times, saved dates and excluded data.",
+      "Keep a suitable copy away from the live hosting account.",
+      "Test a full restore and save the steps."
+    ],
+    "education": {
+      "whatTitle": "What are backups and cloud storage?",
+      "whyTitle": "Why plan how to recover your data?",
+      "why": [
+        "A backup helps when you can get the right data back from it. Decide how much recent work you could afford to lose and how the website would be restored.",
+        "Cloud storage may hold backup copies or other files. You still need a process for saving the data, protecting access and checking that a restore works."
+      ],
+      "consideration": "A tool that copies every change may also copy a mistake or deletion. Check whether older versions are saved and how long they remain available.",
+      "useCases": [
+        {
+          "title": "Undo a failed website update",
+          "text": "An update breaks a site. Its owner needs a working copy from before the change, including the files and database the site uses.",
+          "check": "Saved dates, covered data and restore costs."
+        },
+        {
+          "title": "Keep a separate backup copy",
+          "text": "A team wants a copy outside the live hosting account. A backup tool may send it to cloud storage with separate access controls.",
+          "check": "Backup setup, safe access and test restores."
+        },
+        {
+          "title": "Store uploads or older records",
+          "text": "An app needs space for uploaded files or an archive. Object storage may work if the app supports how that service saves and retrieves files.",
+          "check": "App support, download charges and moving the data elsewhere."
+        }
+      ]
+    }
+  },
+  "performance": {
+    "summary": "CDNs and other tools can change how your website saves, prepares and delivers pages to visitors.",
+    "description": "What does a CDN do? Learn how caching, image tools and compression can help a website, then compare setup, plan limits, tests and ongoing costs.",
+    "intro": [
+      "A content delivery network, or CDN, is a group of servers in different places. It can keep copies of suitable website files nearer to visitors. Caching means saving a copy so it can be reused instead of prepared again.",
+      "Other tools can shrink images or reduce the data sent when a page loads. They work alongside your hosting. Check which tools are included, who changes the settings and how new content replaces old copies."
+    ],
+    "variants": [
+      [
+        "CDN services",
+        "These can deliver suitable content through a network of locations. Check which files are covered, how you connect the site and which usage charges apply."
+      ],
+      [
+        "Caching and image tools",
+        "These may reuse saved pages or reduce file sizes. Check that they work with your site. Test logins, forms and checkout after changing the settings."
+      ],
+      [
+        "Tools included with hosting",
+        "A plan may already include a CDN or other tools. Check the exact tier and what needs to be switched on before paying for another service."
+      ]
+    ],
+    "criteria": [
+      [
+        "Supported content",
+        "Different tools work on different files or pages.",
+        "Which parts of my website does this tool handle?"
+      ],
+      [
+        "Settings and fresh content",
+        "Old saved copies may need clearing after a change.",
+        "Who sets up the tool and refreshes its copies?"
+      ],
+      [
+        "Ongoing charges",
+        "Usage or software licences can add to the bill.",
+        "What limits, transfer charges and renewal costs apply?"
+      ],
+      [
+        "Testing results",
+        "A tool’s name does not show its effect on your site.",
+        "Can I test the same pages before and after setup?"
+      ]
+    ],
+    "checklist": [
+      "Find the pages or files that need improvement.",
+      "Check that the tool supports your host and website software.",
+      "Compare included features, licences and usage costs.",
+      "Test the same pages, forms, logins and checkout after changes."
+    ],
+    "education": {
+      "whatTitle": "What are CDNs and website speed tools?",
+      "whyTitle": "When can a CDN or speed tool help?",
+      "why": [
+        "A CDN may deliver saved files from places closer to visitors. Other tools may make images smaller or reuse pages that would otherwise be prepared again.",
+        "Start with a problem you can measure, such as large images or slow pages in a particular region. Choose a tool that addresses it, then check the result."
+      ],
+      "consideration": "Private pages and changing information need careful settings. Test accounts, baskets and checkout, and make sure you can refresh content after editing it.",
+      "useCases": [
+        {
+          "title": "Reach readers in different regions",
+          "text": "A publisher has visitors far from its hosting location. A suitable CDN may deliver saved images and other public files from nearer locations.",
+          "check": "Network coverage, saved-content rules and usage charges."
+        },
+        {
+          "title": "Make large images smaller",
+          "text": "A photo-heavy website sends large files to visitors. An image tool may resize or compress those files while keeping useful picture quality.",
+          "check": "Image quality, supported formats and file limits."
+        },
+        {
+          "title": "Reuse public pages",
+          "text": "A website keeps preparing the same public pages for visitors. Suitable caching may reduce that repeated work while keeping updates and private content correct.",
+          "check": "Which pages are saved, refresh tools and before-and-after tests."
+        }
+      ]
+    }
+  }
+}

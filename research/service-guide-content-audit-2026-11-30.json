@@ -1,0 +1,676 @@
+{
+  "reviewed": "2026-11-30",
+  "scope": "23 provider-comparison guides, service directory, homepage summaries and company-page guide links",
+  "guideCount": 23,
+  "reviewPointCount": 69,
+  "uniquePriorityParagraphs": 69,
+  "uniqueNarrativeParagraphs": 207,
+  "notes": [
+    "Guides assess provider offers, support, costs and evidence. Definitions explain the terms used in the comparison.",
+    "Provider listings appear before the deeper comparison method and alternatives.",
+    "Provider prices, product membership, ratings and historical source dates are protected by the existing test suite.",
+    "Search titles and descriptions are editorial choices; rankings and traffic gains are not guaranteed."
+  ],
+  "pages": [
+    {
+      "path": "/hosting/vps",
+      "title": "VPS Hosting Guide: Plans, Costs & Provider Reviews",
+      "description": "Need more control over your website? Learn what VPS plans include, who manages the server and which costs to check, with links to provider reviews.",
+      "reviewPriorities": [
+        {
+          "title": "Who looks after the server?",
+          "text": "Find out who handles updates, faults and day-to-day maintenance. A managed plan is useful when its support covers the work you need help with."
+        },
+        {
+          "title": "The resources your website gets",
+          "text": "CPU, memory and storage affect what you can run. Look at the VPS itself when weighing up an offer; a company’s shared-hosting price covers a different service."
+        },
+        {
+          "title": "What you will actually pay",
+          "text": "Backups, a control panel and server management may add to the bill. Include those charges and the renewal price when deciding whether a plan fits your budget."
+        }
+      ],
+      "editorialWords": 475,
+      "averageWordsPerSentence": 11.3,
+      "relatedGuides": [
+        "/hosting/shared",
+        "/hosting/dedicated",
+        "/hosting/cloud",
+        "/hosting/windows",
+        "/hosting/applications",
+        "/hosting/storage"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/dedicated",
+      "title": "Dedicated Hosting Guide: Servers, Support & Costs",
+      "description": "Explore dedicated hosting, from hardware and server locations to maintenance, backups and full costs. Find relevant hosting provider reviews.",
+      "reviewPriorities": [
+        {
+          "title": "The machine behind the plan",
+          "text": "Look for the processor model, memory and drive setup. Those details tell you more than a tier name, and help you distinguish a physical server from a virtual one."
+        },
+        {
+          "title": "Location and network limits",
+          "text": "Check where your chosen server is available and how much data you can transfer. A provider’s full location list may include places where that particular machine is not offered."
+        },
+        {
+          "title": "Help when something fails",
+          "text": "Find out how faulty hardware is replaced and who handles software problems. Backups stored away from the server also matter when you need to recover."
+        }
+      ],
+      "editorialWords": 457,
+      "averageWordsPerSentence": 11.4,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/cloud",
+        "/hosting/storage",
+        "/hosting/security",
+        "/hosting/applications"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/cpanel",
+      "title": "cPanel Hosting Guide: Features, Plans & Provider Reviews",
+      "description": "Looking for cPanel hosting? Understand account limits, email, backups and licence costs, then explore the providers that offer it.",
+      "reviewPriorities": [
+        {
+          "title": "What comes with the account?",
+          "text": "Check the number of websites, storage, databases and mailboxes. A shared cPanel account, a reseller package and a server licence give you different kinds of access."
+        },
+        {
+          "title": "The tools you can actually use",
+          "text": "File management and database tools are useful day to day. For backups, look beyond the dashboard and check whether copies are made automatically and how you restore them."
+        },
+        {
+          "title": "Is the licence included?",
+          "text": "cPanel may come with the hosting plan or carry a separate charge. On a server or reseller package, the number of permitted accounts can affect the cost too."
+        }
+      ],
+      "editorialWords": 550,
+      "averageWordsPerSentence": 11,
+      "relatedGuides": [
+        "/hosting/shared",
+        "/hosting/wordpress",
+        "/hosting/reseller",
+        "/hosting/email",
+        "/hosting/storage"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/ecommerce",
+      "title": "eCommerce Hosting Guide: Store Features, Support & Costs",
+      "description": "Find hosting for your online store. Learn what to ask about platform support, checkout resources, order backups and costs before choosing a provider.",
+      "reviewPriorities": [
+        {
+          "title": "Will it support your store?",
+          "text": "Start with your shop platform, extensions and payment connections. Confirm that the plan supports the setup you already use or want to build."
+        },
+        {
+          "title": "Can you recover recent orders?",
+          "text": "Orders change throughout the day. Find out how often they are backed up, what else is saved and how a restore affects newer sales."
+        },
+        {
+          "title": "Room for checkout and growth",
+          "text": "Look at the resources behind the plan as well as its product limits. Include extensions, maintenance and later charges when working out what the store will cost."
+        }
+      ],
+      "editorialWords": 468,
+      "averageWordsPerSentence": 11.4,
+      "relatedGuides": [
+        "/hosting/wordpress",
+        "/hosting/magento",
+        "/hosting/storage",
+        "/hosting/security",
+        "/hosting/performance"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/shared",
+      "title": "Shared Hosting Guide: Plan Limits, Costs & Reviews",
+      "description": "Choosing shared hosting? Understand website limits, storage, email, backups and renewal prices, with links to hosting company reviews.",
+      "reviewPriorities": [
+        {
+          "title": "Enough room for all your sites",
+          "text": "Several websites may share one storage allowance and the same CPU and memory limits. Work out what the whole account needs, including files and email."
+        },
+        {
+          "title": "The price after the first offer",
+          "text": "Check how much you pay now, how long it covers and what renewal will cost. Email and domain offers may start charging before the hosting term ends."
+        },
+        {
+          "title": "Backups you can use",
+          "text": "Find out what is saved, how long copies are kept and how to restore them. It also helps to know which website problems the support team will investigate."
+        }
+      ],
+      "editorialWords": 466,
+      "averageWordsPerSentence": 11.9,
+      "relatedGuides": [
+        "/hosting/wordpress",
+        "/hosting/cpanel",
+        "/hosting/builders",
+        "/hosting/vps",
+        "/hosting/email"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/wordpress",
+      "title": "WordPress Hosting Guide: Features, Costs & Reviews",
+      "description": "Explore WordPress hosting plans, update support, staging and backups. Find out what managed hosting includes and read relevant provider reviews.",
+      "reviewPriorities": [
+        {
+          "title": "Who handles updates?",
+          "text": "Ask who updates WordPress, themes and plugins, and who helps if an update breaks the site. The word managed does not answer all of those questions."
+        },
+        {
+          "title": "A safe way to make changes",
+          "text": "Staging gives you a copy of the site for testing. Backups help you recover. Check that the plan includes the tools you need and makes restores straightforward."
+        },
+        {
+          "title": "Useful tools at a sensible cost",
+          "text": "Extra resources, paid plugins or mailboxes may make a higher tier worthwhile. Weigh those features against the full payment and renewal price."
+        }
+      ],
+      "editorialWords": 453,
+      "averageWordsPerSentence": 11.6,
+      "relatedGuides": [
+        "/hosting/shared",
+        "/hosting/cpanel",
+        "/hosting/ecommerce",
+        "/hosting/builders",
+        "/hosting/storage",
+        "/hosting/performance"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/cloud",
+      "title": "Cloud Hosting Guide: Scaling, Billing & Provider Reviews",
+      "description": "Understand cloud hosting before choosing a provider. Learn how plans differ in scaling, management, usage charges and recovery.",
+      "reviewPriorities": [
+        {
+          "title": "How extra capacity is added",
+          "text": "Some services let you upgrade a plan; others can add capacity automatically. Check what you need to do, how long it takes and whether the change interrupts your site."
+        },
+        {
+          "title": "What makes the bill change?",
+          "text": "Storage, traffic and other usage may affect the price. Look at what a normal month would cost and what happens during a busier one."
+        },
+        {
+          "title": "Who gets you back online?",
+          "text": "Read the backup, failure recovery and support details. A cloud server still needs a plan for lost data or an unavailable service."
+        }
+      ],
+      "editorialWords": 457,
+      "averageWordsPerSentence": 11.4,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/applications",
+        "/hosting/storage",
+        "/hosting/performance"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/reseller",
+      "title": "Reseller Hosting Guide: Client Accounts, Support & Costs",
+      "description": "Explore reseller hosting for client websites. Learn about separate accounts, branding, licences, backups and support before choosing a provider.",
+      "reviewPriorities": [
+        {
+          "title": "Separate accounts for clients",
+          "text": "Check whether clients get their own logins and resources. A dashboard for several websites may work differently from a package that lets you sell separate hosting accounts."
+        },
+        {
+          "title": "Your branding and tools",
+          "text": "Look at the branding options, panel licences and billing tools included. These can make a difference to what you need to buy elsewhere."
+        },
+        {
+          "title": "Help for you and your clients",
+          "text": "Find out who answers client questions and whether one site can be restored or moved on its own. Allow for the support work your team will take on."
+        }
+      ],
+      "editorialWords": 436,
+      "averageWordsPerSentence": 11.8,
+      "relatedGuides": [
+        "/hosting/cpanel",
+        "/hosting/wordpress",
+        "/hosting/vps",
+        "/hosting/professional",
+        "/hosting/storage"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/windows",
+      "title": "Windows Hosting Guide: Web Plans, VPS Access & Costs",
+      "description": "Find the right Windows hosting for your website or application. Understand software support, VPS access, licences, backups and provider support.",
+      "reviewPriorities": [
+        {
+          "title": "Support for your application",
+          "text": "Check the framework, database and versions your app requires. Ask about specific Windows components instead of relying on the operating-system name alone."
+        },
+        {
+          "title": "The access you need",
+          "text": "A web account may be enough to publish your site. Installing and managing programs can require VPS administrator access, subject to the provider’s terms."
+        },
+        {
+          "title": "Licences and ongoing care",
+          "text": "Include Windows and application licences in the quote. Find out who handles updates, backups and faults so you can budget for the whole service."
+        }
+      ],
+      "editorialWords": 463,
+      "averageWordsPerSentence": 11.9,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/applications",
+        "/hosting/forex-vps",
+        "/hosting/storage"
+      ],
+      "newReferenceCount": 3
+    },
+    {
+      "path": "/hosting/applications",
+      "title": "App Hosting Guide: Runtimes, Data, Support & Costs",
+      "description": "Choosing hosting for a web app or automation? Check runtime support, saved data, background jobs, deployment limits and costs in our provider guides.",
+      "reviewPriorities": [
+        {
+          "title": "Room for the work your app does",
+          "text": "Look at supported runtimes, builds, background workers and job limits. Check the features your app uses after it starts running."
+        },
+        {
+          "title": "A lasting home for your data",
+          "text": "Find out where databases, uploads and credentials are stored and how they survive a deployment. Ask how you would recover them if something failed."
+        },
+        {
+          "title": "The costs around the hosting",
+          "text": "Databases, APIs and other connected services can carry their own charges. Also check whether support covers the server, the app or both."
+        }
+      ],
+      "editorialWords": 433,
+      "averageWordsPerSentence": 11.1,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/cloud",
+        "/hosting/n8n-vps",
+        "/hosting/storage",
+        "/hosting/security"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/gaming",
+      "title": "Game Hosting Guide: Servers, Locations & Provider Reviews",
+      "description": "Find hosting for your multiplayer server. Check game support, resources, server locations, saved-world backups and the help each provider offers.",
+      "reviewPriorities": [
+        {
+          "title": "The game and setup you run",
+          "text": "Check the supported game edition, mods and server resources. A service for building games serves a different purpose from hosting a multiplayer world."
+        },
+        {
+          "title": "Where your players connect",
+          "text": "Look for a suitable server region and useful controls for settings, files and updates. Connection results are most helpful when they relate to your players’ location."
+        },
+        {
+          "title": "Keeping your world safe",
+          "text": "Find out what is backed up and how to restore it. Ask whether the support team helps with the game itself or only the server underneath it."
+        }
+      ],
+      "editorialWords": 429,
+      "averageWordsPerSentence": 11.3,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/dedicated",
+        "/hosting/storage",
+        "/hosting/security"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/email",
+      "title": "Business Email Guide: Mailboxes, Migration & Costs",
+      "description": "Find email hosting for your business. Learn what to check about mailboxes, storage, shared access, migration and prices after a trial ends.",
+      "reviewPriorities": [
+        {
+          "title": "Enough accounts and storage",
+          "text": "Count the people who need their own mailbox and any shared access. An alias adds another address, but does not create an independent inbox."
+        },
+        {
+          "title": "Help with moving your mail",
+          "text": "Ask whether migration includes old messages and domain settings. Account recovery and device support are useful details to check before the move."
+        },
+        {
+          "title": "The price once a trial ends",
+          "text": "Work out the regular charge for all required users. Marketing tools and email sent by applications may need separate subscriptions."
+        }
+      ],
+      "editorialWords": 426,
+      "averageWordsPerSentence": 11.2,
+      "relatedGuides": [
+        "/hosting/domains",
+        "/hosting/shared",
+        "/hosting/security",
+        "/hosting/professional"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/domains",
+      "title": "Domain Provider Guide: Renewals, Transfers & DNS",
+      "description": "Choosing where to register a domain? Understand renewal costs, DNS settings, account access and transfers alongside hosting provider reviews.",
+      "reviewPriorities": [
+        {
+          "title": "The cost of keeping your domain",
+          "text": "Look at registration and renewal for the same domain ending. Include extras and check whether a transfer changes the payment term."
+        },
+        {
+          "title": "Control of the account",
+          "text": "Make sure you understand who controls registration, renewal and recovery. You should know how to reach those settings even if someone else manages your website."
+        },
+        {
+          "title": "DNS settings and transfers",
+          "text": "Check which records you can edit and how to move the domain. Registration, DNS and website hosting can be handled by different services."
+        }
+      ],
+      "editorialWords": 440,
+      "averageWordsPerSentence": 10.7,
+      "relatedGuides": [
+        "/hosting/email",
+        "/hosting/shared",
+        "/hosting/builders",
+        "/hosting/security"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/builders",
+      "title": "Website Builder Guide: Features, Costs & Hosting Reviews",
+      "description": "Explore website builders sold by hosting companies. Check publishing features, shop tools, subscriptions and export options before choosing.",
+      "reviewPriorities": [
+        {
+          "title": "The features your site needs",
+          "text": "Check custom domains, forms, shops and integrations on the tier you would buy. Find out whether bookings or selling tools need another service."
+        },
+        {
+          "title": "The cost of publishing",
+          "text": "Include the subscription, domain, email and add-ons. For a shop, look for transaction charges as well as the monthly price."
+        },
+        {
+          "title": "Your options if you leave",
+          "text": "Read what you can export and what stays on the platform. Moving to a different builder may mean rebuilding parts of your website."
+        }
+      ],
+      "editorialWords": 443,
+      "averageWordsPerSentence": 11.7,
+      "relatedGuides": [
+        "/hosting/wordpress",
+        "/hosting/ecommerce",
+        "/hosting/domains",
+        "/hosting/professional"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/security",
+      "title": "Website Security Guide: Hosting Features & Extra Costs",
+      "description": "Understand security features in hosting plans. Learn what SSL, filters, scans and cleanup cover, who responds to problems and which services cost extra.",
+      "reviewPriorities": [
+        {
+          "title": "What is being protected?",
+          "text": "Read whether the tool protects connections, filters requests or checks files. Check the number of sites covered by the offer."
+        },
+        {
+          "title": "What happens after an alert?",
+          "text": "A scan can find a problem without fixing it. Ask who handles cleanup and restoration, how to request help and which work carries another fee."
+        },
+        {
+          "title": "The cost of ongoing protection",
+          "text": "Look at renewals, per-site charges and exclusions. Updates, account access and backups still need someone responsible for them."
+        }
+      ],
+      "editorialWords": 434,
+      "averageWordsPerSentence": 10.3,
+      "relatedGuides": [
+        "/hosting/storage",
+        "/hosting/professional",
+        "/hosting/wordpress",
+        "/hosting/ecommerce",
+        "/hosting/domains"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/professional",
+      "title": "Website Services Guide: Scope, Ownership & Fees",
+      "description": "Looking at design, migration or maintenance from a hosting company? Check the work included, account ownership, ongoing help and full fees.",
+      "reviewPriorities": [
+        {
+          "title": "A clear description of the work",
+          "text": "Check the pages, data, maintenance tasks or campaign work included. Find out whether the service makes changes for you or only supplies advice and reports."
+        },
+        {
+          "title": "What you own and can access",
+          "text": "Read the terms for domain access, files and content rights. Ask how the website and accounts are handed over if you change suppliers."
+        },
+        {
+          "title": "Fees beyond the first job",
+          "text": "Revisions, licences, advertising and ongoing care may carry separate charges. Judge the work promised rather than expecting a package name to guarantee sales or traffic."
+        }
+      ],
+      "editorialWords": 449,
+      "averageWordsPerSentence": 11.2,
+      "relatedGuides": [
+        "/hosting/builders",
+        "/hosting/wordpress",
+        "/hosting/domains",
+        "/hosting/security",
+        "/hosting/email"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/storage",
+      "title": "Website Backup Guide: Coverage, Restores & Costs",
+      "description": "Find out what hosting backups include. Check saved files and databases, retention, restore access and charges, with links to provider reviews.",
+      "reviewPriorities": [
+        {
+          "title": "The data in each copy",
+          "text": "Look for files, databases, images, email and settings. Check how often copies are made and how long older versions remain available."
+        },
+        {
+          "title": "The way a restore works",
+          "text": "Ask which dates you can choose and whether you restore the data yourself. An account-wide restore may also replace changes on your other sites."
+        },
+        {
+          "title": "Access and extra charges",
+          "text": "Read the costs for storage, downloads and restores. It helps to know whether you can retrieve a copy if your main hosting account has a problem."
+        }
+      ],
+      "editorialWords": 449,
+      "averageWordsPerSentence": 11.8,
+      "relatedGuides": [
+        "/hosting/applications",
+        "/hosting/ecommerce",
+        "/hosting/wordpress",
+        "/hosting/security",
+        "/hosting/cloud"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/performance",
+      "title": "CDN & Performance Guide: Features, Tests & Costs",
+      "description": "Understand CDN and speed tools in hosting plans. Check included features, cache controls, test conditions and extra charges before choosing.",
+      "reviewPriorities": [
+        {
+          "title": "What is included in your plan?",
+          "text": "Check CDN access, caching, image tools and compression on the tier you want. Some features may need a higher plan or another subscription."
+        },
+        {
+          "title": "Controls that suit your website",
+          "text": "Find out how to clear cached files and handle private pages. Accounts and checkout need care so personal content is not served from a public cache."
+        },
+        {
+          "title": "What the speed results show",
+          "text": "Look for the tested plan, page, region and cache settings. Add transfer and licence charges when deciding whether the tool is worth its cost."
+        }
+      ],
+      "editorialWords": 450,
+      "averageWordsPerSentence": 11.8,
+      "relatedGuides": [
+        "/hosting/wordpress",
+        "/hosting/cloud",
+        "/hosting/ecommerce",
+        "/hosting/security",
+        "/hosting/applications"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/forex-vps",
+      "title": "Forex VPS Guide: Setup, Connection, Support & Costs",
+      "description": "Read forex VPS offers with the details in mind: terminal support, broker connection tests, server resources, management and billing terms.",
+      "reviewPriorities": [
+        {
+          "title": "The terminal you want to use",
+          "text": "Check the operating system, licences and access your terminal needs. Platform-specific virtual hosting can work differently from a full Windows VPS."
+        },
+        {
+          "title": "A relevant connection test",
+          "text": "Look for measurements to your broker’s endpoint and resources for your workload. A general latency figure or terminal count may describe a different setup."
+        },
+        {
+          "title": "Help keeping the server running",
+          "text": "Read the update, monitoring and recovery details. Include management and licences in the full payment, and ask what ongoing support covers."
+        }
+      ],
+      "editorialWords": 479,
+      "averageWordsPerSentence": 12,
+      "relatedGuides": [
+        "/hosting/windows",
+        "/hosting/vps",
+        "/hosting/applications",
+        "/hosting/storage"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/seo-vps",
+      "title": "SEO VPS Guide: Resources, IP Details & Running Costs",
+      "description": "Understand SEO VPS offers before buying. Check server resources, included tools, IP allocation, licences and management costs behind the label.",
+      "reviewPriorities": [
+        {
+          "title": "Resources and tools you can use",
+          "text": "Look at CPU, memory, storage and the software licences included. A tool being ready to install does not mean its paid subscription comes with the server."
+        },
+        {
+          "title": "Clear details about IP addresses",
+          "text": "Ask for address counts, ranges and any dated reputation checks. A newly assigned address may have been used before, so read replacement terms too."
+        },
+        {
+          "title": "Value for the server itself",
+          "text": "Put a similar ordinary VPS alongside the offer. Include management and tools, while treating unsupported ranking promises cautiously."
+        }
+      ],
+      "editorialWords": 500,
+      "averageWordsPerSentence": 12.8,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/performance",
+        "/hosting/domains",
+        "/hosting/security",
+        "/hosting/professional"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/n8n-vps",
+      "title": "n8n VPS Guide: Hosting, Maintenance, Backups & Costs",
+      "description": "Choosing a VPS for n8n? Check who maintains it, how workflows and credentials are recovered, resource limits and the full cost of running it.",
+      "reviewPriorities": [
+        {
+          "title": "Who keeps n8n up to date?",
+          "text": "Ask who updates n8n, its database, containers and operating system. Server support may cover different work from fixing or developing a workflow."
+        },
+        {
+          "title": "Getting your workflows back",
+          "text": "Check how workflow data and credentials are saved and restored. A workflow export alone may leave you without parts needed to run it again."
+        },
+        {
+          "title": "The cost of running your jobs",
+          "text": "Include hosting, backups and any paid management or connected services. Unlimited executions can still be limited by the server and external services."
+        }
+      ],
+      "editorialWords": 499,
+      "averageWordsPerSentence": 12.2,
+      "relatedGuides": [
+        "/hosting/applications",
+        "/hosting/vps",
+        "/hosting/storage",
+        "/hosting/security"
+      ],
+      "newReferenceCount": 2
+    },
+    {
+      "path": "/hosting/dmca-ignored-vps",
+      "title": "DMCA-Ignored VPS Guide: Policies, Hosting Terms & Costs",
+      "description": "Understand DMCA-ignored VPS advertising. Read written policies, provider details, complaint procedures and ordinary server terms before choosing.",
+      "reviewPriorities": [
+        {
+          "title": "What the written policies say",
+          "text": "Read copyright, acceptable-use and suspension terms together. Ask for a product-specific explanation where an advertisement and the policy appear to disagree."
+        },
+        {
+          "title": "Who handles a complaint?",
+          "text": "Find the contracting company, server location and contact process. An offshore description alone does not explain how the provider reviews complaints."
+        },
+        {
+          "title": "The hosting you receive",
+          "text": "Check resources, access, billing and backups. Find out how to retrieve your data if the service becomes unavailable."
+        }
+      ],
+      "editorialWords": 468,
+      "averageWordsPerSentence": 12.6,
+      "relatedGuides": [
+        "/hosting/vps",
+        "/hosting/security",
+        "/hosting/storage"
+      ],
+      "newReferenceCount": 1
+    },
+    {
+      "path": "/hosting/magento",
+      "title": "Magento Hosting Guide: Compatibility, Support & Costs",
+      "description": "Find hosting for your Magento store. Check supported releases, server resources, search, maintenance, staging and recovery before choosing a plan.",
+      "reviewPriorities": [
+        {
+          "title": "Support for your store release",
+          "text": "Check the PHP, database and search versions your Magento release needs. Make sure the whole setup is supported, including required extensions."
+        },
+        {
+          "title": "Resources for the store’s work",
+          "text": "Look for CPU, memory, search capacity, scheduled tasks and staging. Those details help explain what the plan can support better than a website count alone."
+        },
+        {
+          "title": "Maintenance and a complete restore",
+          "text": "Ask who handles patches and extension problems. Backups need to cover the data, images and configuration required to recover the store."
+        }
+      ],
+      "editorialWords": 481,
+      "averageWordsPerSentence": 12.7,
+      "relatedGuides": [
+        "/hosting/ecommerce",
+        "/hosting/vps",
+        "/hosting/cloud",
+        "/hosting/storage",
+        "/hosting/security"
+      ],
+      "newReferenceCount": 1
+    }
+  ]
+}

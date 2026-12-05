@@ -1,0 +1,66 @@
+[
+  {
+    "name": "hosting-hero.webp",
+    "url": "https://www.bigcloudy.com/static/images/in/cpanel_hosting.webp",
+    "finalUrl": "https://www.bigcloudy.com/static/images/in/cpanel_hosting.webp",
+    "type": "image/webp",
+    "bytes": 98102,
+    "sha256": "b33142aa6763a1fa6e374cc0a6f07ecc0c18e70856d00908699f1a12cfe7f788"
+  },
+  {
+    "name": "cpanel-hosting.png",
+    "url": "https://www.bigcloudy.com/static/images/com/webhosting/cpanel-hosting.png",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/webhosting/cpanel-hosting.png",
+    "type": "image/png",
+    "bytes": 16146,
+    "sha256": "e1fb72193721b954ea66f8c09f3abcb037ed65f0a66fe2067aee0624c9148489"
+  },
+  {
+    "name": "feature-nvme.svg",
+    "url": "https://www.bigcloudy.com/static/images/section-card/cpanel/nvme-ssd-support.svg",
+    "finalUrl": "https://www.bigcloudy.com/static/images/section-card/cpanel/nvme-ssd-support.svg",
+    "type": "image/svg+xml",
+    "bytes": 4845,
+    "sha256": "403bb639d6181ca5d5b137e1de1b63fae275339832c613dbadeeefca9bb03536"
+  },
+  {
+    "name": "feature-cdn.svg",
+    "url": "https://www.bigcloudy.com/static/images/section-card/cpanel/built-in-cloudflare-cdn.svg",
+    "finalUrl": "https://www.bigcloudy.com/static/images/section-card/cpanel/built-in-cloudflare-cdn.svg",
+    "type": "image/svg+xml",
+    "bytes": 5049,
+    "sha256": "d4abcb16942406092388c35db752fdc639c80988ae5a9a8aed75b7646b2c152a"
+  },
+  {
+    "name": "feature-builder.png",
+    "url": "https://www.bigcloudy.com/static/images/com/webhosting/ai-website-builder.png",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/webhosting/ai-website-builder.png",
+    "type": "image/png",
+    "bytes": 33221,
+    "sha256": "7edd9cd62fa0ab2715c070672f1c6013a11e6ffbe1f6d82252c5373914cc1dfb"
+  },
+  {
+    "name": "feature-email.svg",
+    "url": "https://www.bigcloudy.com/static/images/section-card/cpanel/unlimited-domain-hosting.svg",
+    "finalUrl": "https://www.bigcloudy.com/static/images/section-card/cpanel/unlimited-domain-hosting.svg",
+    "type": "image/svg+xml",
+    "bytes": 2521,
+    "sha256": "a8d7134e94c9931e61b6fd3bcb8daacbe9891da6758998050cab91a495a5227b"
+  },
+  {
+    "name": "feature-backups.png",
+    "url": "https://www.bigcloudy.com/static/images/com/webhosting/backup-and-restore.png",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/webhosting/backup-and-restore.png",
+    "type": "image/png",
+    "bytes": 18088,
+    "sha256": "d20a6c8ca33eeb055b5de2e0c4cb9dbaf563e95d5a005a8df723206d480209c1"
+  },
+  {
+    "name": "feature-migration.webp",
+    "url": "https://www.bigcloudy.com/static/images/com/migration.webp",
+    "finalUrl": "https://www.bigcloudy.com/static/images/com/migration.webp",
+    "type": "image/webp",
+    "bytes": 16350,
+    "sha256": "447958c024de2b6d40b2aef0523cc4ccebade419bf494d9528892638efb9e0d4"
+  }
+]

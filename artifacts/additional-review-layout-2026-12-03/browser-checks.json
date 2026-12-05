@@ -1,0 +1,442 @@
+[
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/siteground",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/inmotion-hosting",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/hostgator",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/wp-engine",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/greengeeks",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/kinsta",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/scalahosting",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/liquid-web",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/cloudways",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/hostwinds",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "636.547px 578.703px",
+    "overflow": false,
+    "pricingColumns": "566.016px 679.234px",
+    "pricingInsidePage": true,
+    "route": "/ionos",
+    "sectionCount": 9,
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/siteground",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/inmotion-hosting",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/hostgator",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/wp-engine",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/greengeeks",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/kinsta",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/scalahosting",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/liquid-web",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/cloudways",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/hostwinds",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "673.156px",
+    "overflow": false,
+    "pricingColumns": "673.156px",
+    "pricingInsidePage": true,
+    "route": "/ionos",
+    "sectionCount": 9,
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/siteground",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/inmotion-hosting",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/hostgator",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/wp-engine",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/greengeeks",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/kinsta",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/scalahosting",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/liquid-web",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/cloudways",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/hostwinds",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "328.219px",
+    "overflow": false,
+    "pricingColumns": "328.219px",
+    "pricingInsidePage": true,
+    "route": "/ionos",
+    "sectionCount": 9,
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/siteground",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/inmotion-hosting",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/hostgator",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/wp-engine",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/greengeeks",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/kinsta",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/scalahosting",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/liquid-web",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/cloudways",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/hostwinds",
+    "sectionCount": 9,
+    "width": 320
+  },
+  {
+    "brokenImages": 0,
+    "heroColumns": "266.625px",
+    "overflow": false,
+    "pricingColumns": "266.625px",
+    "pricingInsidePage": true,
+    "route": "/ionos",
+    "sectionCount": 9,
+    "width": 320
+  }
+]

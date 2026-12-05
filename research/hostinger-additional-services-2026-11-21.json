@@ -1,0 +1,107 @@
+{
+  "checked": "2026-11-21",
+  "company": "hostinger",
+  "scope": "Verified additions missing from the stored Hostinger service catalogue. Official global .com product and documentation sources only. These are catalogue entries, not claims that all products require separate subscriptions.",
+  "additions": [
+    {
+      "key": "ai-managed-vps",
+      "name": "AI-managed VPS",
+      "text": "VPS management with Hostinger Agent and an AI web terminal for setup, configuration and troubleshooting. This is assistance included with VPS plans, rather than a separate physical-server service.",
+      "url": "https://www.hostinger.com/ai-managed-vps",
+      "categories": [
+        "vps"
+      ],
+      "group": "servers",
+      "verification": "listed",
+      "source": "https://www.hostinger.com/ai-managed-vps",
+      "sourceType": "Official .com product page"
+    },
+    {
+      "key": "gpu-hosting",
+      "name": "GPU hosting",
+      "text": "On-demand cloud GPU rental for AI, rendering and other compute workloads. GPU access is a separate resource product; confirm the chosen hardware and usage terms.",
+      "url": "https://www.hostinger.com/gpu-hosting",
+      "categories": [
+        "cloud",
+        "applications"
+      ],
+      "group": "servers",
+      "verification": "listed",
+      "source": "https://www.hostinger.com/gpu-hosting",
+      "sourceType": "Official .com product page"
+    },
+    {
+      "key": "managed-node-js-hosting",
+      "name": "Managed Node.js hosting",
+      "text": "A managed environment for deploying Node.js applications, with connected database and deployment tools. It is distinct from configuring a Node.js application on a self-managed VPS.",
+      "url": "https://www.hostinger.com/nodejs-hosting",
+      "categories": [
+        "applications"
+      ],
+      "group": "apps",
+      "verification": "listed",
+      "source": "https://www.hostinger.com/nodejs-hosting",
+      "sourceType": "Official .com product page"
+    },
+    {
+      "key": "hostinger-cli",
+      "name": "Hostinger CLI",
+      "text": "An official command-line client for managing supported Hostinger API resources from a terminal, scripts or coding agents.",
+      "url": "https://docs.hostinger.com/api-reference/cli",
+      "categories": [
+        "applications"
+      ],
+      "group": "apps",
+      "verification": "listed",
+      "source": "https://docs.hostinger.com/api-reference/cli",
+      "sourceType": "Official .com technical documentation"
+    },
+    {
+      "key": "hostinger-preview",
+      "name": "Hostinger Preview",
+      "text": "A CLI-based tool for sharing a temporary preview of an application running locally. Preview links are separate from a deployed hosting subscription and have fair-use limits.",
+      "url": "https://www.hostinger.com/preview",
+      "categories": [
+        "applications"
+      ],
+      "group": "apps",
+      "verification": "listed",
+      "source": "https://www.hostinger.com/preview",
+      "sourceType": "Official .com product page"
+    },
+    {
+      "key": "hostinger-sdk",
+      "name": "Hostinger SDKs",
+      "text": "Official PHP, Python and TypeScript client libraries for the Hostinger API. Email uses a separate API and separate client packages.",
+      "url": "https://docs.hostinger.com/api-reference/sdks",
+      "categories": [
+        "applications"
+      ],
+      "group": "apps",
+      "verification": "listed",
+      "source": "https://docs.hostinger.com/api-reference/sdks",
+      "sourceType": "Official .com technical documentation"
+    },
+    {
+      "key": "ai-router",
+      "name": "Hostinger AI Router",
+      "text": "An API gateway for connecting applications and agents to supported AI models through one integration, with credit-based usage billing and model fallback options.",
+      "url": "https://www.hostinger.com/ai-router",
+      "categories": [
+        "applications"
+      ],
+      "group": "apps",
+      "verification": "listed",
+      "source": "https://www.hostinger.com/ai-router",
+      "sourceType": "Official .com product page"
+    }
+  ],
+  "notes": [
+    "GPU hosting belongs in cloud/application categories; the word dedicated in a GPU option does not prove a physical dedicated server offer.",
+    "AI-managed VPS page says the agent and web terminal are included with VPS plans; do not imply a separate surcharge.",
+    "The current global Node.js page describes fully managed application hosting, so tag applications rather than automatically adding VPS.",
+    "Hostinger CLI is separate from the existing Mail API and CLI entry; the SDK overview says email has its own API/packages.",
+    "The earlier attempted /hosting/nodejs-hosting URL was inaccessible and is excluded. The verified global product URL is /nodejs-hosting.",
+    "Hostinger Restore remains excluded because it is an environmental initiative."
+  ]
+}

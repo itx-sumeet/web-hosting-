@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "route": "/bigcloudy",
+  "status": "implemented locally; not deployed",
+  "purpose": "Shorten the default review while keeping checked facts and supporting detail available.",
+  "mainReadingPath": ["Introduction and official hero screenshot", "Verdict with strengths and cautions", "Four shared-hosting plan cards", "Features and support", "Customer feedback", "FAQs"],
+  "expandableContent": ["Official plan screenshot", "Detailed four-plan comparison", "Beginner glossary", "Official feature screenshot", "Full feature and support notes", "Company background and related guides", "Six specialist hosting products with separate price and requirements disclosures", "Additional product offers", "Full service catalogue", "Sources and research method"],
+  "preserved": {
+    "visibleSharedPlanCards": 4,
+    "specialistProducts": 6,
+    "catalogueServices": 31,
+    "protectedPricesFeaturesRatingsAndResearchDates": "unchanged; verified by npm test",
+    "otherPages": "The other 38 pages match their pre-change HTML after normalizing generated asset cache versions.",
+    "legacySectionLinks": "Preserved; links reveal enclosing native details before scrolling."
+  },
+  "defaultPageHeightMeasurements": [
+    {"viewportWidth": 1280, "beforePixels": 19510, "afterPixels": 6106, "reductionPercent": 68.7},
+    {"viewportWidth": 390, "beforePixels": 36958, "afterPixels": 11040, "reductionPercent": 70.1},
+    {"viewportWidth": 320, "beforePixels": 41797, "afterPixels": 12315, "reductionPercent": 70.5},
+    {"viewportWidth": 768, "afterPixels": 7796}
+  ],
+  "verification": {
+    "command": "npm test",
+    "result": "passed",
+    "publicRoutes": 39,
+    "internalLinks": 2188,
+    "faqAnswers": 136,
+    "serviceListings": 246,
+    "browserChecks": ["Desktop and mobile layouts at widths 1280, 768, 390 and 320", "No horizontal document overflow", "Native screenshot disclosures", "Exclusive More details disclosures", "Specialist product price disclosures", "Nested service groups", "Detailed plan table scrolls within its frame on phones", "Legacy section links reveal hidden sections", "Keyboard Enter controls disclosures and FAQs"],
+    "limitation": "Measured locally with optional sections closed. Expanding supporting content increases page height; no live deployment was performed."
+  },
+  "artifacts": {
+    "directory": "artifacts/bigcloudy-compact-review-2026-12-01/",
+    "before": "before-browser.json",
+    "after": "after-browser.json",
+    "interactions": "browser-interactions.json",
+    "desktopPreview": "compact-desktop.jpg",
+    "mobilePreview": "compact-mobile.jpg"
+  }
+}

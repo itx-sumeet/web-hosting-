@@ -1,0 +1,1305 @@
+{
+  "bigcloudy": {
+    "editorial": {
+      "focus": "People running one website or a group of small sites can compare BigCloudy’s shared plans. Check the space, email accounts and backup coverage you need.",
+      "take": "BigCloudy’s shared plans give you more website space and email accounts as you move up the range. Essential is for one website and one mailbox. Business allows 20 websites and 50 mailboxes. Check backups carefully: its homepage and terms describe different coverage for photos, files and email.",
+      "strengths": [
+        "Four shared plans with clear storage limits.",
+        "Business and higher plans allow more websites and mailboxes.",
+        "The company lists help with moving and building websites."
+      ],
+      "considerations": [
+        "The homepage and terms give different backup details.",
+        "The prices shown require 36 months paid upfront.",
+        "Ask what the full payment will be when the first period ends."
+      ],
+      "analysis": [
+        "Start by counting your websites and email accounts. Essential gives you 20 GB of NVMe storage, a type of space for your files and data. Business adds more websites and mailboxes. Even on a higher plan, all your sites use the same account’s limits.",
+        "Ask what you could get back if your website stopped working. The terms leave photos, other media and email out of the free backup service. Keep your own copies. Also check the next full payment before paying for three years."
+      ]
+    },
+    "aboutParagraphs": [
+      "BigCloudy sells hosting for websites, online stores and web applications. It also lists domain names, SSL certificates, WordPress plans, reseller accounts and virtual servers. Developers can find separate plans for software such as Magento, Node.js and Laravel.",
+      "Its shared plans run from Essential to Premium Cloud. Higher plans allow more websites, storage and email accounts. WordPress, WooCommerce, reseller and VPS plans are separate offers. Choose the type of service you need first, then check its price and features."
+    ],
+    "operations": [
+      {
+        "title": "Find out which jobs support covers",
+        "text": "BigCloudy lists 24/7 help by chat and email. It also offers to move websites for free. Before you move, agree which websites, files and email the team will transfer.",
+        "check": "Ask who fixes website errors and who keeps the server software up to date."
+      },
+      {
+        "title": "Get a clear answer about backups",
+        "text": "The homepage says JetBackup can handle files, databases and email. The terms leave photos, other media and email out of free backups. They also give different schedules for website and database copies.",
+        "check": "Ask what is saved, how long copies last and how to get your data back."
+      }
+    ],
+    "catalogue": {
+      "summary": "Website and WordPress hosting, online-store plans, reseller accounts and server options. The shared plans list NVMe storage, LiteSpeed and help with moving a website.",
+      "overview": "BigCloudy has plans for personal websites, shops, agencies and web apps. Its shared plans run from Essential to Premium Cloud. Separate WordPress, reseller and VPS plans have their own features and prices.",
+      "fit": "A one-site owner can start by comparing Essential. People with more websites or mailboxes can check the higher shared plans. Agencies and app owners should compare the separate reseller or server offers.",
+      "consideration": "Ask BigCloudy to explain its backup coverage in writing. The homepage and terms give different details. Keep your own copies of important files, photos and email.",
+      "features": [
+        {
+          "title": "Performance infrastructure",
+          "scope": "Shared hosting plans",
+          "text": "The shared plans list NVMe storage for website files and LiteSpeed web-server software. The storage limits change by plan."
+        },
+        {
+          "title": "CDN and HTTPS",
+          "scope": "Shared hosting",
+          "text": "The page lists Cloudflare and managed SSL certificates. A CDN can deliver website files from more locations. SSL protects the browser connection."
+        },
+        {
+          "title": "Website creation",
+          "scope": "Shared plan cards",
+          "text": "The shared plan cards list an AI website builder to help create pages."
+        },
+        {
+          "title": "Email and site capacity",
+          "scope": "Depends on the plan",
+          "text": "Essential allows one website and one mailbox. Higher plans allow more websites and email accounts."
+        },
+        {
+          "title": "Backup coverage",
+          "scope": "Shared, cloud and reseller policy",
+          "text": "The homepage describes JetBackup for files, databases and email. The terms leave media and email out. Ask which coverage your account includes.",
+          "source": "https://www.bigcloudy.com/terms-of-service"
+        },
+        {
+          "title": "Migration and assistance",
+          "scope": "Website-hosting services",
+          "text": "The company advertises free help moving websites and 24/7 support. Agree which websites and data it will move."
+        },
+        {
+          "title": "Developer access",
+          "scope": "Global website-hosting page",
+          "text": "Terminal and WP-CLI tools are listed for managing websites with commands. Ask whether your account includes that access.",
+          "source": "https://www.bigcloudy.com/"
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "This WordPress offer has its own order and plan limits.",
+        "features": [
+          "1 website; 20 GB NVMe",
+          "1 mailbox; LiteSpeed and Cloudflare listed"
+        ]
+      },
+      {
+        "name": "WooCommerce hosting",
+        "purpose": "For an online shop that needs product pages, selling tools and checkout.",
+        "note": "Check the storage type and limits when ordering. WooCommerce Essential has different space from the shared Essential plan.",
+        "features": [
+          "10 websites; 150 GB disk storage",
+          "20 mailboxes; managed WooCommerce"
+        ]
+      },
+      {
+        "name": "Reseller hosting",
+        "purpose": "For agencies and designers who manage hosting for their clients.",
+        "note": "The product page lists daily JetBackup, but the general terms give different backup details. Ask which rules apply to your account.",
+        "features": [
+          "10 cPanel accounts; 15 GB NVMe",
+          "WHM access; private nameservers"
+        ]
+      },
+      {
+        "name": "Linux VPS",
+        "purpose": "For a website or app that needs its own virtual server and control over the software.",
+        "note": "The terms recommend paid backups for VPS. Ask which backup service, if any, comes with your server.",
+        "features": [
+          "1 vCPU; 2 GB RAM",
+          "50 GB NVMe; root access listed"
+        ]
+      },
+      {
+        "name": "Windows VPS",
+        "purpose": "For apps whose software needs Windows Server.",
+        "note": "Ask whether the Windows licence is included and who will look after the server.",
+        "features": [
+          "3 CPU cores; 8 GB RAM",
+          "75 GB NVMe; RDP and administrator access"
+        ]
+      }
+    ]
+  },
+  "bigrock": {
+    "editorial": {
+      "focus": "People looking for domains, Linux or Windows hosting can explore BigRock’s listed services. Get the current global plan details and full price in writing first.",
+      "take": "BigRock lists domain names, Linux and Windows hosting, reseller accounts and other services. We could not confirm the current global prices or plan limits. First choose the kind of hosting your website needs. Then ask BigRock for a written price and a clear list of what comes with it.",
+      "strengths": [
+        "Global company pages list domains, hosting and email.",
+        "The linked review explains Linux and Windows hosting options.",
+        "The review also describes how the chosen payment period affects the order."
+      ],
+      "considerations": [
+        "Current global prices and plan limits are not confirmed.",
+        "Ask which server software and control panel you will get.",
+        "Check the included email, backups and next payment."
+      ],
+      "analysis": [
+        "Start with the software your website uses. Some apps need Windows; others work on Linux. The linked HostAdvice review describes cPanel for Linux and Plesk for Windows. These are control panels for managing hosting. Ask which panel your current global plan includes.",
+        "Get the plan name, server location, payment period and limits in writing. Ask how much you must pay now and when the plan renews. Include any extras. You can then compare that quote with another company’s plan more fairly."
+      ]
+    },
+    "aboutParagraphs": [
+      "BigRock’s global company pages describe domain names and website services for people and small businesses. Its .com menu lists Linux and Windows shared hosting, reseller accounts and business email.",
+      "Some .com information pages were available, but its About link opened a regional store during our check. We use the global pages to explain the company. Current global plan prices and included features still need a written quote."
+    ],
+    "operations": [
+      {
+        "title": "Ask what help comes with the plan",
+        "text": "The available global pages describe different hosting services. They do not confirm the support included with a current global order.",
+        "check": "Ask how to reach support, when it is available and which website or server jobs it handles."
+      },
+      {
+        "title": "Ask how your data would be restored",
+        "text": "We could not confirm a current global backup schedule. A backup offer from a regional plan may have different rules.",
+        "check": "Get the covered files, backup schedule, time kept and any restore charges in writing."
+      }
+    ],
+    "catalogue": {
+      "summary": "Domain names, website hosting, reseller accounts and email. Sources also describe WordPress and server products. Current global prices need a written quote.",
+      "overview": "BigRock’s global pages and the linked HostAdvice review describe its services. We could not confirm the current global plan table. Website limits, storage, prices and backup details remain open.",
+      "fit": "Compare BigRock if its listed services match the software you want to run. Before buying, ask for the full global price and the features of the exact plan.",
+      "consideration": "Ask for the plan name, payment period, storage, included services and renewal payment in writing. Current global prices and limits are not confirmed.",
+      "features": [
+        {
+          "title": "Linux management",
+          "scope": "HostAdvice review of a USA order",
+          "text": "The linked reviewer guide describes cPanel, a panel for managing hosting. Ask whether your current global order includes it.",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "title": "Windows applications",
+          "scope": "Services described by HostAdvice",
+          "text": "The reviewer guide describes Windows hosting with Plesk, another control panel. Check the software versions and licences you need.",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "title": "Reseller administration",
+          "scope": "Services described by HostAdvice",
+          "text": "The guide lists reseller hosting with WHM, a tool for managing client accounts. Ask about account limits and included support.",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "title": "WordPress and cloud",
+          "scope": "Separate hosting services",
+          "text": "The linked guide lists WordPress and cloud hosting. Ask for current global features and prices for the exact product.",
+          "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/"
+        },
+        {
+          "title": "Backups and security",
+          "scope": "Global quote required",
+          "text": "Ask what is backed up, how often, how long copies are kept and what a restore costs."
+        },
+        {
+          "title": "Email and domain offers",
+          "scope": "Global quote required",
+          "text": "Ask how many mailboxes you get, which domain offer applies and what you will pay after any free period."
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Linux shared hosting",
+        "purpose": "For blogs and business websites that fit the limits of a shared hosting account.",
+        "note": null,
+        "features": [
+          "Confirm website and storage limits",
+          "Confirm cPanel and backup entitlement"
+        ]
+      },
+      {
+        "name": "Windows shared hosting",
+        "purpose": "For apps whose software needs Windows Server.",
+        "note": null,
+        "features": [
+          "Confirm application versions",
+          "Confirm Plesk and licence terms"
+        ]
+      },
+      {
+        "name": "Reseller hosting",
+        "purpose": "For agencies and designers who manage hosting for their clients.",
+        "note": null,
+        "features": [
+          "Confirm client-account structure",
+          "Confirm panel and account limits"
+        ]
+      },
+      {
+        "name": "VPS hosting",
+        "purpose": "For a website or app that needs its own virtual server and control over the software.",
+        "note": null,
+        "features": [
+          "Confirm resources and management",
+          "Confirm current global availability"
+        ]
+      },
+      {
+        "name": "Business email",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": null,
+        "features": [
+          "Confirm mailbox capacity",
+          "Confirm account and renewal charges"
+        ]
+      },
+      {
+        "name": "Domain registration",
+        "purpose": "For registering a website address and linking it to your website or email.",
+        "note": null,
+        "features": [
+          "Confirm the domain extension",
+          "Confirm registration and renewal terms"
+        ]
+      }
+    ]
+  },
+  "bluehost": {
+    "editorial": {
+      "focus": "People building a WordPress site or online shop can compare Bluehost’s plans. Check the storage you need and whether the plan includes phone support.",
+      "take": "Bluehost’s Starter plan can suit smaller websites that fit within 10 GB of NVMe storage. It allows 10 websites and includes chat support. Business adds more space and phone support. eCommerce Essentials adds tools for stores, memberships and courses. Choose by the features you need and the full payment.",
+      "strengths": [
+        "WordPress update and website-building tools are listed.",
+        "Business and eCommerce Essentials include phone support.",
+        "The store plan lists tools for memberships, subscriptions and courses."
+      ],
+      "considerations": [
+        "Starter’s 10 websites share one 10 GB storage limit.",
+        "The standard web plans list weekly backups.",
+        "Email is a trial, so check the later cost."
+      ],
+      "analysis": [
+        "Count the space used by your files, photos and databases. Starter allows 10 websites, but they share 10 GB of storage. Each site does not get its own 10 GB. Business gives you more storage and allows more websites.",
+        "Next, think about the help you want. Phone support starts on Business in this range. If you sell online, compare the store tools with what your shop needs. Weekly backups may leave recent changes outside the saved copy, so ask how you would recover them."
+      ]
+    },
+    "aboutParagraphs": [
+      "Bluehost sells web hosting, WordPress hosting and online-store tools for small businesses. It also offers AI website tools, professional website services, cloud hosting, virtual and dedicated servers, domain names and business email.",
+      "The standard web plans below use different offers from Bluehost’s separate WordPress, WooCommerce and server plans. Start with the type of website you want to run. Then compare what the chosen plan includes, how much you pay and who handles the upkeep."
+    ],
+    "operations": [
+      {
+        "title": "Choose the help you need",
+        "text": "Starter includes 24/7 chat support and does not include phone support. Business and eCommerce Essentials add phone support. Check the exact plan before buying.",
+        "check": "Make sure your order includes the support method you want to use."
+      },
+      {
+        "title": "Check how weekly backups work",
+        "text": "The standard web plans list weekly backups. Some general WordPress descriptions give a different schedule. Ask which backup service comes with your chosen plan.",
+        "check": "Ask how long copies are kept, how to restore a site and what happens to recent changes."
+      }
+    ],
+    "catalogue": {
+      "summary": "Hosting for websites, WordPress and online stores, plus cloud and server plans. Storage, security tools and support vary by the plan you choose.",
+      "overview": "Bluehost offers web hosting, WordPress, WooCommerce, cloud, agency and server plans. The standard web range has Starter, Business and eCommerce Essentials. Each has its own limits and support options.",
+      "fit": "A small website can start by comparing Starter. Businesses may need more storage or phone support. Stores should check the selling tools. Cloud and server plans need a separate check of their resources and management.",
+      "consideration": "Compare the storage, website limits, support and security tools of the exact plan. Email is a trial. Some domain extras end after the first year.",
+      "features": [
+        {
+          "title": "WordPress management",
+          "scope": "Standard web plans",
+          "text": "The standard plans list managed WordPress updates, tools for creating pages and a tool for moving a website."
+        },
+        {
+          "title": "Storage and delivery",
+          "scope": "Standard web plans",
+          "text": "The plans use NVMe storage for website files. The amount grows by plan. A CDN for delivering content is also listed."
+        },
+        {
+          "title": "Support channels",
+          "scope": "Depends on the plan",
+          "text": "Starter lists chat support. Business and eCommerce Essentials also include phone support."
+        },
+        {
+          "title": "Security features",
+          "scope": "Depends on the plan",
+          "text": "SSL and malware checks are listed. Business and eCommerce Essentials add WAF and DDoS tools to help filter harmful traffic."
+        },
+        {
+          "title": "Developer tools",
+          "scope": "Check the plan you choose",
+          "text": "Caching, SSH/WP-CLI and staging are listed. These help reuse files, manage sites with commands and test changes. Check your plan’s tools."
+        },
+        {
+          "title": "Selling online",
+          "scope": "eCommerce Essentials",
+          "text": "The store plan lists WooCommerce setup and tools for subscriptions, memberships and paid courses."
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "WordPress hosting",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "This offer is paid for 36 months. Ask about the exact backup schedule, since general WordPress wording differs from the weekly plan card.",
+        "features": [
+          "10 websites; 10 GB NVMe",
+          "Managed WordPress updates; staging"
+        ]
+      },
+      {
+        "name": "WooCommerce hosting",
+        "purpose": "For an online shop that needs product pages, selling tools and checkout.",
+        "note": null,
+        "features": [
+          "Subscriptions and memberships",
+          "Courses and digital downloads"
+        ]
+      },
+      {
+        "name": "Self-managed VPS",
+        "purpose": "For people who want to set up and maintain their own virtual server.",
+        "note": "These server details are for NVMe 2. Choose the same setup when checking your full bill.",
+        "features": [
+          "1 vCPU; 2 GB DDR5 RAM",
+          "50 GB NVMe; root access"
+        ]
+      },
+      {
+        "name": "WordPress cloud hosting",
+        "purpose": "For WordPress sites that need the storage and tools in Bluehost’s cloud plans.",
+        "note": "Cloud 10 is one option. Cloud 25 and Cloud 50 have larger limits and different prices. Ask the company about a custom setup.",
+        "features": [
+          "Up to 10 websites; 125 GB NVMe",
+          "One-click staging; priority support"
+        ]
+      },
+      {
+        "name": "Dedicated servers",
+        "purpose": "For projects that need a whole physical server to themselves.",
+        "note": null,
+        "features": [
+          "8 CPU cores; 32 GB DDR5 RAM",
+          "1,000 GB NVMe; three dedicated IPs"
+        ]
+      },
+      {
+        "name": "Professional Email",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": "Ask for the mailbox plan, number of accounts and current cost. This email service is sold separately from hosting.",
+        "features": [
+          "Webmail and mobile apps",
+          "Calendar, contacts and filtering"
+        ]
+      }
+    ]
+  },
+  "dreamhost": {
+    "editorial": {
+      "focus": "People managing several smaller websites can compare DreamHost’s web plans. They list daily backups, but included email lasts only three months.",
+      "take": "DreamHost’s Launch, Growth and Scale plans give you more websites and storage as you move up the range. They list daily backups. Email is included for three months, then costs extra to keep using it. DreamPress is a separate WordPress service with its own plans and tools.",
+      "strengths": [
+        "The three web plans show clear website and storage limits.",
+        "Daily backups and SSL certificates are listed.",
+        "DreamPress and server plans provide other options."
+      ],
+      "considerations": [
+        "Included email lasts three months.",
+        "All websites share the space and limits of the chosen plan.",
+        "DreamPress tools do not all come with standard web hosting."
+      ],
+      "analysis": [
+        "Launch allows 25 websites and 25 GB of NVMe storage. Growth has 50 websites and 50 GB. Scale has 100 websites and 100 GB. Add up the space your sites need, including files and databases. Leave room for new photos and pages.",
+        "If you need team email, include its later cost in your budget. DreamHost’s policy says a paid email plan is added after the three-month included period. For more WordPress tools, compare DreamPress separately. Check its features and price rather than assuming they come with shared hosting."
+      ]
+    },
+    "aboutParagraphs": [
+      "DreamHost has provided hosting since 1997. It offers shared web hosting, DreamPress for WordPress, managed and self-managed virtual servers, and dedicated servers. It also sells domains, email and website services.",
+      "Launch, Growth and Scale are shared web plans. DreamPress and the server plans work differently. Choose around the website software you use, the jobs you can manage yourself and the length of time you want to pay for."
+    ],
+    "operations": [
+      {
+        "title": "Know which jobs support handles",
+        "text": "The web-hosting page lists 24/7 chat and email help. Help with hosting, domains and email is different from paying someone to build features or maintain your website.",
+        "check": "Ask which website problems the team will fix for the plan you choose."
+      },
+      {
+        "title": "Check backups and the later email bill",
+        "text": "Launch, Growth and Scale list daily backups. Included email lasts three months. The linked policy says a Professional Email plan is added to keep the service running afterwards.",
+        "check": "Ask how long backups last and how restores work. Include paid email in your later budget."
+      }
+    ],
+    "catalogue": {
+      "summary": "Shared website hosting, DreamPress WordPress plans, cloud and server options, plus domains, email and website services.",
+      "overview": "DreamHost offers web hosting, managed WordPress, managed and self-managed virtual servers, dedicated servers and other cloud services. Launch, Growth and Scale are its shared web plans.",
+      "fit": "People with several smaller sites can compare the shared web plans. WordPress owners who want more help can look at DreamPress. Apps needing server control should be compared with the separate server plans.",
+      "consideration": "The web plans include email for three months. Check its later cost. Ask how backups work and choose the exact plan and payment period before comparing prices.",
+      "features": [
+        {
+          "title": "Site capacity",
+          "scope": "Launch / Growth / Scale",
+          "text": "Launch, Growth and Scale allow more websites and storage as you move up the range."
+        },
+        {
+          "title": "Backups and HTTPS",
+          "scope": "Current web plans",
+          "text": "The web plans list daily backups and free SSL certificates, which protect the connection between a visitor and your site."
+        },
+        {
+          "title": "Website creation",
+          "scope": "Current web plans",
+          "text": "The web plans list Liftoff, an AI tool for building website pages."
+        },
+        {
+          "title": "Email service",
+          "scope": "First three months",
+          "text": "The plans allow different numbers of mailboxes. Included email lasts for the first three months.",
+          "source": "https://help.dreamhost.com/hc/en-us/articles/41728738370068-Web-Hosting-overview"
+        },
+        {
+          "title": "Managed WordPress tools",
+          "scope": "Separate DreamPress plans",
+          "text": "DreamPress lists Bunny CDN for delivering files and a test copy of your site, called staging. Check its own plans.",
+          "source": "https://www.dreamhost.com/hosting/"
+        },
+        {
+          "title": "Account management",
+          "scope": "DreamHost products",
+          "text": "DreamHost’s control panel lets you manage domain names, users and email through an online dashboard.",
+          "source": "https://www.dreamhost.com/hosting/"
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "DreamPress managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": null,
+        "features": [
+          "1 website; 15 GB NVMe",
+          "Staging; Bunny CDN; daily backups"
+        ]
+      },
+      {
+        "name": "Managed VPS",
+        "purpose": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+        "note": null,
+        "features": [
+          "2 cores; 2 GB RAM; 60 GB NVMe",
+          "Daily backups; email included"
+        ]
+      },
+      {
+        "name": "Self-managed VPS",
+        "purpose": "For people who want to set up and maintain their own virtual server.",
+        "note": null,
+        "features": [
+          "2 vCPU; 4 GB RAM; 75 GB NVMe",
+          "Root access; Linux; Docker and KVM"
+        ]
+      },
+      {
+        "name": "Managed dedicated server",
+        "purpose": "For projects that need a whole physical server to themselves.",
+        "note": null,
+        "features": [
+          "6-core CPU; 16 GB RAM",
+          "Managed operating system; RAID1"
+        ]
+      },
+      {
+        "name": "Professional Email",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": "This mailbox price requires a two-year plan. Paying monthly or yearly gives you a different price.",
+        "features": [
+          "25 GB per mailbox",
+          "IMAP; webmail; spam filtering"
+        ]
+      },
+      {
+        "name": "Remixer website and app builder",
+        "purpose": "For creating website pages with visual editing tools or AI prompts.",
+        "note": "The yearly plan renews after one year. The trial lets you build and preview a website before paying to publish it.",
+        "features": [
+          "1,000 monthly AI credits",
+          "Hosting, CDN, SSL and chat/email support"
+        ]
+      }
+    ]
+  },
+  "godaddy": {
+    "editorial": {
+      "focus": "Business website owners who want cPanel can compare GoDaddy’s standard hosting. Check the website limits, backups and full three-year payment.",
+      "take": "GoDaddy’s Economy plan covers one website. Deluxe and Ultimate allow more sites and storage. All three list cPanel, a panel for managing hosting. Check how the SSL offer works and how you can restore a backup. The prices shown require a three-year first payment period.",
+      "strengths": [
+        "All three web plans show website and storage limits.",
+        "The hosting page describes daily account backups.",
+        "Separate plans are available for WordPress, email and virtual servers."
+      ],
+      "considerations": [
+        "The shown offers cover a 36-month first period.",
+        "A restore may affect the whole hosting account.",
+        "Check how long included email and certificates last."
+      ],
+      "analysis": [
+        "Economy allows one website and 25 GB of NVMe storage. Deluxe allows 10 websites and 50 GB. Ultimate allows 25 websites and 75 GB. Work out the total space your files, photos and databases need before choosing a plan.",
+        "Ask what happens when you restore a backup. The page describes returning the whole account to the previous day. Also check the included AutoSSL option before buying another certificate. GoDaddy’s managed WordPress plans have different tools and prices from standard web hosting."
+      ]
+    },
+    "aboutParagraphs": [
+      "GoDaddy sells domain names, website tools, business email, marketing services and hosting. Its hosting options include standard web hosting, managed WordPress and virtual servers. Each type gives you different tools and control.",
+      "A domain gives your site an address. Hosting holds its files, while a builder helps you create its pages. This review compares standard cPanel hosting first, then shows GoDaddy’s separate WordPress, VPS, app and email options."
+    ],
+    "operations": [
+      {
+        "title": "Ask who looks after each part",
+        "text": "The US web-hosting page lists 24/7 phone and chat help. Standard hosting, managed WordPress and self-managed VPS leave different jobs with you.",
+        "check": "Ask who updates the server, fixes your app and helps move the website."
+      },
+      {
+        "title": "Know what a full-account restore changes",
+        "text": "The standard hosting page describes restoring the account to the previous day. This can affect more than one file and may leave out newer changes or orders.",
+        "check": "Ask exactly what is restored. Keep your own copy of data you cannot afford to lose."
+      }
+    ],
+    "catalogue": {
+      "summary": "Domains, website and WordPress hosting, virtual servers, email and website-building tools. Each service has its own features and costs.",
+      "overview": "GoDaddy sells several website services. Economy, Deluxe and Ultimate are the standard web-hosting plans compared here. Managed WordPress, virtual servers and website-builder plans are separate offers.",
+      "fit": "Compare the standard plans for websites that fit their storage and software limits. WordPress users may want a managed plan. App owners needing more control should check the separate VPS options.",
+      "consideration": "Compare the full three-year payment with your budget. Ask what the email and SSL offers include, and how returning the hosting account to a backup date would affect your site.",
+      "features": [
+        {
+          "title": "Website and disk limits",
+          "scope": "Standard web range",
+          "text": "Each standard plan lists a website limit and an amount of NVMe storage for files and data."
+        },
+        {
+          "title": "Application hosting",
+          "scope": "Web-hosting plan cards",
+          "text": "The web plans list Node.js for running apps. Ask which versions and limits fit the app you want to run."
+        },
+        {
+          "title": "Backup recovery",
+          "scope": "Web-hosting range",
+          "text": "The page describes a daily backup that can return the whole hosting account to the previous day."
+        },
+        {
+          "title": "Certificates",
+          "scope": "Depends on the plan and certificate",
+          "text": "Economy lists one year of SSL. Higher plans list unlimited SSL. The page also describes included AutoSSL for browser connections."
+        },
+        {
+          "title": "WordPress management",
+          "scope": "Separate WordPress product",
+          "text": "WordPress Basic lists WordPress setup, core updates, a tool for moving a site and tools to improve the site."
+        },
+        {
+          "title": "Customer assistance",
+          "scope": "Company support offering",
+          "text": "The hosting page lists 24/7 phone and chat help. Contact options may differ by location."
+        },
+        {
+          "title": "Hosting dashboard",
+          "scope": "Standard US web-hosting cards",
+          "text": "The standard US plans list cPanel for managing hosting. The separate WordPress and builder services use their own tools.",
+          "source": "https://www.godaddy.com/hosting/web-hosting"
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "WordPress Basic is also listed at US$5.99/month for a three-year first period. Compare the full payments when choosing between the offers.",
+        "features": [
+          "Basic: 1 site, 10 GB NVMe",
+          "Core updates; daily backups"
+        ]
+      },
+      {
+        "name": "Self-managed VPS",
+        "purpose": "For people who want to set up and maintain their own virtual server.",
+        "note": "Windows Server is available on setups with 2 vCPU / 4 GB and above. Ask for the matching Windows price.",
+        "features": [
+          "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+          "Entry card is Linux-only"
+        ]
+      },
+      {
+        "name": "Microsoft 365 Email Essentials",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": null,
+        "features": [
+          "10 GB mailbox",
+          "Own-domain address"
+        ]
+      },
+      {
+        "name": "Node.js hosting",
+        "purpose": "For running Node.js web apps using GoDaddy’s supported setup and publishing tools.",
+        "note": null,
+        "features": [
+          "GitHub or ZIP deployment",
+          "CLI/API; SSL, CDN and firewall"
+        ]
+      },
+      {
+        "name": "Website builder / Airo",
+        "purpose": "For creating website pages with visual editing tools or AI prompts.",
+        "note": "Ask for the paid price, AI credits included and cost of publishing your website.",
+        "features": [
+          "Visual/AI creation",
+          "Code export; credit-based operation"
+        ]
+      }
+    ]
+  },
+  "hosting": {
+    "editorial": {
+      "focus": "People running a few websites with email can compare Hosting.com’s shared plans. These use the Hosting Panel; cPanel plans are sold separately.",
+      "take": "Hosting.com’s Starter, Pro and Max plans use the Hosting Panel to manage websites and email. Starter allows five websites. Pro adds tools to test changes and run Node.js apps. Max adds more space and priority support. The company also sells separate cPanel plans, with different limits.",
+      "strengths": [
+        "The plans show website, storage and mailbox limits.",
+        "Daily backups stored away from the live server are advertised.",
+        "Pro adds tools for testing changes and running apps."
+      ],
+      "considerations": [
+        "The shown offers use a one-year payment period.",
+        "These plans use the Hosting Panel, not cPanel.",
+        "Check the price and any extra items in the final order."
+      ],
+      "analysis": [
+        "Compare Starter’s 15 GB of storage and five mailboxes with what you need. Pro gives you 50 GB and 20 mailboxes. It also includes a test copy of your site, called staging, and links for previewing changes before visitors see them.",
+        "Check the control panel before moving your website. The Hosting Panel and cPanel plans have different limits. Make sure the plan name and payment period match all the way through the order. Also inspect any extra service added to the bill."
+      ]
+    },
+    "aboutParagraphs": [
+      "Hosting.com brings together A2 Hosting and World Host Group under one name. Its company history also describes Rocket.net and its managed WordPress services. Today it offers shared hosting, virtual servers, dedicated servers and hosting for apps.",
+      "Starter, Pro and Max use the Hosting Panel. cPanel hosting and managed WordPress are separate offers. Choose the panel and tools that suit your website. Check today’s plan details rather than relying on features from an older A2 Hosting plan."
+    ],
+    "operations": [
+      {
+        "title": "Know what you and support will manage",
+        "text": "Hosting.com advertises 24/7 help and a service to move websites. A self-managed server leaves more setup and upkeep with your team.",
+        "check": "Agree which websites, data and technical jobs the support team will handle."
+      },
+      {
+        "title": "Check how long backup copies last",
+        "text": "Shared hosting lists daily backups stored away from the live server and a 30-day recovery window. The separate managed WordPress service keeps copies for a different period.",
+        "check": "Ask which dates you can restore, how to do it and whether there is a charge."
+      }
+    ],
+    "catalogue": {
+      "summary": "Website hosting with email and backups, plus WordPress, reseller and server options. The Hosting Panel and cPanel plans are separate products.",
+      "overview": "Hosting.com sells shared hosting, managed WordPress, reseller accounts, virtual servers and dedicated servers. Starter, Pro and Max are the shared plans using the Hosting Panel.",
+      "fit": "Compare Starter for a few smaller websites. Pro adds tools for testing and running apps. Max offers more space and support options. For cPanel, WordPress or server control, compare the separate product.",
+      "consideration": "Make sure the plan uses the control panel you want. Check the full first payment and later cost. Review any Marketing Suite item added during checkout before you pay.",
+      "features": [
+        {
+          "title": "Hosting control panel",
+          "scope": "Starter, Pro and Max",
+          "text": "Starter, Pro and Max use the Hosting Panel. cPanel hosting is a separate product with different plan limits.",
+          "source": "https://hosting.com/package-comparison/"
+        },
+        {
+          "title": "Site migration",
+          "scope": "Shared plans",
+          "text": "Help with moving a website is listed. Ask which websites, files and email the team will transfer.",
+          "source": "https://hosting.com/package-comparison/"
+        },
+        {
+          "title": "Recovery and protection",
+          "scope": "Shared product page",
+          "text": "The shared page lists daily backups away from the live server and a 30-day recovery window, plus website security tools.",
+          "source": "https://hosting.com/hosting/"
+        },
+        {
+          "title": "Development tools",
+          "scope": "Pro and higher plans",
+          "text": "Pro adds a test copy of your site, preview links and Node.js support for apps.",
+          "source": "https://hosting.com/package-comparison/"
+        },
+        {
+          "title": "Premium inclusions",
+          "scope": "Max",
+          "text": "Max lists priority support, a premium SSL certificate and a written service-level agreement. Read the agreement’s terms.",
+          "source": "https://hosting.com/package-comparison/"
+        },
+        {
+          "title": "Website creation",
+          "scope": "Shared plans",
+          "text": "An AI builder for WordPress is listed from Starter upwards to help you create website pages.",
+          "source": "https://hosting.com/package-comparison/"
+        },
+        {
+          "title": "Developer integrations",
+          "scope": "Starter and higher; more tools on Pro",
+          "text": "Starter lists OpenAPI and an MCP Server for connecting other tools. Pro adds Node.js, preview links and a Claude Skills Pack.",
+          "source": "https://hosting.com/black-friday/"
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "cPanel shared hosting",
+        "purpose": "For managing website files, databases and email through the cPanel dashboard.",
+        "note": "The cPanel plans allow 1, 10 or 100 websites. Choose the panel and site limit that fit your needs.",
+        "features": [
+          "Starter: 1 site, 15 GB NVMe",
+          "Daily backups; 30-day restore"
+        ]
+      },
+      {
+        "name": "Managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "The WordPress page lists WP Rocket, Object Cache Pro and Cloudflare Enterprise. Ask which tools your plan includes.",
+        "features": [
+          "Entry: 1 install, 20 GB NVMe",
+          "Staging; daily backups kept for 14 days"
+        ]
+      },
+      {
+        "name": "Managed Linux VPS",
+        "purpose": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+        "note": null,
+        "features": [
+          "Entry: 2 cores, 4 GB RAM, 100 GB NVMe",
+          "Managed cPanel/WHM stack"
+        ]
+      },
+      {
+        "name": "Unmanaged Linux VPS",
+        "purpose": "For people who want to set up and maintain their own virtual server.",
+        "note": "Monthly, yearly and three-year options are listed. Ask which payment period gets this price.",
+        "features": [
+          "Root access",
+          "Ubuntu, Debian or AlmaLinux"
+        ]
+      },
+      {
+        "name": "Unmanaged dedicated servers",
+        "purpose": "For projects that need a whole physical server to themselves.",
+        "note": "Servers in the US are advertised. Ask about other locations and which technical jobs the provider handles.",
+        "features": [
+          "Physical AMD EPYC5 hardware",
+          "Root access; dedicated network port"
+        ]
+      },
+      {
+        "name": "Enhance reseller hosting",
+        "purpose": "For agencies and designers who manage hosting for their clients.",
+        "note": null,
+        "features": [
+          "White-label Enhance panel",
+          "WordPress staging and cloning"
+        ]
+      }
+    ]
+  },
+  "hostinger": {
+    "editorial": {
+      "focus": "People building their first website or using WordPress can compare Hostinger’s website plans. Check the storage, backup schedule and full four-year payment.",
+      "take": "Hostinger’s Premium plan allows three websites and includes weekly backups. Unlimited adds more storage, daily backups and a CDN to help deliver website files. Cloud Startup adds more space and lets you make backups when needed. The shown prices require 48 months paid upfront.",
+      "strengths": [
+        "Website-building, WordPress and app tools are available.",
+        "Unlimited and Cloud Startup list daily backups and a CDN.",
+        "The global plan cards show first payments and renewal details."
+      ],
+      "considerations": [
+        "The shown prices require 48 months paid upfront.",
+        "Premium lists 20 GB of SSD storage and weekly backups.",
+        "The relevant domain and email offers last one year."
+      ],
+      "analysis": [
+        "Premium allows three websites with 20 GB of SSD storage. That space holds your website files and data. Check whether the amount and weekly backups suit you. Unlimited adds NVMe storage and daily backups. Its unlimited website offer still has rules about use.",
+        "Cloud Startup lists 100 GB of NVMe storage with daily backups and copies you can make when needed. Work out whether you need those features. For each plan, check the full four-year payment. Add the later costs of email and the domain after the first-year offers end."
+      ]
+    },
+    "aboutParagraphs": [
+      "Hostinger started in Lithuania in 2004. It sells hosting, domain names and business email. Its tools also help people build websites, create apps, sell online and run tasks automatically.",
+      "The managed website plans and self-managed virtual servers need different levels of technical work. Start with what you want to build. Then check what the chosen plan includes and which jobs you or the provider must handle."
+    ],
+    "operations": [
+      {
+        "title": "Find out who handles the technical work",
+        "text": "A managed website plan and a self-managed VPS leave different jobs with you. Ask about help with setup, website errors, server updates and recovering data.",
+        "check": "Decide who will maintain the server and fix any custom code."
+      },
+      {
+        "title": "Choose the backup schedule you need",
+        "text": "Premium lists weekly backups. Unlimited lists daily backups. Cloud Startup also lets you make a backup when needed. Pick a schedule that fits how often your website changes.",
+        "check": "Ask how long copies are kept and try restoring a copy before moving your live site."
+      }
+    ],
+    "catalogue": {
+      "summary": "Website and WordPress plans, site-building tools, virtual servers and app services. Storage, backups and included tools change by plan.",
+      "overview": "Hostinger offers managed hosting for websites, builders, virtual servers and app tools. Premium, Unlimited and Cloud Startup are the global website offers compared here.",
+      "fit": "A first website owner can start by checking Premium. Sites that need daily backups or more storage can compare the higher plans. Custom apps may need the separate VPS or app-hosting services.",
+      "consideration": "Compare the full payment for 48 months. Check the later price of email and your domain. Unlimited websites still share the account’s space and other limits.",
+      "features": [
+        {
+          "title": "Website creation",
+          "scope": "Website-hosting plans",
+          "text": "WordPress and AI website-building tools are shown. Check which tools the plan you want includes."
+        },
+        {
+          "title": "Storage technology",
+          "scope": "Depends on the plan",
+          "text": "Premium lists SSD storage. Unlimited and Cloud Startup list NVMe. Both are types of storage for your website files."
+        },
+        {
+          "title": "Backups",
+          "scope": "Weekly or daily by tier",
+          "text": "Premium lists weekly backups. Unlimited lists daily backups. Cloud Startup also lets you make a copy when needed."
+        },
+        {
+          "title": "Content delivery",
+          "scope": "Unlimited / Cloud Startup",
+          "text": "Unlimited and Cloud Startup include a CDN, which can deliver files through a network of locations."
+        },
+        {
+          "title": "Domains and mailboxes",
+          "scope": "Relevant first-year offers",
+          "text": "The relevant offers include a domain and email for the first year. Ask what you will pay afterwards."
+        },
+        {
+          "title": "Server and application products",
+          "scope": "Separate services",
+          "text": "Separate VPS, app-hosting and automation tools are listed. Each has its own features, limits and management needs.",
+          "source": "https://www.hostinger.com/"
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "Premium is also offered in the web-hosting range. Higher plans have different space and WordPress tools.",
+        "features": [
+          "3 websites",
+          "20 GB SSD; weekly backups"
+        ]
+      },
+      {
+        "name": "VPS hosting",
+        "purpose": "For a website or app that needs its own virtual server and control over the software.",
+        "note": "This virtual server gives you root access, meaning full control, and weekly backups. You must plan for server and app updates.",
+        "features": [
+          "1 vCPU and 4 GB RAM",
+          "50 GB NVMe; 4 TB transfer"
+        ]
+      },
+      {
+        "name": "Managed cloud hosting",
+        "purpose": "For websites that need more resources while using a managed website-hosting service.",
+        "note": "Ask how you can upgrade and which limits apply to this managed website plan.",
+        "features": [
+          "4 CPU cores and 4 GB RAM",
+          "100 GB NVMe; dedicated IP"
+        ]
+      },
+      {
+        "name": "Business email",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": "This email service is sold on its own. Standard and Premium have different mailbox storage.",
+        "features": [
+          "1 mailbox",
+          "5 GB per mailbox"
+        ]
+      },
+      {
+        "name": "Website builder",
+        "purpose": "For creating website pages with visual editing tools or AI prompts.",
+        "note": "Premium combines builder and hosting tools. Check how many sites you can publish and what your domain and email cost later.",
+        "features": [
+          "Up to 3 websites",
+          "First-year custom-domain and email offers"
+        ]
+      }
+    ]
+  },
+  "milesweb": {
+    "editorial": {
+      "focus": "People exploring shared, WordPress or server hosting can review MilesWeb’s listed options. Ask for a current global quote and read the Trustpilot profile notice.",
+      "take": "MilesWeb’s company-written global profile lists shared, WordPress, cloud and server hosting. We could not confirm current global prices or plan limits. The checked Trustpilot profile also has no rating and shows a notice about a guideline breach. Read the notice and ask for a written global quote before buying.",
+      "strengths": [
+        "The company-written global profile lists several hosting services.",
+        "The company advertises help with moving and building websites.",
+        "Its profile lists phone, chat and email support."
+      ],
+      "considerations": [
+        "Current global prices and plan limits are not confirmed.",
+        "The checked global Trustpilot profile does not show a rating.",
+        "Ask what the chosen plan includes for backups, moving a site and support."
+      ],
+      "analysis": [
+        "Choose the type of hosting you need before asking for a price. A shared plan, managed WordPress service and virtual server involve different jobs. Get the global plan name, control panel, storage and server details in writing. Ask who handles updates and website errors.",
+        "The Trustpilot notice concerns the review profile. It does not measure hosting speed or uptime. We keep that status visible and do not replace it with a regional score. Use the current written quote to compare costs, backups and support with other companies."
+      ]
+    },
+    "aboutParagraphs": [
+      "In its company-written global Trustpilot profile, MilesWeb says it started in 2012. The profile lists web hosting, WordPress, cloud hosting, virtual and dedicated servers, domains and website-building services.",
+      "That profile explains what the company offers. It does not confirm what a current global plan includes. The official .com About page was unavailable during our check. Ask MilesWeb for the exact global plan, its limits and the full price in writing."
+    ],
+    "operations": [
+      {
+        "title": "Check the help included with your order",
+        "text": "MilesWeb’s company-written global profile lists 24/7 phone, chat and email help. Ask which technical jobs that help covers for the plan you want.",
+        "check": "Get the included support tasks in writing with the global plan quote."
+      },
+      {
+        "title": "Ask for the backup details in writing",
+        "text": "Current global plan limits and backup features are not confirmed. The company profile does not give enough detail to show what your order would include.",
+        "check": "Ask what is copied, how often, how long copies last and how much a restore costs."
+      }
+    ],
+    "catalogue": {
+      "summary": "The company profile lists shared and WordPress hosting, cloud services, virtual and dedicated servers, domains and website tools. Global plan details need confirmation.",
+      "overview": "MilesWeb’s company-written global profile describes several hosting services. We could not confirm the current global plan prices and limits. Regional figures are not used as global offers.",
+      "fit": "Use the listed services to decide what to ask MilesWeb about. Get a current global quote before comparing the storage, website limits, support and full cost with another company.",
+      "consideration": "Get current global prices and included features in writing. Ask which backups, email, tools and support come with the exact plan you want.",
+      "features": [
+        {
+          "title": "Hosting product choice",
+          "scope": "Company-written global profile",
+          "text": "The company-written global profile lists shared, WordPress, VPS, cloud and dedicated hosting. Ask for the details of a current global plan.",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "title": "Website tools",
+          "scope": "Company-written global profile",
+          "text": "The company profile lists website-building tools and domain services. Ask which are included with the hosting you want.",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "title": "Migration assistance",
+          "scope": "Service described by the company",
+          "text": "The global profile advertises free help moving websites. Ask which websites, mailboxes and other data it covers.",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "title": "Customer assistance",
+          "scope": "Service described by the company",
+          "text": "The company profile lists 24/7 phone, chat and email help. Ask which support tasks your chosen service includes.",
+          "source": "https://www.trustpilot.com/review/milesweb.com"
+        },
+        {
+          "title": "Email and SSL",
+          "scope": "Global quote required",
+          "text": "Ask about mailbox storage, SSL coverage, setup and the later costs of email and certificates."
+        },
+        {
+          "title": "Backups and application limits",
+          "scope": "Global quote required",
+          "text": "Ask what is backed up and for how long. Also get the storage, memory, software and other app limits in writing."
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Web hosting",
+        "purpose": "For blogs and business websites that fit the limits of a shared hosting account.",
+        "note": null,
+        "features": [
+          "Confirm website and storage limits",
+          "Confirm the global plan name"
+        ]
+      },
+      {
+        "name": "WordPress hosting",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": null,
+        "features": [
+          "Confirm update responsibilities",
+          "Confirm staging and recovery tools"
+        ]
+      },
+      {
+        "name": "VPS hosting",
+        "purpose": "For a website or app that needs its own virtual server and control over the software.",
+        "note": null,
+        "features": [
+          "Confirm OS, resources and licences",
+          "Confirm the management agreement"
+        ]
+      },
+      {
+        "name": "Cloud hosting",
+        "purpose": "For websites that need the resources and tools in this cloud plan.",
+        "note": null,
+        "features": [
+          "Confirm the cloud product type",
+          "Confirm scaling and billing terms"
+        ]
+      },
+      {
+        "name": "Dedicated servers",
+        "purpose": "For projects that need a whole physical server to themselves.",
+        "note": null,
+        "features": [
+          "Confirm physical server hardware",
+          "Confirm replacement and support terms"
+        ]
+      },
+      {
+        "name": "Website builder",
+        "purpose": "For creating website pages with visual editing tools or AI prompts.",
+        "note": null,
+        "features": [
+          "Confirm editing and export tools",
+          "Confirm publishing and domain costs"
+        ]
+      }
+    ]
+  },
+  "namecheap": {
+    "editorial": {
+      "focus": "People with a few smaller websites who want cPanel and email can compare Namecheap’s shared plans. Check the backup tools and actual yearly payment.",
+      "take": "Namecheap’s Stellar plans include cPanel, a panel for managing websites and email. Stellar allows three websites and has 30 mailboxes. Plus and Business list AutoBackup, while Stellar’s own backup copies are best effort. Check the actual first-year payment shown in the plan, along with the later cost.",
+      "strengths": [
+        "cPanel and website-building tools are listed.",
+        "Stellar has 30 mailboxes; higher plans list unlimited mailboxes.",
+        "Plus and Business include AutoBackup tools."
+      ],
+      "considerations": [
+        "Stellar’s internal backup copies are best effort.",
+        "The trial and payment period can change what you pay first.",
+        "Included SSL lasts one year, so check the later charge."
+      ],
+      "analysis": [
+        "Stellar allows three websites with 20 GB of SSD storage. Stellar Plus lists unmetered SSD storage, which still has rules about use. Stellar Business has 50 GB of storage. Its source pages describe that storage differently, so ask about the type if it matters to your app.",
+        "Choose Plus or Business if you need their AutoBackup tools. Keep your own copies too. Use the first-year total on the plan card when comparing payments: it differs from multiplying the monthly label. Also check the next payment and what SSL costs after its included year."
+      ]
+    },
+    "aboutParagraphs": [
+      "Namecheap began selling domain names in 2000. It later added hosting, security and managed WordPress. Today its services include Stellar shared hosting, EasyWP, reseller accounts, virtual and dedicated servers, and business email.",
+      "Stellar, EasyWP and the server products work differently. Choose the kind of service you need first. Then check the control panel, storage, backups and payment period for that exact plan."
+    ],
+    "operations": [
+      {
+        "title": "Check what the move and support cover",
+        "text": "The shared-hosting page lists 24/7 chat and help with moving websites. Shared hosting, EasyWP and self-managed servers give you different tools and leave different jobs with you.",
+        "check": "Ask whether a move includes all websites, email and databases."
+      },
+      {
+        "title": "Choose the right backup tools",
+        "text": "Stellar’s internal copies are best effort. Plus and Business list AutoBackup with daily, weekly and monthly recovery options. EasyWP has its own backup service.",
+        "check": "Ask which backup dates you can use and how to restore your site. Keep a separate copy too."
+      }
+    ],
+    "catalogue": {
+      "summary": "Domains, Stellar shared hosting, EasyWP WordPress plans, reseller accounts, servers and email. The higher Stellar plans add AutoBackup tools.",
+      "overview": "Namecheap sells domains and several kinds of hosting. Stellar, Stellar Plus and Stellar Business are its shared plans. EasyWP, reseller accounts and server products have their own tools and prices.",
+      "fit": "Stellar may suit a few smaller sites that fit its limits. Plus and Business offer different storage and backup tools. For managed WordPress, compare EasyWP. For client accounts or more server control, check the separate services.",
+      "consideration": "Read the full first-year payment on the plan card. Check the chosen trial, payment period and server location. Stellar’s internal backup copies are best effort; higher plans add AutoBackup.",
+      "features": [
+        {
+          "title": "Account management",
+          "scope": "Shared hosting plans",
+          "text": "Shared hosting uses cPanel, an online dashboard for managing your website and hosting account."
+        },
+        {
+          "title": "Website-building tools",
+          "scope": "Current shared plan cards",
+          "text": "The shared page lists AI for WordPress and the Sitejet AI builder to help create website pages."
+        },
+        {
+          "title": "Email hosting",
+          "scope": "Shared hosting plans",
+          "text": "Stellar lists 30 mailboxes. Plus and Business list unlimited mailboxes, with rules about use."
+        },
+        {
+          "title": "Backup tools",
+          "scope": "Plus and Business",
+          "text": "Plus and Business list AutoBackup tools. Stellar’s internal backup copies are best effort, so keep your own copies too."
+        },
+        {
+          "title": "SSL certificates",
+          "scope": "Included for one year",
+          "text": "The shared page lists 50 Standard SSL certificates for one year. They protect browser connections. Check their later cost."
+        },
+        {
+          "title": "Capacity choices",
+          "scope": "Depends on the plan",
+          "text": "Stellar lists 20 GB SSD, Plus unmetered SSD and Business 50 GB. Ask about Business’s storage type because its source descriptions differ."
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "A separate first-month-free offer renews monthly at US$9.88. That trial has different payment terms from this yearly offer.",
+        "features": [
+          "10 GB NVMe",
+          "Daily AutoBackup; CDN and SSL"
+        ]
+      },
+      {
+        "name": "VPS hosting",
+        "purpose": "For a website or app that needs its own virtual server and control over the software.",
+        "note": "A paid control panel or extra server management can add to the base price.",
+        "features": [
+          "1 CPU core and 1 GB RAM",
+          "20 GB SSD; 1000 GB bandwidth"
+        ]
+      },
+      {
+        "name": "Dedicated servers",
+        "purpose": "For projects that need a whole physical server to themselves.",
+        "note": "This discounted server depends on stock. Check that it is available and ask for the full yearly payment.",
+        "features": [
+          "6 cores; 32 GB DDR4 RAM",
+          "2 × 480 GB SSD"
+        ]
+      },
+      {
+        "name": "Reseller hosting",
+        "purpose": "For agencies and designers who manage hosting for their clients.",
+        "note": "Other payment periods are offered. Check the period you choose and the cost of extra software.",
+        "features": [
+          "25 cPanel accounts",
+          "30 GB SSD; cPanel/WHM"
+        ]
+      },
+      {
+        "name": "Business email",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": "The first-month trial costs US$0. Check the next yearly payment and any discount before starting.",
+        "features": [
+          "1 mailbox",
+          "5 GB email storage"
+        ]
+      }
+    ]
+  },
+  "ultahost": {
+    "editorial": {
+      "focus": "Owners of one or several websites can compare UltaHost’s shared plans. Ask for the full first payment, mailbox limits and how long backups are kept.",
+      "take": "UltaHost’s shared plans give you more storage as you move up the range. Starter allows one domain and Basic allows four. Business and Pro list unlimited domains. All list daily backups and SSL. Ask how long backups last and how many email accounts come with the chosen plan.",
+      "strengths": [
+        "All four shared plans list NVMe storage.",
+        "cPanel, SSL and daily backups are advertised.",
+        "There are plans for one website and for groups of websites."
+      ],
+      "considerations": [
+        "Ask for the first payment and the period it covers.",
+        "The checked page does not say exactly how long backup copies last.",
+        "Ask how many mailboxes come with the plan."
+      ],
+      "analysis": [
+        "Starter has 30 GB of NVMe storage, Basic has 60 GB, Business has 80 GB and Pro has 110 GB. That space needs to cover your website data. Count your files, photos, databases and any email stored there. Unlimited domains still share the account’s limits.",
+        "Ask which backup dates you could restore and whether you can recover one website on its own. Check the full first payment as well as the stated two-year renewal. Separate WordPress, virtual-server and dedicated-server plans have different features and costs."
+      ]
+    },
+    "aboutParagraphs": [
+      "UltaHost traces its start to Scriptsun in 2018. It says UltaHost, Inc. became a US company in 2021. It sells shared and WordPress hosting, virtual servers, dedicated servers and plans for specific apps.",
+      "Its shared, virtual-server and dedicated-server plans have different tools and limits. Compare the named plan card and the period it covers. A lower price in a main banner may be for a different offer or a longer payment period."
+    ],
+    "operations": [
+      {
+        "title": "Find out which technical jobs are included",
+        "text": "The shared-hosting page lists 24/7 live chat and support tickets. The server, control panel and management options you choose can change the jobs handled by the provider.",
+        "check": "Ask about paid panel licences, moving your site and keeping website software up to date."
+      },
+      {
+        "title": "Ask how long backup copies are kept",
+        "text": "Shared hosting lists daily backups and several recovery points. The checked page does not say exactly how many days those copies are kept.",
+        "check": "Get the backup schedule, restore steps and any charges in writing."
+      }
+    ],
+    "catalogue": {
+      "summary": "Shared and WordPress hosting, managed virtual servers, Windows VPS and dedicated servers. The shared plans list cPanel, NVMe storage, SSL and daily backups.",
+      "overview": "UltaHost’s shared plans are Starter, Basic, Business and Pro. Separate WordPress, VPS, Windows VPS and dedicated-server plans are available for other website and app needs.",
+      "fit": "A one-site owner can compare Starter. Basic adds more domains and storage. Larger groups of sites can compare Business and Pro. People needing control of a server should look at the separate VPS or dedicated plans.",
+      "consideration": "Ask for the first payment and its length before buying. Confirm how long backups are kept and how many mailboxes you get. Unlimited features still have rules about use.",
+      "features": [
+        {
+          "title": "Shared account controls",
+          "scope": "Shared hosting plans",
+          "text": "The shared page lists cPanel for account management and tools for installing supported website software."
+        },
+        {
+          "title": "Storage and bandwidth",
+          "scope": "Shared hosting plans",
+          "text": "All four shared cards list NVMe storage and unlimited bandwidth. The account still has rules about resource use."
+        },
+        {
+          "title": "SSL and updates",
+          "scope": "Shared product page",
+          "text": "SSL certificates are listed to protect browser connections. The page also describes security tools and automatic software updates."
+        },
+        {
+          "title": "Backups",
+          "scope": "Shared accounts",
+          "text": "Daily backup copies and several recovery points are advertised. Ask how long the copies are kept."
+        },
+        {
+          "title": "Support channels",
+          "scope": "Shared hosting support",
+          "text": "The shared page lists 24/7 live chat and support tickets."
+        },
+        {
+          "title": "Product choice",
+          "scope": "Separate hosting services",
+          "text": "WordPress, managed VPS and dedicated servers are separate offers. Their tools and limits may differ from shared hosting.",
+          "source": "https://ultahost.com/"
+        },
+        {
+          "title": "Website builder",
+          "scope": "Shared product page",
+          "text": "The shared page lists a website builder. Check its templates, publishing options and whether you can move the finished site."
+        },
+        {
+          "title": "Security tools",
+          "scope": "Shared product page",
+          "text": "The page lists malware scans, checks for known weaknesses and firewalls. Keep website software updated alongside these tools."
+        }
+      ]
+    },
+    "products": [
+      {
+        "name": "Managed WordPress",
+        "purpose": "For a WordPress website when you want tools to help with setup and regular care.",
+        "note": "This price is for the named Ulta WordPress plan. Ask how long the first payment covers and how much you pay.",
+        "features": [
+          "30 GB NVMe",
+          "Managed WordPress offering"
+        ]
+      },
+      {
+        "name": "Managed VPS",
+        "purpose": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+        "note": "A paid control panel can add to the bill. Ask whether your setup uses a free panel or a paid one.",
+        "features": [
+          "1 CPU core and 1 GB DDR5 RAM",
+          "30 GB NVMe"
+        ]
+      },
+      {
+        "name": "Dedicated servers",
+        "purpose": "For projects that need a whole physical server to themselves.",
+        "note": "Check the drive setup and who will manage the Ulta-X1 server.",
+        "features": [
+          "4 cores; 16 GB RAM",
+          "1 × 256 GB drive"
+        ]
+      },
+      {
+        "name": "Reseller hosting",
+        "purpose": "For agencies and designers who manage hosting for their clients.",
+        "note": "Ask for the full first bill and the limits for client accounts.",
+        "features": [
+          "25 cPanel accounts",
+          "20 GB NVMe; cPanel/WHM"
+        ]
+      },
+      {
+        "name": "Business email",
+        "purpose": "For email addresses that use your own business domain name.",
+        "note": "A separate free plan gives you one account, 300 MB and webmail access. Ask whether the paid storage limit applies to each mailbox or the whole plan.",
+        "features": [
+          "5 email accounts",
+          "5 GB mailbox storage label"
+        ]
+      }
+    ]
+  }
+}

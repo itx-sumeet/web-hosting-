@@ -1,0 +1,28 @@
+{
+  "before": {
+    "height": 136.265625,
+    "url": "http://127.0.0.1:3031/namecheap",
+    "width": 294.21875
+  },
+  "after": {
+    "height": 136.265625,
+    "url": "http://127.0.0.1:3031/namecheap",
+    "width": 294.21875
+  },
+  "preservedReviewChecks": [
+    {
+      "brandArt": 0,
+      "heroLoaded": true,
+      "overflow": false,
+      "route": "/bigcloudy",
+      "sectionScreenshots": 3
+    },
+    {
+      "brandArt": 1,
+      "heroLoaded": true,
+      "overflow": false,
+      "route": "/bigrock",
+      "sectionScreenshots": 0
+    }
+  ]
+}

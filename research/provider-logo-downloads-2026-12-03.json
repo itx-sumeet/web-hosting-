@@ -1,0 +1,117 @@
+{
+  "checked": "2026-12-03",
+  "scope": "Initial official-source logo downloads used for visual verification. Active site assets are maintained in data/company-logo-assets.json.",
+  "providers": {
+    "siteground": {
+      "name": "SiteGround",
+      "path": "/logo/siteground-da8fdb285b91.png",
+      "sourcePage": "https://www.siteground.com/",
+      "source": "https://www.siteground.com/img/apple-touch-icon.png",
+      "checked": "2026-12-03",
+      "sha256": "da8fdb285b913a2b5ace020caeecce0d06ba6572011f5dd87bdabc082c4de81b",
+      "bytes": 4740,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "wp-engine": {
+      "name": "WP Engine",
+      "path": "/logo/wp-engine-d9ead2c7f1d3.png",
+      "sourcePage": "https://wpengine.com/",
+      "source": "https://wpengine.com/assets/manifest/favicon-192x192.png",
+      "checked": "2026-12-03",
+      "sha256": "d9ead2c7f1d35db4731e4284772ca035751cd429f8e3e2bae5b5efcafba4f3ec",
+      "bytes": 1714,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "greengeeks": {
+      "name": "GreenGeeks",
+      "path": "/logo/greengeeks-a272a0cdcb62.svg",
+      "sourcePage": "https://www.greengeeks.com/",
+      "source": "https://www.greengeeks.com/_ipx/_/img/logo-icon.svg",
+      "checked": "2026-12-03",
+      "sha256": "a272a0cdcb62de77618d3123d2caad5336a1c56b1177b689faad870f61bb949b",
+      "bytes": 2338,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "kinsta": {
+      "name": "Kinsta",
+      "path": "/logo/kinsta-fff2d2ef0c02.png",
+      "sourcePage": "https://kinsta.com/",
+      "source": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
+      "checked": "2026-12-03",
+      "sha256": "fff2d2ef0c02b9ddeba141204258ab787b029d5b1b4af564546ab3415698389c",
+      "bytes": 8087,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "scalahosting": {
+      "name": "ScalaHosting",
+      "path": "/logo/scalahosting-a543b07cb86a.png",
+      "sourcePage": "https://www.scalahosting.com/",
+      "source": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+      "checked": "2026-12-03",
+      "sha256": "a543b07cb86a98d6caabdf348bdf7d8d46ba460a6924db8d9dbde42aceeb6cd4",
+      "bytes": 10547,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "liquid-web": {
+      "name": "Liquid Web",
+      "path": "/logo/liquid-web-6df3dab7b740.png",
+      "sourcePage": "https://www.liquidweb.com/",
+      "source": "https://res.cloudinary.com/lwcom/images/f_auto,q_auto/v1776858458/prod/favicon/favicon.svg?_i=AA",
+      "checked": "2026-12-03",
+      "sha256": "6df3dab7b740c4bdf74bdf3af152e468d81eee99af2cb386e078ad060481c7ee",
+      "bytes": 346,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "hostwinds": {
+      "name": "Hostwinds",
+      "path": "/logo/hostwinds-36a431b343b3.png",
+      "sourcePage": "https://www.hostwinds.com/",
+      "source": "https://www.hostwinds.com/images/apple-touch-icon-180x180.png",
+      "checked": "2026-12-03",
+      "sha256": "36a431b343b376f05f053df2696530421a871a87667ce273a5ae3160e70236f1",
+      "bytes": 9512,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "ionos": {
+      "name": "IONOS",
+      "path": "/logo/ionos-97da294e2528.svg",
+      "sourcePage": "https://www.ionos.com/",
+      "source": "https://www.ionos.com/favicon.svg",
+      "checked": "2026-12-03",
+      "sha256": "97da294e25287b9ae1b8a598e6469f07c5ee5795c5330d144d9563e6a596ea56",
+      "bytes": 519,
+      "note": "Original official brand icon retained without image modification."
+    },
+    "hostgator": {
+      "name": "HostGator",
+      "path": "/logo/hostgator-68d90d034a9b.svg",
+      "sourcePage": "https://www.hostgator.com/",
+      "source": "https://www.hostgator.com/",
+      "checked": "2026-12-03",
+      "sha256": "68d90d034a9bb02370a28f79cc7c149183900bd1240a1dbaf2a68de3b7c13cd0",
+      "bytes": 7157,
+      "note": "Official inline SVG from nav .logo; isolated the original LightBlue_Snappy mascot layer and retained its colors and path geometry."
+    },
+    "inmotion-hosting": {
+      "name": "InMotion Hosting",
+      "path": "/logo/inmotion-hosting-177ffa015ba4.ico",
+      "sourcePage": "https://www.inmotionhosting.com/",
+      "source": "https://www.inmotionhosting.com/wp-content/themes/imh-responsive/favicon.ico",
+      "checked": "2026-12-03",
+      "sha256": "177ffa015ba417529a1eec41f0fe2ebd6eb7b3e091b97bc29d0d76fd521b83d8",
+      "bytes": 15406,
+      "note": "Official multi-resolution brand icon; original ICO retained."
+    },
+    "cloudways": {
+      "name": "Cloudways",
+      "path": "/logo/cloudways-32b3b3018810.svg",
+      "sourcePage": "https://www.cloudways.com/en/media-kit.php?ref_id=web_footer",
+      "source": "https://cloudways-static-content.s3.us-east-1.amazonaws.com/Images/Others/Assets/Cloudways-logos-pack.zip",
+      "checked": "2026-12-03",
+      "sha256": "32b3b301881008ab64a2da2c66a509274e3884e1c02cd407635abb0af06ffdc3",
+      "bytes": 3092,
+      "note": "Unmodified SVG/Cloudways Logo Mark - Blue.svg from the official media kit."
+    }
+  },
+  "activeCatalogue": "data/company-logo-assets.json"
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "pages": 55,
+  "companyReviews": 22,
+  "serviceGuides": 23,
+  "authorVoiceBlocks": 0,
+  "structuralErrors": 0,
+  "desktop": {
+    "width": 1280,
+    "pages": 55,
+    "overflow": 0
+  },
+  "mobile": {
+    "width": 320,
+    "pages": 55,
+    "overflow": 0
+  },
+  "uiChecks": [
+    "comparison cards",
+    "exclusive FAQ behavior",
+    "plain-English glossary"
+  ],
+  "policyEligibilityUnconfirmed": [
+    "bigrock",
+    "milesweb"
+  ],
+  "tests": "npm test passed",
+  "deployment": "local changes; not deployed"
+}

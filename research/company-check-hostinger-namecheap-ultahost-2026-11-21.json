@@ -1,0 +1,415 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Official global .com company and product pages. Advertised US-dollar offers; no currency conversions. Source-page observations, not checkout invoices or independent performance tests. Third-party review snapshots are unchanged.",
+  "providers": {
+    "hostinger": {
+      "about": {
+        "source": "https://www.hostinger.com/about",
+        "status": "checked",
+        "paragraph": "Hostinger began in 2004 in Lithuania. Its platform combines hosting, domains, business email, website and app building, ecommerce and automation tools.",
+        "facts": [
+          [
+            "Founded",
+            "2004"
+          ],
+          [
+            "Headquarters",
+            "Vilnius, Lithuania"
+          ],
+          [
+            "Control panel",
+            "hPanel"
+          ]
+        ]
+      },
+      "shared": {
+        "source": "https://www.hostinger.com/web-hosting",
+        "status": "checked",
+        "unchanged": true,
+        "term": "48 months, paid upfront",
+        "plans": [
+          {
+            "name": "Premium",
+            "intro": "US$1.99/mo",
+            "firstPayment": "US$95.52",
+            "renewal": "US$10.99/mo",
+            "websites": "3",
+            "storage": "20 GB SSD",
+            "email": "2 mailboxes/site, free 1 year",
+            "backups": "Weekly"
+          },
+          {
+            "name": "Unlimited",
+            "intro": "US$2.79/mo",
+            "firstPayment": "US$133.92",
+            "renewal": "US$16.99/mo",
+            "websites": "Unlimited",
+            "storage": "50 GB NVMe",
+            "email": "Unlimited/site, free 1 year",
+            "backups": "Daily",
+            "extra": "CDN included"
+          },
+          {
+            "name": "Cloud Startup",
+            "intro": "US$7.99/mo",
+            "firstPayment": "US$383.52",
+            "renewal": "US$25.99/mo",
+            "websites": "Unlimited",
+            "storage": "100 GB NVMe",
+            "email": "Unlimited/site, free 1 year",
+            "backups": "Daily and on demand",
+            "extra": "CDN included"
+          }
+        ],
+        "note": "Names and stored specifications match. Unlimited features have fair-use conditions. Do not infer Premium CDN inclusion from an unqualified plain-text feature label."
+      },
+      "families": [
+        {
+          "label": "Managed WordPress",
+          "plan": "Premium",
+          "price": "US$1.99/mo",
+          "term": "48 months; US$95.52 upfront",
+          "features": [
+            "3 websites",
+            "20 GB SSD; weekly backups"
+          ],
+          "source": "https://www.hostinger.com/wordpress-hosting",
+          "status": "checked",
+          "note": "Same named offer as web hosting; higher managed-tool entitlements vary."
+        },
+        {
+          "label": "VPS hosting",
+          "plan": "KVM 1",
+          "price": "US$6.49/mo",
+          "term": "24 months; US$155.76 upfront",
+          "features": [
+            "1 vCPU and 4 GB RAM",
+            "50 GB NVMe; 4 TB transfer"
+          ],
+          "source": "https://www.hostinger.com/vps-hosting",
+          "status": "checked",
+          "note": "Self-managed virtual server with root access and weekly backups; not a physical dedicated server."
+        },
+        {
+          "label": "Managed cloud hosting",
+          "plan": "Cloud Startup",
+          "price": "US$7.99/mo",
+          "term": "48 months; US$383.52 upfront",
+          "features": [
+            "4 CPU cores and 4 GB RAM",
+            "100 GB NVMe; dedicated IP"
+          ],
+          "source": "https://www.hostinger.com/cloud-hosting",
+          "status": "checked",
+          "note": "Managed website platform; not a physical dedicated server."
+        },
+        {
+          "label": "Business email",
+          "plan": "Starter",
+          "price": "US$0.39/mailbox/mo",
+          "term": "48 months; US$18.72 per mailbox upfront",
+          "features": [
+            "1 mailbox",
+            "5 GB per mailbox"
+          ],
+          "source": "https://www.hostinger.com/business-email",
+          "status": "checked",
+          "note": "Standalone email subscription. Standard and Premium have different mailbox storage."
+        },
+        {
+          "label": "Website builder",
+          "plan": "Premium",
+          "price": "US$1.99/mo",
+          "term": "48 months; US$95.52 upfront",
+          "features": [
+            "Up to 3 websites",
+            "First-year custom-domain and email offers"
+          ],
+          "source": "https://www.hostinger.com/website-builder",
+          "status": "checked",
+          "note": "Builder offer uses the Premium package; do not count it as an additional hosting account."
+        }
+      ],
+      "recommendedUpdates": [
+        "Existing selected family rates and limits can retain their values with an official-plan check date of 21 November.",
+        "Add founded year and headquarters only with the linked About source.",
+        "Hostinger main navigation additionally names AI-managed VPS, GPU hosting, Node.js hosting, CLI, Preview, SDK and AI router. Their individual global product URLs/price terms were not verified in this bounded check; do not invent prices.",
+        "Keep the platform's self-managed VPS distinct from its managed website cloud product."
+      ]
+    },
+    "namecheap": {
+      "about": {
+        "source": "https://www.namecheap.com/about/",
+        "status": "checked",
+        "paragraph": "Namecheap began in 2000 as a domain provider and later added hosting, security and managed WordPress. Its catalogue includes shared hosting, EasyWP, reseller accounts, VPS, dedicated servers and email.",
+        "facts": [
+          [
+            "Founded",
+            "2000"
+          ],
+          [
+            "Original focus",
+            "Domain registration"
+          ],
+          [
+            "Shared control panel",
+            "cPanel"
+          ]
+        ]
+      },
+      "shared": {
+        "source": "https://www.namecheap.com/hosting/shared/",
+        "status": "checked",
+        "unchanged": true,
+        "term": "Yearly advertised cards; US data centre selected",
+        "plans": [
+          {
+            "name": "Stellar",
+            "intro": "US$2.28/mo",
+            "firstPayment": "US$26.88/year",
+            "renewal": "US$55.88/year",
+            "websites": "3",
+            "storage": "20 GB SSD",
+            "email": "30 mailboxes",
+            "backups": "Best-effort internal copies"
+          },
+          {
+            "name": "Stellar Plus",
+            "intro": "US$2.98/mo",
+            "firstPayment": "US$34.88/year",
+            "renewal": "US$85.44/year",
+            "websites": "Unlimited",
+            "storage": "Unmetered SSD",
+            "email": "Unlimited mailboxes",
+            "backups": "AutoBackup"
+          },
+          {
+            "name": "Stellar Business",
+            "intro": "US$4.98/mo",
+            "firstPayment": "US$58.88/year",
+            "renewal": "US$128.88/year",
+            "websites": "Unlimited",
+            "storage": "50 GB; card calls it Cloud Storage",
+            "email": "Unlimited mailboxes",
+            "backups": "AutoBackup"
+          }
+        ],
+        "note": "Use displayed annual payments, not monthly-rate multiplication. Page lists first-year SSL, cPanel, 24/7 chat and migration. Stellar internal copies are not guaranteed; AutoBackup adds daily/weekly/monthly access on higher tiers. Coupon discount requires checkout."
+      },
+      "families": [
+        {
+          "label": "Managed WordPress",
+          "plan": "EasyWP Starter",
+          "price": "US$1.48/mo",
+          "term": "Yearly; US$17.76 first payment",
+          "features": [
+            "10 GB NVMe",
+            "Daily AutoBackup; CDN and SSL"
+          ],
+          "source": "https://www.namecheap.com/wordpress/",
+          "status": "checked",
+          "note": "Separate first-month-free offer renews monthly at US$9.88. Do not mix that trial with the annual promotional offer."
+        },
+        {
+          "label": "VPS hosting",
+          "plan": "Spark",
+          "price": "US$3.88/mo",
+          "term": "Yearly; US$46.56 first payment",
+          "features": [
+            "1 CPU core and 1 GB RAM",
+            "20 GB SSD; 1000 GB bandwidth"
+          ],
+          "source": "https://www.namecheap.com/hosting/vps/",
+          "status": "checked",
+          "note": "Base server allocation. Control-panel and management additions can alter the bill."
+        },
+        {
+          "label": "Dedicated servers",
+          "plan": "Xeon E-2236",
+          "price": "US$37.33/mo",
+          "term": "Yearly; US$447.94 first payment",
+          "features": [
+            "6 cores; 32 GB DDR4 RAM",
+            "2 × 480 GB SSD"
+          ],
+          "source": "https://www.namecheap.com/hosting/dedicated-servers/",
+          "status": "checked",
+          "note": "Limited discounted hardware offer; inventory and configuration affect availability."
+        },
+        {
+          "label": "Reseller hosting",
+          "plan": "Nebula",
+          "price": "US$25.88/mo",
+          "term": "Monthly card",
+          "features": [
+            "25 cPanel accounts",
+            "30 GB SSD; cPanel/WHM"
+          ],
+          "source": "https://www.namecheap.com/hosting/reseller/",
+          "status": "checked",
+          "note": "Other terms offered; check selected billing and optional software."
+        },
+        {
+          "label": "Business email",
+          "plan": "Launch",
+          "price": "US$14.88/year after trial",
+          "term": "30-day trial; displayed annual continuation",
+          "features": [
+            "1 mailbox",
+            "5 GB email storage"
+          ],
+          "source": "https://www.namecheap.com/hosting/email/",
+          "status": "checked",
+          "note": "Trial is US$0 for first month. Paid annual promotional/coupon invoice needs checkout confirmation; avoid calling the trial permanently free."
+        }
+      ],
+      "recommendedUpdates": [
+        "Replace current priceNote references to 'standard annual prices below': current page explicitly states first-year payments and renewals.",
+        "Do not derive first annual totals by multiplying rounded monthly labels.",
+        "Stellar Business card calls storage Cloud; detailed table calls it SSD. Safer main label: 50 GB storage, with the source terminology explained.",
+        "Business email currently shows Launch, Expand and Scale; do not reuse old Starter/Pro/Ultimate names.",
+        "EasyWP Starter now visibly offers daily AutoBackup plus CDN/SSL; separate from shared Stellar's best-effort copies."
+      ]
+    },
+    "ultahost": {
+      "about": {
+        "source": "https://ultahost.com/about",
+        "status": "checked",
+        "paragraph": "UltaHost traces its start to Scriptsun in 2018 and says UltaHost, Inc. incorporated in the United States in 2021. It offers shared, WordPress, virtual-server and physical dedicated hosting alongside specialist application products.",
+        "facts": [
+          [
+            "Origins",
+            "2018"
+          ],
+          [
+            "US incorporation",
+            "2021"
+          ],
+          [
+            "Shared control panel",
+            "cPanel"
+          ]
+        ]
+      },
+      "shared": {
+        "source": "https://ultahost.com/shared-hosting",
+        "status": "checked",
+        "unchanged": true,
+        "term": "Cards state 2-year renewals; confirm the initial period",
+        "plans": [
+          {
+            "name": "Shared Starter",
+            "intro": "US$2.75/mo",
+            "renewal": "US$3.44/mo",
+            "websites": "1 domain",
+            "storage": "30 GB NVMe",
+            "email": "Confirm mailbox limits",
+            "backups": "Daily; retention unspecified"
+          },
+          {
+            "name": "Shared Basic",
+            "intro": "US$4.14/mo",
+            "renewal": "US$5.18/mo",
+            "websites": "4 domains",
+            "storage": "60 GB NVMe",
+            "email": "Confirm mailbox limits",
+            "backups": "Daily; retention unspecified"
+          },
+          {
+            "name": "Shared Business",
+            "intro": "US$8.27/mo",
+            "renewal": "US$10.35/mo",
+            "websites": "Unlimited domains",
+            "storage": "80 GB NVMe",
+            "email": "Confirm mailbox limits",
+            "backups": "Daily; retention unspecified"
+          },
+          {
+            "name": "Shared Pro",
+            "intro": "US$10.58/mo",
+            "renewal": "US$13.23/mo",
+            "websites": "Unlimited domains",
+            "storage": "110 GB NVMe",
+            "email": "Confirm mailbox limits",
+            "backups": "Daily; retention unspecified"
+          }
+        ],
+        "note": "Stored tier cards match. Hero advertises a separate US$2.01 teaser and 3-year promotion; do not substitute it for displayed cards. Page lists cPanel, SSL, builder, daily copies and 24/7 chat/tickets."
+      },
+      "families": [
+        {
+          "label": "Managed WordPress",
+          "plan": "Ulta WordPress",
+          "price": "US$2.57/mo",
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "features": [
+            "30 GB NVMe",
+            "Managed WordPress offering"
+          ],
+          "source": "https://ultahost.com/wordpress-hosting",
+          "status": "checked",
+          "note": "Hero teaser differs from card. Use named-plan card and confirm billing."
+        },
+        {
+          "label": "Managed VPS",
+          "plan": "VPS Basic",
+          "price": "US$4.69/mo",
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "features": [
+            "1 CPU core and 1 GB DDR5 RAM",
+            "30 GB NVMe"
+          ],
+          "source": "https://ultahost.com/vps-hosting",
+          "status": "checked",
+          "note": "Free-panel and licensed-panel options differ. cPanel must not be assumed free."
+        },
+        {
+          "label": "Dedicated servers",
+          "plan": "Ulta-X1",
+          "price": "US$93.50/mo",
+          "term": "Displayed card; initial billing period requires confirmation",
+          "features": [
+            "4 cores; 16 GB RAM",
+            "1 × 256 GB drive"
+          ],
+          "source": "https://ultahost.com/dedicated-hosting",
+          "status": "checked",
+          "note": "Physical bare-metal offer; compare hardware and management separately from VDS."
+        },
+        {
+          "label": "Reseller hosting",
+          "plan": "Ulta 25",
+          "price": "US$23.40/mo",
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "features": [
+            "25 cPanel accounts",
+            "20 GB NVMe; cPanel/WHM"
+          ],
+          "source": "https://ultahost.com/reseller-hosting",
+          "status": "checked",
+          "note": "Confirm full initial invoice and client-account limits."
+        },
+        {
+          "label": "Business email",
+          "plan": "UltaMail Business",
+          "price": "US$2.09/mo",
+          "term": "Displayed card; 2-year renewal stated; confirm initial term",
+          "features": [
+            "5 email accounts",
+            "5 GB mailbox storage label"
+          ],
+          "source": "https://ultahost.com/email-hosting",
+          "status": "checked",
+          "note": "Free plan is separate: 1 account, 300 MB, webmail only. Paid storage label does not clearly say per mailbox, so do not add that claim."
+        }
+      ],
+      "recommendedUpdates": [
+        "Retain existing shared card prices and limits; update official-source date to 21 November.",
+        "Add About history with explicit distinction between 2018 origins and 2021 US incorporation.",
+        "Add included shared website builder and listed malware scanning, vulnerability monitoring and firewalls, without claiming complete security.",
+        "Continue marking initial-term and mailbox/backup-retention unknowns. Avoid headline teasers inconsistent with named product cards.",
+        "About page says 20+ data centres while shared FAQ says 30+; omit a universal count rather than choosing one."
+      ]
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Official global .com pages; US dollar figures only when explicitly shown. Read-only source checks; no checkout, account action or converted regional offers. Review-platform scores were not refreshed.",
+  "providers": {
+    "godaddy": {
+      "about": {
+        "text": "GoDaddy sells domains, website tools, business email, marketing services and hosting. Its hosting catalogue separates standard web hosting, managed WordPress and virtual servers; these products have different controls and resources.",
+        "source": "https://www.godaddy.com/hosting/web-hosting",
+        "corporateSource": "https://www.godaddy.com/legal/agreements",
+        "corporateFact": "Official legal information identifies GoDaddy.com, LLC as a subsidiary of GoDaddy Inc.",
+        "sourceChecked": "2026-11-21",
+        "note": "The /company/about address redirects to the official corporate .net site. Do not infer founding dates or locations from product pages."
+      },
+      "shared": {
+        "status": "verified",
+        "source": "https://www.godaddy.com/hosting/web-hosting",
+        "checked": "2026-11-21",
+        "family": "Standard web hosting",
+        "term": "First 36-month term",
+        "range": "US$5.99–US$12.99/month",
+        "tiers": [
+          {
+            "name": "Economy",
+            "intro": "US$5.99/mo",
+            "websites": "1",
+            "storage": "25 GB NVMe",
+            "email": "Free email listed; term unspecified",
+            "backups": "Daily account rollback; previous day",
+            "extra": "cPanel; Node.js; one-year SSL offer"
+          },
+          {
+            "name": "Deluxe",
+            "intro": "US$7.99/mo",
+            "websites": "10",
+            "storage": "50 GB NVMe",
+            "email": "Free email listed; term unspecified",
+            "backups": "Daily account rollback; previous day",
+            "extra": "cPanel; Node.js; unlimited SSL listed"
+          },
+          {
+            "name": "Ultimate",
+            "intro": "US$12.99/mo",
+            "websites": "25",
+            "storage": "75 GB NVMe",
+            "email": "Free email listed; term unspecified",
+            "backups": "Daily account rollback; previous day",
+            "extra": "cPanel; Node.js; unlimited SSL listed"
+          }
+        ],
+        "support": "24/7 phone and chat, including SMS, advertised.",
+        "renewal": "Not independently established by the crossed-out reference figures.",
+        "changes": [
+          "Tier prices, website counts and storage match the existing snapshot.",
+          "Correct catalogue consideration: current US standard cards explicitly name cPanel, not GoDaddy Control Panel.",
+          "Free-email duration and selected SSL/security terms still require order confirmation."
+        ]
+      },
+      "products": [
+        {
+          "name": "Standard web hosting",
+          "category": "shared",
+          "price": "From US$5.99/mo",
+          "status": "verified",
+          "term": "First 36 months",
+          "features": [
+            "cPanel",
+            "Daily account rollback"
+          ],
+          "source": "https://www.godaddy.com/hosting/web-hosting",
+          "checked": "2026-11-21"
+        },
+        {
+          "name": "Managed WordPress",
+          "category": "wordpress",
+          "price": "From US$6.99/mo",
+          "status": "verified",
+          "term": "First 12 months",
+          "features": [
+            "Basic: 1 site, 10 GB NVMe",
+            "Core updates; daily backups"
+          ],
+          "source": "https://www.godaddy.com/hosting/wordpress-hosting",
+          "checked": "2026-11-21",
+          "otherTiers": [
+            {
+              "name": "Deluxe",
+              "intro": "US$10.99/mo",
+              "websites": "1",
+              "storage": "20 GB NVMe",
+              "extra": "Staging"
+            },
+            {
+              "name": "Ultimate",
+              "intro": "US$14.99/mo",
+              "websites": "1",
+              "storage": "30 GB NVMe",
+              "extra": "Staging; plugin manager; priority support"
+            }
+          ],
+          "note": "The web-hosting page separately advertises WordPress Basic at US$5.99/mo for a three-year first term. Different billing bases; use US$6.99 for the standalone one-year product."
+        },
+        {
+          "name": "Self-managed VPS",
+          "category": "vps",
+          "price": "From US$8.99/mo",
+          "status": "verified",
+          "term": "First 36 months",
+          "features": [
+            "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+            "Entry card is Linux-only"
+          ],
+          "source": "https://www.godaddy.com/hosting/vps-hosting",
+          "checked": "2026-11-21",
+          "windowsNote": "Windows Server is still offered. The 2vCPU/4GB and larger cards support Linux or Windows. Never label the cheapest Linux-only quote a Windows price.",
+          "backupNote": "Seven days of automated snapshot backups; customer patches OS and panel."
+        },
+        {
+          "name": "Microsoft 365 Email Essentials",
+          "category": "email",
+          "price": "US$1.99/mailbox/mo",
+          "status": "verified",
+          "term": "First 12 months",
+          "features": [
+            "10 GB mailbox",
+            "Own-domain address"
+          ],
+          "source": "https://www.godaddy.com/email/professional-business-email",
+          "checked": "2026-11-21"
+        },
+        {
+          "name": "Node.js hosting",
+          "category": "applications",
+          "price": "Paid publishing price needs confirmation",
+          "status": "price-unverified",
+          "term": "Free private preview; payment required to publish",
+          "features": [
+            "GitHub or ZIP deployment",
+            "CLI/API; SSL, CDN and firewall"
+          ],
+          "source": "https://www.godaddy.com/hosting/nodejs",
+          "checked": "2026-11-21"
+        },
+        {
+          "name": "Website builder / Airo",
+          "category": "builders",
+          "price": "Paid plan price needs confirmation",
+          "status": "price-unverified",
+          "term": "Free starting allowance advertised; paid subscription terms differ",
+          "features": [
+            "Visual/AI creation",
+            "Code export; credit-based operation"
+          ],
+          "source": "https://www.godaddy.com/websites/website-builder",
+          "checked": "2026-11-21",
+          "note": "This URL redirects to the .com/en page. No US-dollar paid price verified. Do not revive old Basic/Premium/eCommerce builder prices from other sources."
+        }
+      ],
+      "excluded": "No physical dedicated-server offer added.",
+      "sourceLimits": [
+        "The /en/hosting pages displayed Ireland/euro offers; those figures were excluded.",
+        "Official US pages without /en showed explicit US pricing.",
+        "Current feedback scores embedded in official marketing pages were not used to refresh the site's independent platform snapshots."
+      ]
+    },
+    "hosting": {
+      "about": {
+        "text": "Hosting.com is a global hosting platform bringing together A2 Hosting and World Host Group under one brand. Its official history also describes Rocket.net and its managed WordPress expansion. Current products include shared hosting, virtual servers, dedicated hardware and application services.",
+        "source": "https://hosting.com/about/",
+        "sourceChecked": "2026-11-21",
+        "note": "Do not transfer historical A2 Turbo features to the current Hosting Panel Starter product."
+      },
+      "shared": {
+        "status": "verified",
+        "source": "https://hosting.com/package-comparison/",
+        "checked": "2026-11-21",
+        "priceSource": "https://hosting.com/black-friday/",
+        "priceConfirmed": "Official United States (Global) promotion cards: Starter US$1.49/mo, Pro US$3.49/mo and Max US$5.99/mo for one year, with US$17.88, US$41.88 and US$71.88 due today respectively.",
+        "family": "Shared hosting with the Hosting Panel",
+        "term": "First 12-month promotional term",
+        "range": "US$1.49–US$5.99/month",
+        "priceEvidence": {
+          "method": "Official browser observation reported by the primary agent",
+          "navigation": "Hosting.com homepage, then See Black Friday plans",
+          "market": "United States (Global)",
+          "source": "https://hosting.com/black-friday/",
+          "checked": "2026-11-21",
+          "scope": "Visible promotion cards and promotion text; checkout was not submitted."
+        },
+        "tiers": [
+          {
+            "name": "Starter",
+            "intro": "US$1.49/mo",
+            "priceChecked": "2026-11-21",
+            "upfront": "US$17.88",
+            "renewal": "US$13.99/mo",
+            "websites": "5",
+            "storage": "15 GB NVMe",
+            "email": "5 mailboxes",
+            "backups": "Daily; 30-day recovery window advertised",
+            "extra": "Hosting Panel; SSL; migration; AI builder; OpenAPI/MCP"
+          },
+          {
+            "name": "Pro",
+            "intro": "US$3.49/mo",
+            "priceChecked": "2026-11-21",
+            "upfront": "US$41.88",
+            "renewal": "US$19.99/mo",
+            "websites": "10",
+            "storage": "50 GB NVMe",
+            "email": "20 mailboxes",
+            "backups": "Daily; 30-day recovery window advertised",
+            "extra": "Staging; preview URLs; Node.js; Claude Skills Pack"
+          },
+          {
+            "name": "Max",
+            "intro": "US$5.99/mo",
+            "priceChecked": "2026-11-21",
+            "upfront": "US$71.88",
+            "renewal": "US$27.99/mo",
+            "websites": "50",
+            "storage": "100 GB NVMe",
+            "email": "40 mailboxes",
+            "backups": "Daily; 30-day recovery window advertised",
+            "extra": "Premium SSL; priority support; service-level agreement"
+          }
+        ],
+        "support": "24/7/365 support advertised; live chat, email and phone contact listed.",
+        "renewal": "Promotion cards explicitly show Starter US$13.99/mo, Pro US$19.99/mo and Max US$27.99/mo on renewal. Confirm the full renewal billing period and invoice before ordering.",
+        "checkoutConsideration": "The promotion text says Marketing Suite is automatically added in checkout. Inspect that optional item, its charge and removal options before paying. No checkout was submitted during this check.",
+        "changes": [
+          "All shared website/storage/mailbox limits match existing data.",
+          "Add Starter OpenAPI/MCP integration and Pro Claude Skills Pack as newly visible named tools.",
+          "The primary agent verified all three one-year promotional rates, upfront bills and explicit renewal rates in the official browser on 21 November."
+        ]
+      },
+      "products": [
+        {
+          "name": "Hosting Panel shared hosting",
+          "category": "shared",
+          "price": "From US$1.49/mo",
+          "status": "verified",
+          "term": "12-month first payment",
+          "features": [
+            "Starter: 5 sites, 15 GB NVMe",
+            "Daily off-server backups"
+          ],
+          "source": "https://hosting.com/black-friday/",
+          "checked": "2026-11-21"
+        },
+        {
+          "name": "cPanel shared hosting",
+          "category": "cpanel",
+          "price": "Current quote required",
+          "status": "price-unverified",
+          "term": "Separate product and billing selector",
+          "features": [
+            "Starter: 1 site, 15 GB NVMe",
+            "Daily backups; 30-day restore"
+          ],
+          "source": "https://hosting.com/hosting/cpanel-hosting/",
+          "checked": "2026-11-21",
+          "note": "This is different from Hosting Panel Starter; cPanel cards allow1/10/100 sites, not5/10/50."
+        },
+        {
+          "name": "Managed WordPress",
+          "category": "wordpress",
+          "price": "Current quote required",
+          "status": "price-unverified",
+          "term": "Monthly/yearly options; exact rate not readable",
+          "features": [
+            "Entry: 1 install, 20 GB NVMe",
+            "Staging; daily backups retained14days"
+          ],
+          "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+          "checked": "2026-11-21",
+          "note": "WP Rocket, Object Cache Pro and Cloudflare Enterprise are specifically named on this WordPress product."
+        },
+        {
+          "name": "Managed Linux VPS",
+          "category": "vps",
+          "price": "Current quote required",
+          "status": "price-unverified",
+          "term": "Confirm selected term and cPanel licence",
+          "features": [
+            "Entry: 2 cores, 4 GB RAM, 100 GB NVMe",
+            "Managed cPanel/WHM stack"
+          ],
+          "source": "https://hosting.com/hosting/vps-hosting/managed/linux/",
+          "checked": "2026-11-21"
+        },
+        {
+          "name": "Unmanaged Linux VPS",
+          "category": "vps",
+          "price": "From US$6.49/mo",
+          "status": "rate-verified-term-confirmation",
+          "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+          "features": [
+            "Root access",
+            "Ubuntu, Debian or AlmaLinux"
+          ],
+          "source": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+          "checked": "2026-11-21",
+          "note": "Do not infer the quoted headline's prepayment term from the page selector."
+        },
+        {
+          "name": "Unmanaged dedicated servers",
+          "category": "dedicated",
+          "price": "Current quote required",
+          "status": "price-unverified",
+          "term": "Confirm configuration and location",
+          "features": [
+            "Physical AMD EPYC5 hardware",
+            "Root access; dedicated network port"
+          ],
+          "source": "https://hosting.com/hosting/dedicated-servers/",
+          "checked": "2026-11-21",
+          "note": "Available US now; other global locations by request. Managed bare-metal is separately linked."
+        },
+        {
+          "name": "Enhance reseller hosting",
+          "category": "reseller",
+          "price": "Current quote required",
+          "status": "price-unverified",
+          "term": "Confirm account allocation and billing",
+          "features": [
+            "White-label Enhance panel",
+            "WordPress staging and cloning"
+          ],
+          "source": "https://hosting.com/hosting/resellers/",
+          "checked": "2026-11-21"
+        }
+      ],
+      "sourceLimits": [
+        "Global United States selection is visible on Hosting.com pages.",
+        "Static product matrices and readable Black Friday extraction omitted most dynamic prices; the primary agent's official browser observation supplied the exact shared promotion terms.",
+        "No unsupported cPanel, WordPress, VPS or dedicated price was substituted from another product family."
+      ]
+    }
+  }
+}

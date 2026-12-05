@@ -1,0 +1,522 @@
+{
+  "pg-faq-title": [
+    [
+      "Which hosting company is best for my website?",
+      "Start with what your website needs. A small blog, an online shop and a busy app may need different plans. Compare storage, email, backups, help and the full price. Then read recent reviews about the service you want. A high company score alone cannot tell you which plan is right for your website."
+    ],
+    [
+      "Which market and currency do these offers use?",
+      "This website compares global .com offers in US dollars. A provider may send you to a local store with different plans or prices. Before paying, check the product, currency and payment period. Add taxes and any extras to the total. Save the order details so you can check what you bought later."
+    ],
+    [
+      "Does unlimited bandwidth mean my plan has no limits?",
+      "No. An unlimited transfer offer can still limit storage, memory, processing power or file numbers. Some hosts use bandwidth to mean how much data you can transfer. Read the plan’s rules and ask what happens if your site gets too busy. Choose enough space and power for the website you expect to run."
+    ],
+    [
+      "What makes a backup useful?",
+      "A useful backup lets you bring your website back after a problem. It should include the files and saved information your site needs. Ask which dates you can restore and whether email and uploaded pictures are included. Try the restore process before you need it. Keep your own copy of important files as well."
+    ],
+    [
+      "Will a free domain or email account stay free?",
+      "Not always. A free domain or mailbox may only be free for the first year or a short trial. Check when the offer ends and what the next payment will be. Ask whether it renews by itself. Include that cost when comparing hosting plans, and make sure you can cancel services you do not need."
+    ],
+    [
+      "Does a high Trustpilot score guarantee good hosting?",
+      "No. A Trustpilot score may include reviews about domains, email, servers and several hosting plans. It does not test the exact plan you want. Read recent reviews about that service and look at the number of reviews. Compare the plan’s limits, help and price too. Different customers can have very different experiences with one company."
+    ],
+    [
+      "Do I need both a CDN and compression?",
+      "They do different jobs and can work together. A CDN sends suitable website content from places closer to visitors. Compression makes text files smaller before they travel to a visitor’s browser. Check what your plan includes, then test real pages. The result depends on your website, its settings and where your visitors are."
+    ],
+    [
+      "How should I move an existing website?",
+      "Make your own backup first. Ask what the moving service covers, including website files, saved data and email. Test pages, forms, logins and pictures on the new host. Check the secure connection too. Change the domain’s DNS settings when you are ready, and keep the old account until you know the move worked."
+    ]
+  ],
+  "review-bigcloudy-faq": [
+    [
+      "Which BigCloudy Essential plan do you compare?",
+      "We compare Essential on BigCloudy’s global .com website. The checked offer includes one website, 20 GB of NVMe storage and one mailbox. NVMe describes how storage moves data. Check that your order shows the same plan, limits and payment period. A local offer or a later deal may have different features or prices."
+    ],
+    [
+      "What does the backup policy cover?",
+      "BigCloudy’s homepage and service terms describe backups differently. The terms exclude email and media files from free backups. They also give separate schedules for website and database copies. Ask BigCloudy to confirm in writing what your account includes and how long copies are kept. Keep your own copies of important files and messages."
+    ],
+    [
+      "What other hosting services does BigCloudy offer?",
+      "BigCloudy lists shared hosting, WordPress, WooCommerce, Magento, reseller accounts and VPS plans. These serve different needs, from small websites to online stores and apps. The service list links to each offer. Some global products still need confirmation. Ask about the exact features, help and price for the service you want before placing an order."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table compares BigCloudy’s shared hosting plans. A WordPress plan, reseller account or VPS can have its own price and limits. The other offers on this page name their plans and payment periods. Compare the exact product you need, then check the full first payment, taxes, extra charges and cost of renewal."
+    ]
+  ],
+  "review-bigrock-faq": [
+    [
+      "Why is no global price shown?",
+      "We could not confirm a current global price. BigRock’s .com product links opened a local store during the check. A local price does not tell us the price or features of the global plan. Ask BigRock for a written offer that names the product, its limits, the payment period and the full renewal cost."
+    ],
+    [
+      "What should the provider confirm?",
+      "Ask BigRock for the exact global plan name, server location and control panel. A control panel is the dashboard used to manage hosting. Check storage, website and email limits, backups and available help. Request the full first payment and renewal price, including extras. Keep the written details so you can compare another plan fairly."
+    ],
+    [
+      "What other hosting services does BigRock offer?",
+      "BigRock’s recorded services include Linux and Windows hosting, reseller accounts, WordPress, VPS, cloud and dedicated servers. The list shows the wider business, but current global offers still need checking. Ask which products are available to you. Get their features, control panels, help and payment terms in writing before treating a listing as a confirmed offer."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No global BigRock plan price is confirmed here. The service list is a guide to products to ask about, rather than a complete quote. Tell BigRock what your website needs and request a written offer. It should show the plan, storage, included help, first payment and renewal total, with taxes and extras clearly listed."
+    ]
+  ],
+  "review-bluehost-faq": [
+    [
+      "Does managed WordPress handle every website task?",
+      "No. Managed WordPress does not mean the host does every website task for you. Ask who updates WordPress, themes and plugins, and who helps if an update breaks the site. Check important pages after changes. Keep your own backup and account access. Read what the chosen plan covers so you know which jobs remain yours."
+    ],
+    [
+      "What should I check about free trials?",
+      "Check each free trial on its own. Email, domain benefits and other extras may stop being free before your hosting plan ends. Write down the end date, next price and whether payment starts automatically. Count the mailboxes and services you need. Include their later charges in your budget, and check how to cancel unwanted extras."
+    ],
+    [
+      "What other hosting services does Bluehost offer?",
+      "Bluehost offers standard web hosting, WordPress, WooCommerce, cloud hosting and services for agencies. It also sells virtual servers and physical dedicated servers. These products have different storage, tools and support. Use the service links to find the right one. Check the chosen plan’s features and payment period instead of expecting every Bluehost tool in one package."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table covers Bluehost’s standard web hosting plans and their stated payment period. WordPress, WooCommerce, VPS and dedicated servers have separate offers. Their monthly prices may require a different length of payment upfront. Match the product and term, then check taxes, email costs, extras and the full first payment before you buy."
+    ]
+  ],
+  "review-dreamhost-faq": [
+    [
+      "What happens to email after the free period?",
+      "The checked DreamHost policy says a paid Professional Email plan is added after the three free months to keep email working. Ask what that will cost for the mailboxes you need. Check the current terms on your order. Add email to your budget, and review the payment and cancellation settings before the free period ends."
+    ],
+    [
+      "Do the older 97-day refund rules apply to these plans?",
+      "The terms checked for this review state 30 days for eligible website hosting. Some older reviews mention 97 days. Read the refund rules for the exact plan you are buying. Check the deadline, who qualifies and which charges are excluded, such as domains or email. Save a copy of those rules with your order."
+    ],
+    [
+      "What other hosting services does DreamHost offer?",
+      "DreamHost lists shared hosting, WordPress, DreamPress, managed VPS, self-managed VPS and dedicated servers. It also has DreamCompute for cloud computing and DreamObjects for storing data. Each product has its own setup, price and maintenance needs. A storage account alone will not back up your website. Check how data would be copied and restored before relying on it."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table covers DreamHost’s standard web hosting plans. DreamPress, virtual servers, dedicated servers and cloud products have separate prices and features. Pick the service your website needs first. Then compare the full first payment and later costs. Include email after the free period, domain renewals, taxes and any paid tools in the total."
+    ]
+  ],
+  "review-godaddy-faq": [
+    [
+      "Will I have to pay for SSL after the first year?",
+      "Not necessarily. The checked GoDaddy page describes an included AutoSSL option as well as paid certificate offers. Ask whether AutoSSL works with your chosen account and who sets it up. SSL helps protect the connection to your site. If you choose a paid certificate, check its renewal charge and included help before budgeting for year two."
+    ],
+    [
+      "Can I restore just one website file?",
+      "Ask GoDaddy before relying on that option. The standard page describes taking the hosting account back to the previous day. That may affect more than one file or website. Check which recovery choices your plan offers, which dates are available and whether there is a charge. Keep a separate copy of important changes and test recovery."
+    ],
+    [
+      "What other hosting services does GoDaddy offer?",
+      "GoDaddy lists standard web hosting with cPanel, managed WordPress and VPS plans, including larger Windows VPS choices. It also sells domains, business email, builders and website tools. Its reseller storefront is another type of service. Each product has its own setup and payment terms. Check the specific offer rather than assuming one plan includes everything."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table compares GoDaddy’s standard web hosting plans. WordPress, VPS, email and builder products have their own prices and tools. A similar monthly figure can require a different payment period. Compare the exact product, currency and term. Check the full first payment, renewal cost, email charges and any added security products before paying."
+    ]
+  ],
+  "review-hosting-faq": [
+    [
+      "Are cPanel Starter and Hosting Panel Starter the same plan?",
+      "No. cPanel Starter and Hosting Panel Starter are different products. The checked Hosting Panel package allows five websites, while the separate cPanel Starter allows one. Both use Starter in the name, so check the dashboard and website limit on your order. Compare prices only after matching the product and payment period you actually want."
+    ],
+    [
+      "Which price should I budget for?",
+      "Budget for the full payment, not just the monthly figure in an advert. Check the plan, control panel and payment period shown in the order. The promotion says Marketing Suite is added at checkout, so inspect its charge too. Confirm the next renewal payment and any domain, email or licence costs before deciding what you can afford."
+    ],
+    [
+      "What other hosting services does Hosting.com offer?",
+      "Hosting.com lists shared plans with Hosting Panel or cPanel, managed WordPress, WooCommerce and reseller products. It also sells virtual servers, dedicated servers and app services. These come with different dashboards, limits and maintenance help. Use the service links to find the right product. Confirm its features, price and payment period before planning a move."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table covers shared hosting with Hosting Panel. Separate cPanel, WordPress, reseller and server plans can cost different amounts and include different tools. Check the product and dashboard before comparing an offer. Ask for the full first payment and renewal total, including taxes, licences, email and any optional services added to your order."
+    ]
+  ],
+  "review-hostinger-faq": [
+    [
+      "Is US$1.99 a monthly subscription?",
+      "No. US$1.99 is the monthly figure for the checked Premium offer paid 48 months upfront. The listed first payment is US$95.52 before any taxes or extras. You are paying for four years, rather than paying US$1.99 each month. Check the current order and renewal terms before deciding whether that long payment period suits your budget."
+    ],
+    [
+      "Do the outside reviews test this exact Premium plan?",
+      "Not exactly. The HostAdvice reports used here cover a larger shared plan and separate VPS plans. Those results do not tell us how this 20 GB Premium plan will run your website. Look at the plan, software and test setup behind any speed claim. Test your own pages on the chosen plan before completing a move."
+    ],
+    [
+      "What other hosting services does Hostinger offer?",
+      "Hostinger lists web hosting, WordPress, WooCommerce, cloud, agency and VPS products. It also offers game servers, managed Node.js hosting and developer tools. Some tools help manage a hosting plan; others are separate services. Read the linked product details to see the limits, costs and maintenance tasks before assuming everything comes with the same purchase."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table covers the named global website plans and Cloud Startup offer. VPS, apps, agency tools, email and other products have their own prices or usage rules. Match the service and payment period before comparing costs. Check the complete first bill, renewal amount, taxes and any email or domain charges after the free period."
+    ]
+  ],
+  "review-milesweb-faq": [
+    [
+      "Why is no global price shown?",
+      "We could not confirm a current global price. The .com product path opened a local store, and the About page was unavailable during the later check. Local figures would not confirm a global offer. Ask MilesWeb for the exact plan, currency, payment period, included features and full renewal total in writing before comparing its price."
+    ],
+    [
+      "What should the provider confirm?",
+      "Ask MilesWeb for the exact global plan, server location, dashboard and resource limits. Check who maintains the server and what support includes. Ask how often backups run, how long copies are kept and what a restore costs. Request the full first and renewal payments, including taxes and extras. Keep the written details with your order."
+    ],
+    [
+      "What other hosting services does MilesWeb offer?",
+      "MilesWeb’s recorded categories include web hosting, WordPress, cloud, VPS, managed VPS and dedicated servers. Other products appear in its service list. These records do not confirm the current global features or availability of every offer. Ask MilesWeb which service fits your needs and request the exact limits, included help and payment terms before you buy."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "Current global MilesWeb prices remain unconfirmed. The service list helps you identify what to ask about; it is not a quote. Request a written offer for the exact plan, storage, server help and payment period. Check the full first payment and renewal total, with taxes, licences and extras listed. Use that quote to compare matching services."
+    ]
+  ],
+  "review-namecheap-faq": [
+    [
+      "Is a free trial the same as a free year of hosting?",
+      "No. A free trial lasts for a limited time; it does not mean a full year of hosting is free. Check when the first charge starts and which payment period follows. Ask whether the plan continues automatically and how to cancel. Include any separately billed services when working out what the trial will cost later."
+    ],
+    [
+      "Are Stellar shared hosting and EasyWP the same service?",
+      "No. Stellar shared hosting uses cPanel, a dashboard for website files, email and other tasks. EasyWP is a separate service made for WordPress, with different tools and limits. Choose the product your site needs, then compare its own plans and price. Features, backups or offers from one service should not be expected on the other."
+    ],
+    [
+      "What other hosting services does Namecheap offer?",
+      "Namecheap lists shared hosting, EasyWP managed WordPress, VPS, dedicated servers and reseller accounts. It also sells domains, email, security and website tools. These services have separate prices and limits. Use the links in the service list to see what each does. Check the exact plan, included support and payment terms before choosing a product."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table compares Stellar shared hosting plans. EasyWP, VPS, dedicated servers, reseller accounts and email have separate offers. Use the stated annual payment when the source shows one; the monthly label may not match simple multiplication. Check the product, taxes, trial terms and renewal amount in the order before using a price in your budget."
+    ]
+  ],
+  "review-ultahost-faq": [
+    [
+      "Can I choose any server city the company announces?",
+      "Not automatically. A company may announce a new server location without offering every plan there. Ask which locations are available for the exact shared plan you want and whether choosing one changes the price. Confirm where your website will be stored before ordering. An expansion story alone does not promise that location for your account."
+    ],
+    [
+      "Does a VPS review show how this shared plan will run?",
+      "No. A VPS review tests a different type of hosting from Shared Starter. Server resources, software and maintenance can differ. Read which product the reviewer used and how it was tested. Treat the result as background, then compare your chosen plan’s actual limits. Test your website before relying on any speed or support claim."
+    ],
+    [
+      "What other hosting services does UltaHost offer?",
+      "UltaHost lists shared hosting, WordPress, managed VPS, virtual dedicated servers and physical dedicated servers. It also offers reseller accounts, email and specialist hosting. A virtual dedicated server is still a virtual server, not a whole physical machine. Check each product’s hardware, control panel, help and payment terms before comparing the service you want to buy."
+    ],
+    [
+      "Do these prices apply to every service?",
+      "No. The main table covers UltaHost’s shared hosting cards. WordPress, VPS, reseller, email and dedicated products have separate offers and limits. A lower headline deal may also require a different payment period. Check the named plan, full first payment, taxes and renewal terms. Ask about any missing email limits or backup details before ordering."
+    ]
+  ],
+  "pg-methods-questions": [
+    [
+      "Why can two sources list different features?",
+      "Sources may cover different plans, countries, payment periods or dates. A company can also change an offer after a review is published. Start with the exact product you want and read its current official details. If two sources disagree, compare their dates and ask the provider to confirm the feature in writing before you pay."
+    ],
+    [
+      "What if you cannot confirm a detail?",
+      "We mark the detail as unconfirmed and explain what is missing. We do not fill gaps with a price from another country or plan. You can follow the source links and ask the company for a written answer. Compare the offers once the plan, limits, full payment and important terms are clear to you."
+    ],
+    [
+      "How do I report a detail that may be wrong?",
+      "Send us the page address, the detail you think is wrong and a link to a current official source. Include the company, plan and payment period, because similar offers can differ. We can then compare the information. Contact the hosting company directly for account problems, refunds or outages, as we cannot manage your hosting service."
+    ],
+    [
+      "Where should I start?",
+      "Start with the website you want to run. List its software, storage, email and support needs. Read the matching service guide, then choose a few companies to compare. Check the full price, backups and payment terms for each plan. Finally, read recent feedback about that service and ask the provider to explain any missing details."
+    ]
+  ],
+  "category-vps-faq": [
+    [
+      "Is a VPS always faster than shared hosting?",
+      "No. A VPS gives you a separate virtual server, but that does not make every website faster. Speed also depends on its processing power, memory, storage and your website’s code. Compare the actual plans and test your pages. Include the cost of maintaining the server when deciding whether a move is worth it."
+    ],
+    [
+      "Does managed VPS include building my website or app?",
+      "Usually, managed VPS means help with certain server tasks, not building or rewriting your website. Ask who handles updates, security, backups and problems with your app. Get that list in writing. You may still need a developer for changes to your code. Include their work when comparing the full cost of the service."
+    ],
+    [
+      "Can I use cPanel on a VPS?",
+      "Yes, if the server supports it and the provider allows it. cPanel is a dashboard for common hosting tasks. A VPS may need a separate cPanel licence, which can add to the bill. Check the licence, account limits and required server resources. Ask who installs, updates and supports the panel before placing an order."
+    ],
+    [
+      "Do shared hosting prices also apply to VPS plans?",
+      "No. The company pages compare named shared hosting plans, while a VPS is a separate server product. It has its own resources, maintenance needs and price. Follow the VPS product link and check the exact plan. Include the payment period, licences, backups and server help when comparing the full cost with another offer."
+    ]
+  ],
+  "category-dedicated-faq": [
+    [
+      "When should I consider a dedicated server?",
+      "Consider a dedicated server when your project needs a whole physical machine, a specific hardware setup or separation from other customers’ server work. First check what your current website actually uses. Compare a suitable VPS too. A dedicated server also needs software updates, monitoring and backups, so plan who will handle those jobs."
+    ],
+    [
+      "Does every dedicated server include maintenance?",
+      "No. Renting a whole server does not mean the company maintains all its software. Some plans include a stated set of management tasks; others leave more work to you. Ask who installs updates, checks security, monitors problems and restores backups. Agree those responsibilities before moving a live website, and include any extra support charges in the budget."
+    ],
+    [
+      "Do matching copies on server drives replace backups?",
+      "No. Keeping matching data on more than one drive can help when a drive fails. It may also copy a mistake, deletion or damaged file to both drives. A backup should let you recover an earlier copy. Check which data is saved, where copies are kept and how to restore them after a problem."
+    ],
+    [
+      "Do shared hosting prices apply to dedicated servers?",
+      "No. A dedicated server has its own hardware, price and payment terms. A company’s shared hosting price does not quote the cost of a whole machine. Ask for the processor, memory, drives, network allowance and management service you need. Compare the full payment, setup charges, licences and backups for that exact server configuration."
+    ]
+  ],
+  "category-cpanel-faq": [
+    [
+      "Are cPanel and WordPress the same thing?",
+      "No. cPanel is a dashboard for managing hosting tasks such as files, databases and email. WordPress is software for building and publishing a website. Some hosting accounts let you install WordPress through cPanel. Others use a different dashboard. Choose a plan that supports your website and gives you the tools you need to manage it."
+    ],
+    [
+      "Do I need cPanel to run a website?",
+      "No. Many hosting companies use their own dashboard or another control panel. What matters is whether you can manage the tasks your website needs. Check files, domains, email, software installation and backups. If a developer helps with your site, ask which tools they need. Compare the hosting plan as well as the dashboard."
+    ],
+    [
+      "Does cPanel include daily backups?",
+      "Not by itself. cPanel can provide backup tools, but the host decides which features your account can use. A backup button does not promise daily copies or a particular storage period. Ask what is saved, how often copies run and how to restore them. Keep your own copy of important website files and data."
+    ],
+    [
+      "Is cPanel free with every hosting service?",
+      "No. Some hosting plans include a cPanel licence, while others charge for it separately. Server products can also limit the number of accounts the licence covers. Check the exact product and full price before ordering. Ask who installs and maintains the panel, and include any licence renewals when comparing the cost of running your website."
+    ],
+    [
+      "Why does Hosting.com have two different Starter plans?",
+      "Hosting.com sells separate plans using Hosting Panel and cPanel. The checked Hosting Panel Starter allows five websites; cPanel Starter allows one. The same Starter name does not make them one product. Check the dashboard, website limit and payment term on your order, then compare the matching price and features before choosing your hosting account."
+    ]
+  ],
+  "category-ecommerce-faq": [
+    [
+      "Does an eCommerce plan include every store tool?",
+      "No. A store hosting plan may include some tools and charge separately for others. Check the software, payment options, subscriptions, shipping tools and reports your shop needs. Ask which features come with the exact plan. Include paid extensions and renewal charges in your budget, and test checkout before accepting real orders from customers."
+    ],
+    [
+      "Can I use ordinary shared hosting for a store?",
+      "Sometimes. A small store can use shared hosting if the plan supports its software and can handle its workload. Check the store’s technical needs, payment setup, backups and update process first. Orders can change throughout the day, so plan how to protect recent data. Test the full shopping journey before choosing a long payment term."
+    ],
+    [
+      "Is SSL enough to choose hosting for an online store?",
+      "No. SSL helps protect the connection between a shopper’s browser and your website. A store also needs supported software, safe account access, updates and a useful recovery plan. Check the payment service’s requirements and the host’s responsibilities. Test logins and checkout, and ask how recent orders would be recovered after a problem with the site."
+    ],
+    [
+      "Why does this guide leave out general shared hosting prices?",
+      "A general shared hosting price may not cover the store product you need. Shop tools, server resources and support can have separate charges. This guide links to relevant services so you can find the exact offer. Compare that plan’s full payment, software, backups and included tools, using the same store needs for each provider."
+    ]
+  ],
+  "category-shared-faq": [
+    [
+      "Does unlimited hosting mean there are no limits?",
+      "No. A plan can allow unlimited websites or data transfer and still limit storage, memory, processing power or file numbers. Read the rules for the selected account. Ask what happens when a site uses too much of a shared server. Choose around your actual website needs, with enough space and room for expected growth."
+    ],
+    [
+      "Can multiple websites share one plan?",
+      "Yes, when the plan allows more than one website. Those sites usually share the account’s storage and other resources. Add up what all your files, databases and email need before choosing. Ask whether one website can be backed up or restored on its own. A high website limit does not give every site a separate resource allowance."
+    ],
+    [
+      "Will managed shared hosting fix every website problem?",
+      "No. The provider may manage the server while you remain responsible for your website’s themes, plugins, code and content. Ask which problems support will investigate and which need your developer. Check who handles updates and backups too. Knowing the division of work helps you budget properly and respond when something stops working on the site."
+    ],
+    [
+      "Where can I compare current shared-plan features?",
+      "Open the company reviews or the plan comparison page. Look at the named plan, website allowance, storage, email, backups and payment period. Follow the official source link to check the current offer. Add up the full first payment and later costs. Ask about any missing details before comparing one company’s package with another."
+    ]
+  ],
+  "category-wordpress-faq": [
+    [
+      "Do all WordPress hosting plans include staging?",
+      "No. Staging, which means a separate copy for testing changes, depends on the product and plan. Some WordPress plans include it; others do not. Check whether the tool is available and how changes move to the live website. Ask about storage limits and backups too, so you can test updates without guessing what is protected."
+    ],
+    [
+      "Will managed WordPress do every website task for me?",
+      "No. Managed WordPress can cover certain maintenance tasks, but you still need to check your website. Ask who updates WordPress, themes and plugins and who fixes a failed change. Test important pages after major updates. Keep your account access and your own backups. Make sure the plan’s support agreement matches the help you expect."
+    ],
+    [
+      "Is a WordPress plan the same as a VPS?",
+      "No. A WordPress plan is designed around running WordPress websites. A VPS gives you a separate virtual server and may leave more setup and maintenance to you. Either can involve different tools and support. Compare the exact product, its resources and who handles updates, security and backups before choosing the service for your website."
+    ],
+    [
+      "Do shared hosting speed tests apply to a different WordPress plan?",
+      "No. A test of one shared plan does not show how a different managed WordPress product will perform. The resources, software and settings may differ. Read which plan the reviewer tested and how the test was run. Use those results as background, then test your own website on the service you plan to buy."
+    ]
+  ],
+  "category-cloud-faq": [
+    [
+      "Does cloud hosting always scale automatically?",
+      "No. The word cloud does not promise that resources grow by themselves. Some plans need a manual upgrade, and others support automatic changes with their own limits and charges. Ask what happens when demand rises, whether a restart is needed and how billing changes. Check this before relying on a plan for a busy event."
+    ],
+    [
+      "Does a cloud plan include backups?",
+      "Only if the chosen plan includes a stated backup service. Ask which files, databases and other data are saved, how often copies run and how long they are kept. Check who restores them and whether there is a charge. Try a restore before relying on the service, and keep your own copy of important data."
+    ],
+    [
+      "Can I compare a cloud website plan directly with a VPS?",
+      "Compare what each service actually does first. A managed cloud website plan may handle tasks that you must do yourself on a VPS. Match the software, storage, backups and help your project needs. Then compare the full payment and maintenance costs. A lower monthly price may leave more work or extra charges with your team."
+    ],
+    [
+      "Are these companies ranked by test results?",
+      "No. The companies shown have recorded services that match this category. We have not run a controlled test to rank their cloud hosting speed or reliability. Read the product details and source dates, then compare plans that suit your website. Check the full cost and test your own workload before deciding which option fits best."
+    ]
+  ],
+  "category-reseller-faq": [
+    [
+      "Are agency hosting and reseller hosting the same?",
+      "No. An agency plan may help you manage several client websites in one place. A reseller plan may give each client a separate hosting account. A branded shop for selling services is another model. Check how accounts, permissions and payments work. Decide who owns each account and helps the client before choosing a package."
+    ],
+    [
+      "Does every reseller plan include the WHM dashboard?",
+      "No. WHM is one tool for managing hosting accounts, but providers can use other panels or account systems. Check the tools included with the named reseller plan. Ask about client logins, account limits and licence costs. Also check whether billing and branding tools cost extra, so the package matches how you plan to serve customers."
+    ],
+    [
+      "If I use my own brand, are customer support and billing included?",
+      "Not always. White label usually means the service can appear under your own brand. It does not automatically include a team to help your customers or collect their payments. Ask who answers questions, sends bills and fixes technical problems. Record the costs and responsibilities before promising a service to clients, so everyone knows what to expect."
+    ],
+    [
+      "Can I sell hosting from a normal shared plan?",
+      "Check the provider’s rules before doing this. A shared plan that allows many websites may not allow you to resell separate accounts. Ask about client access, ownership, support and moving a site later. Choose a product that allows your intended business use, and get the terms in writing before charging customers for hosting services."
+    ]
+  ],
+  "category-windows-faq": [
+    [
+      "Are Plesk and Windows the same software?",
+      "No. Plesk is a control panel, or dashboard for hosting tasks. Windows is an operating system, the main software running a server. A Plesk offer does not tell you which operating system it uses. Check the exact plan’s software versions, databases and access rights. Make sure that setup supports your application before comparing prices."
+    ],
+    [
+      "Can I use the Linux VPS price for Windows?",
+      "No. Windows and Linux offers can have different prices, software licences and resource limits. Ask for the exact Windows setup and payment period you need. Check included licences, backups and server help. Compare the full first payment and renewal cost for that setup, rather than applying the cheapest Linux price to a Windows product."
+    ],
+    [
+      "Is a Windows VPS automatically managed?",
+      "No. A Windows VPS may be managed or self-managed. Ask who updates Windows, checks security, monitors the server and handles website problems. Find out what support includes and what costs extra. Someone still needs to handle any tasks left outside the agreement. Test the backup and restore process before moving important applications to the server."
+    ]
+  ],
+  "category-applications-faq": [
+    [
+      "Does a ready-made VPS app include full maintenance?",
+      "No. A template can help install an app, but the software still needs care after setup. Ask who handles updates, security, problems and backups. Check that saved data survives restarts and new releases. Find out how to restore it too. A quick installation does not mean the provider will maintain every part of the application."
+    ],
+    [
+      "Are AI tools included in ordinary shared hosting?",
+      "Only the tools named in the selected plan are included. An AI app, model subscription or API service may have its own charges and limits. An API lets software talk to another service. List the tools your app needs and check each price. Include outside subscriptions and maintenance when working out the full running cost."
+    ],
+    [
+      "Can I compare these products by monthly price alone?",
+      "No. These products can do different jobs and leave different work with you. Compare the software they support, processing power, storage, backups and included help. Some also charge for tasks, API calls or AI usage. Use the same app needs for each comparison, then add the full subscription and maintenance costs before choosing a service."
+    ]
+  ],
+  "category-gaming-faq": [
+    [
+      "Is a game builder the same as game hosting?",
+      "No. A game builder helps you create a game. Game server hosting runs supported multiplayer server software so people can play together. You may need one service or both, depending on your project. Check the game, edition, tools and access included in the offer. Confirm what you can build or host before placing an order."
+    ],
+    [
+      "Can I use any VPS for every game?",
+      "No. Different games need different software, memory, processing power and network settings. Check the game edition and any mods or plugins you want to use. Ask whether the server allows that setup and who maintains it. Test your planned world and player activity before inviting the whole group, and keep a backup of saved progress."
+    ],
+    [
+      "Does the advertised player count guarantee smooth play?",
+      "No. The number in an advert cannot show how every game setup will run. Mods, settings, world size and what players do can change the workload. Check the actual server resources and usage rules. Test the setup your group plans to use, then review how it runs and what backup or upgrade choices are available."
+    ]
+  ],
+  "category-email-faq": [
+    [
+      "Does web hosting always include email?",
+      "No. Some hosting plans include mailboxes, some offer a short free period and others sell email separately. Check the account count, storage and price for the plan you want. Ask when any free period ends and how to move old messages. Include all the mailboxes your team needs when comparing the total monthly or yearly cost."
+    ],
+    [
+      "Is email marketing the same as mailbox hosting?",
+      "No. Mailbox hosting is for everyday addresses such as hello at your business domain. Email marketing tools help send campaigns to mailing lists. Their features, prices and sending rules differ. Decide whether you need staff mailboxes, a newsletter tool or both. Check each product’s limits and ongoing cost before expecting one subscription to handle every email task."
+    ],
+    [
+      "Can I keep my domain with another company?",
+      "Usually, you can connect email while keeping a domain elsewhere, provided you can change its DNS records. Those settings direct the domain’s email to the right service. Check the email provider’s instructions and who will make the changes. Plan how old messages will move, then test sending and receiving before closing your previous email account."
+    ]
+  ],
+  "category-domains-faq": [
+    [
+      "Does a domain include website hosting?",
+      "Not automatically. A domain is your website’s name, while hosting stores the site’s files. They can be sold together, but check what the offer includes. Email and website tools may cost extra or be free for a limited time. Confirm who controls the domain account, its renewal price and any transfer rules before buying."
+    ],
+    [
+      "Does a domain value estimate guarantee a sale price?",
+      "No. An appraisal is an estimate of what a domain might be worth. It does not promise a buyer or a final selling price. The amount depends on demand, negotiations and the selling service used. Check listing, broker and sale fees too. Treat the estimate as a reference, rather than a promised return on your purchase."
+    ],
+    [
+      "Does every domain ending include privacy protection?",
+      "No. Privacy options depend on the domain extension, the registrar and the rules that apply to it. Check what personal details the service hides and whether there is a charge. Some information may still be available. Keep your registration details correct, and read the exact extension’s terms before assuming privacy is included in the price."
+    ]
+  ],
+  "category-builders-faq": [
+    [
+      "Does an AI builder mean I can skip checking the website?",
+      "No. An AI builder can create a draft, but you still need to check it. Read the claims, prices and contact details. Test forms, links, mobile pages and any checkout or booking steps. Check that you have permission to use the images. Decide how you will update the content and recover the site after a mistake."
+    ],
+    [
+      "Can I move every builder site to another host?",
+      "Not always. Some builders let you export a site; others keep parts tied to their own platform. Ask whether you can move the design, page content and store data. Check what needs rebuilding and whether there are charges. Keep your own copies of important content, and understand the moving options before paying for a long subscription."
+    ],
+    [
+      "Does every website builder include an online store?",
+      "Only if the chosen plan includes the store features you need. A basic builder may make pages without providing checkout or order tools. Check product limits, payment options, delivery settings and transaction fees. Try the full buying process before taking real orders. Ask how to export store data and get help if something goes wrong."
+    ]
+  ],
+  "category-security-faq": [
+    [
+      "Does SSL stop every website attack?",
+      "No. SSL helps protect the connection between a visitor’s browser and your website. It does not stop every attack or keep old software safe. You still need updates, strong account access and a recovery plan. Check what the host’s security tools do and who responds to problems. Keep your own backups of important website files and data."
+    ],
+    [
+      "Does a malware scan also remove harmful code?",
+      "Only when the offer clearly includes cleanup. A scanner can find or report harmful code without removing it. Ask what happens after an alert, who fixes the website and whether there are extra charges. Check the limits of the service before paying. Make sure you know how the site would be restored after a real problem."
+    ],
+    [
+      "Does a shared hosting plan include all these security tools?",
+      "No. A company can sell security tools separately or include them only in certain plans. Read what your exact shared plan covers. Check each tool’s job, limits and any free period. Add later charges to your budget. Ask which updates, access controls and recovery tasks you still need to handle after buying the service."
+    ]
+  ],
+  "category-professional-faq": [
+    [
+      "Does moving my website include a new design?",
+      "Only if the agreed service includes it. Migration usually means moving specified website files, saved data or email. Redesign means changing how the website looks or works. Ask exactly what will move and what the team will test. Agree the timing, access needed, revisions and extra costs before work starts on your live website."
+    ],
+    [
+      "Does SEO software include a team to do the work?",
+      "No. SEO software can report problems or suggest changes without a team doing the work for you. A managed SEO service needs a clear agreement about the tasks provided. Ask who changes the website, tracks results and sends reports. Compare the actual work, access needed and ongoing charges before deciding which kind of help you need."
+    ],
+    [
+      "Are business-setup services available everywhere?",
+      "No. Business setup services can depend on your country, company type and other rules. A listing does not mean the offer suits every customer. Ask the provider which tasks are included and whether you qualify. Check the fees, documents needed and any ongoing subscriptions before paying, so you understand the work the agreement actually covers."
+    ]
+  ],
+  "category-storage-faq": [
+    [
+      "Does object storage back up my website by itself?",
+      "No. Object storage gives you a place to keep data. A backup tool must still copy your website files and database there on a schedule. Ask who sets that up, checks for failures and handles a restore. Check how long older copies stay available. Test recovery before treating the storage account as a working backup."
+    ],
+    [
+      "Will daily backups save every new order?",
+      "No. A daily backup saves data at a particular time. Orders placed afterwards may not be in that copy. Ask how the store protects recent orders and what happens during a restore. Check available backup dates and how long copies are kept. Plan how to handle changes made since the latest useful backup before relying on it."
+    ],
+    [
+      "Can I use a shared hosting storage limit to price object storage?",
+      "No. Shared hosting storage and object storage are separate products. They can use different ways to access data and calculate charges. A shared plan’s disk limit is not an object storage price. Ask about the storage amount, requests, data transfer and any backup software costs. Compare the full setup your website or app actually needs."
+    ]
+  ],
+  "category-performance-faq": [
+    [
+      "Does having a CDN mean the host is fast?",
+      "No. A CDN helps deliver suitable content from places closer to visitors, but it does not measure the speed of a hosting company. Your website’s code, content and settings still matter. So does visitor location. Check what the plan includes and test real pages before deciding whether the CDN makes a useful difference for your visitors."
+    ],
+    [
+      "Is compression the same as caching?",
+      "No. Compression makes suitable data smaller before sending it. Caching saves a copy of a response so it can be reused. Both can help, but they work differently. Check which features your host or CDN provides. Compare the same pages under similar conditions, and look at first visits and repeat visits separately when reading speed results."
+    ],
+    [
+      "Does the starting plan include every listed tool?",
+      "No. A host may sell a tool separately or include it only with a higher plan. Check the named product and what its licence allows. Ask who sets it up, maintains it and helps with problems. Include later charges in the total. Test your own website before assuming that the tool will make every page faster."
+    ]
+  ]
+}

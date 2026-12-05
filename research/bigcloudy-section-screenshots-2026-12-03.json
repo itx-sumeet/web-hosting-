@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "route": "/bigcloudy",
+  "status": "implemented locally; not deployed",
+  "request": "Show actual screenshots of the provider website sections instead of standalone icons and product artwork.",
+  "sections": {
+    "hero": {
+      "file": "/images/bigcloudy/global-hero-section-2026-12-03.png",
+      "source": "https://www.bigcloudy.com/",
+      "width": 1425,
+      "height": 829,
+      "capture": "Microlink screenshot; source response confirms the global .com homepage and no redirects."
+    },
+    "plans": {
+      "file": "/images/bigcloudy/global-plans-section-2026-12-03.png",
+      "source": "https://www.bigcloudy.com/#pricing",
+      "width": 1280,
+      "height": 949,
+      "context": "USA selected, US-dollar prices, 36-month term; Essential, Business, Premium and Premium Cloud.",
+      "capture": "Microlink screenshot; source response confirms .com with no redirects. Displayed prices and capacities match the existing checked plan records."
+    },
+    "features": {
+      "file": "/images/bigcloudy/global-features-section-2026-12-03.png",
+      "source": "https://www.bigcloudy.com/#home-hosting-tools",
+      "width": 1320,
+      "height": 660,
+      "capture": "Thum.io screenshot with lazy-loaded images present; one continuous crop includes the section introduction and all four website cards. No text, prices or branding edited.",
+      "sourceVerification": "Visible global feature copy matches the independently extracted .com feature section in the Microlink source response. The uncropped capture also shows the global US-dollar header.",
+      "cropFromOriginal": {
+        "x": 60,
+        "y": 150,
+        "width": 1320,
+        "height": 660
+      }
+    }
+  },
+  "behavior": "All three screenshots are visible static images, without image links, zoom, enlargement controls or dialogs. Existing side-by-side layouts and mobile stacking are preserved.",
+  "verification": {
+    "command": "npm test",
+    "result": "passed",
+    "pages": 40,
+    "internalLinks": 2243,
+    "protectedFacts": "unchanged; pricing and research dates remain separate from screenshot capture dates",
+    "viewportWidths": [
+      1280,
+      768,
+      390,
+      320
+    ],
+    "browser": "All three screenshots loaded at every tested width, remained outside disclosures, and had no interactive parent. No regional screenshot labels, full-size links or horizontal document overflow.",
+    "clickChecks": "Clicking each screenshot preserved its size and URL, opened no dialog, and created no new tab.",
+    "imageHashes": "All three deployed image files match their capture manifest.",
+    "buildContext": "The generated HTML initially contained 39 pages. Refreshing existing project sources also included the already-present Top 10 Hosting page and navigation, producing 40 pages; checks passed for the complete generated site. No unrelated source files were edited for this image change."
+  },
+  "artifacts": "artifacts/bigcloudy-section-screenshots-2026-12-03/",
+  "manifest": "artifacts/bigcloudy-section-screenshots-2026-12-03/capture-manifest.json",
+  "browserChecks": "artifacts/bigcloudy-section-screenshots-2026-12-03/browser-checks.json",
+  "captureApiDocumentation": [
+    "https://microlink.io/docs/api/parameters/screenshot",
+    "https://www.thum.io/documentation/api/url"
+  ]
+}

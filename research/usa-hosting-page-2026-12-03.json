@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "page": "/top-10-web-hosting-providers-in-usa",
+  "scope": "Standalone USA comparison linked from Reviews and company profiles, retaining all names in the owner's supplied order. Top 10 Hosting remains independent at /top-10-hosting.",
+  "routingCorrection": "Moved USA content, metadata, filters and return links off /top-10-hosting at the owner's request. Restored the original separate Top 10 Hosting page for its future design.",
+  "featured": ["hostinger", "bigcloudy", "bluehost", "siteground", "dreamhost", "godaddy", "namecheap", "inmotion-hosting", "hostgator", "wp-engine", "greengeeks"],
+  "additional": ["kinsta", "scalahosting", "ultahost", "hosting", "liquid-web", "cloudways", "hostwinds", "ionos"],
+  "addedReviews": ["/siteground", "/inmotion-hosting", "/hostgator", "/wp-engine", "/greengeeks", "/kinsta", "/scalahosting", "/liquid-web", "/cloudways", "/hostwinds", "/ionos"],
+  "researchFiles": ["research/usa-hosting-existing-2026-12-03.json", "research/usa-hosting-missing-a-2026-12-03.json", "research/usa-hosting-missing-b-2026-12-03.json"],
+  "data": "data/usa-hosting-providers.json",
+  "design": "Responsive provider rows, separate featured and additional sections, service-type filters, provider-name search, billing terms, location notes and individually linked company reviews. Existing violet/plum site branding retained.",
+  "evidenceScope": [
+    "Selected official published offers checked on 3 December 2026; each record retains its sources, product, commitment and renewal scope.",
+    "HostGator pricing is explicitly quote required because its official page returned price placeholders.",
+    "Unconfirmed commitments, invoice amounts and product-specific U.S. server placement are qualified in the relevant record.",
+    "Older company research snapshots retain their own dates; this page does not claim independent performance testing or assign invented review scores."
+  ],
+  "checks": {
+    "contentRefresh": "Passed; generated 52 pages and 20 company reviews with independent Top 10 Hosting and USA pages.",
+    "npmTest": "Passed; all 52 routes, 2604 internal links, route separation, USA backlinks, provider coverage/order, 266 exact source price strings, search, SEO, sitemap and HTTP delivery checks.",
+    "seoAudit": "Passed; SEO-AUDIT.md refreshed for 52 local pages.",
+    "desktop": "1440px viewport; comparison hero, provider rows and WP Engine review inspected. No comparison-page horizontal overflow.",
+    "mobile": "390px viewport; comparison hero, cards, search reset, Cloudways review and mobile menu inspected. No horizontal overflow in the comparison or inspected review.",
+    "interactions": "Managed WordPress filtering, WP Engine search and review link, unmatched search/reset, Cloudways review link and singular search status verified before the URL move. After the move, browser navigation confirmed Reviews opens the USA route with 19 providers, the header opens /top-10-hosting with no USA comparison, and the Cloudways return link opens the USA route. Canonical URL and active navigation states are separate.",
+    "finalSearch": "HostGator search returned exactly one provider, the status '1 provider matches your selection' and 'Quote required'."
+  },
+  "delivery": "Local repository changes only. No deployment performed. Owned preview server stopped after verification."
+}

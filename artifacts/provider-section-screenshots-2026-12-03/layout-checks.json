@@ -1,0 +1,426 @@
+{
+  "desktop": [
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/bluehost",
+      "width": 1440
+    },
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/dreamhost",
+      "width": 1440
+    },
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/godaddy",
+      "width": 1440
+    },
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/hosting",
+      "width": 1440
+    },
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/hostinger",
+      "width": 1440
+    },
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/namecheap",
+      "width": 1440
+    },
+    {
+      "images": [
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 579
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 615
+        },
+        {
+          "hidden": false,
+          "interactive": false,
+          "loaded": true,
+          "section": "features",
+          "width": 549
+        }
+      ],
+      "overflow": false,
+      "route": "/ultahost",
+      "width": 1440
+    }
+  ],
+  "responsive": [
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/bluehost",
+      "width": 1280
+    },
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/dreamhost",
+      "width": 1280
+    },
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/godaddy",
+      "width": 1280
+    },
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hosting",
+      "width": 1280
+    },
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hostinger",
+      "width": 1280
+    },
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/namecheap",
+      "width": 1280
+    },
+    {
+      "columns": "577.188px 524.719px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/ultahost",
+      "width": 1280
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/bluehost",
+      "width": 768
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/dreamhost",
+      "width": 768
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/godaddy",
+      "width": 768
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hosting",
+      "width": 768
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hostinger",
+      "width": 768
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/namecheap",
+      "width": 768
+    },
+    {
+      "columns": "673.156px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/ultahost",
+      "width": 768
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/bluehost",
+      "width": 390
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/dreamhost",
+      "width": 390
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/godaddy",
+      "width": 390
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hosting",
+      "width": 390
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hostinger",
+      "width": 390
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/namecheap",
+      "width": 390
+    },
+    {
+      "columns": "328.219px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/ultahost",
+      "width": 390
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/bluehost",
+      "width": 320
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/dreamhost",
+      "width": 320
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/godaddy",
+      "width": 320
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hosting",
+      "width": 320
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/hostinger",
+      "width": 320
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/namecheap",
+      "width": 320
+    },
+    {
+      "columns": "266.625px",
+      "imagesWithinPage": true,
+      "loaded": true,
+      "overflow": false,
+      "route": "/ultahost",
+      "width": 320
+    }
+  ]
+}

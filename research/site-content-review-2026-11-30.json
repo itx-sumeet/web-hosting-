@@ -1,0 +1,403 @@
+{
+  "reviewed": "2026-11-30",
+  "scope": "Repositioned all 39 local public pages around hosting-provider reviews and comparisons: 23 service comparison guides, 9 company reviews and 7 general pages.",
+  "pageCount": 39,
+  "guideCount": 23,
+  "faqAnswers": 136,
+  "serviceListingsReviewed": 246,
+  "limits": [
+    "This is an editorial positioning update. It is not a fresh verification of every provider price or third-party review statement.",
+    "Product prices, plan limits, ratings, category membership and historical source dates are covered by the existing protected factual snapshot.",
+    "The website compares published information and attributed outside feedback. It does not claim first-hand speed, uptime or support testing."
+  ],
+  "corrections": [
+    "Rewrote the homepage introduction, company-review section, learning cards and closing links around provider reviews and shortlisting.",
+    "Updated all nine company introductions, review headings and search descriptions to state what the review assesses.",
+    "Replaced service-use cards with 69 topic-specific provider-review priorities across all 23 guides.",
+    "Replaced setup explanations with 69 comparison steps, with relevant provider reviews before the deeper comparison method.",
+    "Updated the guide directory, guide search titles and summaries, reader-intent data and internal links to support service-specific comparisons.",
+    "Aligned About, methodology and compression explanations with the review purpose and visible evidence limits."
+  ],
+  "validation": {
+    "commands": [
+      "npm test",
+      "node scripts/audit-service-guides.js",
+      "npm run seo:audit"
+    ],
+    "browser": {
+      "pages": 39,
+      "guides": 23,
+      "widths": [
+        1280,
+        320
+      ],
+      "pageViewportChecks": 78,
+      "missingMainHeadings": 0,
+      "missingGuidePriorities": 0,
+      "documentOverflow": 0,
+      "cardOverflow": 0
+    }
+  },
+  "sources": [
+    {
+      "topic": "Server models",
+      "url": "https://aws.amazon.com/what-is/vps/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "WordPress compatibility",
+      "url": "https://wordpress.org/about/requirements/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Store hosting",
+      "url": "https://woocommerce.com/document/server-requirements/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Magento dependencies",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "cPanel feature scope",
+      "url": "https://docs.cpanel.net/cpanel/the-cpanel-interface/the-cpanel-interface/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "ASP.NET Core hosting",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "SQL Server on Linux",
+      "url": "https://learn.microsoft.com/en-us/sql/linux/sql-server-linux-overview",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "n8n self-hosting",
+      "url": "https://docs.n8n.io/deploy/host-n8n.md",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "CDN cache behaviour",
+      "url": "https://developers.cloudflare.com/cache/concepts/default-cache-behavior/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Compression headers",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Encoding",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Trading-platform virtual hosting",
+      "url": "https://www.metatrader5.com/en/terminal/help/virtual_hosting",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Search policy",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Copyright notice framework",
+      "url": "https://www.copyright.gov/dmca/",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Provider policy comparison",
+      "url": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+      "checked": "2026-11-30"
+    },
+    {
+      "topic": "Provider terms",
+      "url": "https://www.bigcloudy.com/terms-of-service",
+      "checked": "2026-11-30"
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Provider-review hero, shortlist section, comparison-guide cards and calls to action.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/reviews",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Company-review framing and clear links to the nine individual assessments.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/bigcloudy",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/bigrock",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/bluehost",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/dreamhost",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/godaddy",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/hosting",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/hostinger",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/namecheap",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/ultahost",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Review heading, provider-specific assessment introduction and review search description; retained existing strengths, limitations, plan comparisons and attributed feedback.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/compare",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Reviewed the existing plan and price comparisons for the review purpose; retained scoped offers and evidence.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/compression",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Performance evidence in hosting reviews, with the sample distinguished from provider testing.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/how-we-review",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "How assessments are formed, how service guides support reviews and the limits of the research.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/about",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Hosting-provider reviews and plan comparisons, with a clear description of the website role.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/hosting-types",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison goals, product-specific review criteria and links to relevant provider reviews.",
+      "reviewPriorities": 0
+    },
+    {
+      "route": "/hosting/vps",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/dedicated",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/cpanel",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/ecommerce",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/shared",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/wordpress",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/cloud",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/reseller",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/windows",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/applications",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/gaming",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/email",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/domains",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/builders",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/security",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/professional",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/storage",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/performance",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/forex-vps",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/seo-vps",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/n8n-vps",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/dmca-ignored-vps",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    },
+    {
+      "route": "/hosting/magento",
+      "review": "Hosting-provider review relevance, evidence scope, search intent and internal navigation",
+      "changes": "Comparison title and summary, three review priorities, relevant provider reviews, three comparison steps, alternatives and buying checks.",
+      "reviewPriorities": 3
+    }
+  ],
+  "reviewPriorities": 69,
+  "comparisonSteps": 69,
+  "reviewPositioning": {
+    "guides": 23,
+    "priorities": 69,
+    "comparisonSteps": 69,
+    "companyReviews": 9,
+    "description": "Service definitions support evaluation. Each guide identifies the evidence, features, support scope and costs to assess in the relevant provider offers."
+  },
+  "naturalLanguageRevision": {
+    "scope": "All 23 guide introductions, summaries, search descriptions, 69 comparison cards and 69 choosing steps; nine company introductions and search descriptions; homepage, guide directory, About, methodology and compression copy.",
+    "approach": [
+      "Give each service its own introduction, main heading and section headings.",
+      "Explain practical choices in everyday language instead of repeating instructions to assess provider evidence.",
+      "Use reader questions where they help, with direct explanations of costs, maintenance and recovery.",
+      "Preserve product facts, prices, ratings, source dates, provider membership and review links."
+    ],
+    "examples": [
+      {
+        "before": "Management and support",
+        "after": "Who looks after the server?"
+      },
+      {
+        "before": "Setup versus ongoing care",
+        "after": "Who keeps n8n up to date?"
+      },
+      {
+        "before": "Hosting guides for comparing providers",
+        "after": "Find the right kind of hosting"
+      }
+    ],
+    "validation": {
+      "test": "npm test passed for 39 routes and 2225 internal links, including factual snapshot checks.",
+      "serviceAudit": "23 guides and 69 original comparison paragraphs passed.",
+      "seo": "39 unique titles and descriptions passed.",
+      "browser": {
+        "pages": 39,
+        "widths": [
+          1280,
+          320
+        ],
+        "pageViewportChecks": 78,
+        "documentOverflow": 0,
+        "cardOverflow": 0,
+        "missingMainHeadings": 0
+      }
+    },
+    "deployment": "Local files updated; not deployed."
+  }
+}

@@ -1,0 +1,34 @@
+const money = require('../public/price-format').format;
+const details = require('../data/provider-details.json');
+const {categories} = require('../data/hosting-categories');
+const terms = require('../data/hosting-terms.json');
+const standouts = require('../data/provider-standouts.json');
+
+module.exports = ({catalogue, escape, external}) => {
+  const date = value => `<time datetime="${escape(value)}">${new Date(value+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</time>`;
+  const profile = p => {
+    const c=catalogue[p.id], d=details.providers[p.id], id='review-'+p.id;
+    return `<section class="pg-shell pg-chunk pg-company-profile" aria-labelledby="${id}-about"><div class="pg-section-head"><div><p class="pg-eyebrow">About the company</p><h2 id="${id}-about" tabindex="-1">About ${escape(p.name)}</h2></div></div><div class="pg-company-profile-grid"><div class="pg-company-profile-copy">${d.about.paragraphs.map(text=>`<p>${escape(text)}</p>`).join('')}<p class="pg-company-profile-source">${external(d.about.source,d.about.sourceLabel)} <span>Reviewed ${date(d.about.checked)}</span></p></div><aside class="pg-company-facts" aria-label="${escape(p.name)} company facts"><h3>Company at a glance</h3><dl>${d.about.facts.map(([label,value])=>`<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join('')}<div><dt>Plans compared here</dt><dd>${escape(c.family)}</dd></div><div><dt>Official website</dt><dd>${d.about.source===c.source?escape(new URL(c.source).hostname.replace(/^www\./,'')):external(c.source,new URL(c.source).hostname.replace(/^www\./,''))}</dd></div></dl></aside></div></section>`;
+  };
+  const products = p => {
+    const d=details.providers[p.id], id='review-'+p.id;
+    return `<section class="pg-shell pg-chunk pg-company-products" aria-labelledby="${id}-products"><div class="pg-section-head"><div><p class="pg-eyebrow">Choose the right service</p><h2 id="${id}-products" tabindex="-1">More services and prices</h2></div></div><p class="pg-company-section-intro">Compare other hosting products and website tools. Each offer has its own plan limits and payment term.</p><div class="pg-product-columns" aria-hidden="true"><span>Service &amp; named plan</span><span>What it provides</span><span>Price &amp; payment period</span></div><div class="pg-product-rows">${d.products.map((product,index)=>`<article class="pg-product-row" data-product-offer="${p.id}-${index}" data-price-status="${product.status}"><div class="pg-product-identity"><h3>${escape(product.name)}</h3>${product.plan?`<p class="pg-product-plan">${escape(product.plan)}</p>`:''}<a href="${categories[product.category].path}">${escape(categories[product.category].label)} guide</a></div><div class="pg-product-description"><p>${escape(product.purpose)}</p><ul>${product.features.map(text=>`<li>${escape(text)}</li>`).join('')}</ul>${product.note?`<p class="pg-product-note">${escape(product.note)}</p>`:''}</div><div class="pg-product-offer"><p class="pg-product-price${product.price?'':' pg-price-pending'}">${money(product.price||(product.status==='global-unconfirmed'?'Global quote required':'Check current price'))}</p><p class="pg-product-term">${money(product.term)}</p>${product.status==='global-unconfirmed'?'<p class="pg-product-status">Ask whether this global service is available and what it includes.</p>':!product.price?'<p class="pg-product-status">Product listed; current price unconfirmed.</p>':''}${external(product.source,product.status==='global-unconfirmed'?'Read the listing source':'View official offer')}<p class="pg-product-checked">Reviewed ${date(product.checked)}</p></div></article>`).join('')}</div><p class="pg-meta pg-product-scope">Offers checked ${date(details.checked)}. You may need to pay for the whole period at once. Add taxes and any extra software or tools. The full service list below has its own check date.</p></section>`;
+  };
+  const distinctive = p => {
+    const d=standouts.providers[p.id], id='review-'+p.id+'-standouts';
+    return `<section class="pg-shell pg-chunk pg-company-standouts" aria-labelledby="${id}"><div class="pg-section-head"><div><p class="pg-eyebrow">Find your fit</p><h2 id="${id}" tabindex="-1">What stands out about ${escape(p.name)}?</h2></div></div><p class="pg-standout-intro">${escape(d.intro)}</p><div class="pg-standout-grid${d.items.length===1?' pg-standout-single':''}">${d.items.map(item=>`<article class="pg-standout-card" data-company-standout="${p.id}" data-standout-status="${item.status}"><header><p class="pg-standout-audience">${escape(item.audience)}</p><h3>${escape(item.name)}</h3></header><p>${escape(item.benefit)}</p><div class="pg-standout-example"><h4>When it could help you</h4><p>${escape(item.example)}</p></div><div class="pg-standout-check"><h4>Before you choose</h4><p>${escape(item.check)}</p></div><footer><p class="pg-standout-scope">${escape(item.scope)}</p><div class="pg-standout-sources">${item.sources.map(([label,url])=>external(url,label)).join('')}</div></footer></article>`).join('')}</div><p class="pg-standout-date">Product information checked ${date(standouts.checked)}. Compare the named product and plan; the shared-hosting prices below may cover a different service.</p></section>`;
+  };
+  const operations = p => {
+    const d=details.providers[p.id], id='review-'+p.id;
+    return `<section class="pg-shell pg-chunk pg-company-operations" aria-labelledby="${id}-operations"><div class="pg-section-head"><div><p class="pg-eyebrow">Looking after your website</p><h2 id="${id}-operations" tabindex="-1">Who handles support, backups and updates?</h2></div></div><div class="pg-company-operations-grid">${d.operations.map((item,index)=>`<article class="pg-operation-card${index?'':' pg-operation-dark'}"><p class="pg-operation-label">${escape(item.label)}</p><h3>${escape(item.title)}</h3><p>${escape(item.text)}</p><p class="pg-operation-check"><strong>Before you choose</strong>${escape(item.check)}</p>${external(item.source,'Read the source details')}</article>`).join('')}</div></section>`;
+  };
+  const plainTerms = p => {
+    const keys=['storage','backup','renewal',p.id==='bigrock'?'managed':'nvme','ssl',p.id==='hostinger'?'cdn':'cpanel'];
+    return '<details class="pg-plain-terms"><summary>New to hosting? These terms will help.</summary><dl>'+keys.map(key=>'<div><dt>'+escape(terms[key].label)+'</dt><dd>'+escape(terms[key].meaning)+'</dd></div>').join('')+'</dl></details>';
+  };
+  const alternativeBilling = (p, linkedSource) => {
+    const b=details.providers[p.id].billingAlternative;
+    return b?`<aside class="pg-billing-alternative"><h4>${escape(b.label)}</h4><p><strong>${escape(b.term)}.</strong> ${money(b.rates)}</p><p>${escape(b.note)}${b.source===linkedSource?'':' '+external(b.source,'Check the matching offer')}</p></aside>`:'';
+  };
+  return {profile,distinctive,products,operations,alternativeBilling,plainTerms,date};
+};

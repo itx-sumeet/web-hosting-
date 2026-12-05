@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://www.topwebhostingreviews101.com/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "robots": null,
+    "sample": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+  },
+  {
+    "url": "https://www.topwebhostingreviews101.com/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "robots": null,
+    "sample": "User-agent: *\nAllow: /\nSitemap: https://www.topwebhostingreviews101.com/sitemap.xml\n"
+  },
+  {
+    "url": "https://www.topwebhostingreviews101.com/sitemap.xml",
+    "status": 200,
+    "type": "application/xml; charset=utf-8",
+    "robots": null,
+    "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://www.topwebhostingreviews101.com/</loc></url>\n  <url><loc>https://www.topwebhostingreviews101.com/reviews</loc></url>\n  <url><loc>https://www.topwebhostingreviews101.com/bigcloudy</loc></url>\n  <url><loc>https://www.topwebhostingreviews101.com/bigrock</loc></url>\n  <url><loc>https://www.topwebhostingreviews101.com/bluehost</loc><"
+  }
+]

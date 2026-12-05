@@ -1,0 +1,11 @@
+{
+  "file": "infrastructure.jpg",
+  "generatedWith": "Built-in ImageGen",
+  "prompt": "Photorealistic editorial architecture photograph, wide landscape 16:9. A beautifully ordered data center aisle with tall dark server cabinets and a long clean vanishing point, precise glass and anodized metal detail, luminous indigo and violet edge lighting with soft cool white highlights. The scene is atmospheric and sophisticated, with authentic rack equipment rather than a sci-fi environment. One side is slightly brighter with a reflection on the smooth dark floor. Compose a strong graphic diagonal and depth, keep midtones luminous enough to retain detail in a website hero crop. High-end architectural photography, restrained cinematic contrast, no people, logos, visible writing, overlays, icons, neon grids or rendered cloud symbols.",
+  "companyLogo": {
+    "file": "hostinger-logo.png",
+    "source": "https://www.hostinger.com/logo-400x400.png",
+    "identifiedOn": "https://www.hostinger.com/",
+    "checked": "2026-11-21"
+  }
+}

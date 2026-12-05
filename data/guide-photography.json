@@ -1,0 +1,42 @@
+{
+  "research": {
+    "file": "hosting-research-v2.jpg",
+    "width": 1254,
+    "height": 1254,
+    "smallFile": "hosting-research-v2-768.jpg",
+    "smallWidth": 768,
+    "alt": "Illustration of hosting research: a plan comparison on a laptop beside printed pricing terms and research notes.",
+    "generatedWith": "Built-in ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium editorial website image for a section about researching web hosting pricing, payment terms, renewal costs and sources. Create a brand-new extremely high quality editorial photograph, square composition, 2048x2048 detail. Subject: a carefully arranged real web-hosting research workstation, seen from an elevated three-quarter angle: a large high-resolution laptop on a pale oak desk displaying a clean hosting comparison table with only the short readable column headings Plan, First term, Renewal, Backups; no brand claims, no ratings or exact prices. A printed hosting plan comparison sheet and a neatly open notebook beside it, a person's single anatomically correct hand resting naturally beside the notebook. Make the laptop and papers fill the central upper two-thirds, reserving the bottom fifth as quieter desk surface for the website caption overlay. Beautiful diffused daylight, warm off-white surroundings, muted plum and lavender accents that naturally belong to a sophisticated technology editorial website. Exceptionally crisp screen, edges, textures and paper; broad realistic depth of field. Clean intentional art direction. The narrative must unmistakably be comparing hosting subscription terms, not editing a website. No flowers, garden imagery, shopping boxes, floating diagrams, watermarks, overlaid promotional text or stock-photo business handshakes. One complete photograph, no collage, no borders. Opaque background."
+  },
+  "cpanel": {
+    "file": "cpanel-guide-v2.jpg",
+    "width": 1586,
+    "height": 992,
+    "smallFile": "cpanel-guide-v2-768.jpg",
+    "smallWidth": 768,
+    "alt": "Illustrative cPanel dashboard with file management, domain, email and database tools on a laptop.",
+    "generatedWith": "Built-in ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium website guide card for cPanel web hosting administration. Create a brand-new high-resolution editorial photograph, landscape 16:10 composition, 2048px wide detail. A premium dark aluminium laptop photographed close up nearly front-on on a tidy pale oak desk in soft natural window light. The display fills most of the frame and is tack sharp. On screen show an authentic-looking clean cPanel-style web hosting dashboard: the exact small word cPanel at top left, a restrained dark navy sidebar, a white main panel with orderly sections and beautifully crisp simple icons. Use only these short readable section labels: Files, Domains, Email, Databases; short tool labels File Manager, Backups, Email Accounts, MySQL. Generous visual clarity, technically plausible professional product interface with no invented performance claims or distracting tiny pseudo-text. Keep the whole screen and keyboard recognizable within the central 85 percent so the image works cropped to a 1.6 aspect ratio. Refined soft lavender accents, realistic glass and metal textures, balanced daylight exposure, broad depth of field, high-end editorial technology photography, consistent warm-neutral premium styling. No hands, garden scenes, floating interfaces, cables, clutter, watermarks, promotional overlays, no second monitor, no collage, no borders. Opaque background."
+  },
+  "wordpress": {
+    "file": "wordpress-guide-v2.jpg",
+    "width": 1586,
+    "height": 992,
+    "smallFile": "wordpress-guide-v2-768.jpg",
+    "smallWidth": 768,
+    "alt": "Illustrative WordPress block editor publishing an architecture journal on a laptop.",
+    "generatedWith": "Built-in ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium website guide card for WordPress hosting, building and publishing a website. Create a brand-new extremely high-quality editorial photograph, landscape 16:10 composition, 2048px wide detail. Subject: a premium silver laptop on a quiet warm off-white workspace, viewed at a gentle three-quarter angle but with a large crisp screen. On screen show a recognizable WordPress block editor: the small WordPress W mark in the upper left, a light editor canvas, minimal dark navigation strip, a tidy settings sidebar, and a small blue Publish button. The page being built is a tasteful independent architecture/design journal, with one large black-and-white architectural photograph and the short headline Form & Space, simple content blocks and excellent typography. The editor must visibly communicate building and publishing with WordPress. Screen content rendered sharp and coherent, physically believable laptop perspective, no gibberish labels. Muted lilac notebook beside the laptop, clean daylight from the side, elegant pale oak surface, broad depth of field and richly resolved material detail. Keep important screen content within the central 85 percent for cropping to 1.6 ratio. Make it distinctly different from web hosting control panel and eCommerce images, yet part of the same premium editorial photo series. No garden or flower photos, shipping boxes, hands, floating diagrams, watermarks, overlaid text, collage or borders. Opaque background."
+  },
+  "ecommerce": {
+    "file": "ecommerce-guide-v2.jpg",
+    "width": 1586,
+    "height": 992,
+    "smallFile": "ecommerce-guide-v2-768.jpg",
+    "smallWidth": 768,
+    "alt": "Illustrative online ceramics shop on a laptop beside matching products and a packed shipping box.",
+    "generatedWith": "Built-in ImageGen",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium website guide card about eCommerce hosting and running an online shop. Create a brand-new ultra-high-quality editorial photograph, landscape 16:10 composition, 2048px wide detail. Subject: a premium dark aluminium laptop on a clean pale oak worktable in a small independent ceramics shop. Its large, crisp, physically realistic display shows a polished online ceramics storefront: warm ivory background, a carefully spaced 2-by-3 product grid of beautifully photographed handmade mugs, bowls and vases, a small shopping bag icon at top right, and the short heading Everyday objects. No checkout secrets or brand names. Beside the laptop, two real handmade cream ceramic vessels and one small neatly packed kraft shipping box with natural tissue paper clearly connect the online products to fulfilling orders. Composition intentionally restrained, laptop display is dominant and unobstructed, all important objects within central 85 percent for crop to a 1.6 aspect ratio. Soft warm natural daylight, muted plum detail, realistic rich ceramic and paper textures, broad depth of field, crisp product photography, sophisticated editorial art direction matching a technology review site's quiet lavender/cream palette. No hands, fake discounts, price claims, floating icons, watermarks, large text overlays, clutter, collage or borders. Opaque background."
+  }
+}

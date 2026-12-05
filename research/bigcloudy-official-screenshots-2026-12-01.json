@@ -1,0 +1,141 @@
+{
+  "checked": "2026-12-01",
+  "scope": "Official BigCloudy screenshots in the existing review hero, plans and features sections.",
+  "images": [
+    {
+      "section": "hero",
+      "file": "/images/bigcloudy/hero-2026-12-01.jpg",
+      "width": 1425,
+      "height": 925,
+      "bytes": 110057,
+      "sha256": "d1a09d51dc0e9abacba306ce7c299de0459bbb35d1cd2ff685a0a570af213773",
+      "source": "https://www.bigcloudy.in/",
+      "captured": "2026-12-01"
+    },
+    {
+      "section": "plans",
+      "file": "/images/bigcloudy/plans-2026-12-01.jpg",
+      "width": 1266,
+      "height": 950,
+      "bytes": 195115,
+      "sha256": "40d5919bcf00b510cca6a1715e736e21286b49c3efa0c61ffe7fca081c7220df",
+      "source": "https://www.bigcloudy.in/#pricing",
+      "captured": "2026-12-01"
+    },
+    {
+      "section": "features",
+      "file": "/images/bigcloudy/features-2026-12-01.jpg",
+      "width": 1410,
+      "height": 740,
+      "bytes": 149742,
+      "sha256": "58d76f0b7b4b922ce8fff86320da29296140607f34b460446056e42cc869e282",
+      "source": "https://www.bigcloudy.in/#home-hosting-tools",
+      "captured": "2026-12-01"
+    }
+  ],
+  "sourceContext": "bigcloudy.com redirected to bigcloudy.in. The US-dollar display was selected. The plan screenshot shows India location and a 36-month term. Screenshots record provider advertising on the capture date; existing global product facts retain their separate check dates.",
+  "implementation": [
+    "Replaced the office exterior in the review hero with the official website hero screenshot.",
+    "Placed the plan screenshot within Plans and pricing, after the review plan cards.",
+    "Placed the feature screenshot within Features and limits to compare.",
+    "Replaced the unrelated office and panel-photo placements with section-specific screenshots; earlier downloaded assets remain in the workspace.",
+    "Added source credits, capture dates, full-size image links, original aspect ratios and lazy loading for below-fold images.",
+    "Kept the global-evidence rule for pricing and product links; only the three tagged screenshot credits can link to the recorded regional source."
+  ],
+  "validation": {
+    "commands": [
+      "npm run content:refresh",
+      "npm test"
+    ],
+    "browser": {
+      "checked": "2026-12-01",
+      "page": "/bigcloudy",
+      "checks": [
+        {
+          "screenshots": [
+            {
+              "aspectError": 0.000033268757821280914,
+              "loaded": true,
+              "overflow": false,
+              "section": "hero"
+            },
+            {
+              "aspectError": 0.000001474273920054614,
+              "loaded": true,
+              "overflow": false,
+              "section": "plans"
+            },
+            {
+              "aspectError": 0.0000014242741896985931,
+              "loaded": true,
+              "overflow": false,
+              "section": "features"
+            }
+          ],
+          "scrollWidth": 1265,
+          "width": 1280
+        },
+        {
+          "screenshots": [
+            {
+              "aspectError": 0.00007621557698866965,
+              "loaded": true,
+              "overflow": false,
+              "section": "hero"
+            },
+            {
+              "aspectError": 0.00007222967712006145,
+              "loaded": true,
+              "overflow": false,
+              "section": "plans"
+            },
+            {
+              "aspectError": 0.00008514364949996356,
+              "loaded": true,
+              "overflow": false,
+              "section": "features"
+            }
+          ],
+          "scrollWidth": 305,
+          "width": 320
+        },
+        {
+          "screenshots": [
+            {
+              "aspectError": 0.00002326406458097452,
+              "loaded": true,
+              "overflow": false,
+              "section": "hero"
+            },
+            {
+              "aspectError": 0.00001920288435153239,
+              "loaded": true,
+              "overflow": false,
+              "section": "plans"
+            },
+            {
+              "aspectError": 0.000019782014192726297,
+              "loaded": true,
+              "overflow": false,
+              "section": "features"
+            }
+          ],
+          "scrollWidth": 753,
+          "width": 768
+        }
+      ],
+      "fullSizeLink": {
+        "opened": true,
+        "image": "features-2026-12-01.jpg",
+        "width": 1410,
+        "height": 740
+      },
+      "otherProvider": {
+        "path": "/hostinger",
+        "screenshotCount": 0,
+        "overflow": false
+      }
+    }
+  },
+  "deployment": "Local files updated; not deployed."
+}

@@ -1,0 +1,481 @@
+{
+  "checked": "2026-11-21",
+  "request": "Switch directory cards to the selected WordPress, VPS or WooCommerce product, with matching features and prices; rename Online stores to WooCommerce.",
+  "method": "Reuse dated product records from provider-details.json for WordPress and VPS. Review official WooCommerce pages to fill product-specific directory offers. Each directory card links the exact source and displays its term and check date. No checkout or hosting performance test was performed.",
+  "sources": [
+    "https://www.hostinger.com/woocommerce-hosting",
+    "https://www.bigcloudy.com/woocommerce-hosting",
+    "https://www.bluehost.com/woocommerce-hosting",
+    "https://www.dreamhost.com/hosting/online-store/",
+    "https://www.dreamhost.com/wordpress/managed/",
+    "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+    "https://ultahost.com/ecommerce-hosting"
+  ],
+  "findings": [
+    "Hostinger Unlimited card on the current global WooCommerce page shows US$2.79/month equivalent, 48 months prepaid, US$133.92 upfront, renewal US$16.99/month and 50 GB NVMe. Cached/search and FAQ wording differ; the card and its term control this offer.",
+    "Hosting.com publishes WooCommerce features, including the entry 1-install/20 GB configuration, but no readable rate was exposed in the reviewed page. Its shared promotional rate is not substituted.",
+    "DreamHost explicitly recommends DreamPress for WooCommerce. The directory uses the previously checked DreamPress 1 rate and resources; its cheaper Ecwid/shared store offer is excluded from this card.",
+    "UltaHost eCommerce lists WooCommerce and a monthly SHARED Starter card at US$4.39 with the same advertised monthly renewal. This is distinct from its VPS, dedicated and general shared offers.",
+    "GoDaddy online-store builder and other generic commerce or app listings do not establish a checked WooCommerce offer. BigRock and MilesWeb keep explicit global-price and feature confirmation gaps."
+  ],
+  "counts": {
+    "all": 10,
+    "wordpress": 10,
+    "vps": 10,
+    "woocommerce": 6
+  },
+  "offers": {
+    "bigcloudy": {
+      "wordpress": {
+        "label": "Managed WordPress",
+        "plan": "Essential",
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$1.79/mo",
+        "term": "36 months prepaid; confirm bonus-month eligibility",
+        "features": [
+          "1 website",
+          "20 GB NVMe",
+          "1 mailbox",
+          "LiteSpeed and Cloudflare listed"
+        ],
+        "source": "https://www.bigcloudy.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "This WordPress offer has its own order and plan limits."
+      },
+      "vps": {
+        "label": "Linux VPS",
+        "plan": "Starter",
+        "description": "For a website or app that needs its own virtual server and control over the software.",
+        "price": "US$5.99/mo",
+        "term": "12 months prepaid; confirm panel and management charges",
+        "features": [
+          "1 vCPU",
+          "2 GB RAM",
+          "50 GB NVMe",
+          "root access listed"
+        ],
+        "source": "https://www.bigcloudy.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "The terms recommend paid backups for VPS. Ask which backup service, if any, comes with your server."
+      },
+      "woocommerce": {
+        "label": "WooCommerce hosting",
+        "plan": "Essential",
+        "description": "For an online shop that needs product pages, selling tools and checkout.",
+        "price": "US$3.47/mo",
+        "term": "36 months prepaid",
+        "features": [
+          "10 websites; 150 GB disk storage",
+          "20 email accounts",
+          "Managed WooCommerce and one-click installer",
+          "LiteSpeed and Cloudflare CDN",
+          "SSL and Storefront theme support listed"
+        ],
+        "source": "https://www.bigcloudy.com/woocommerce-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "Check the storage type and limits when ordering. WooCommerce Essential has different space from the shared Essential plan."
+      }
+    },
+    "bigrock": {
+      "wordpress": {
+        "label": "WordPress hosting",
+        "plan": null,
+        "description": "A documented WordPress offering; current global plan details need confirmation.",
+        "price": null,
+        "term": "Request the global plan, billing term and full invoice",
+        "features": [
+          "Confirm WordPress website and storage limits",
+          "Confirm updates, backups and restore tools"
+        ],
+        "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+        "checked": "2026-11-20",
+        "status": "global-unconfirmed",
+        "note": "Current global WordPress specifications and prices are unverified."
+      },
+      "vps": {
+        "label": "VPS hosting",
+        "plan": null,
+        "description": "For a website or app that needs its own virtual server and control over the software.",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "features": [
+          "Confirm resources and management",
+          "Confirm current global availability"
+        ],
+        "source": "https://gb.hostadvice.com/hosting-company/bigrock-reviews/",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed",
+        "note": ""
+      }
+    },
+    "bluehost": {
+      "wordpress": {
+        "label": "WordPress hosting",
+        "plan": "Starter",
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$3.99/mo",
+        "term": "36-month advertised term; taxes extra",
+        "features": [
+          "10 websites",
+          "10 GB NVMe",
+          "Managed WordPress updates",
+          "staging"
+        ],
+        "source": "https://www.bluehost.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "This offer is paid for 36 months. Ask about the exact backup schedule, since general WordPress wording differs from the weekly plan card."
+      },
+      "vps": {
+        "label": "Self-managed VPS",
+        "plan": "NVMe 2",
+        "description": "For people who want to set up and maintain their own virtual server.",
+        "price": "US$4.49/mo",
+        "term": "24 months; advertised initial total US$107.76; taxes extra",
+        "features": [
+          "1 vCPU",
+          "2 GB DDR5 RAM",
+          "50 GB NVMe",
+          "root access"
+        ],
+        "source": "https://www.bluehost.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "These server details are for NVMe 2. Choose the same setup when checking your full bill."
+      },
+      "woocommerce": {
+        "label": "WooCommerce hosting",
+        "plan": "eCommerce Essentials",
+        "description": "For an online shop that needs product pages, selling tools and checkout.",
+        "price": "US$14.99/mo",
+        "term": "36-month advertised term; taxes extra",
+        "features": [
+          "Subscriptions and recurring payments",
+          "Memberships and gated content",
+          "Courses and digital downloads",
+          "Secure checkout and payment tools",
+          "Commerce tools pre-installed; built-in SEO tools"
+        ],
+        "source": "https://www.bluehost.com/woocommerce-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": ""
+      }
+    },
+    "dreamhost": {
+      "wordpress": {
+        "label": "DreamPress managed WordPress",
+        "plan": "DreamPress 1",
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$14.99/mo",
+        "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+        "features": [
+          "1 website",
+          "15 GB NVMe",
+          "Staging",
+          "Bunny CDN",
+          "daily backups"
+        ],
+        "source": "https://www.dreamhost.com/wordpress/managed/",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": ""
+      },
+      "vps": {
+        "label": "Managed VPS",
+        "plan": "Business",
+        "description": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+        "price": "US$10.00/mo",
+        "term": "First 36 months; taxes extra",
+        "features": [
+          "2 cores",
+          "2 GB RAM",
+          "60 GB NVMe",
+          "Daily backups",
+          "email included"
+        ],
+        "source": "https://www.dreamhost.com/hosting/managed-vps/",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": ""
+      },
+      "woocommerce": {
+        "label": "DreamPress for WooCommerce",
+        "plan": "DreamPress 1",
+        "description": "DreamHost recommends DreamPress for WooCommerce stores; plugins and extensions can add separate costs.",
+        "price": "US$14.99/mo",
+        "term": "First 12 months; advertised renewal US$19.99/month; taxes extra",
+        "features": [
+          "WooCommerce setup through the WordPress installer",
+          "DreamPress 1: 1 website; 15 GB NVMe",
+          "Staging environment",
+          "Bunny CDN and daily backups",
+          "Third-party themes and extensions supported"
+        ],
+        "source": "https://www.dreamhost.com/hosting/online-store/",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "The quoted offer is DreamPress 1, not the cheaper Ecwid/web-hosting offer. Paid store extensions cost extra."
+      }
+    },
+    "godaddy": {
+      "wordpress": {
+        "label": "Managed WordPress",
+        "plan": null,
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$6.99/mo",
+        "term": "First 12 months",
+        "features": [
+          "Basic: 1 site, 10 GB NVMe",
+          "Core updates",
+          "daily backups"
+        ],
+        "source": "https://www.godaddy.com/hosting/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "WordPress Basic is also listed at US$5.99/month for a three-year first period. Compare the full payments when choosing between the offers."
+      },
+      "vps": {
+        "label": "Self-managed VPS",
+        "plan": null,
+        "description": "For people who want to set up and maintain their own virtual server.",
+        "price": "US$8.99/mo",
+        "term": "First 36 months",
+        "features": [
+          "Entry: 1 vCPU, 2 GB RAM, 40 GB NVMe",
+          "Entry card is Linux-only"
+        ],
+        "source": "https://www.godaddy.com/hosting/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "Windows Server is available on setups with 2 vCPU / 4 GB and above. Ask for the matching Windows price."
+      }
+    },
+    "hosting": {
+      "wordpress": {
+        "label": "Managed WordPress",
+        "plan": null,
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": null,
+        "term": "Monthly/yearly options; exact rate not readable",
+        "features": [
+          "Entry: 1 install, 20 GB NVMe",
+          "Staging",
+          "daily backups kept for 14 days"
+        ],
+        "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed",
+        "note": "The WordPress page lists WP Rocket, Object Cache Pro and Cloudflare Enterprise. Ask which tools your plan includes."
+      },
+      "vps": {
+        "label": "Unmanaged Linux VPS",
+        "plan": null,
+        "description": "For people who want to set up and maintain their own virtual server.",
+        "price": "US$6.49/mo",
+        "term": "Headline term not specified; monthly, annual and triennial selectors offered",
+        "features": [
+          "Root access",
+          "Ubuntu, Debian or AlmaLinux"
+        ],
+        "source": "https://hosting.com/hosting/vps-hosting/unmanaged/linux/",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed",
+        "note": "Monthly, yearly and three-year options are listed. Ask which payment period gets this price."
+      },
+      "woocommerce": {
+        "label": "Managed WooCommerce",
+        "plan": "Entry configuration",
+        "description": "A managed WooCommerce platform with Cloudflare Enterprise, caching and store-maintenance tools.",
+        "price": null,
+        "term": "Monthly or yearly options; current price requires confirmation",
+        "features": [
+          "1 WordPress install; 20 GB NVMe",
+          "Automatic WordPress and WooCommerce updates",
+          "Daily backups; 14-day retention",
+          "Staging, WP Rocket and Object Cache Pro",
+          "Cloudflare Enterprise CDN and firewall"
+        ],
+        "source": "https://hosting.com/hosting/platforms/hosting-for-wordpress/woocommerce-hosting/",
+        "checked": "2026-11-21",
+        "status": "price-unconfirmed",
+        "note": "The product page lists features but did not expose a readable price. Request a WooCommerce quote."
+      }
+    },
+    "hostinger": {
+      "wordpress": {
+        "label": "Managed WordPress",
+        "plan": "Premium",
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$1.99/mo",
+        "term": "48 months; US$95.52 upfront",
+        "features": [
+          "3 websites",
+          "20 GB SSD",
+          "weekly backups"
+        ],
+        "source": "https://www.hostinger.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "Premium is also offered in the web-hosting range. Higher plans have different space and WordPress tools."
+      },
+      "vps": {
+        "label": "VPS hosting",
+        "plan": "KVM 1",
+        "description": "For a website or app that needs its own virtual server and control over the software.",
+        "price": "US$6.49/mo",
+        "term": "24 months; US$155.76 upfront",
+        "features": [
+          "1 vCPU and 4 GB RAM",
+          "50 GB NVMe",
+          "4 TB transfer"
+        ],
+        "source": "https://www.hostinger.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "This virtual server gives you root access, meaning full control, and weekly backups. You must plan for server and app updates."
+      },
+      "woocommerce": {
+        "label": "Managed WooCommerce",
+        "plan": "Unlimited",
+        "description": "WooCommerce hosting with store setup, daily backups and a CDN on the Unlimited plan.",
+        "price": "US$2.79/mo",
+        "term": "48 months prepaid; US$133.92 upfront; renews at US$16.99/mo",
+        "features": [
+          "50 GB NVMe on the Unlimited card",
+          "Daily backups and restore tools",
+          "CDN included",
+          "One-click WooCommerce installation",
+          "Automatic updates and vulnerability scanning"
+        ],
+        "source": "https://www.hostinger.com/woocommerce-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "Unlimited allowances follow fair-use terms. The named card specifies 50 GB; broader FAQ storage wording differs."
+      }
+    },
+    "milesweb": {
+      "wordpress": {
+        "label": "WordPress hosting",
+        "plan": null,
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "features": [
+          "Confirm update responsibilities",
+          "Confirm staging and recovery tools"
+        ],
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed",
+        "note": ""
+      },
+      "vps": {
+        "label": "VPS hosting",
+        "plan": null,
+        "description": "For a website or app that needs its own virtual server and control over the software.",
+        "price": null,
+        "term": "Global billing term and full invoice need confirmation",
+        "features": [
+          "Confirm OS, resources and licences",
+          "Confirm the management agreement"
+        ],
+        "source": "https://www.trustpilot.com/review/milesweb.com",
+        "checked": "2026-11-21",
+        "status": "global-unconfirmed",
+        "note": ""
+      }
+    },
+    "namecheap": {
+      "wordpress": {
+        "label": "Managed WordPress",
+        "plan": "EasyWP Starter",
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$1.48/mo",
+        "term": "Yearly; US$17.76 first payment",
+        "features": [
+          "10 GB NVMe",
+          "Daily AutoBackup",
+          "CDN and SSL"
+        ],
+        "source": "https://www.namecheap.com/wordpress/",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "A separate first-month-free offer renews monthly at US$9.88. That trial has different payment terms from this yearly offer."
+      },
+      "vps": {
+        "label": "VPS hosting",
+        "plan": "Spark",
+        "description": "For a website or app that needs its own virtual server and control over the software.",
+        "price": "US$3.88/mo",
+        "term": "Yearly; US$46.56 first payment",
+        "features": [
+          "1 CPU core and 1 GB RAM",
+          "20 GB SSD",
+          "1000 GB bandwidth"
+        ],
+        "source": "https://www.namecheap.com/hosting/vps/",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "A paid control panel or extra server management can add to the base price."
+      }
+    },
+    "ultahost": {
+      "wordpress": {
+        "label": "Managed WordPress",
+        "plan": "Ulta WordPress",
+        "description": "For a WordPress website when you want tools to help with setup and regular care.",
+        "price": "US$2.57/mo",
+        "term": "Displayed card; 2-year renewal stated; confirm initial term",
+        "features": [
+          "30 GB NVMe",
+          "Managed WordPress offering"
+        ],
+        "source": "https://ultahost.com/wordpress-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed",
+        "note": "This price is for the named Ulta WordPress plan. Ask how long the first payment covers and how much you pay."
+      },
+      "vps": {
+        "label": "Managed VPS",
+        "plan": "VPS Basic",
+        "description": "For a website or app that needs a virtual server with some technical jobs handled by the provider.",
+        "price": "US$4.69/mo",
+        "term": "Displayed card; 2-year renewal stated; confirm initial term",
+        "features": [
+          "1 CPU core and 1 GB DDR5 RAM",
+          "30 GB NVMe"
+        ],
+        "source": "https://ultahost.com/vps-hosting",
+        "checked": "2026-11-21",
+        "status": "term-unconfirmed",
+        "note": "A paid control panel can add to the bill. Ask whether your setup uses a free panel or a paid one."
+      },
+      "woocommerce": {
+        "label": "WooCommerce on eCommerce hosting",
+        "plan": "SHARED Starter",
+        "description": "UltaHost lists WooCommerce support on its eCommerce range; this offer uses the SHARED Starter card.",
+        "price": "US$4.39/mo",
+        "term": "Monthly card; advertised renewal US$4.39/month",
+        "features": [
+          "1 domain; 30 GB NVMe",
+          "WooCommerce platform support",
+          "LiteSpeed WordPress module",
+          "SSL and DDoS protection listed",
+          "WP-CLI, SSH and PHP version controls"
+        ],
+        "source": "https://ultahost.com/ecommerce-hosting",
+        "checked": "2026-11-21",
+        "status": "confirmed",
+        "note": "The page also lists VPS and dedicated products. This price applies only to its SHARED Starter card."
+      }
+    }
+  },
+  "protectedLegacyData": "Provider-details products, primary plan prices, review ratings and service-category assignments were not modified.",
+  "comparison": "Filtered directory selections carry a type parameter into /compare. The category table uses the same product records and excludes the primary shared-plan tables while active.",
+  "validation": "npm test passed all 40 routes, source/SEO checks, preserved facts and the new directory product checks. npm run seo:audit refreshed SEO-AUDIT.md. Browser validation covered 32 directory states on homepage/reviews at 1280, 768, 390 and 320 pixels, plus 12 comparison states. Every visible card price, term and feature list matched its own product record; no page overflow or console errors were found.",
+  "browserRecord": "research/directory-product-browser-2026-11-21.json"
+}

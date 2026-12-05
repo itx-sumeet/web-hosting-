@@ -1,0 +1,101 @@
+# Top Web Hosting Reviews 101
+
+An Express website with 22 company reviews, 23 hosting and service guides, USA and India shortlists, hosting-plan comparisons, a compression guide and public research/author pages.
+
+Canonical domain: https://www.topwebhostingreviews101.com/
+
+## Local development
+
+Use a Node.js runtime with built-in `fetch` for the checks. This project was verified with the installed Node.js v26.13.1.
+
+```sh
+npm install
+npm start
+```
+
+Open http://localhost:3000/. `PORT` overrides the local port.
+
+## Content and SEO
+
+- `data/provider-research.js`: dated source findings and billing examples.
+- `data/provider-catalogue.js`: company services, features and verified plan families.
+- `data/provider-editorial.js`: provider-specific editorial assessments, strengths, considerations and plan analysis.
+- `data/directory-products.js`: all 20 companies share the homepage and Reviews directory cards, search and comparison selection. The 11 additional reviews reuse their named offers from `data/usa-hosting-providers.json`; the separate extra-company grid has been removed. WordPress, VPS and WooCommerce tabs include documented products only. Offers retain their own prices, billing terms and source dates; missing prices require a quote. Category selections carry into the two-company comparison.
+- `data/company-logo-assets.json`, `data/company-logos.js` and `scripts/company-logo.js`: official artwork replaces all 11 letter placeholders and the blurry BigRock copy. Files are stored under `public/logo/official/` with original sources and checksums. Cards, review heroes, comparisons and the USA shortlist resolve the same local files. Wide logos keep a wider frame; colors and proportions are preserved. Normal builds use the saved assets without downloading them again. `scripts/verify-company-logos.js` checks provenance and placement.
+- `data/company-logo-assets.json`, `data/company-logos.js` and `scripts/company-logo.js`: the shared official-logo catalogue and renderer for company cards and reviews. Official artwork replaces the 11 initials placeholders and the blurry BigRock copy. Source URLs and checksums are retained; `public/logo/official/` avoids the former placeholder URLs. Initial download evidence is retained in `research/provider-logo-downloads-2026-12-03.json` and `artifacts/provider-logos-2026-12-03/`.
+- `scripts/premium-design.js`: renders the approved homepage, company introductions, provider directory, plan cards and shared dark header/footer from the checked research.
+- `scripts/compact-bigcloudy-review.js`: the approved reference for the company-review layout. BigCloudy's review body and provider-specific backup/specialist content are retained. Actual website screenshots sit beside billing and feature summaries on desktop and stack below 1021px; supporting information remains expandable.
+- `scripts/compact-company-review.js`: applies the same verdict-first reading order, compact strengths/considerations, paired features, expandable supporting sections and small alternatives navigation to the other 19 reviews. All 20 pages share 32px section padding on desktop and 24px on mobile. The seven other existing sets of official screenshots are paired with the matching pricing and features; pages without captures use their own plan/location context. Source records, plan counts, prices and existing FAQs retain their dates and scope. See `research/company-review-layout-2026-12-04.json`.
+- `data/bigcloudy-images.json` and `scripts/provider-screenshot.js`: real screenshots of the global BigCloudy.com homepage, shared-hosting plans and website feature cards, captured on 3 December 2026. Remote capture avoids the local browser's India redirect; the plan image shows USA selected, US-dollar prices and a 36-month term. All images stay visible with plain dated captions and no clickable wrapper, zoom or full-size link. Feature cards are one continuous crop of the captured website, including their text and images. Original captures, source responses and checksums are retained in `artifacts/bigcloudy-section-screenshots-2026-12-03/`. Separately checked pricing facts retain their own research dates.
+- `scripts/build-premium-assets.js`: carries the approved preview styles, local fonts and image assets into the main website. It runs with `content:refresh`.
+- `npm run icons:build`: exports the existing `public/brand-mark-premium.svg` as a 192px PNG favicon, a 180px touch icon and a multi-size ICO. Commit the exported files after a brand change. The development-only SVG renderer is not needed by the running website.
+- `public/premium.css`, `public/premium-content.css` and `public/premium-fonts.css`: the violet and plum design, editorial typography, glass details and styling for the full research content. `public/design/` holds the local fonts and photography. Original editorial styles retain the base layouts for long guides.
+- `public/premium.js`: responsive header navigation, instant site-search suggestions, progressive directory search/filtering, and a two-company selection carried to the comparison page. Header search uses a generated index of all 52 public pages and supports arrow keys, Enter and Escape. The original nine-company directory remains on the homepage; Reviews also links to the eleven additional company profiles.
+- `scripts/top-ten-hosting.js` and `public/top-ten-hosting.css`: the separate `/top-10-hosting` collection page, with an editorial introduction, illustrated full-width USA feature card, sourced provider counts and buying guidance. The card links to `/top-10-web-hosting-providers-in-usa`; the full USA comparison remains on its own route. The page-specific stylesheet loads only on this route.
+- `scripts/usa-hosting-page.js`: the independent `/top-10-web-hosting-providers-in-usa` comparison, its 11 featured providers and 8 additional providers in the owner's supplied order, and the 11 newly added company review pages. The main selection contains eleven names, all retained. `/reviews` links to the USA comparison and the new profiles. USA content and list metadata are kept off `/top-10-hosting`.
+- `scripts/additional-company-review.js`: adapts the 11 additional companies' dated offers to the common compact company-review template, using the shared hero and plan cards. Their named offers remain sourced from `data/usa-hosting-providers.json`; unknown prices and unassigned customer scores stay explicit. Historical section anchors remain available. The separate USA stylesheet is loaded only by the USA comparison page.
+- `data/usa-hosting-providers.json` and `data/usa-hosting.js`: dated official-source U.S. plan observations and list membership. Prices, terms, uncertain invoices and U.S. location scope remain specific to each product. These records are separate from the older nine-company snapshots. The source research is retained in `research/usa-hosting-*-2026-12-03.json`.
+- `public/usa-hosting.css` and `public/usa-hosting.js`: the USA page's provider-row layout, responsive review pages, service-type filters, provider search and clear/reset behavior.
+- `public/authority.js`: legacy deep links, FAQ behavior and service tabs. `public/brand-mark-premium.svg` is the matching favicon.
+- `public/price-format.js`: shared price markup for cards, tables and live comparisons. Currency, amount and billing unit have separate visual styles while the exact source text, decimals and payment terms are preserved.
+- `data/hosting-categories.js`: original category education, feature checks, buying checklists, FAQs and primary technical references.
+- `data/service-guide-content.js`: maintained copy for all 23 service guides, including unique search titles, descriptions, introductions, setup explanations, plain-English terms, relevant alternatives and buying notes. This also supplies homepage and directory summaries. Historical product/source records retain their own dates.
+- `data/service-review-focus.js`: review-focused titles, summaries, introductions, 69 comparison priorities and 69 evidence-reading steps for all 23 service categories. Service pages lead readers to provider reviews and compare offers rather than teach installation. Definitions, terminology, alternatives and sources remain in `data/service-guide-content.js`.
+- `scripts/audit-service-guides.js`: checks guide coverage, duplicate narrative paragraphs, rendered content, related links and source links; writes `research/service-guide-content-audit-2026-11-30.json`. Run it after `content:refresh` when editing service copy.
+- `scripts/hosting-directory.js`: centred search hero, category tabs, reader-benefit section and the 23 `/hosting/…` pages. Category entries match documented service families and do not reuse unrelated shared-plan prices.
+- `scripts/service-icons.js`: renders sourced SVG assets from `public/icons/services/`, shared by guide cards, headers and related links. Branded services use Font Awesome brand marks and the owner's supplied pink n8n connected-node SVG; CDN and performance tools use the original orange Cloudflare logo selected by the owner. Generic services use Tabler icons. The n8n and Cloudflare marks have wider tiles to preserve their proportions at a readable size. `data/service-icon-catalogue.json` records sources, pinned revisions and checksums. `scripts/fetch-service-icons.js` refreshes external assets deliberately and preserves the supplied n8n file; normal content builds use the saved local files. Licence notices and source attribution are stored beside the assets.
+- `data/bigcloudy-specialist-products.json`: six BigCloudy product highlights and 23 named tiers, rechecked on 30 November 2026 using the published US-dollar display. Full selected payment terms, policy conflicts and unverified checkout details are explicit. The latest record is `research/brand-prices-features-2026-11-30.json`; the original specialist research is retained in `research/bigcloudy-specialist-research-2026-11-21.json`.
+- `data/provider-screenshots.json` and `scripts/provider-images.js`: actual hero, plan and feature section captures for Bluehost, DreamHost, GoDaddy, Hosting.com, Hostinger, Namecheap and UltaHost, taken from their global websites on 3 December 2026. Pricing captures identify the selected term and US-dollar display; they do not update the separately dated plan research. `scripts/provider-screenshot.js` renders static, unlinked images beside the related review content, stacking on smaller screens. BigCloudy keeps its existing section captures and BigRock keeps its existing images at the owner's request. Saved assets and checksums ship with the website and survive rebuilds. `scripts/verify-provider-screenshots.js` verifies the images, provenance and static presentation.
+- `data/specialist-categories.js`: five original guides for forex VPS, SEO VPS, n8n VPS, DMCA-ignored VPS and Magento hosting. `scripts/specialist-products.js` renders the scoped product highlights and pricing tables. Offshore VPS is highlighted on the company page without a separate guide.
+- `scripts/editorial-guides.js`: research method, author/contact and compression content.
+- `data/seo-pages.js`: unique page titles, descriptions, search intent and related-provider links.
+- `data/site-settings.js`: the owner-confirmed canonical domain, visible site name and author details. `SITE_URL` can override the origin for a deliberate domain migration.
+- `seo-site.js`: canonical, social and structured metadata, visible breadcrumbs and XML sitemap generation.
+- `hosting-demo.html`: generated editorial source. Each Express response contains one visible page.
+
+After editing content:
+
+```sh
+npm run content:refresh
+npm test
+npm run seo:audit
+```
+
+For the current page-by-page content and structure report, run `npm run seo:check` and read `SEO-STRUCTURE-REVIEW.md`. The same structural checks run with `npm test`.
+
+The generator extracts existing inline images into hashed `public/images` files without modifying their contents. Keep those generated files with the deployment. Local HTML changes appear on refresh; changes to server modules or configuration require restarting Node.
+
+Do not change research dates without checking the sources again. BigRock global pricing is deliberately unverified. Preserve the removed renewal-rate table row and visible currency-code removal unless the owner requests another change.
+
+Plan prices and features for all nine retained brands were rechecked on 30 November 2026. See `research/brand-prices-features-2026-11-30.json` and `COMPANY-RECHECK.md` for sources, selected terms, corrections and unresolved global quotes. The review scores, company-background sources and historical service directory retain their own dates. WooCommerce offers now share the company product records used by directory cards and comparisons. The current protected snapshot is `research/plain-english-fact-lock-2026-11-30.json`; the earlier snapshot is retained as historical evidence.
+
+## Crawl and delivery behavior
+
+- `/robots.txt` allows all public search and AI crawlers, including explicit OpenAI, Claude, Perplexity and Google-Extended rules for retrieval and model training. `crawler-policy.js` keeps this separate from preview restrictions.
+- `/llms.txt` provides a plain-text index of all 52 canonical editorial pages, using the maintained page metadata. It is an optional discovery aid; crawl permission does not guarantee indexing, AI citations or model training.
+- `/sitemap.xml` lists the 52 public editorial routes without tracking parameters or fragments.
+- Localhost and Vercel preview responses carry `noindex`; public HTML and HTTP headers permit indexing and unrestricted snippet/image/video previews.
+- Known uppercase or trailing-slash page variants redirect permanently to their canonical path.
+- HTML supports Brotli, Gzip and identity content negotiation. Hashed images have immutable caching.
+- `not-found.js` serves `views/404.html` with HTTP 404, `noindex` and links to the home page, reviews and service guides.
+- Design prototypes under `/premium-preview/` always carry `noindex`.
+
+## Audit and publication
+
+Read [SEO-AUDIT.md](SEO-AUDIT.md) for the page-by-page analysis, local before/after measurements and remaining live issues.
+
+```sh
+npm run seo:live
+npm run seo:audit
+```
+
+`seo:live` only reads the configured public domain and updates `data/seo-live-audit.json`. It does not deploy, submit a sitemap or request search indexing. `seo:audit` uses the stored live snapshot and current local pages.
+
+The historical 19 November live snapshot showed older content and HTTP 500 responses for robots/sitemap. A fresh 3 December check confirmed HTTP 200 for the public homepage, robots and sitemap, an allow-all crawler policy, and successful requests with OpenAI, Claude and Perplexity user-agent names. See `research/crawl-live-check-2026-12-03.json` and `research/crawl-bot-header-check-2026-12-03.json`. New explicit AI rules and `/llms.txt` still require deployment to the existing Vercel project. `vercel.json` bundles the generated HTML, data, integrations and public assets. After deployment, rerun the public audit and check representative URLs in Search Console.
+
+Google verification and analytics tags are preserved in `views/site-integrations.html`. Account ownership, Tag Manager contents, commercial relationships and field Core Web Vitals were not independently verified.
+- `data/review-assessments.json` and `scripts/review-evidence.js`: third-person verdicts, explained product alternatives, visible source scope and plain-English terms across all 22 company reviews.
+- `data/review-purchase-policies.json`: separately dated policy checks with source links and explicit unconfirmed eligibility. These checks do not redate the older price records.
+- `data/guide-provider-comparisons.json` and `scripts/guide-provider-comparisons.js`: focused provider comparisons in all 23 guides, including five separately sourced specialist alternatives.
+- `scripts/editorial-policies.js`: the publisher, source standards, review limits and correction policy, without invented qualifications or testing experience.
+- `data/editorial-voice.json` and `scripts/editorial-copy.js`: build-time copy rules that keep author narration in third person while preserving URLs, code, comparison models and dated factual source records. Reader-perspective questions remain valid.

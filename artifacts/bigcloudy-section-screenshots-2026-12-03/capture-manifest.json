@@ -1,0 +1,63 @@
+[
+  {
+    "file": "/images/bigcloudy/global-hero-section-2026-12-03.png",
+    "width": 1425,
+    "height": 829,
+    "kind": "screenshot",
+    "section": "hero",
+    "label": "Official homepage section",
+    "alt": "BigCloudy global homepage section showing its hosting offer, website navigation and promotional banner.",
+    "caption": "BigCloudy.com homepage. Captured 3 December 2026.",
+    "captured": "2026-12-03",
+    "sourcePage": "https://www.bigcloudy.com/",
+    "finalSourceUrl": "https://www.bigcloudy.com/",
+    "captureService": "https://api.microlink.io/",
+    "captureResponse": "artifacts/bigcloudy-section-screenshots-2026-12-03/hero-capture-response.json",
+    "selector": "#hero-section",
+    "sha256": "36626a90e892c7f2c3c81b232a92e59f3c6868f6f422588c57d346b323d30a0e",
+    "bytes": 465382
+  },
+  {
+    "file": "/images/bigcloudy/global-plans-section-2026-12-03.png",
+    "width": 1280,
+    "height": 949,
+    "kind": "screenshot",
+    "section": "plans",
+    "label": "Official shared-hosting plans",
+    "alt": "BigCloudy global shared-hosting section with USA selected, four plans, US-dollar prices and a 36-month term.",
+    "caption": "Global website, US-dollar prices · USA location · 36-month term. Captured 3 December 2026.",
+    "captured": "2026-12-03",
+    "sourcePage": "https://www.bigcloudy.com/#pricing",
+    "finalSourceUrl": "https://www.bigcloudy.com/",
+    "captureService": "https://api.microlink.io/",
+    "captureResponse": "artifacts/bigcloudy-section-screenshots-2026-12-03/plans-capture-response.json",
+    "selector": "#pricing",
+    "sha256": "0bd3a9df60f298f9118de9f3fa3df9da0097b8e82c4a9079eab3d9642dd457e4",
+    "bytes": 186220
+  },
+  {
+    "file": "/images/bigcloudy/global-features-section-2026-12-03.png",
+    "width": 1320,
+    "height": 660,
+    "kind": "screenshot",
+    "section": "features",
+    "label": "Official website feature cards",
+    "alt": "BigCloudy global website section showing app installation, backup and restore, developer tools and CloudLinux hosting.",
+    "caption": "BigCloudy.com feature section. Captured 3 December 2026. Plan limits and backup terms apply.",
+    "captured": "2026-12-03",
+    "sourcePage": "https://www.bigcloudy.com/#home-hosting-tools",
+    "captureService": "https://image.thum.io/",
+    "captureResponse": "artifacts/bigcloudy-section-screenshots-2026-12-03/features-thum-response.json",
+    "selector": "#home-hosting-tools",
+    "sha256": "26bce052304dbfea11d50f319f05b19f2133a4a974bd84739c3d182e3801edf9",
+    "sourceVerification": "artifacts/bigcloudy-section-screenshots-2026-12-03/features-capture-response.json",
+    "crop": {
+      "x": 60,
+      "y": 150,
+      "width": 1320,
+      "height": 660
+    },
+    "pixelChanges": "Section crop only; no content, prices or branding altered.",
+    "bytes": 310242
+  }
+]

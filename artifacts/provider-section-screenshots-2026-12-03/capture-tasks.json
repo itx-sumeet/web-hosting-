@@ -1,0 +1,42 @@
+[
+  {
+    "provider": "bigrock",
+    "section": "hero",
+    "source": "https://www.bigrock.com/"
+  },
+  {
+    "provider": "bluehost",
+    "section": "hero",
+    "source": "https://www.bluehost.com/web-hosting"
+  },
+  {
+    "provider": "dreamhost",
+    "section": "hero",
+    "source": "https://www.dreamhost.com/hosting/web-hosting/"
+  },
+  {
+    "provider": "godaddy",
+    "section": "hero",
+    "source": "https://www.godaddy.com/hosting/web-hosting"
+  },
+  {
+    "provider": "hosting",
+    "section": "hero",
+    "source": "https://hosting.com/hosting/"
+  },
+  {
+    "provider": "hostinger",
+    "section": "hero",
+    "source": "https://www.hostinger.com/web-hosting"
+  },
+  {
+    "provider": "namecheap",
+    "section": "hero",
+    "source": "https://www.namecheap.com/hosting/shared/"
+  },
+  {
+    "provider": "ultahost",
+    "section": "hero",
+    "source": "https://ultahost.com/shared-hosting"
+  }
+]

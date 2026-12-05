@@ -1,0 +1,449 @@
+{
+  "checked": "2026-11-21",
+  "request": "Review the six owner-specified BigCloudy product pages, highlight them and create five dedicated guides.",
+  "sourceUrls": [
+    "https://www.bigcloudy.com/forex-vps-hosting",
+    "https://www.bigcloudy.com/seo-vps-hosting",
+    "https://www.bigcloudy.com/offshore-vps-hosting",
+    "https://www.bigcloudy.com/n8n-vps-hosting",
+    "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+    "https://www.bigcloudy.com/magento-hosting"
+  ],
+  "policySources": [
+    [
+      "BigCloudy terms of service",
+      "https://www.bigcloudy.com/terms-of-service"
+    ],
+    [
+      "BigCloudy acceptable-use policy",
+      "https://www.bigcloudy.com/policy-aup"
+    ],
+    [
+      "BigCloudy refund policy",
+      "https://www.bigcloudy.com/refund-policy"
+    ]
+  ],
+  "method": "Read each requested .com page, compare named plans, select the live US-dollar display after loading the pricing component, and review the terms, acceptable-use and refund policies. No purchase or performance test was performed.",
+  "verificationNotes": [
+    "Some pages initially displayed regional content or redirected by visitor location. Prices below are observed US-dollar display values, not currency conversions; confirm the exact global product, data centre and checkout before purchase.",
+    "Quoted monthly figures require the complete selected 12-month or 36-month billing term. First invoices, renewal rates, taxes, licences and add-ons were not verified in checkout.",
+    "Crossed-out reference amounts are preserved only as source evidence and are not treated as verified renewal prices.",
+    "Forex and n8n list 32 TB traffic despite broader unmetered or unlimited wording. VPS backup claims and DMCA marketing require clarification against the written terms."
+  ],
+  "productPlanCount": 23,
+  "products": [
+    {
+      "key": "forex-vps-hosting",
+      "url": "https://www.bigcloudy.com/forex-vps-hosting",
+      "guide": "/hosting/forex-vps",
+      "checked": "2026-11-21",
+      "plans": [
+        {
+          "name": "Forex Basic",
+          "advertised": "US$29.17/mo",
+          "reference": "US$32.99",
+          "billingMonths": 12,
+          "cpu": "3 CPU Cores",
+          "ram": "8 GB RAM",
+          "storage": "75 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Forex Business",
+          "advertised": "US$44/mo",
+          "reference": "US$49.99",
+          "billingMonths": 12,
+          "cpu": "6 CPU Cores",
+          "ram": "12 GB RAM",
+          "storage": "100 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Forex Premium",
+          "advertised": "US$91.58/mo",
+          "reference": "US$99",
+          "billingMonths": 12,
+          "cpu": "8 CPU Cores",
+          "ram": "24 GB RAM",
+          "storage": "200 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Forex Enterprise",
+          "advertised": "US$131.58/mo",
+          "reference": "US$149",
+          "billingMonths": 12,
+          "cpu": "12 CPU Cores",
+          "ram": "48 GB RAM",
+          "storage": "250 GB NVMe",
+          "websites": null,
+          "email": null
+        }
+      ],
+      "scope": "The page lists both Linux options and Windows-based setups. Confirm the exact operating system before ordering."
+    },
+    {
+      "key": "seo-vps-hosting",
+      "url": "https://www.bigcloudy.com/seo-vps-hosting",
+      "guide": "/hosting/seo-vps",
+      "checked": "2026-11-21",
+      "plans": [
+        {
+          "name": "Basic",
+          "advertised": "US$40/mo",
+          "reference": "US$49.99",
+          "billingMonths": 12,
+          "cpu": "3 vCPU Cores",
+          "ram": "8 GB RAM",
+          "storage": "75 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Business",
+          "advertised": "US$53.83/mo",
+          "reference": "US$66.99",
+          "billingMonths": 12,
+          "cpu": "6 vCPU Cores",
+          "ram": "12 GB RAM",
+          "storage": "100 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Premium",
+          "advertised": "US$80/mo",
+          "reference": "US$99.99",
+          "billingMonths": 12,
+          "cpu": "8 vCPU Cores",
+          "ram": "24 GB RAM",
+          "storage": "200 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Enterprise",
+          "advertised": "US$144/mo",
+          "reference": "US$180",
+          "billingMonths": 12,
+          "cpu": "12 vCPU Cores",
+          "ram": "48 GB RAM",
+          "storage": "250 GB NVMe",
+          "websites": null,
+          "email": null
+        }
+      ],
+      "scope": "IP-diversity and ranking statements are provider marketing claims. The guide follows Google’s published spam policies."
+    },
+    {
+      "key": "offshore-vps-hosting",
+      "url": "https://www.bigcloudy.com/offshore-vps-hosting",
+      "guide": null,
+      "checked": "2026-11-21",
+      "plans": [
+        {
+          "name": "Basic",
+          "advertised": "US$40/mo",
+          "reference": "US$49.99",
+          "billingMonths": 12,
+          "cpu": "3 vCPU Cores",
+          "ram": "8 GB RAM",
+          "storage": "75 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Business",
+          "advertised": "US$53.83/mo",
+          "reference": "US$66.99",
+          "billingMonths": 12,
+          "cpu": "6 vCPU Cores",
+          "ram": "12 GB RAM",
+          "storage": "100 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Premium",
+          "advertised": "US$80/mo",
+          "reference": "US$99.99",
+          "billingMonths": 12,
+          "cpu": "8 vCPU Cores",
+          "ram": "24 GB RAM",
+          "storage": "200 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Enterprise",
+          "advertised": "US$144/mo",
+          "reference": "US$180",
+          "billingMonths": 12,
+          "cpu": "12 vCPU Cores",
+          "ram": "48 GB RAM",
+          "storage": "250 GB NVMe",
+          "websites": null,
+          "email": null
+        }
+      ],
+      "scope": "The product page advertises daily backups; the general terms recommend a paid backup solution for VPS customers. Written confirmation is needed."
+    },
+    {
+      "key": "n8n-vps-hosting",
+      "url": "https://www.bigcloudy.com/n8n-vps-hosting",
+      "guide": "/hosting/n8n-vps",
+      "checked": "2026-11-21",
+      "plans": [
+        {
+          "name": "Starter",
+          "advertised": "US$5.99/mo",
+          "reference": "US$9.99",
+          "billingMonths": 12,
+          "cpu": "1 vCPU Cores",
+          "ram": "2 GB RAM",
+          "storage": "50 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Basic",
+          "advertised": "US$8.99/mo",
+          "reference": "US$14.99",
+          "billingMonths": 12,
+          "cpu": "2 vCPU Cores",
+          "ram": "4 GB RAM",
+          "storage": "75 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Business",
+          "advertised": "US$14.99/mo",
+          "reference": "US$24.99",
+          "billingMonths": 12,
+          "cpu": "4 vCPU Cores",
+          "ram": "6 GB RAM",
+          "storage": "100 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Premium",
+          "advertised": "US$20.99/mo",
+          "reference": "US$34.99",
+          "billingMonths": 12,
+          "cpu": "6 vCPU Cores",
+          "ram": "12 GB RAM",
+          "storage": "200 GB NVMe",
+          "websites": null,
+          "email": null
+        }
+      ],
+      "scope": "No per-execution hosting cap is advertised, but finite server resources and third-party service limits still apply. Server support is separate from workflow development."
+    },
+    {
+      "key": "dmca-ignored-vps-hosting",
+      "url": "https://www.bigcloudy.com/dmca-ignored-vps-hosting",
+      "guide": "/hosting/dmca-ignored-vps",
+      "checked": "2026-11-21",
+      "plans": [
+        {
+          "name": "Basic",
+          "advertised": "US$40/mo",
+          "reference": "US$49.99",
+          "billingMonths": 12,
+          "cpu": "3 vCPU Cores",
+          "ram": "8 GB RAM",
+          "storage": "75 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Business",
+          "advertised": "US$53.83/mo",
+          "reference": "US$66.99",
+          "billingMonths": 12,
+          "cpu": "6 vCPU Cores",
+          "ram": "12 GB RAM",
+          "storage": "100 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Premium",
+          "advertised": "US$80/mo",
+          "reference": "US$99.99",
+          "billingMonths": 12,
+          "cpu": "8 vCPU Cores",
+          "ram": "24 GB RAM",
+          "storage": "200 GB NVMe",
+          "websites": null,
+          "email": null
+        },
+        {
+          "name": "Enterprise",
+          "advertised": "US$144/mo",
+          "reference": "US$180",
+          "billingMonths": 12,
+          "cpu": "12 vCPU Cores",
+          "ram": "48 GB RAM",
+          "storage": "250 GB NVMe",
+          "websites": null,
+          "email": null
+        }
+      ],
+      "scope": "The marketing page’s broad DMCA statements conflict with the written copyright restrictions. No immunity from law or blanket right to host infringing material is established."
+    },
+    {
+      "key": "magento-hosting",
+      "url": "https://www.bigcloudy.com/magento-hosting",
+      "guide": "/hosting/magento",
+      "checked": "2026-11-21",
+      "plans": [
+        {
+          "name": "Essential",
+          "advertised": "US$6.89/mo",
+          "reference": "US$27.56",
+          "billingMonths": 36,
+          "cpu": null,
+          "ram": null,
+          "storage": "20 GB NVMe Storage",
+          "websites": "1 Website",
+          "email": "1 Email Account"
+        },
+        {
+          "name": "Business",
+          "advertised": "US$8.99/mo",
+          "reference": "US$35.96",
+          "billingMonths": 36,
+          "cpu": null,
+          "ram": null,
+          "storage": "50 GB NVMe Storage",
+          "websites": "20 Websites",
+          "email": "50 Email Accounts"
+        },
+        {
+          "name": "Premium",
+          "advertised": "US$10.99/mo",
+          "reference": "US$43.96",
+          "billingMonths": 36,
+          "cpu": null,
+          "ram": null,
+          "storage": "80 GB NVMe Storage",
+          "websites": "100 Websites",
+          "email": "Unlimited Email Accounts"
+        }
+      ],
+      "scope": "Named cards do not state CPU or RAM allowances. Broad backup marketing differs from the exclusions in the general terms."
+    }
+  ],
+  "approvedFactChanges": [
+    {
+      "key": "forex-vps-hosting",
+      "before": {
+        "categories": [
+          "vps",
+          "applications"
+        ],
+        "checked": null
+      },
+      "after": {
+        "categories": [
+          "vps",
+          "applications",
+          "forex-vps"
+        ],
+        "checked": "2026-11-21"
+      }
+    },
+    {
+      "key": "seo-vps-hosting",
+      "before": {
+        "categories": [
+          "vps",
+          "applications"
+        ],
+        "checked": null
+      },
+      "after": {
+        "categories": [
+          "vps",
+          "applications",
+          "seo-vps"
+        ],
+        "checked": "2026-11-21"
+      }
+    },
+    {
+      "key": "offshore-vps-hosting",
+      "before": {
+        "categories": [
+          "vps"
+        ],
+        "checked": null
+      },
+      "after": {
+        "categories": [
+          "vps"
+        ],
+        "checked": "2026-11-21"
+      }
+    },
+    {
+      "key": "n8n-vps-hosting",
+      "before": {
+        "categories": [
+          "applications",
+          "vps"
+        ],
+        "checked": null
+      },
+      "after": {
+        "categories": [
+          "applications",
+          "vps",
+          "n8n-vps"
+        ],
+        "checked": "2026-11-21"
+      }
+    },
+    {
+      "key": "dmca-ignored-vps-hosting",
+      "before": {
+        "categories": [
+          "vps"
+        ],
+        "checked": null
+      },
+      "after": {
+        "categories": [
+          "vps",
+          "dmca-ignored-vps"
+        ],
+        "checked": "2026-11-21"
+      }
+    },
+    {
+      "key": "magento-hosting",
+      "before": {
+        "categories": [
+          "ecommerce",
+          "applications"
+        ],
+        "checked": null
+      },
+      "after": {
+        "categories": [
+          "ecommerce",
+          "applications",
+          "magento"
+        ],
+        "checked": "2026-11-21"
+      }
+    }
+  ],
+  "preserved": "All existing primary shared-plan prices, product offers, review-score snapshots, original service mappings, other companies and unrelated source dates remain protected by the existing fact-lock test. Only the six researched BigCloudy service records received their new check date and five specialist category additions."
+}

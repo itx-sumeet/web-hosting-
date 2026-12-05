@@ -1,0 +1,66 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Research requested before adding Class C, fresh or clean IP claims to the SEO VPS guide. No public page content was changed during this research step.",
+  "findings": [
+    {
+      "topic": "BigCloudy product claims",
+      "finding": "The SEO VPS page advertises multi C-class dedicated IPv4, and all four named plans list C-Class Clean IP. The page also markets reputation-checked IPs. These are provider statements, not independent checks of an allocated customer address.",
+      "source": "https://www.bigcloudy.com/seo-vps-hosting"
+    },
+    {
+      "topic": "Class C terminology",
+      "finding": "Classful addressing is legacy terminology. ARIN identifies the old Class C size as /24; CIDR is the current addressing model. Ask for the actual address allocation and distinct /24 prefixes instead of assuming an IP class establishes reputation, separate ownership or a different physical location.",
+      "sources": [
+        "https://www.arin.net/reference/materials/cidr.pdf",
+        "https://datatracker.ietf.org/doc/html/rfc4632"
+      ]
+    },
+    {
+      "topic": "Clean IP",
+      "finding": "IP reputation depends on observed history, provider, network neighbourhood and other signals. A useful buying criterion is a dated reputation and relevant blocklist check of the actual supplied address. A single clear result does not establish all past usage or permanent safety. Blocklists have different purposes, including policy listings of legitimate IPs.",
+      "sources": [
+        "https://www.spamhaus.org/ip-reputation/",
+        "https://www.spamhaus.org/blocklists/",
+        "https://check.spamhaus.org/"
+      ]
+    },
+    {
+      "topic": "Fresh IP",
+      "finding": "No verifiable never-before-used guarantee was found on BigCloudy's product page. A newly assigned address should not be represented as an address with no previous users. ARIN's reassigned waiting-list blocks can retain stale reputation associated with previous registrants.",
+      "source": "https://www.arin.net/resources/guide/ipv4/blocks_cleared/"
+    },
+    {
+      "topic": "Google Search requirement",
+      "finding": "Google Search Central's AskGooglebot explanation says shared IP hosting is acceptable and moving to a dedicated IP is not required for SEO. This does not support a universal requirement for fresh or separate Class C IPs. Site availability, performance and intended operational requirements should be assessed separately.",
+      "source": "https://www.youtube.com/watch?v=VQpRU8aqSZk",
+      "method": "Read the English transcript exported through the browser's supported YouTube transcript API; relevant segments at 0:45-0:48 and 2:06-2:13."
+    }
+  ],
+  "recommendedGuideCopy": "Check IP allocation and reputation before choosing SEO VPS hosting. If your project needs several addresses, ask how many dedicated IPv4 addresses and distinct /24 subnet ranges are included. Request dated reputation checks and a clear replacement policy for addresses with existing abuse issues. A newly assigned IP is not proof it has never been used. BigCloudy advertises C-Class Clean IP on its SEO VPS plans, but the actual allocation and reputation need confirmation. These features do not guarantee better Google rankings.",
+  "unverifiedProductDetails": [
+    "Exact number of included IPv4 addresses for each plan",
+    "Number of distinct /24 prefixes supplied for each plan",
+    "Whether extra IPs or subnet diversity carry additional charges",
+    "The provider's definition of clean and the reputation services and dates used",
+    "Previous allocation or abuse history of an actual assigned customer address",
+    "Product-specific replacement or remediation policy for pre-existing IP reputation issues"
+  ],
+  "limits": "No order, customer IP allocation, IP reputation test or ranking experiment was performed. No provider was contacted. Published promises are attributed, not independently certified.",
+  "implementation": {
+    "date": "2026-11-21",
+    "request": "User asked to apply the researched correction.",
+    "changes": [
+      "Added a dedicated IP quality section explaining Class C /24 ranges, clean reputation checks and fresh allocation history.",
+      "Added provider questions for exact IP counts, subnet diversity, extra fees, dated checks and replacement terms.",
+      "Updated the BigCloudy SEO VPS highlight and service summary to attribute its advertised C-Class Clean IP feature.",
+      "Added three sourced FAQ answers, search aliases and updated SEO metadata.",
+      "Kept plan prices, terms, server resources and customer-review snapshots unchanged."
+    ],
+    "pages": [
+      "/hosting/seo-vps",
+      "/bigcloudy"
+    ],
+    "validation": "npm test passed all 40 routes, source and SEO checks, protected facts and 138 FAQ answers. npm run seo:audit refreshed SEO-AUDIT.md. Browser checks at 1280px, 390px and 320px found no document overflow on the SEO VPS guide or BigCloudy review; the three IP search queries found the guide and the new FAQ retained single-open behaviour.",
+    "browserRecord": "research/seo-vps-ip-browser-2026-11-21.json"
+  }
+}

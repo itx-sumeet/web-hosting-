@@ -1,0 +1,338 @@
+[
+  {
+    "count": 20,
+    "loaded": true,
+    "overflow": false,
+    "route": "/reviews",
+    "width": 1440
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/siteground",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/inmotion-hosting",
+    "shape": "wide",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/hostgator",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/wp-engine",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/greengeeks",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/kinsta",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/scalahosting",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/liquid-web",
+    "shape": "wide",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/cloudways",
+    "shape": "wide",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/hostwinds",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/ionos",
+    "shape": "square",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/bigrock",
+    "shape": "wide",
+    "width": 1440,
+    "withinPage": true
+  },
+  {
+    "count": 20,
+    "loaded": true,
+    "overflow": false,
+    "route": "/reviews",
+    "width": 390
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/siteground",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/inmotion-hosting",
+    "shape": "wide",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/hostgator",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/wp-engine",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/greengeeks",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/kinsta",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/scalahosting",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/liquid-web",
+    "shape": "wide",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/cloudways",
+    "shape": "wide",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/hostwinds",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/ionos",
+    "shape": "square",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/bigrock",
+    "shape": "wide",
+    "width": 390,
+    "withinPage": true
+  },
+  {
+    "count": 20,
+    "loaded": true,
+    "overflow": false,
+    "route": "/reviews",
+    "width": 320
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/siteground",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/inmotion-hosting",
+    "shape": "wide",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/hostgator",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/wp-engine",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/greengeeks",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/kinsta",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/scalahosting",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/liquid-web",
+    "shape": "wide",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/cloudways",
+    "shape": "wide",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/hostwinds",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/ionos",
+    "shape": "square",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "loaded": true,
+    "overflow": false,
+    "route": "/bigrock",
+    "shape": "wide",
+    "width": 320,
+    "withinPage": true
+  },
+  {
+    "comparison": [
+      {
+        "id": "liquid-web",
+        "loaded": true,
+        "shape": "wide",
+        "source": "/logo/official/liquid-web.svg",
+        "width": 80
+      },
+      {
+        "id": "hostgator",
+        "loaded": true,
+        "shape": "square",
+        "source": "/logo/official/hostgator.svg",
+        "width": 29
+      }
+    ],
+    "route": "/compare",
+    "width": 1440
+  },
+  {
+    "count": 19,
+    "loaded": true,
+    "overflow": false,
+    "route": "/top-10-web-hosting-providers-in-usa",
+    "width": 1440
+  }
+]

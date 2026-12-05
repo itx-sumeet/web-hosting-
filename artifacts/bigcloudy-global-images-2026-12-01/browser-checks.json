@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-01",
+  "layouts": [
+    {
+      "columns": [
+        "540.984px 500.922px",
+        "577.188px 524.719px"
+      ],
+      "enlargementText": false,
+      "figures": [
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 510
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 541
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 481
+        }
+      ],
+      "imageCount": 6,
+      "linkedImages": 0,
+      "regionalText": false,
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "columns": [
+        "627.156px",
+        "673.156px"
+      ],
+      "enlargementText": false,
+      "figures": [
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 673
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 627
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 629
+        }
+      ],
+      "imageCount": 6,
+      "linkedImages": 0,
+      "regionalText": false,
+      "scrollWidth": 753,
+      "width": 768
+    },
+    {
+      "columns": [
+        "294.219px",
+        "328.219px"
+      ],
+      "enlargementText": false,
+      "figures": [
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 328
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 294
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 296
+        }
+      ],
+      "imageCount": 6,
+      "linkedImages": 0,
+      "regionalText": false,
+      "scrollWidth": 375,
+      "width": 390
+    },
+    {
+      "columns": [
+        "232.625px",
+        "266.625px"
+      ],
+      "enlargementText": false,
+      "figures": [
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "hero",
+          "width": 267
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "plans",
+          "width": 233
+        },
+        {
+          "insideDisclosure": false,
+          "loaded": true,
+          "section": "features",
+          "width": 235
+        }
+      ],
+      "imageCount": 6,
+      "linkedImages": 0,
+      "regionalText": false,
+      "scrollWidth": 305,
+      "width": 320
+    }
+  ],
+  "clickChecks": [
+    {
+      "alt": "BigCloudy Panel demonstration showing hosting accounts, websites, databases and server status with sample data.",
+      "dialogs": 0,
+      "hasAction": false,
+      "sameSize": true,
+      "url": "http://127.0.0.1:3031/bigcloudy"
+    },
+    {
+      "alt": "BigCloudy cPanel hosting illustration showing website management tools.",
+      "dialogs": 0,
+      "hasAction": false,
+      "sameSize": true,
+      "url": "http://127.0.0.1:3031/bigcloudy"
+    },
+    {
+      "alt": "BigCloudy backup illustration showing a backup in progress.",
+      "dialogs": 0,
+      "hasAction": false,
+      "sameSize": true,
+      "url": "http://127.0.0.1:3031/bigcloudy"
+    }
+  ],
+  "newTabsAfterClick": 0
+}

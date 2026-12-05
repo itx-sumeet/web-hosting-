@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-03",
+  "layouts": [
+    {
+      "columns": [
+        "540.984px 500.922px",
+        "577.188px 524.719px"
+      ],
+      "fullSizeLink": false,
+      "regionalText": false,
+      "screenshots": [
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1425,
+          "section": "hero",
+          "width": 508
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1280,
+          "section": "plans",
+          "width": 539
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1320,
+          "section": "features",
+          "width": 479
+        }
+      ],
+      "scrollWidth": 1265,
+      "width": 1280
+    },
+    {
+      "columns": [
+        "627.156px",
+        "673.156px"
+      ],
+      "fullSizeLink": false,
+      "regionalText": false,
+      "screenshots": [
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1425,
+          "section": "hero",
+          "width": 671
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1280,
+          "section": "plans",
+          "width": 625
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1320,
+          "section": "features",
+          "width": 627
+        }
+      ],
+      "scrollWidth": 753,
+      "width": 768
+    },
+    {
+      "columns": [
+        "294.219px",
+        "328.219px"
+      ],
+      "fullSizeLink": false,
+      "regionalText": false,
+      "screenshots": [
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1425,
+          "section": "hero",
+          "width": 326
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1280,
+          "section": "plans",
+          "width": 292
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1320,
+          "section": "features",
+          "width": 294
+        }
+      ],
+      "scrollWidth": 375,
+      "width": 390
+    },
+    {
+      "columns": [
+        "232.625px",
+        "266.625px"
+      ],
+      "fullSizeLink": false,
+      "regionalText": false,
+      "screenshots": [
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1425,
+          "section": "hero",
+          "width": 265
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1280,
+          "section": "plans",
+          "width": 231
+        },
+        {
+          "insideDisclosure": false,
+          "interactive": false,
+          "loaded": true,
+          "naturalWidth": 1320,
+          "section": "features",
+          "width": 233
+        }
+      ],
+      "scrollWidth": 305,
+      "width": 320
+    }
+  ],
+  "clicks": [
+    {
+      "dialogs": 0,
+      "linked": false,
+      "sameSize": true,
+      "section": "hero",
+      "url": "http://127.0.0.1:3031/bigcloudy"
+    },
+    {
+      "dialogs": 0,
+      "linked": false,
+      "sameSize": true,
+      "section": "plans",
+      "url": "http://127.0.0.1:3031/bigcloudy"
+    },
+    {
+      "dialogs": 0,
+      "linked": false,
+      "sameSize": true,
+      "section": "features",
+      "url": "http://127.0.0.1:3031/bigcloudy"
+    }
+  ],
+  "tabsAfterClick": 1
+}

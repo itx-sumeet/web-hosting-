@@ -1,0 +1,18 @@
+{
+  "storage":{"label":"Storage and GB","meaning":"Storage is the space for your website’s files, photos and database. GB is a unit used to measure that space."},
+  "nvme":{"label":"SSD and NVMe","meaning":"An SSD stores your files. NVMe is a way for a computer to send data to and from storage. The label alone does not measure a website’s speed."},
+  "backup":{"label":"Backups and restore points","meaning":"A backup is a saved copy of your data. A restore point is a copy from a certain date that you may use to recover your site."},
+  "ssl":{"label":"SSL and HTTPS","meaning":"An SSL certificate helps your site use HTTPS. HTTPS protects the connection between your website and a visitor’s browser."},
+  "cdn":{"label":"CDN","meaning":"A content delivery network can keep copies of website files in several places. It can send those files from a place nearer to a visitor."},
+  "cpanel":{"label":"Control panel and cPanel","meaning":"A control panel is a screen for managing your hosting. cPanel is one example. It can help you manage files, domains, databases and email."},
+  "ram":{"label":"CPU and RAM","meaning":"The CPU does the computer’s processing work. RAM is its short-term working space while software runs. Your website needs enough of both for its tasks."},
+  "vps":{"label":"VPS and root access","meaning":"A VPS is a separate virtual server. Root access lets you change server settings and install software. It also brings more maintenance work."},
+  "staging":{"label":"Staging","meaning":"A staging site is a test copy of your website. You can try changes there before showing them to visitors."},
+  "dns":{"label":"DNS","meaning":"DNS settings connect a domain name to services such as your website and email. Your domain, website and mailboxes can use different providers."},
+  "transfer":{"label":"Data transfer","meaning":"This is data sent to and from your website. A plan may set a monthly allowance. Ask what the host means when it uses the word bandwidth."},
+  "managed":{"label":"Managed hosting","meaning":"The provider agrees to handle certain maintenance tasks. Ask which tasks it covers, such as updates, backups and help with problems."},
+  "renewal":{"label":"First payment and renewal","meaning":"The first payment starts your plan. Renewal is what you pay to keep it after that period ends. Email and domains may have separate charges."},
+  "compression":{"label":"Compression","meaning":"Compression makes a file smaller for the trip to your browser. The browser reads the file in its original form after it arrives."},
+  "cache":{"label":"Caching","meaning":"Caching keeps a copy of a file or page so it can be used again. It can reduce the work needed for later visits."},
+  "api":{"label":"API, CLI and SDK","meaning":"An API lets programs work with a service. A CLI lets you type commands. An SDK gives developers tools to connect their software to that service."}
+}
