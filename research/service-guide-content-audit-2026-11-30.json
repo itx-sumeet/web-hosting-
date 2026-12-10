@@ -30,8 +30,8 @@
           "text": "Backups, a control panel and server management may add to the bill. Include those charges and the renewal price when deciding whether a plan fits your budget."
         }
       ],
-      "editorialWords": 475,
-      "averageWordsPerSentence": 11.3,
+      "editorialWords": 453,
+      "averageWordsPerSentence": 11,
       "relatedGuides": [
         "/hosting/shared",
         "/hosting/dedicated",
@@ -60,8 +60,8 @@
           "text": "Find out how faulty hardware is replaced and who handles software problems. Backups stored away from the server also matter when you need to recover."
         }
       ],
-      "editorialWords": 457,
-      "averageWordsPerSentence": 11.4,
+      "editorialWords": 445,
+      "averageWordsPerSentence": 11.1,
       "relatedGuides": [
         "/hosting/vps",
         "/hosting/cloud",
@@ -89,8 +89,8 @@
           "text": "cPanel may come with the hosting plan or carry a separate charge. On a server or reseller package, the number of permitted accounts can affect the cost too."
         }
       ],
-      "editorialWords": 550,
-      "averageWordsPerSentence": 11,
+      "editorialWords": 527,
+      "averageWordsPerSentence": 10.5,
       "relatedGuides": [
         "/hosting/shared",
         "/hosting/wordpress",
@@ -118,8 +118,8 @@
           "text": "Look at the resources behind the plan as well as its product limits. Include extensions, maintenance and later charges when working out what the store will cost."
         }
       ],
-      "editorialWords": 468,
-      "averageWordsPerSentence": 11.4,
+      "editorialWords": 453,
+      "averageWordsPerSentence": 11.3,
       "relatedGuides": [
         "/hosting/wordpress",
         "/hosting/magento",
@@ -147,8 +147,8 @@
           "text": "Find out what is saved, how long copies are kept and how to restore them. It also helps to know which website problems the support team will investigate."
         }
       ],
-      "editorialWords": 466,
-      "averageWordsPerSentence": 11.9,
+      "editorialWords": 445,
+      "averageWordsPerSentence": 11.7,
       "relatedGuides": [
         "/hosting/wordpress",
         "/hosting/cpanel",
@@ -176,8 +176,8 @@
           "text": "Extra resources, paid plugins or mailboxes may make a higher tier worthwhile. Weigh those features against the full payment and renewal price."
         }
       ],
-      "editorialWords": 453,
-      "averageWordsPerSentence": 11.6,
+      "editorialWords": 435,
+      "averageWordsPerSentence": 11.2,
       "relatedGuides": [
         "/hosting/shared",
         "/hosting/cpanel",
@@ -206,7 +206,7 @@
           "text": "Read the backup, failure recovery and support details. A cloud server still needs a plan for lost data or an unavailable service."
         }
       ],
-      "editorialWords": 457,
+      "editorialWords": 443,
       "averageWordsPerSentence": 11.4,
       "relatedGuides": [
         "/hosting/vps",
@@ -235,8 +235,8 @@
           "text": "Find out who answers client questions and whether one site can be restored or moved on its own. Allow for the support work your team will take on."
         }
       ],
-      "editorialWords": 436,
-      "averageWordsPerSentence": 11.8,
+      "editorialWords": 418,
+      "averageWordsPerSentence": 11.3,
       "relatedGuides": [
         "/hosting/cpanel",
         "/hosting/wordpress",
@@ -264,8 +264,8 @@
           "text": "Include Windows and application licences in the quote. Find out who handles updates, backups and faults so you can budget for the whole service."
         }
       ],
-      "editorialWords": 463,
-      "averageWordsPerSentence": 11.9,
+      "editorialWords": 448,
+      "averageWordsPerSentence": 11.8,
       "relatedGuides": [
         "/hosting/vps",
         "/hosting/applications",
@@ -292,8 +292,8 @@
           "text": "Databases, APIs and other connected services can carry their own charges. Also check whether support covers the server, the app or both."
         }
       ],
-      "editorialWords": 433,
-      "averageWordsPerSentence": 11.1,
+      "editorialWords": 418,
+      "averageWordsPerSentence": 11,
       "relatedGuides": [
         "/hosting/vps",
         "/hosting/cloud",
@@ -321,8 +321,8 @@
           "text": "Find out what is backed up and how to restore it. Ask whether the support team helps with the game itself or only the server underneath it."
         }
       ],
-      "editorialWords": 429,
-      "averageWordsPerSentence": 11.3,
+      "editorialWords": 414,
+      "averageWordsPerSentence": 10.9,
       "relatedGuides": [
         "/hosting/vps",
         "/hosting/dedicated",
@@ -349,8 +349,8 @@
           "text": "Work out the regular charge for all required users. Marketing tools and email sent by applications may need separate subscriptions."
         }
       ],
-      "editorialWords": 426,
-      "averageWordsPerSentence": 11.2,
+      "editorialWords": 412,
+      "averageWordsPerSentence": 10.8,
       "relatedGuides": [
         "/hosting/domains",
         "/hosting/shared",
@@ -377,8 +377,8 @@
           "text": "Check which records you can edit and how to move the domain. Registration, DNS and website hosting can be handled by different services."
         }
       ],
-      "editorialWords": 440,
-      "averageWordsPerSentence": 10.7,
+      "editorialWords": 423,
+      "averageWordsPerSentence": 10.3,
       "relatedGuides": [
         "/hosting/email",
         "/hosting/shared",
@@ -405,8 +405,8 @@
           "text": "Read what you can export and what stays on the platform. Moving to a different builder may mean rebuilding parts of your website."
         }
       ],
-      "editorialWords": 443,
-      "averageWordsPerSentence": 11.7,
+      "editorialWords": 424,
+      "averageWordsPerSentence": 11.2,
       "relatedGuides": [
         "/hosting/wordpress",
         "/hosting/ecommerce",
@@ -433,8 +433,8 @@
           "text": "Look at renewals, per-site charges and exclusions. Updates, account access and backups still need someone responsible for them."
         }
       ],
-      "editorialWords": 434,
-      "averageWordsPerSentence": 10.3,
+      "editorialWords": 420,
+      "averageWordsPerSentence": 10.2,
       "relatedGuides": [
         "/hosting/storage",
         "/hosting/professional",
@@ -462,8 +462,8 @@
           "text": "Revisions, licences, advertising and ongoing care may carry separate charges. Judge the work promised rather than expecting a package name to guarantee sales or traffic."
         }
       ],
-      "editorialWords": 449,
-      "averageWordsPerSentence": 11.2,
+      "editorialWords": 434,
+      "averageWordsPerSentence": 11.1,
       "relatedGuides": [
         "/hosting/builders",
         "/hosting/wordpress",
@@ -491,8 +491,8 @@
           "text": "Read the costs for storage, downloads and restores. It helps to know whether you can retrieve a copy if your main hosting account has a problem."
         }
       ],
-      "editorialWords": 449,
-      "averageWordsPerSentence": 11.8,
+      "editorialWords": 440,
+      "averageWordsPerSentence": 11.6,
       "relatedGuides": [
         "/hosting/applications",
         "/hosting/ecommerce",
@@ -520,8 +520,8 @@
           "text": "Look for the tested plan, page, region and cache settings. Add transfer and licence charges when deciding whether the tool is worth its cost."
         }
       ],
-      "editorialWords": 450,
-      "averageWordsPerSentence": 11.8,
+      "editorialWords": 438,
+      "averageWordsPerSentence": 11.5,
       "relatedGuides": [
         "/hosting/wordpress",
         "/hosting/cloud",
@@ -549,8 +549,8 @@
           "text": "Read the update, monitoring and recovery details. Include management and licences in the full payment, and ask what ongoing support covers."
         }
       ],
-      "editorialWords": 479,
-      "averageWordsPerSentence": 12,
+      "editorialWords": 463,
+      "averageWordsPerSentence": 11.6,
       "relatedGuides": [
         "/hosting/windows",
         "/hosting/vps",
@@ -577,8 +577,8 @@
           "text": "Put a similar ordinary VPS alongside the offer. Include management and tools, while treating unsupported ranking promises cautiously."
         }
       ],
-      "editorialWords": 500,
-      "averageWordsPerSentence": 12.8,
+      "editorialWords": 483,
+      "averageWordsPerSentence": 12.4,
       "relatedGuides": [
         "/hosting/vps",
         "/hosting/performance",
@@ -606,8 +606,8 @@
           "text": "Include hosting, backups and any paid management or connected services. Unlimited executions can still be limited by the server and external services."
         }
       ],
-      "editorialWords": 499,
-      "averageWordsPerSentence": 12.2,
+      "editorialWords": 486,
+      "averageWordsPerSentence": 11.9,
       "relatedGuides": [
         "/hosting/applications",
         "/hosting/vps",
@@ -634,8 +634,8 @@
           "text": "Check resources, access, billing and backups. Find out how to retrieve your data if the service becomes unavailable."
         }
       ],
-      "editorialWords": 468,
-      "averageWordsPerSentence": 12.6,
+      "editorialWords": 453,
+      "averageWordsPerSentence": 12.2,
       "relatedGuides": [
         "/hosting/vps",
         "/hosting/security",
@@ -661,8 +661,8 @@
           "text": "Ask who handles patches and extension problems. Backups need to cover the data, images and configuration required to recover the store."
         }
       ],
-      "editorialWords": 481,
-      "averageWordsPerSentence": 12.7,
+      "editorialWords": 468,
+      "averageWordsPerSentence": 12.6,
       "relatedGuides": [
         "/hosting/ecommerce",
         "/hosting/vps",

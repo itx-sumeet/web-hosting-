@@ -1,0 +1,262 @@
+{
+  "checked": "2026-12-10",
+  "scope": "Eight UAE listing entries, including a separate BigCloudy UAE storefront offer and seven new company reviews. Earlier global and regional research dates are preserved.",
+  "method": "Official public service pages, company contacts and the Midis Group eHDF profile. No purchase or performance benchmark was performed.",
+  "providers": [
+    {
+      "id": "aeserver",
+      "name": "AEserver",
+      "companyBase": "Sharjah",
+      "companySource": "https://www.aeserver.com/contact-us/",
+      "offer": "Essentials · UAE location",
+      "price": "AED 18.75/mo",
+      "currency": "AED",
+      "term": "Advertised monthly equivalent with 12-month billing; confirm VAT",
+      "firstPayment": "AED 225 for 12 months (calculated, before taxes and extras)",
+      "renewal": "Renewal rate and billing term need confirmation",
+      "location": "The hosting comparison has separate UAE Dubai and Europe selections. This record uses the UAE selection; confirm it in the order.",
+      "locationSource": "https://www.aeserver.com/web-hosting-uae/",
+      "publishedDubaiOffer": true,
+      "publishedAedPrice": true,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://www.aeserver.com/web-hosting-uae/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://www.aeserver.com/contact-us/"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    },
+    {
+      "id": "buzinessware",
+      "name": "Buzinessware",
+      "companyBase": "Dubai",
+      "companySource": "https://www.buzinessware.com/contact",
+      "offer": "Dubai web hosting · quote required",
+      "price": null,
+      "currency": null,
+      "term": "Written specification and full quote required",
+      "firstPayment": "Quote required, including setup, licences, taxes and management",
+      "renewal": "Confirm the renewal amount and service term",
+      "location": "The provider advertises hosting in a Dubai, UAE data centre alongside other regional and cloud options. Obtain the facility and location for the chosen web-hosting order.",
+      "locationSource": "https://www.buzinessware.com/",
+      "publishedDubaiOffer": false,
+      "publishedAedPrice": false,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://www.buzinessware.com/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://www.buzinessware.com/contact"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    },
+    {
+      "id": "tasjeel",
+      "name": "Tasjeel",
+      "companyBase": "Ras Al Khaimah",
+      "companySource": "https://tasjeel.ae/contact-us/",
+      "offer": "Single Site · UAE Website Hosting",
+      "price": "AED 38.33/mo",
+      "currency": "AED",
+      "term": "Yearly promotional option; published annual bill AED 460 excluding VAT",
+      "firstPayment": "AED 460 for one year, excluding VAT (published annual amount)",
+      "renewal": "Confirm the annual renewal; AED 50 monthly is a separate billing option",
+      "location": "The dedicated UAE Website Hosting page specifies servers in Dubai. This is a different selection from the generic cPanel hosting offer.",
+      "locationSource": "https://tasjeel.ae/web-hosting/dubai-website-hosting/",
+      "publishedDubaiOffer": true,
+      "publishedAedPrice": true,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://tasjeel.ae/web-hosting/dubai-website-hosting/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://tasjeel.ae/contact-us/"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    },
+    {
+      "id": "bigcloudy",
+      "name": "BigCloudy",
+      "companyBase": "Ajman · Dubai operations",
+      "companySource": "https://www.bigcloudy.ae/about-us",
+      "offer": "Essential · UAE storefront",
+      "price": "AED 6.57/mo",
+      "currency": "AED",
+      "term": "Displayed Cyber Monday offer; 36 months prepaid. Confirm sale availability, taxes and bonus-month conditions.",
+      "firstPayment": "AED 236.52 for 36 months (calculated, before taxes and extras)",
+      "renewal": "Request the renewal bill; the crossed-out price is not a verified renewal",
+      "location": "The UAE storefront advertises a UAE server option alongside overseas locations. Confirm the origin city available for Essential in the actual order; company registration and AED pricing do not establish the selected server location.",
+      "locationSource": "https://www.bigcloudy.ae/",
+      "publishedDubaiOffer": false,
+      "publishedAedPrice": true,
+      "regionalOffer": true,
+      "reviewScopeNote": "This UAE listing covers bigcloudy.ae. The existing company review covers a separately dated global US-dollar offer.",
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://www.bigcloudy.ae/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://www.bigcloudy.ae/about-us"
+        }
+      ],
+      "limits": [
+        "Provider-published company presence; no government licence check performed",
+        "Displayed Cyber Monday offer; current availability and full checkout not confirmed",
+        "Renewal and bonus-month conditions require confirmation",
+        "No independent performance test performed",
+        "Existing global company review and comparison remain separate"
+      ]
+    },
+    {
+      "id": "bigbang-its",
+      "name": "BIGBANG ITS",
+      "companyBase": "Sharjah · Dubai branch",
+      "companySource": "https://its.ae/contact-us/",
+      "offer": "Dubai hosting · specification required",
+      "price": null,
+      "currency": null,
+      "term": "Written specification and full quote required",
+      "firstPayment": "Quote required, including setup, licences, taxes and management",
+      "renewal": "Confirm the renewal amount and service term",
+      "location": "ITS distinguishes shared and WordPress plans in Europe from its separate Dubai Hosting offering. It also lists VPS locations in the UAE, Germany and the USA. Select the actual location before comparing prices.",
+      "locationSource": "https://its.ae/hosting/web-hosting-uae/",
+      "publishedDubaiOffer": false,
+      "publishedAedPrice": false,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://its.ae/hosting/web-hosting-uae/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://its.ae/contact-us/"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    },
+    {
+      "id": "gcc-web-hosting",
+      "name": "GCC Web Hosting",
+      "companyBase": "Dubai",
+      "companySource": "https://www.gccwebhosting.com/contact-us/",
+      "offer": "Basic Shared",
+      "price": "US$3.95/mo",
+      "currency": "USD",
+      "term": "Published monthly rate; confirm payment schedule, taxes and renewal",
+      "firstPayment": "Confirm the complete first invoice and any minimum commitment",
+      "renewal": "Renewal rate and billing term not verified",
+      "location": "A Dubai office and UAE-targeted hosting are published, but the Basic Shared origin-server location was not established. Ask for the actual server city before ordering.",
+      "locationSource": "https://www.gccwebhosting.com/",
+      "publishedDubaiOffer": false,
+      "publishedAedPrice": false,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://www.gccwebhosting.com/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://www.gccwebhosting.com/contact-us/"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    },
+    {
+      "id": "aspgulf",
+      "name": "ASPGulf",
+      "companyBase": "Dubai · Abu Dhabi",
+      "companySource": "https://www.aspgulf.com/contact/",
+      "offer": "Managed infrastructure · custom quote",
+      "price": null,
+      "currency": null,
+      "term": "Written specification and full quote required",
+      "firstPayment": "Quote required, including setup, licences, taxes and management",
+      "renewal": "Confirm the renewal amount and service term",
+      "location": "ASPGulf describes managed hosting infrastructure in Dubai and Abu Dhabi, alongside public-cloud services. The signed proposal should identify the selected facility, cloud region and any recovery location.",
+      "locationSource": "https://www.aspgulf.com/managed-hosting-services/",
+      "publishedDubaiOffer": false,
+      "publishedAedPrice": false,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://www.aspgulf.com/managed-hosting-services/"
+        },
+        {
+          "label": "Company location and contact",
+          "url": "https://www.aspgulf.com/contact/"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    },
+    {
+      "id": "ehdf",
+      "name": "eHosting DataFort",
+      "companyBase": "Dubai",
+      "companySource": "https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/",
+      "offer": "Enterprise managed hosting · custom quote",
+      "price": null,
+      "currency": null,
+      "term": "Written specification and full quote required",
+      "firstPayment": "Quote required, including setup, licences, taxes and management",
+      "renewal": "Confirm the renewal amount and service term",
+      "location": "The Midis Group company profile lists eHDF in Dubai Internet City and describes its data-centre and cloud operations. Confirm the actual production and recovery locations in the service proposal.",
+      "locationSource": "https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/",
+      "publishedDubaiOffer": false,
+      "publishedAedPrice": false,
+      "sources": [
+        {
+          "label": "Hosting-location information",
+          "url": "https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/"
+        }
+      ],
+      "limits": [
+        "Checkout not tested",
+        "Refund eligibility not confirmed for the selected order",
+        "Speed, uptime and support responses not measured",
+        "No customer score assigned"
+      ]
+    }
+  ]
+}

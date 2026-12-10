@@ -4,13 +4,17 @@ const arrow = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" strok
 module.exports = () => `  <div class="pg-top-ten-page" data-page="top-10-hosting" data-title="Top 10 Hosting" data-description="Explore hosting shortlists and compare providers for your website." hidden>
     <div class="pg-shell pg-inner-header tl-header">
       <header class="tl-hero">
-        <div><p class="tl-eyebrow"><span></span> The hosting shortlist collection</p><h1 id="pg-top-ten-title" tabindex="-1">Top 10 Hosting.<br><em>Find your fit.</em></h1></div>
-        <div class="tl-hero-intro"><p>A clearer path to your next web host.</p><p>Regional collections group providers for a particular audience. Each collection states its coverage and source dates. List position is not a tested performance ranking.</p><a href="/how-we-review">How we research hosting ${arrow}</a></div>
+        <div><p class="tl-eyebrow"><span></span> The hosting shortlist collection</p><h1 id="pg-top-ten-title" tabindex="-1">Top 10 hosting<br><em>by region.</em></h1></div>
+        <div class="tl-hero-intro"><p>Choose a region to start.</p><p>Compare providers for the UAE, USA, or India. Each list explains its plans, locations, prices, and source dates. The order is not a ranking based on speed tests.</p><a href="/how-we-review">How we research hosting ${arrow}</a></div>
       </header>
     </div>
     <section class="pg-shell tl-collection" aria-labelledby="tl-collection-title">
-      <div class="tl-section-heading"><h2 id="tl-collection-title">Explore the shortlists</h2><span>02 <span aria-hidden="true">/</span> Regional collections</span></div>
+      <div class="tl-section-heading"><h2 id="tl-collection-title">Explore the shortlists</h2><span>03 <span aria-hidden="true">/</span> Regional collections</span></div>
       <div class="tl-shortlist-grid">
+      <a class="tl-feature-card tl-uae-card" href="/web-hosting-providers-in-uae" aria-labelledby="tl-uae-title" aria-describedby="tl-uae-description">
+        <div class="tl-cover tl-uae-cover" aria-hidden="true"><img src="/design/dubai-daylight-hero-v2.jpg" width="1448" height="1086" alt="" loading="lazy"><div class="tl-cover-title"><strong>UAE<span>.</span></strong></div></div>
+        <div class="tl-card-copy"><h2 id="tl-uae-title">Closer to home.<br>Hosting in <em>the UAE.</em></h2><p id="tl-uae-description">Compare ${require('../data/uae-hosting').providers.length} local providers, from business websites to enterprise infrastructure. Company locations, server choices and source-based reviews.</p><div class="tl-card-footer"><span class="tl-card-cta">View comparison ${arrow}</span></div></div>
+      </a>
       <a class="tl-feature-card" href="/top-10-web-hosting-providers-in-usa" aria-labelledby="tl-usa-title" aria-describedby="tl-usa-description">
         <div class="tl-cover" aria-hidden="true">
           <svg class="tl-globe" viewBox="0 0 520 400" fill="none" aria-hidden="true">

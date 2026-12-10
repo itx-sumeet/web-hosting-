@@ -23,7 +23,7 @@ module.exports=pages=>{
  assert.ok(html.includes('data-us-filter="INR"')&&html.includes('data-us-filter="USD"'));
  assert.ok(html.includes('not directly comparable numbers')&&html.includes('rather than a measured speed ranking'));
  assert.ok(pages.get('/top-10-hosting').includes('href="'+route+'"'));
- assert.equal(directory.order.length,22);
+ for(const p of data.providers) assert.ok(directory.order.includes(p.id),p.id+' must remain in the full company directory');
  for(const p of data.newProviders){
   const review=pages.get('/'+p.id);
   assert.ok(review.includes('class="pg-review-story pg-compact-review"'));

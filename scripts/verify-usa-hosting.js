@@ -40,8 +40,8 @@ module.exports=pages=>{
     for(const route of ['/','/reviews'])assert.ok(pages.get(route).includes('data-provider-id="'+p.id+'"'),p.name+' belongs in the shared directory on '+route);
   }
   assert.deepEqual(metadata[usaRoute].itemLinks.map(p=>p.path),[...featured,...additional].map(id=>'/'+id),'Structured data must describe the visible USA selection');
-  assert.deepEqual(metadata['/top-10-hosting'].itemLinks.map(item=>item.path),[usaRoute,'/top-10-web-hosting-providers-in-india'],'Top 10 Hosting lists both regional shortlists');
-  assert.ok(pages.get('/reviews').includes('href="'+usaRoute+'">View the USA comparison</a>'),'Reviews must link to the separate USA page');
+  assert.deepEqual(metadata['/top-10-hosting'].itemLinks.map(item=>item.path),['/web-hosting-providers-in-uae',usaRoute,'/top-10-web-hosting-providers-in-india'],'Hosting shortlists must expose UAE, USA and India collections');
+  assert.match(pages.get('/reviews'),new RegExp('<a href="'+usaRoute+'">[^<]+</a>'),'Reviews must link to the separate USA page');
   const comparison=pages.get('/compare');
   const models=JSON.parse(comparison.match(/const plans = ([\s\S]*?);\s*const picker =/)[1]);
   for(const p of data.newProviders){

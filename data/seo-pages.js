@@ -1,9 +1,9 @@
 // Search intent and concise metadata for every public editorial page.
 module.exports = {
   '/': {
-    title: 'Web Hosting Reviews, Plans & Features Compared',
-    description: 'Find web hosting that fits your website. Compare 9 companies by plans, prices, storage, backups and support, with clear reviews and simple buying guides.',
-    label: 'Web hosting reviews', type: 'CollectionPage',
+    title: 'Web Hosting Reviews for Dubai | Plans, Costs & Comparisons',
+    description: 'Explore 22 hosting company reviews for Dubai buyers. Compare published plans, full payment terms, features and dated evidence before choosing a web host.',
+    label: 'Web hosting reviews for Dubai', type: 'CollectionPage',
     intent: 'Compare hosting providers and choose a suitable service'
   },
   '/top-10-hosting': {
@@ -141,6 +141,19 @@ const indiaHosting=require('./india-hosting');
 module.exports['/top-10-hosting'].itemLinks.push({name:'Top 10 web hosting providers in India',path:'/top-10-web-hosting-providers-in-india'});
 module.exports['/top-10-web-hosting-providers-in-india']={title:'Top 10 Web Hosting Providers in India: Plans & Reviews',description:'Compare ten hosting providers for India, including Hostinger, BigCloudy and MilesWeb. Check rupee and dollar offers, payment terms, locations and company reviews.',label:'Top 10 India hosting providers',type:'CollectionPage',parent:{path:'/top-10-hosting',label:'Top 10 Hosting'},itemListName:'India hosting provider shortlist',itemLinks:indiaHosting.providers.map(p=>({name:p.name+' hosting review',path:'/'+p.id}))};
 for(const p of indiaHosting.newProviders)module.exports['/'+p.id]={title:p.name+' Review: Hosting Plans, Features & Costs',description:'Read our '+p.name+' review for Indian website owners. Compare '+p.plan+', pricing terms, storage, backups, support and server-location details.',label:p.name+' review',parent:{path:'/reviews',label:'Hosting reviews'},citations:p.sources.map(s=>s.url)};
+const uaeHosting = require('./uae-hosting');
+module.exports[uaeHosting.comparisonPath] = {
+  title:'UAE Web Hosting Providers: Local Companies, Plans & Reviews',
+  description:'Compare eight UAE hosting providers, including BigCloudy, AEserver, Buzinessware and Tasjeel. Check business plans, enterprise services, locations and costs.',
+  label:'UAE hosting providers',type:'CollectionPage',parent:{path:'/top-10-hosting',label:'Hosting shortlists'},
+  itemListName:'UAE hosting provider shortlist',itemLinks:uaeHosting.providers.map(p=>({name:p.name+' hosting review',path:'/'+p.id}))
+};
+module.exports['/top-10-hosting'].itemLinks.unshift({name:'UAE hosting providers',path:uaeHosting.comparisonPath});
+for (const p of uaeHosting.newProviders) module.exports['/'+p.id] = {
+  title:p.name+' Review: UAE Hosting, Services & Costs',
+  description:'Read the '+p.name+' UAE hosting review. Check its company location, selected service, server-location evidence, published costs, support and purchase terms.',
+  label:p.name+' review',parent:{path:'/reviews',label:'Hosting reviews'},citations:p.sources.map(s=>s.url)
+};
 for (const [route, reader] of Object.entries(require('./reader-intent'))) {
   module.exports[route].intent = reader.goal;
 }

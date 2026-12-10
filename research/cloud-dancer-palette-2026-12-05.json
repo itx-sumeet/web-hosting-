@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "requestedReference": "PANTONE 11-4201 / 11-4201 TCX",
+  "name": "Cloud Dancer",
+  "screenApproximation": "#F0EEE9",
+  "rgb": [240, 238, 233],
+  "sources": {
+    "pantoneIdentification": "https://www.pantone.com/color-finder/11-4201-tcx",
+    "publishedScreenValues": "https://columbiaomnistudio.com/pages/pantone-fhi-hex-rgb-color-chart"
+  },
+  "roles": {
+    "page": "#F0EEE9",
+    "surface": "#FAF8F4",
+    "warmStone": "#E9E5DD",
+    "darkSections": "#1E333F",
+    "text": "#243640",
+    "mutedText": "#536068",
+    "accent": "#456271",
+    "bronze": "#755B3B",
+    "sandOnDark": "#D8BB94"
+  },
+  "scope": "All editorial pages and the 404 screen. Provider logos and source screenshots retain their original colors."
+}

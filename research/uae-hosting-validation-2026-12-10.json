@@ -1,0 +1,86 @@
+{
+  "checked": "2026-12-10",
+  "scope": "Eight UAE listing entries, seven new company reviews, and separately scoped BigCloudy UAE and global offers",
+  "counts": {
+    "publicPages": 63,
+    "companyReviews": 29,
+    "uaeProviders": 8,
+    "businessProviders": 6,
+    "enterpriseProviders": 2
+  },
+  "automated": {
+    "npmTest": "passed",
+    "httpRoutes": 63,
+    "internalLinks": 3147,
+    "priceSourceStringsPreserved": 295,
+    "protectedExistingFacts": "unchanged",
+    "seoStructureErrors": 0,
+    "gitDiffWhitespaceCheck": "passed"
+  },
+  "browser": {
+    "preview": "http://localhost:3001/web-hosting-providers-in-uae",
+    "desktopWidth": 1280,
+    "desktopReviewRoutes": [
+      "/aeserver",
+      "/buzinessware",
+      "/tasjeel",
+      "/bigbang-its",
+      "/gcc-web-hosting",
+      "/aspgulf",
+      "/ehdf"
+    ],
+    "mobileWidth": 360,
+    "mobileRoutes": [
+      "/web-hosting-providers-in-uae",
+      "/aeserver",
+      "/buzinessware",
+      "/tasjeel",
+      "/bigbang-its",
+      "/gcc-web-hosting",
+      "/aspgulf",
+      "/ehdf",
+      "/",
+      "/top-10-hosting"
+    ],
+    "tabletWidth": 768,
+    "tabletRoutes": [
+      "/web-hosting-providers-in-uae",
+      "/ehdf",
+      "/",
+      "/top-10-hosting"
+    ],
+    "detectedTextClipping": 0,
+    "detectedDocumentOverflow": 0,
+    "detectedBrokenImages": 0,
+    "collectionLogosLoaded": 7,
+    "mobileBusinessHeadingTop": 209.109375,
+    "mobileSectionNavigationBottom": 139,
+    "headerSearchEhdfAlias": "passed",
+    "directoryTasjeelFilter": "one matching company",
+    "exclusiveUaeFaq": "passed",
+    "aeserverTasjeelComparison": "correct AED offers and separate terms",
+    "buzinesswareEhdfComparison": "quote requirements retained",
+    "viewportOverrideReset": true
+  },
+  "researchLimits": [
+    "No provider checkout or purchase was performed",
+    "No independent provider speed, uptime or support-response test was performed",
+    "No customer-review rating assigned to the seven additions",
+    "Company addresses and selected origin-server locations are recorded separately",
+    "Unverified prices, renewal invoices and refund eligibility remain explicit"
+  ],
+  "bigcloudyAddition": {
+    "listed": true,
+    "uaeSource": "https://www.bigcloudy.ae/",
+    "companySource": "https://www.bigcloudy.ae/about-us",
+    "newDuplicateReview": false,
+    "globalOfferPreserved": true,
+    "uaeComparisonCount": 8,
+    "mobileWidth": 360,
+    "detectedTextClipping": 0,
+    "detectedDocumentOverflow": 0,
+    "logoLoaded": true,
+    "automatedChecks": "passed",
+    "seoStructureErrors": 0
+  }
+}

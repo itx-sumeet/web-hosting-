@@ -46,8 +46,8 @@ module.exports = pages => {
   for(const route of ['/','/reviews']){
     const html=pages.get(route);
     const ids=[...html.matchAll(/<article class="provider-card"[^>]*data-provider-id="([^"]+)"/g)].map(m=>m[1]);
-    assert.equal(ids.length,22,route+' needs all companies in the same grid');
-    assert.equal(new Set(ids).size,22,route+' must not repeat company cards');
+    assert.equal(ids.length,Object.keys(companies).length,route+' needs all companies in the same grid');
+    assert.equal(new Set(ids).size,Object.keys(companies).length,route+' must not repeat company cards');
     assert.ok(!html.includes('id="us-more-reviews-title"'),route+' must not keep a separate extra-company section');
     assert.ok(html.includes('data-filter="woocommerce"')&&!html.includes('>Online stores</button>'));
     for(const [id,company] of Object.entries(companies)){

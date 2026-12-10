@@ -10,6 +10,7 @@ const editorial = require('../data/provider-editorial');
 const topTenHostingPage = require('./top-ten-hosting');
 const usaHostingPage = require('./usa-hosting-page');
 const indiaHostingPage = require('./india-hosting-page');
+const uaeHostingPage = require('./uae-hosting-page');
 const file = path.join(__dirname, '..', 'hosting-demo.html');
 let html = fs.readFileSync(file, 'utf8');
 const beginMarker = '  <!-- Begin editorial pages -->';
@@ -53,6 +54,7 @@ const coverage = c => c.plans.length ? `${c.plans.length} plans compared` : 'Glo
 const guides = require('./editorial-guides')({date, faq, faqPanel});
 const hostingDirectory = require('./hosting-directory')({research, catalogue, logos, date, planDate, escape, external, faq, faqPanel});
 const authority = require('./authority-content')({research, catalogue, editorial, logos, date, planDate, escape, external, hostingDirectory});
+const dubai = require('./dubai-design');
 
 function priceTable(providers, label) {
   return `<div class="pg-table-frame"><table class="pg-table" aria-label="${label}"><thead><tr><th scope="col">Provider and plan</th><th scope="col">Introductory offer</th><th scope="col">Renewal or standard price</th><th scope="col">Capacity</th><th scope="col">Backup coverage</th></tr></thead><tbody>${providers.map(p => `<tr><th scope="row"><a href="#review-${p.id}">${escape(p.name)} ${escape(p.plan)}</a></th><td>${money(p.compactIntro)}</td><td>${money(p.compactRenewal)}</td><td>${escape(p.capacity)}</td><td>${escape(p.backup)}</td></tr>`).join('\n')}</tbody></table></div>`;
@@ -106,16 +108,18 @@ function companyServices(p) {
 }
 
 function home() {
-  return `  <div data-page="home" data-title="Web Hosting Reviews and Plan Comparisons" data-description="Compare hosting plans, features and customer feedback in plain English.">
+  return `  <div data-page="home" data-title="Web Hosting Reviews for Dubai" data-description="Explore hosting reviews for Dubai buyers, with clear plan details, payment terms and dated evidence.">
   ${authority.hero()}
-
+  ${dubai.navigation()}
+  ${dubai.fit()}
   ${authority.directorySection({showFeatures:false})}
-
-  ${authority.premium.research()}
+  ${dubai.costs()}
+  ${dubai.uaeCollection()}
   ${authority.premium.learning()}
+  ${authority.premium.research()}
 
   <section class="pg-questions-section" aria-labelledby="pg-faq-title"><div class="pg-shell pg-chunk pg-faq">
-    ${faqPanel({id:'pg-faq-title', title:'Questions before you choose?', intro:'A few checks for plan limits, pricing, backups and free offers.', questions:faqContent['pg-faq-title']})}
+    ${faqPanel({id:'pg-faq-title', title:'Common hosting questions', intro:'Quick answers about plans, costs, backups, and moving a website.', questions:faqContent['pg-faq-title']})}
   </div></section>
   ${authority.premium.closing()}
   </div>\n\n`;
@@ -123,14 +127,14 @@ function home() {
 
 function reviewsPage() {
   return `  <div data-page="reviews" data-title="Web Hosting Company Reviews" data-description="Compare hosting companies, plan features and customer feedback." hidden>
-    <div class="pg-shell pg-inner-header"><header class="pg-inner-hero pg-glass"><p class="pg-eyebrow">Provider review directory</p><h1 id="pg-reviews-title" tabindex="-1">Web hosting reviews made clear</h1><p class="pg-hero-copy">Explore ${require('../data/directory-products').order.length} hosting companies, from their plans and prices to the things worth checking before you buy. Each review links to its sources. The additional company reviews focus on official product information.</p><p class="pg-meta">By <a href="/about">top web hosting reviews.</a> · Original plan research ${planDate} · U.S. profiles added <time datetime="2026-12-03">3 December 2026</time> · India profiles added <time datetime="2026-12-04">4 December 2026</time> · <a href="/how-we-review">How we research hosting</a></p></header></div>
+    <div class="pg-shell pg-inner-header"><header class="pg-inner-hero pg-glass"><p class="pg-eyebrow">COMPANY REVIEWS</p><h1 id="pg-reviews-title" tabindex="-1">Compare hosting companies.</h1><p class="pg-hero-copy">Browse ${require('../data/directory-products').order.length} companies. Choose a hosting type or search by name, then open a review for plans, prices, and things to check.</p><p class="pg-meta">By <a href="/about">top web hosting reviews.</a> · Original plan research ${planDate} · U.S. profiles added <time datetime="2026-12-03">3 December 2026</time> · India profiles added <time datetime="2026-12-04">4 December 2026</time> · <a href="/how-we-review">How reviews work</a></p></header></div>
     ${authority.directorySection({showFeatures:false})}
-    <section class="pg-shell pg-chunk"><div class="pg-section-head"><h2>Turn your shortlist into a clear choice</h2></div>${cards([
-      ['Match the features', 'Compare storage, website limits, email and backups for the exact plan. A company may sell several hosting services with different features.'],
-      ['Check the full price', 'Look at the payment due today, the length of the contract and any services that renew separately. A monthly rate may require years of payment upfront.'],
-      ['Read the customer feedback', 'Look for recent reviews about the service you need. A company rating can include domains, email and server products as well as web hosting.']
+    <section class="pg-shell pg-chunk"><div class="pg-section-head"><h2>How to narrow your choice</h2></div>${cards([
+      ['Check what is included', 'Compare website limits, storage, email, and backups for the plan you want. Other plans from the same company may include different things.'],
+      ['Add up the full cost', 'Check what you pay today, how long the payment covers, and the renewal price. Include extras such as email or backups.'],
+      ['Read recent customer reviews', 'Look for reviews about the service you need. A company’s overall rating may include domains, email, and other products.']
     ])}<p><a href="/compare">Compare plans side by side</a> · <a href="/hosting-types">Explore the hosting guides</a></p></section>
-    <section class="pg-shell pg-chunk"><p><a href="/top-10-web-hosting-providers-in-usa">View the USA comparison</a> for a shortlist focused on U.S. server locations and billing terms.</p></section>
+    <section class="pg-shell pg-chunk"><div class="pg-section-head"><h2>Compare providers by region</h2></div><p><a href="/web-hosting-providers-in-uae">UAE providers</a> · <a href="/top-10-web-hosting-providers-in-usa">USA providers</a> · <a href="/top-10-web-hosting-providers-in-india">India providers</a></p><p>Check where the selected plan is hosted and which currency it uses. A company’s address alone does not tell you where your website will run.</p></section>
   </div>\n\n`;
 }
 
@@ -235,7 +239,7 @@ for (const [oldText,newText] of [
 ]) compression = compression.replaceAll(oldText,newText);
 
 compression = compression.replace(/  <\/div>\s*$/, guides.compression + '  </div>\n\n');
-html = html.slice(0, begin + beginMarker.length) + '\n' + home() + topTenHostingPage() + usaHostingPage(faqPanel) + indiaHostingPage(faqPanel) + reviewsPage() + research.providers.map(review).join('') + usaHostingPage.reviewPages(authority.premium) + indiaHostingPage.reviewPages(authority.premium) + comparison + compression + guides.methods + guides.about + hostingDirectory.pages() + html.slice(end);
+html = html.slice(0, begin + beginMarker.length) + '\n' + home() + topTenHostingPage() + uaeHostingPage(faqPanel) + usaHostingPage(faqPanel) + indiaHostingPage(faqPanel) + reviewsPage() + research.providers.map(review).join('') + usaHostingPage.reviewPages(authority.premium) + indiaHostingPage.reviewPages(authority.premium) + uaeHostingPage.reviewPages(authority.premium) + comparison + compression + guides.methods + guides.about + hostingDirectory.pages() + html.slice(end);
 // The website has one light appearance; dark panels are section-level styling.
 html = html.replace("    bindChoice('appearance', (theme) => { root.dataset.theme = theme; });", '');
 html = require('./hero-design')({research, catalogue, escape})(html);
@@ -401,4 +405,4 @@ require('./service-audit')();
 require('./company-audit')();
 require('./standout-audit')();
 require('./reader-content-audit');
-console.log(`Updated homepage, directories, ${require('../data/directory-products').order.length} company reviews, ${Object.keys(require('../data/hosting-categories').categories).length} service guides, USA and India comparisons and research pages.`);
+console.log(`Updated homepage, directories, ${require('../data/directory-products').order.length} company reviews, ${Object.keys(require('../data/hosting-categories').categories).length} service guides, UAE, USA and India comparisons and research pages.`);

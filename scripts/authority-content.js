@@ -30,7 +30,7 @@ module.exports = ({research, catalogue, editorial, logos, date, planDate, escape
     if(start<0||end<start)throw new Error('Missing site masthead boundary');
     const header=premium.header();
     html=html.slice(0,start)+header+html.slice(end);
-    html=html.replace(/<section id="hosting-glass-page"[^>]*>/, tag=>tag.replace(/ class="[^"]*"/g,'').replace(/data-theme="[^"]*"/,'data-theme="light"').replace('id="hosting-glass-page"','id="hosting-glass-page" class="pg-authority pg-premium"'));
+    html=html.replace(/<section id="hosting-glass-page"[^>]*>/, tag=>tag.replace(/ class="[^"]*"/g,'').replace(/data-theme="[^"]*"/,'data-theme="light"').replace('id="hosting-glass-page"','id="hosting-glass-page" class="pg-authority pg-premium dx-site"'));
     html=html.replace(/<footer class="(?:site-footer|[^"\n]*pg-footer[^"\n]*)"[^>]*>[\s\S]*?<\/footer>/, premium.footer());
     return html.replaceAll('Web Hosting Compressions','Top Web Hosting Reviews 101');
   };

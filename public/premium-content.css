@@ -61,7 +61,7 @@
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 #hosting-glass-page.pg-premium > #home { height: 86px; }
-#hosting-glass-page.pg-premium :is([id]:not(#hosting-glass-page):not(#home),.pg-questions-section,.pg-service-education) { scroll-margin-top: 108px; }
+#hosting-glass-page.pg-premium :is([id]:where(:not(#hosting-glass-page):not(#home)),.pg-questions-section,.pg-service-education) { scroll-margin-top: 108px; }
 #hosting-glass-page.pg-premium .site-header {
   position: fixed;
   top: 0;
@@ -656,7 +656,7 @@
   #hosting-glass-page.pg-premium > #home { height: 124px; }
   #hosting-glass-page.pg-premium > #home:has(.site-header.search-ready) { height: 78px; }
   #hosting-glass-page.pg-premium > #home:has(.site-header.search-ready.search-open) { height: 130px; }
-  #hosting-glass-page.pg-premium :is([id]:not(#hosting-glass-page):not(#home),.pg-questions-section,.pg-service-education) { scroll-margin-top: 128px; }
+  #hosting-glass-page.pg-premium :is([id]:where(:not(#hosting-glass-page):not(#home)),.pg-questions-section,.pg-service-education) { scroll-margin-top: 128px; }
   #hosting-glass-page.pg-premium .site-header { top: 0; width: 100%; grid-template-columns: minmax(0,1fr) auto; gap: 8px 12px; padding: 14px 6%; border-radius: 0px; }
   #hosting-glass-page.pg-premium .site-header[data-scrolled="true"] { top: 10px; width: calc(100% - 24px); padding: 12px 12px 12px 14px; border-radius: 24px; }
   #hosting-glass-page.pg-premium .site-header .wordmark { font-size: 15px; }

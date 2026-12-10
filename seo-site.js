@@ -60,7 +60,7 @@ function enhancePage(html, route) {
   const revision = name => createHash('sha256').update(fs.readFileSync(path.join(__dirname, 'public', name))).digest('hex').slice(0, 12);
   const head = `
   <script type="application/json" id="pg-page-routes">${json(legacyRoutes)}</script>
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="dark light">
   <link rel="stylesheet" href="/authority.css?v=${revision('authority.css')}">
   <link rel="stylesheet" href="/professional.css?v=${revision('professional.css')}">
   <link rel="stylesheet" href="/hero-design.css?v=${revision('hero-design.css')}">
@@ -70,10 +70,13 @@ function enhancePage(html, route) {
   ${route==='/top-10-hosting'?`<link rel="stylesheet" href="/top-ten-hosting.css?v=${revision('top-ten-hosting.css')}">`:''}
   ${['/top-10-web-hosting-providers-in-usa','/top-10-web-hosting-providers-in-india'].includes(route)?`<link rel="stylesheet" href="/usa-hosting.css?v=${revision('usa-hosting.css')}">`:''}
   <link rel="stylesheet" href="/section-layout.css?v=${revision('section-layout.css')}">
+  <link rel="stylesheet" href="/uae-hosting.css?v=${revision('uae-hosting.css')}">
+  <link rel="stylesheet" href="/apple.css?v=${revision('apple.css')}">
   ${['/top-10-web-hosting-providers-in-usa','/top-10-web-hosting-providers-in-india'].includes(route)?`<script defer src="/usa-hosting.js?v=${revision('usa-hosting.js')}"></script>`:''}
   <script defer src="/authority.js?v=${revision('authority.js')}"></script>
   <script defer src="/price-format.js?v=${revision('price-format.js')}"></script>
   <script defer src="/premium.js?v=${revision('premium.js')}"></script>
+  <script defer src="/dubai.js?v=${revision('dubai.js')}"></script>
   <link rel="canonical" href="${escape(canonical)}">
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="${escape(settings.favicon)}">

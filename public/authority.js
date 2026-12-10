@@ -8,7 +8,11 @@
   const showSection = target => {
     // Deep links must reveal sections inside the compact review's disclosures.
     for (let detail = target.closest('details'); detail; detail = detail.parentElement?.closest('details')) detail.open = true;
-    (target.closest('.pg-questions-section') || target).scrollIntoView({block: 'start'});
+    // Keep the heading's label visible as well as the heading itself.
+    const label = target.previousElementSibling;
+    const context = target.closest('.pg-questions-section') || target.closest('.pg-section-head') ||
+      (label?.matches('.pg-eyebrow,.eyebrow') ? label : target);
+    context.scrollIntoView({block: 'start'});
     if (/^H[1-6]$/.test(target.tagName)) {
       target.setAttribute('tabindex', '-1');
       target.focus({preventScroll: true});

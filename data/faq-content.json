@@ -6,7 +6,15 @@
     ],
     [
       "Which market and currency do these offers use?",
-      "This website compares global .com offers in US dollars. A provider may send you to a local store with different plans or prices. Before paying, check the product, currency and payment period. Add taxes and any extras to the total. Save the order details so you can check what you bought later."
+      "The review library contains global and regional offers, each with its own currency, product and payment period. These records are not confirmed UAE quotes. A Dubai buyer should check whether the selected offer is available, which currency the vendor invoices, and whether taxes or optional services change the first payment."
+    ],
+    [
+      "Have these hosting plans been tested from Dubai?",
+      "The reviews use published plan information and attributed outside feedback. They do not include independent speed, uptime or support-response measurements from Dubai. Provider screenshots show published website information. A local performance comparison would need a documented test location, named hosting plan, realistic workload and repeated measurements under stated conditions."
+    ],
+    [
+      "What should a Dubai business confirm before buying?",
+      "Confirm that the exact plan can be purchased for a UAE customer. Ask about the hosting location, support hours, invoice currency, complete first payment and renewal terms. Check backup and restore coverage for the selected tier. Keep the written offer, and choose against the needs and audience of the actual website."
     ],
     [
       "Does unlimited bandwidth mean my plan has no limits?",
@@ -1279,6 +1287,24 @@
     [
       "Has this website tested which provider is fastest in India?",
       "No. This comparison does not include a controlled speed, uptime or support-response test. It presents a selected company list with official plan information, billing terms and location notes. Neither list position nor a provider’s advertised performance establishes how your website will run. Compare the actual plan and its documented limits before ordering."
+    ]
+  ],
+  "uae-hosting-faq": [
+    [
+      "Does a UAE company address mean the server is in the UAE?",
+      "A company address identifies the business, while the hosting location identifies the infrastructure running the website. A local supplier can offer Dubai, European or other server options. Request the origin city for the exact plan, and ask separately where backups are stored. A nearby CDN does not establish the origin location."
+    ],
+    [
+      "Which UAE providers should a small business compare first?",
+      "AEserver, Buzinessware, Tasjeel and BigCloudy are useful starting points for business website research. BIGBANG ITS and GCC Web Hosting add further local choices. Compare the selected service, website limits, email, backups and complete invoice. BigCloudy’s UAE storefront has a separate regional offer. List position does not establish independently tested performance or support quality."
+    ],
+    [
+      "How should enterprise hosting be compared with shared hosting?",
+      "Start with the application and the work required to operate it. ASPGulf and eHosting DataFort offer managed infrastructure services that need a workload specification and proposal. Compare compute, storage, licences, management responsibilities and recovery objectives. An entry shared plan has a different scope, so its headline price cannot represent an enterprise deployment."
+    ],
+    [
+      "What costs should be checked before ordering UAE hosting?",
+      "Request the full first payment, its billing period and the later renewal amount. Check VAT, domain renewal, email, backup restores, migration, licences and setup charges. Keep AED and US-dollar offers in their published currencies until comparing complete invoices. A monthly equivalent may require an annual payment, and a custom service needs a written quote."
     ]
   ]
 }

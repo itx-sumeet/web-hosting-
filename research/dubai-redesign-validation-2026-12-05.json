@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-05",
+  "scope": "Local Dubai redesign of the existing Express website",
+  "publicEditorialRoutes": 55,
+  "companyReviews": 22,
+  "serviceGuides": 23,
+  "verification": {
+    "contentRefresh": "passed",
+    "repeatGeneration": "passed through npm test",
+    "npmTest": "passed, including all 55 HTTP routes",
+    "protectedPriceAndSourceRecords": "unchanged",
+    "seoStructure": {
+      "pages": 55,
+      "errors": 0
+    },
+    "seoAudit": "generated from local pages and the existing stored live snapshot",
+    "preview": {
+      "path": "/dubai-preview/",
+      "httpStatus": 200,
+      "robotsHeader": "noindex, nofollow",
+      "robotsMeta": "noindex, nofollow",
+      "cacheControl": "no-store",
+      "listedInSitemap": false
+    },
+    "browser": {
+      "allPagePhoneSweep": {
+        "viewportWidth": 360,
+        "pages": 55,
+        "horizontalOverflowIssues": 0
+      },
+      "additionalHomepageWidths": [
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "checkedInteractions": [
+        "Mobile navigation menu",
+        "Mobile header search suggestions and keyboard selection",
+        "Homepage chapter links and current chapter indicator",
+        "Directory service filter and company search",
+        "Directory empty results",
+        "Two-company VPS selection and transfer to the comparison page",
+        "Product-specific comparison prices and terms"
+      ],
+      "existingReducedMotionAndFallbackTests": "passed"
+    }
+  },
+  "localResearch": {
+    "uaePurchaseAvailability": "unverified",
+    "productSpecificUaeLocation": "unverified",
+    "aedBilling": "unverified",
+    "dubaiSpeedAndUptime": "not measured",
+    "visibleScopeNotes": "included on all 22 company reviews and the homepage"
+  },
+  "fieldCoreWebVitalsMeasured": false,
+  "productionDeploymentPerformed": false,
+  "designRefinement": {
+    "focus": [
+      "Stable masthead and simpler chapter navigation",
+      "Editorial homepage hierarchy",
+      "Provider cards with explicit content insets and strong review actions",
+      "Smaller review introductions and continuous reading sections",
+      "Consistent FAQ default, expanded, hover and focus states",
+      "Simpler guide layouts and mobile actions"
+    ],
+    "checks": {
+      "npmTest": "passed for all 55 routes and protected facts",
+      "seoStructureErrors": 0,
+      "allPageMobileSweep": {
+        "viewportWidth": 360,
+        "pages": 55,
+        "overflowIssues": 0
+      },
+      "expandedMobileDirectory": {
+        "providers": 22,
+        "cardOverflowIssues": 0
+      },
+      "mobileVpsFilter": {
+        "matches": 10,
+        "overflowIssues": 0
+      },
+      "reviewActionTextContrast": 12.07,
+      "faqExclusiveExpansion": "passed",
+      "reviewTitlePixels": {
+        "before": 92,
+        "after": 60
+      }
+    },
+    "preview": "http://localhost:3000/",
+    "productionDeploymentPerformed": false
+  },
+  "reviewHeadingFix": {
+    "cause": "Review navigation used a relative top offset that overlapped the first heading; legacy anchor specificity ignored the theme spacing.",
+    "changes": [
+      "Review navigation stays in document flow and sticks below the masthead.",
+      "Review anchors clear the masthead and section bar.",
+      "Navigation hover and focus text uses the dark theme palette."
+    ],
+    "checks": {
+      "npmTest": "passed, including all 55 HTTP routes and protected facts",
+      "desktop": {
+        "viewportWidth": 1440,
+        "reviews": 22,
+        "overlapIssues": 0,
+        "horizontalOverflowIssues": 0,
+        "minimumNormalHeadingGap": 52
+      },
+      "mobile": {
+        "viewportWidth": 360,
+        "reviews": 22,
+        "overlapIssues": 0,
+        "horizontalOverflowIssues": 0,
+        "minimumNormalHeadingGap": 44
+      },
+      "dreamHostSectionJumps": "Verdict, Plans and pricing, and FAQ checked on desktop; Verdict and Plans and pricing checked on phone.",
+      "sectionJumpClearance": "Approximately 24px on desktop and 14px on phone, including the horizontal scrollbar."
+    }
+  },
+  "sitewideTextFix": {
+    "scope": "All 55 public editorial routes",
+    "changes": [
+      "Shared sticky section navigation on reviews, guides and comparison pages.",
+      "Anchor spacing uses measured header and section navigation heights, with CSS fallbacks.",
+      "Section jumps keep eyebrow labels and heading groups visible.",
+      "Mobile header height stays stable while scrolling.",
+      "Comparison section navigation is outside the introduction so it remains sticky throughout the page."
+    ],
+    "checks": {
+      "desktop": {
+        "viewportWidth": 1440,
+        "pages": 55,
+        "visibleHeadings": 1383,
+        "anchorTargets": 431,
+        "headingClippingIssues": 0,
+        "insufficientAnchorMargins": 0,
+        "horizontalOverflowIssues": 0
+      },
+      "phone": {
+        "viewportWidth": 360,
+        "pages": 55,
+        "visibleHeadings": 1381,
+        "anchorTargets": 431,
+        "headingClippingIssues": 0,
+        "insufficientAnchorMargins": 0,
+        "horizontalOverflowIssues": 0
+      },
+      "additionalPhoneWidth": 390,
+      "sectionJumpInteractions": [
+        "Homepage provider directory",
+        "Review verdict and plans",
+        "Guide definition including eyebrow label",
+        "Guide FAQ section",
+        "Comparison company prices"
+      ],
+      "mobileHeaderHeightBeforeAndAfterScroll": 73,
+      "expandedPhoneSearchHeaderHeight": 135,
+      "expandedPhoneSearchNavOffset": 135,
+      "sectionJumpGap": "Approximately 24px below navigation",
+      "npmTest": "Passed all static, facts, generation and 55 HTTP route checks."
+    }
+  },
+  "homepageDaylight": {
+    "scope": "Homepage hero, navigation, review directory, research sections, FAQ, closing and footer",
+    "palette": "Warm white, pale blue, navy text and restrained sand accents",
+    "hero": "Daylight Dubai skyline paired with an HTML hosting checklist and review/compare actions",
+    "asset": {
+      "path": "public/design/dubai-daylight-hero-v2.jpg",
+      "generation": "Built-in ImageGen",
+      "type": "Illustrative artwork, not a provider facility photograph",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 234944,
+      "prompt": "artifacts/homepage-daylight-2026-12-05/artwork-prompt.txt"
+    },
+    "checks": {
+      "viewportWidths": [
+        360,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "horizontalOverflowIssues": 0,
+      "headingClippingIssues": 0,
+      "insufficientAnchorMargins": 0,
+      "imageLoad": "Passed at all five widths",
+      "mobileMenu": "Light surface and dark text verified",
+      "mobileSearch": "Light result panel and dark result text verified",
+      "faq": "Exclusive expansion and light question/answer palette verified",
+      "footer": "White surface and dark link/brand text verified",
+      "interiorThemeScope": "DreamHost review retains its existing theme",
+      "npmTest": "Passed all 55 HTTP routes, generation, pricing, source records, search, motion and content checks."
+    },
+    "productionDeploymentPerformed": false
+  },
+  "sitewideDaylight": {
+    "scope": "All 55 editorial routes plus the 404 page",
+    "theme": "Shared homepage design: white surfaces, pale blue panels, navy text, blue actions and sand accents",
+    "components": [
+      "Review and guide introductions",
+      "Regional shortlists",
+      "Comparison controls and tables",
+      "Plan cards and renewal notes",
+      "Dubai buyer context",
+      "Source captions and glossaries",
+      "Menus, search, FAQs and footers"
+    ],
+    "checks": {
+      "desktop": {
+        "viewportWidth": 1440,
+        "pages": 55,
+        "sampledTextElements": 4282,
+        "themeMismatches": 0,
+        "horizontalOverflowIssues": 0,
+        "headingClippingIssues": 0,
+        "insufficientAnchorMargins": 0,
+        "sampledContrastIssues": 0,
+        "legacyPurpleTextIssues": 0
+      },
+      "phone": {
+        "viewportWidth": 360,
+        "pages": 55,
+        "sampledTextElements": 4274,
+        "themeMismatches": 0,
+        "horizontalOverflowIssues": 0,
+        "headingClippingIssues": 0,
+        "insufficientAnchorMargins": 0,
+        "sampledContrastIssues": 0,
+        "legacyPurpleTextIssues": 0
+      },
+      "tablet": {
+        "viewportWidths": [
+          768,
+          1024
+        ],
+        "representativeRoutes": 8,
+        "checks": 16,
+        "layoutIssues": 0
+      },
+      "finalReviewSurfaces": {
+        "reviews": 22,
+        "legacyPurplePanels": 0,
+        "sampledColorIssues": 0
+      },
+      "interactions": [
+        "Review section links preserve approximately 24px clearance",
+        "USA managed WordPress filter updates to two matching providers",
+        "Comparison selector updates to Cloudways",
+        "Inner-page mobile menu and search use light surfaces",
+        "Expanded FAQ text uses the shared readable palette"
+      ],
+      "notFound": "Light palette, local Instrument Sans, no phone overflow and existing HTTP/noindex behavior preserved",
+      "npmTest": "Passed final generation, protected facts, pricing, sources, search, motion, SEO and HTTP checks."
+    },
+    "productionDeploymentPerformed": false
+  },
+  "cloudDancerPalette": {
+    "reference": "PANTONE 11-4201 TCX Cloud Dancer",
+    "screenApproximation": "#F0EEE9",
+    "paletteRecord": "research/cloud-dancer-palette-2026-12-05.json",
+    "scope": "All 55 editorial pages and the 404 screen",
+    "tonalSections": [
+      "Full-width navy research section on the homepage",
+      "Warm stone cost example and FAQ panels",
+      "Navy guide and research sidebars",
+      "Navy regional introduction panels and collection covers",
+      "Shared navy footer"
+    ],
+    "checks": {
+      "desktop": {
+        "viewportWidth": 1440,
+        "pages": 55,
+        "matchingCloudDancerBackgrounds": 55,
+        "sampledTextElements": 4282,
+        "horizontalOverflowIssues": 0,
+        "headingClippingIssues": 0,
+        "insufficientAnchorMargins": 0,
+        "sampledContrastIssues": 0
+      },
+      "phone": {
+        "viewportWidth": 360,
+        "pages": 55,
+        "matchingCloudDancerBackgrounds": 55,
+        "sampledTextElements": 4274,
+        "horizontalOverflowIssues": 0,
+        "headingClippingIssues": 0,
+        "insufficientAnchorMargins": 0,
+        "sampledContrastIssues": 0
+      },
+      "tablet": {
+        "viewportWidths": [
+          768,
+          1024
+        ],
+        "representativeRoutes": 6,
+        "checks": 12,
+        "layoutIssues": 0
+      },
+      "additionalPhoneWidth": 390,
+      "mobileMenu": "Porcelain surface and dark readable labels verified",
+      "mobileSearch": "Porcelain result surface and dark readable labels verified",
+      "darkSectionJumpClearance": "Approximately 24px below the chapter navigation",
+      "footer": "Navy background with Cloud Dancer brand text and readable muted links verified visually",
+      "npmTest": "Passed generation, protected prices and sources, search, motion, SEO and all 55 HTTP routes."
+    },
+    "productionDeploymentPerformed": false
+  }
+}

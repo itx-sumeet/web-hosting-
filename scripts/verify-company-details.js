@@ -19,7 +19,10 @@ module.exports=pages=>{
     assert.equal(d.about.paragraphs.length,2,id+' needs a complete company overview');
     const differences=standouts.providers[id];
     assert.ok(differences?.intro&&differences.teaser,id+' needs a clear reason to consider its products');
-    assert.ok(pages.get('/').includes(encode(differences.teaser)),id+' needs its product difference in the homepage directory');
+    // Directory introductions use the maintained reading copy; the sourced
+    // product differences below remain on the full company review.
+    const directoryIntro=require('../data/directory-products').companies[id].products.all.description;
+    assert.ok(pages.get('/').includes(encode(directoryIntro)),id+' needs its current introduction in the homepage directory');
     for(const item of differences.items){
       assert.ok(item.benefit&&item.example&&item.check&&item.scope,id+' must explain product use and scope');
       assert.ok(item.sources.length,id+' needs evidence for a product difference');

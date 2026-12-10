@@ -1,0 +1,13 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '../..');
+const oldPath = path.join(root,'public/dubai.css');
+let css = fs.readFileSync(oldPath,'utf8');
+const start = css.indexOf('/* UAE collection uses the shared Cloud Dancer canvas and navy accents. */');
+const end = css.indexOf('/* Editorial refinement:',start);
+if (start < 0 || end < start) throw new Error('Missing UAE stylesheet boundaries');
+let uae = css.slice(start,end).replace('/* UAE collection uses the shared Cloud Dancer canvas and navy accents. */','/* UAE collection components inherit the active shared theme and color roles. */');
+uae = uae.replace(/border-radius:(?:8|10)px/g,'border-radius:var(--pg-surface-radius,12px)');
+fs.writeFileSync(path.join(root,'public/uae-hosting.css'),uae);
+fs.writeFileSync(oldPath,css.slice(0,start)+css.slice(end));
+console.log('Separated UAE component styles from the archived theme.');

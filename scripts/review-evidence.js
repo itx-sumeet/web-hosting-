@@ -1,5 +1,14 @@
-const assessments = require('../data/review-assessments.json');
-const policies = require('../data/review-purchase-policies.json');
+const uae = require('../data/uae-hosting');
+const assessments = {...require('../data/review-assessments.json')};
+const legacyPolicies = require('../data/review-purchase-policies.json');
+const policies = {...legacyPolicies, providers: {...legacyPolicies.providers}};
+for (const p of uae.newProviders) {
+  const peers = (p.group === 'enterprise' ? uae.enterprise : uae.business).filter(other => other.id !== p.id);
+  if (peers.length < 2) peers.push(uae.business[1]);
+  assessments[p.id] = {verdict:p.fit, costNote:p.tradeoff, alternatives:peers.slice(0,2).map(other => [other.id,
+    other.group === p.group ? 'Compare '+other.name+' for a similar '+(p.group === 'enterprise' ? 'managed infrastructure project' : 'business website')+'. Match the service scope, selected server location and complete invoice before choosing.' : 'For a smaller website, compare '+other.name+' and its web-hosting range. A shared account and an enterprise managed service have different resources, support responsibilities and costs.'])};
+  policies.providers[p.id] = {checked:p.checked,url:p.policySource || p.companySource,status:'eligibility-unconfirmed',summary:'Refund eligibility and cancellation charges for this selected offer were not confirmed. Request the applicable service agreement, cancellation notice, eligible fees and treatment of domains, setup, licences and prepaid terms before ordering.'};
+}
 const original = require('../data/provider-research').providers;
 const added = require('../data/additional-providers');
 const catalogue = require('../data/provider-catalogue');
@@ -10,7 +19,11 @@ const link = (url,label) => `<a href="${escape(url)}" target="_blank" rel="noope
 function purchase(id) {
   const policy=policies.providers[id], assessment=assessments[id];
   if(!policy||!assessment)throw new Error('Missing editorial evidence for '+id);
-  return `<div class="pg-purchase-policy" data-policy-status="${policy.status}"><h3>Refunds and cancellation</h3><p>${escape(policy.summary)}</p><p class="pg-meta">${link(policy.url,'Read the purchase-policy source')} · Policy source checked <time datetime="${policies.checked}">4 December 2026</time>. Plan prices retain their own check dates.</p>${assessment.costNote?`<p>${escape(assessment.costNote)}</p>`:''}</div>`;
+  const checked = policy.checked || policies.checked;
+  const label = policy.checked ? 'Request the applicable purchase terms' : 'Read the purchase-policy source';
+  const scope = policy.checked ? 'Eligibility review' : 'Policy source checked';
+  const date = new Date(checked+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+  return `<div class="pg-purchase-policy" data-policy-status="${policy.status}"><h3>Refunds and cancellation</h3><p>${escape(policy.summary)}</p><p class="pg-meta">${link(policy.url,label)} · ${scope} <time datetime="${checked}">${date}</time>. Plan prices retain their own check dates.</p>${assessment.costNote?`<p>${escape(assessment.costNote)}</p>`:''}</div>`;
 }
 
 function alternatives(id) {

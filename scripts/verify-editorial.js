@@ -39,7 +39,7 @@ try {
 }
 const generated = fs.readFileSync(demoFile, 'utf8');
 assert.equal(research.providers.length, 9, 'The directory must contain the nine retained companies');
-assert.equal(pages.size, 55, 'Keep both regional comparisons, 22 company reviews and all retained pages');
+assert.equal(pages.size, 63, 'Keep three regional comparisons, 29 company reviews and all retained pages');
 assert.ok(pages.get('/top-10-hosting').includes('id="pg-top-ten-title"'), 'Top 10 Hosting needs its own page');
 assert.ok(!pages.get('/top-10-hosting').includes('id="provider-grid"'), 'Top 10 Hosting must not reuse the reviews directory');
 assert.ok(!pages.get('/top-10-hosting').includes('data-us-provider='), 'The USA selection must not be added to Top 10 Hosting');
@@ -71,8 +71,8 @@ const idsByRoute = new Map([...pages].map(([route, html]) => [route, new Set([..
 let localLinks = 0;
 let scripts = 0;
 for (const [route, html] of pages) {
-  assert.ok(/id="hosting-glass-page"[^>]*data-theme="light"/.test(html), route + ' must use the fixed light appearance');
-  assert.ok(html.includes('<meta name="color-scheme" content="light">'), route + ' must declare light browser controls');
+  assert.ok(/id="hosting-glass-page"[^>]*data-theme="light"/.test(html), route + ' must use the shared Dubai daylight theme');
+  assert.ok(html.includes('<meta name="color-scheme" content="dark light">'), route + ' must retain the shared color-scheme metadata');
   assert.ok(!/data-appearance=|aria-label="Appearance"|bindChoice\('appearance'/.test(html), route + ' must not expose or bind a theme switch');
   assert.equal((html.match(/<h1\b/g) || []).length, 1, route + ' must have one main heading');
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
@@ -177,10 +177,12 @@ require('./verify-company-details')(pages);
 require('./verify-reader-content')(pages);
 require('./verify-header-search')(pages);
 require('./verify-motion')();
+require('./verify-dubai')(pages);
 require('./verify-specialist-products')(pages);
 require('./verify-directory-products')(pages);
 require('./verify-usa-hosting')(pages);
 require('./verify-india-hosting')(pages);
+require('./verify-uae-hosting')(pages);
 require('./verify-price-format')(pages);
 seoChecks.verifyPages(pages);
 const server = app.listen(0, '127.0.0.1', async () => {
@@ -205,6 +207,12 @@ const server = app.listen(0, '127.0.0.1', async () => {
     assert.equal(missing.status, 404);
     assert.equal(missing.headers.get('location'), null);
     assert.ok((await missing.text()).includes('Go to home page'));
+    const dubaiPreview = await fetch(base + '/dubai-preview/');
+    assert.equal(dubaiPreview.status, 200);
+    assert.equal(dubaiPreview.headers.get('x-robots-tag'), 'noindex, nofollow');
+    assert.equal(dubaiPreview.headers.get('cache-control'), 'no-store');
+    assert.match(await dubaiPreview.text(), /<meta name="robots" content="noindex, nofollow">/);
+    assert.ok(!(await (await fetch(base + '/sitemap.xml')).text()).includes('/dubai-preview'));
     for(const variant of ['/milesweb/','/MILESWEB','/review-milesweb']){
       const response=await fetch(base+variant,{redirect:'manual'});
       assert.equal(response.status,308,variant+' must resolve to the restored review');

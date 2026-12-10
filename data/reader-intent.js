@@ -27,4 +27,7 @@ for (const p of require('./usa-hosting').newProviders) intents['/' + p.id] = { q
 for (const c of Object.values(require('./hosting-categories').categories)) intents[c.path] = { question: 'How should I compare ' + c.label + ' providers?', goal: c.reviewFocus.lead };
 intents['/top-10-web-hosting-providers-in-india']={question:'Which hosting provider fits my Indian website?',goal:'Compare ten hosting providers for India, including currencies, billing terms, selected server locations and company reviews.'};
 for(const p of require('./india-hosting').newProviders)intents['/'+p.id]={question:'Is '+p.name+' a good choice for my website?',goal:'Understand '+p.name+' plans, native-currency prices, support, server locations and buying considerations for Indian customers.'};
+const uae = require('./uae-hosting');
+intents[uae.comparisonPath] = {question:'Which UAE hosting provider fits my website?',goal:'Compare UAE-based business and enterprise hosting providers, their company locations, selected server locations, published offers and source-based reviews.'};
+for (const p of uae.newProviders) intents['/'+p.id] = {question:'Is '+p.name+' a good fit for my UAE website?',goal:'Understand '+p.name+' services, company base, hosting-location evidence, costs, support and purchase considerations.'};
 module.exports = intents;

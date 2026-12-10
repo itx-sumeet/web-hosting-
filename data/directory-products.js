@@ -80,4 +80,9 @@ for(const provider of additionalProviders) {
 }
 
 const order = ['hostinger','bigcloudy','bluehost','dreamhost','hosting','namecheap','godaddy','ultahost','bigrock',...additionalProviders.map(p=>p.id)];
+const readingCopy = require('./plain-language-copy');
+for (const id of order) {
+  const description = readingCopy.cardSummary(id);
+  if (description) companies[id].products.all = {...companies[id].products.all, description};
+}
 module.exports = {labels,companies,order};

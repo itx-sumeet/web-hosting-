@@ -1,0 +1,180 @@
+// Official-source observations, 10 December 2026. Company addresses and
+// advertised server locations are distinct; no performance score is assigned.
+const checked = '2026-12-10';
+const comparisonPath = '/web-hosting-providers-in-uae';
+const records = [
+  {
+    id: 'aeserver', name: 'AEserver', base: 'Sharjah', group: 'business', category: 'shared',
+    official: 'https://www.aeserver.com/', source: 'https://www.aeserver.com/web-hosting-uae/',
+    companySource: 'https://www.aeserver.com/contact-us/',
+    plan: 'Essentials · UAE location', price: 'AED 18.75/mo', currency: 'AED',
+    term: 'Advertised monthly equivalent with 12-month billing; confirm VAT',
+    firstPayment: 'AED 225 for 12 months (calculated, before taxes and extras)',
+    renewal: 'Renewal rate and billing term need confirmation',
+    websites: '1 website', storage: '10 GB', email: '5 accounts; maximum 1 GB per mailbox within the hosting allowance',
+    backups: 'Confirm the included backup service, retention and restore charges for Essentials.',
+    support: 'The hosting page advertises 24/7 UAE-based support; confirm application-management scope.',
+    location: 'The hosting comparison has separate UAE Dubai and Europe selections. This record uses the UAE selection; confirm it in the order.',
+    locationSource: 'https://www.aeserver.com/web-hosting-uae/',
+    summary: 'A UAE hosting provider with separate Dubai and European offers. Essentials is a one-site option with a small email allowance; the annual commitment matters as much as the advertised monthly rate.',
+    fit: 'Essentials is a candidate for one modest business website that needs a Dubai hosting option. Check storage and mailbox usage before choosing the entry tier. The published annual offer does not establish the later renewal bill or a measured performance advantage.',
+    tradeoff: 'The recorded AED 18.75 monthly equivalent requires 12-month billing. The AED 225 base is calculated; taxes, extras and the renewal invoice need checking.',
+    features: ['UAE Dubai or Europe location selection', '1 website and 10 GB storage on Essentials', '5 email accounts with individual limits', 'SSL certificates listed'],
+    strengths: ['A specific UAE location can be selected.', 'The entry website, storage and mailbox limits are published.', 'Web hosting, WordPress and server products are listed separately.'],
+    considerations: ['Confirm the annual invoice, VAT and renewal.', 'Five mailboxes share the account storage allowance.', 'Confirm backup coverage and restore conditions.'],
+    serviceNote: 'WordPress hosting, reseller accounts, business email, cloud VPS and dedicated servers are separate product families. Their resources and prices are not those of Essentials.',
+    locationPublished: true, aedPublished: true,
+    policySource: 'https://www.aeserver.com/terms-of-service/'
+  },
+  {
+    id: 'bigcloudy', name: 'BigCloudy', base: 'Ajman · Dubai operations', group: 'business', category: 'shared',
+    official: 'https://www.bigcloudy.ae/', source: 'https://www.bigcloudy.ae/',
+    companySource: 'https://www.bigcloudy.ae/about-us', regionalOffer: true,
+    plan: 'Essential · UAE storefront', price: 'AED 6.57/mo', currency: 'AED',
+    term: 'Displayed Cyber Monday offer; 36 months prepaid. Confirm sale availability, taxes and bonus-month conditions.',
+    firstPayment: 'AED 236.52 for 36 months (calculated, before taxes and extras)',
+    renewal: 'Request the renewal bill; the crossed-out price is not a verified renewal',
+    websites: '1 website', storage: '20 GB NVMe', email: '1 email account',
+    location: 'The UAE storefront advertises a UAE server option alongside overseas locations. Confirm the origin city available for Essential in the actual order; company registration and AED pricing do not establish the selected server location.',
+    locationSource: 'https://www.bigcloudy.ae/',
+    summary: 'BigCloudy’s UAE website identifies BIGCLOUDY INTERNET SERVICES FZC LLC, headquartered in Ajman with Dubai operations. Its Essential offer lists one website, 20 GB NVMe storage and one mailbox.',
+    tradeoff: 'The displayed AED 6.57 rate requires 36 months prepaid. AED 236.52 is a calculated base, excluding taxes and extras. Confirm the sale, bonus months and renewal before ordering.',
+    features: ['UAE storefront with AED pricing', '1 website and 20 GB NVMe on Essential', '1 email account', 'LiteSpeed and Cloudflare integration listed'],
+    reviewScopeNote: 'This UAE listing covers bigcloudy.ae. The existing company review covers a separately dated global US-dollar offer.',
+    aedPublished: true
+  },
+  {
+    id: 'buzinessware', name: 'Buzinessware', base: 'Dubai', group: 'business', category: 'shared',
+    official: 'https://www.buzinessware.com/', source: 'https://www.buzinessware.com/',
+    companySource: 'https://www.buzinessware.com/contact',
+    plan: 'Dubai web hosting · quote required',
+    location: 'The provider advertises hosting in a Dubai, UAE data centre alongside other regional and cloud options. Obtain the facility and location for the chosen web-hosting order.',
+    locationSource: 'https://www.buzinessware.com/',
+    summary: 'A Dubai-based provider covering website hosting, business email and managed cloud. Its range spans several locations and management levels, so a written specification is needed for a useful comparison.',
+    fit: 'Buzinessware is worth evaluating when a UAE business wants hosting, email and managed services from one supplier. Start with the actual website workload and a Dubai-specific quote. Compare the included server care, recovery service and full cost before choosing a broader cloud package.',
+    tradeoff: 'A current named tier, first invoice and renewal were not verified in this check. The Dubai hosting offer should be specified in a written quote.',
+    features: ['Dubai data-centre hosting advertised', 'Business email services', 'Managed cloud and server options', 'Reseller services listed'],
+    strengths: ['A Dubai office and local hosting offer are published.', 'Hosting, email and managed services can be evaluated together.', 'Several infrastructure and management options are listed.'],
+    considerations: ['Request exact website, storage and mailbox limits.', 'Confirm which Dubai location applies to the order.', 'Match the support level to the work the business needs.'],
+    serviceNote: 'Business email, managed cloud, security and reseller services have separate scopes. A cloud-management package should not be priced as an ordinary shared-hosting account.'
+  },
+  {
+    id: 'tasjeel', name: 'Tasjeel', base: 'Ras Al Khaimah', group: 'business', category: 'shared',
+    official: 'https://tasjeel.ae/', source: 'https://tasjeel.ae/web-hosting/dubai-website-hosting/',
+    companySource: 'https://tasjeel.ae/contact-us/',
+    plan: 'Single Site · UAE Website Hosting', price: 'AED 38.33/mo', currency: 'AED',
+    term: 'Yearly promotional option; published annual bill AED 460 excluding VAT',
+    firstPayment: 'AED 460 for one year, excluding VAT (published annual amount)',
+    renewal: 'Confirm the annual renewal; AED 50 monthly is a separate billing option',
+    websites: '1 website', storage: '10 GB', email: '10 email addresses',
+    backups: 'Confirm the backup schedule, retention and restore access for the UAE Single Site order.',
+    support: 'The provider lists 24/7 email and WhatsApp assistance; confirm website-management responsibilities.',
+    location: 'The dedicated UAE Website Hosting page specifies servers in Dubai. This is a different selection from the generic cPanel hosting offer.',
+    locationSource: 'https://tasjeel.ae/web-hosting/dubai-website-hosting/',
+    summary: 'Tasjeel is part of Host Arabia FZ-LLC, registered in Ras Al Khaimah. Its dedicated UAE Single Site offer lists Dubai servers, one website, 10 GB storage and ten email addresses.',
+    fit: 'The UAE Single Site offer can suit a small business that wants a Dubai server option and several email addresses. Compare the published annual amount with monthly billing, and confirm domain renewal and backup terms. The registered company address is in Ras Al Khaimah.',
+    tradeoff: 'AED 38.33 is the displayed monthly equivalent of a published AED 460 yearly bill, excluding VAT. The separate AED 50 monthly option is not a confirmed annual renewal rate.',
+    features: ['Dubai servers on the UAE Website Hosting offer', '1 website and 10 GB storage', '10 email addresses', 'SSL certificate listed'],
+    strengths: ['The UAE offer explicitly names Dubai servers.', 'Website, storage and email limits are visible.', 'Monthly and yearly selections are distinguished.'],
+    considerations: ['Use the UAE offer when a Dubai origin is required.', 'Check VAT, annual renewal and any domain renewal.', 'Confirm backup retention and restore coverage.'],
+    serviceNote: 'Domains, generic cPanel hosting, WordPress, email and website-builder products are separate offers. The UAE plan allocation should not be transferred to a different product.',
+    locationPublished: true, aedPublished: true
+  },
+  {
+    id: 'bigbang-its', name: 'BIGBANG ITS', base: 'Sharjah · Dubai branch', group: 'business', category: 'shared',
+    official: 'https://its.ae/', source: 'https://its.ae/hosting/web-hosting-uae/',
+    companySource: 'https://its.ae/contact-us/',
+    plan: 'Dubai hosting · specification required',
+    location: 'ITS distinguishes shared and WordPress plans in Europe from its separate Dubai Hosting offering. It also lists VPS locations in the UAE, Germany and the USA. Select the actual location before comparing prices.',
+    locationSource: 'https://its.ae/hosting/web-hosting-uae/',
+    summary: 'A Sharjah-based hosting and IT-services business with a Dubai branch. The published range includes Linux, Windows, WordPress, reseller and server products, with Dubai and overseas locations depending on the service.',
+    fit: 'BIGBANG ITS is a candidate for businesses comparing web hosting with ongoing IT support or Windows hosting. Choose the required product and origin location first. Its UAE company address does not mean every shared plan uses a UAE server, and the Dubai offer needs its own specification.',
+    tradeoff: 'The Dubai-specific tier, resource allocation and invoice remain quote required. European shared-plan prices should not be relabelled as Dubai hosting prices.',
+    features: ['Linux and Windows hosting categories', 'WordPress and reseller services', 'Separate Dubai hosting option', 'VPS and dedicated server products'],
+    strengths: ['Company operations in Sharjah and Dubai are described.', 'Linux and Windows product choices are listed.', 'The provider explains local and overseas hosting locations.'],
+    considerations: ['Request the Dubai product and origin in writing.', 'Compare resources and licences for the exact operating system.', 'Confirm how hosting support differs from an IT-support contract.'],
+    serviceNote: 'The catalogue includes business email, backup solutions, server management and IT support. These services need their own scope and price; they are not assumed to be included with web hosting.'
+  },
+  {
+    id: 'gcc-web-hosting', name: 'GCC Web Hosting', base: 'Dubai', group: 'business', category: 'shared',
+    official: 'https://www.gccwebhosting.com/', source: 'https://www.gccwebhosting.com/',
+    companySource: 'https://www.gccwebhosting.com/contact-us/',
+    plan: 'Basic Shared', price: 'US$3.95/mo', currency: 'USD',
+    term: 'Published monthly rate; confirm payment schedule, taxes and renewal',
+    firstPayment: 'Confirm the complete first invoice and any minimum commitment',
+    renewal: 'Renewal rate and billing term not verified',
+    websites: 'Website limit needs confirmation', storage: '10 GB', email: '10 accounts',
+    backups: 'The Basic Shared card lists daily backups; retention, coverage and restore charges need confirmation.',
+    support: 'The provider advertises 24/7 support; confirm the tasks covered by Basic Shared.',
+    location: 'A Dubai office and UAE-targeted hosting are published, but the Basic Shared origin-server location was not established. Ask for the actual server city before ordering.',
+    locationSource: 'https://www.gccwebhosting.com/',
+    summary: 'A Dubai provider with a US-dollar shared-hosting range. Basic Shared lists 10 GB storage, 100 GB bandwidth and ten email accounts; the server location and full billing commitment still need confirmation.',
+    fit: 'Basic Shared is worth comparing for a small website whose storage and email needs fit the published allowance. Obtain the website limit, actual origin location and complete invoice before judging the monthly rate. The Dubai office alone does not establish a Dubai server.',
+    tradeoff: 'The public card uses US dollars. Its monthly label does not confirm the complete invoice, renewal or any UAE tax and currency-conversion costs.',
+    features: ['10 GB disk space on Basic Shared', '100 GB bandwidth allowance', '10 email accounts', 'SSL and daily backups listed'],
+    strengths: ['Shared-plan storage and email allowances are listed.', 'Reseller and server options are available separately.', 'A Dubai contact address is published.'],
+    considerations: ['The Basic Shared origin location is unverified.', 'Confirm renewal, taxes and the payment commitment.', 'Ask for the website limit and backup retention.'],
+    serviceNote: 'Reseller accounts, VPS, dedicated servers and business email are separate services. Basic Shared pricing and backup claims should not be applied to those products.'
+  },
+  {
+    id: 'aspgulf', name: 'ASPGulf', base: 'Dubai · Abu Dhabi', group: 'enterprise', category: 'cloud',
+    official: 'https://www.aspgulf.com/', source: 'https://www.aspgulf.com/managed-hosting-services/',
+    companySource: 'https://www.aspgulf.com/contact/',
+    plan: 'Managed infrastructure · custom quote',
+    location: 'ASPGulf describes managed hosting infrastructure in Dubai and Abu Dhabi, alongside public-cloud services. The signed proposal should identify the selected facility, cloud region and any recovery location.',
+    locationSource: 'https://www.aspgulf.com/managed-hosting-services/',
+    summary: 'A managed-hosting provider with Dubai and Abu Dhabi offices. Its enterprise range includes dedicated infrastructure, cloud, security and recovery services, with the final scope and cost defined by the proposal.',
+    fit: 'ASPGulf is a candidate for a business application or infrastructure project that needs an agreed management service. Begin with the workload, ownership of updates and recovery objectives. A managed infrastructure proposal needs a different comparison from an entry shared-hosting account.',
+    tradeoff: 'A custom proposal is needed for compute, storage, licences, management, backups and the service term. No entry shared-hosting price is used as an enterprise quote.',
+    features: ['Managed infrastructure and server care', 'Dedicated, private and public-cloud options', 'Backup and recovery services listed', 'Dubai and Abu Dhabi offices'],
+    strengths: ['Local offices and UAE infrastructure are described.', 'Management, security and infrastructure can be scoped together.', 'Several dedicated and cloud deployment options are listed.'],
+    considerations: ['Define responsibility for the application and server separately.', 'Specify recovery objectives and test restores.', 'Review minimum terms, licence fees and exit arrangements.'],
+    serviceNote: 'Shared hosting also appears in the catalogue, but this profile covers managed infrastructure. The quote should distinguish hosting resources, operating-system care, application work, security and recovery.'
+  },
+  {
+    id: 'ehdf', name: 'eHosting DataFort', aliases: ['eHDF'], base: 'Dubai', group: 'enterprise', category: 'cloud',
+    official: 'https://www.ehdf.com/', source: 'https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/',
+    companySource: 'https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/',
+    plan: 'Enterprise managed hosting · custom quote',
+    location: 'The Midis Group company profile lists eHDF in Dubai Internet City and describes its data-centre and cloud operations. Confirm the actual production and recovery locations in the service proposal.',
+    locationSource: 'https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/',
+    summary: 'eHDF is a Dubai-based enterprise infrastructure and managed-services provider within Midis Group. Its published profile describes data-centre operations, managed hosting and cloud infrastructure, rather than a fixed small-website package.',
+    fit: 'eHosting DataFort is worth evaluating for an enterprise infrastructure project that needs managed operations and a defined service agreement. Request a proposal based on workload and recovery requirements. No public entry-plan price or independently tested reliability score is assigned to this profile.',
+    tradeoff: 'A signed proposal is needed to establish server resources, management responsibilities, facility locations, recovery services and the full recurring and setup charges.',
+    features: ['Enterprise managed services', 'Cloud infrastructure', 'Data-centre operations', 'Dubai Internet City company address'],
+    strengths: ['The parent group publishes the company identity and address.', 'Managed hosting and infrastructure services are described.', 'The service range is relevant to enterprise workloads.'],
+    considerations: ['Ask for a complete workload-specific proposal.', 'Separate infrastructure availability from application support.', 'Confirm recovery testing, contract terms and data export.'],
+    serviceNote: 'Infrastructure, managed operations and security responsibilities need a service schedule. A company description or general availability commitment does not specify the resources or recovery protection of an individual deployment.'
+  }
+];
+
+const providers = records.map(record => ({
+  checked, market: 'UAE', comparisonPath, comparisonLabel: 'UAE hosting comparison',
+  price: null, currency: null, term: 'Written specification and full quote required',
+  firstPayment: 'Quote required, including setup, licences, taxes and management',
+  renewal: 'Confirm the renewal amount and service term',
+  websites: 'Defined by the selected service and written specification',
+  storage: 'Confirm capacity, storage type and any additional charges',
+  email: 'Confirm whether mailboxes are included or sold separately',
+  backups: 'Confirm backup coverage, retention, recovery location and restore charges.',
+  support: 'Agree the support hours, escalation route and server or application tasks covered.',
+  locationPublished: false, aedPublished: false,
+  ...record,
+  sources: [...new Map([
+    [record.source, {label: 'Official service information', url: record.source}],
+    [record.companySource, {label: 'Company location and contact', url: record.companySource}],
+    [record.locationSource, {label: 'Hosting-location information', url: record.locationSource}]
+  ]).values()]
+}));
+
+const existingIds = new Set([
+  ...require('./provider-research').providers,
+  ...require('./usa-hosting').providers,
+  ...require('./india-hosting').providers
+].map(provider => provider.id));
+
+module.exports = {checked, comparisonPath, providers,
+  byId: Object.fromEntries(providers.map(provider => [provider.id, provider])),
+  newProviders: providers.filter(provider => !existingIds.has(provider.id)),
+  business: providers.filter(provider => provider.group === 'business'),
+  enterprise: providers.filter(provider => provider.group === 'enterprise')};

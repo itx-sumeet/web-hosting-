@@ -12,7 +12,7 @@
   const escape = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
   function format(value) {
     const text = value == null ? '' : String(value);
-    const matches = [...text.matchAll(/(US\$|\$|₹)(\d+(?:,\d{2,3})*(?:\.\d+)?)(\/(?:mailbox\/(?:month|mo)|(?:month|mo)(?: per mailbox)?|year|yr)(?![a-z]))?/gi)];
+    const matches = [...text.matchAll(/(AED\s+|US\$|\$|₹)(\d+(?:,\d{2,3})*(?:\.\d+)?)(\/(?:mailbox\/(?:month|mo)|(?:month|mo)(?: per mailbox)?|year|yr)(?![a-z]))?/gi)];
     if (!matches.length) return escape(text);
     const range = matches.length===2 && !text.slice(0,matches[0].index).trim() && /^[\s–—-]+$/.test(text.slice(matches[0].index+matches[0][0].length,matches[1].index));
     let result='', end=0;
@@ -30,7 +30,7 @@
   function formatElement(element) {
     if (element.querySelector('.pg-price-value')) return;
     // Do not replace existing links, tables or other structured content.
-    if (element.children.length || !/(?:US\$|\$|₹)\d/.test(element.textContent)) return;
+    if (element.children.length || !/(?:AED\s+|US\$|\$|₹)\d/.test(element.textContent)) return;
     write(element,element.textContent);
   }
   return {format,write,formatElement};

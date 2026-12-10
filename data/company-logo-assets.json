@@ -142,6 +142,76 @@
       "sourceAsset": "https://www.namehero.com/templates/lagom2/assets/img/favicons/favicon-192.png",
       "checked": "2026-12-04",
       "sha256": "6463659b080d9dd431ab2eba57554f15f6aee285ef5958b93c5b4b10d5699f69"
+    },
+    "aeserver": {
+      "file": "/logo/official/aeserver.png",
+      "width": 192,
+      "height": 192,
+      "shape": "square",
+      "sourcePage": "https://www.aeserver.com/",
+      "sourceAsset": "https://www.aeserver.com/wp-content/uploads/2026/08/cropped-favicon-192x192-1-192x192.png",
+      "checked": "2026-12-10",
+      "sha256": "7c526feb4a57bc3ff9d02f7eaccd4100906ed29dc61c7e1ab0adf65d7a52e3af"
+    },
+    "buzinessware": {
+      "file": "/logo/official/buzinessware.svg",
+      "width": 193,
+      "height": 33,
+      "shape": "wide",
+      "sourcePage": "https://www.buzinessware.com/",
+      "sourceAsset": "https://assets.buzinessware.com/bw/bw.svg",
+      "checked": "2026-12-10",
+      "sha256": "9f7f1927b22e717cdfa3e7269096bc0d98bf7b449ad33af24d09f0d9ae626b00"
+    },
+    "bigbang-its": {
+      "file": "/logo/official/bigbang-its.png",
+      "width": 1200,
+      "height": 240,
+      "shape": "wide",
+      "sourcePage": "https://its.ae/",
+      "sourceAsset": "https://its.ae/wp-content/uploads/2020/05/bigbang-logo.svg",
+      "checked": "2026-12-10",
+      "sha256": "b141a4b17e7725242a8e2fdefc0ca2a915fa0200b0efa74ac9d4d4df37a096e7"
+    },
+    "gcc-web-hosting": {
+      "file": "/logo/official/gcc-web-hosting.svg",
+      "width": 2900.876,
+      "height": 623.061,
+      "shape": "wide",
+      "sourcePage": "https://www.gccwebhosting.com/",
+      "sourceAsset": "https://www.gccwebhosting.com/reference/0499311d19e13d84.svg",
+      "checked": "2026-12-10",
+      "sha256": "035c775622f31f16cbe90d24babe964101286a562f63014845ddb3a9857e5c44"
+    },
+    "aspgulf": {
+      "file": "/logo/official/aspgulf.png",
+      "width": 180,
+      "height": 180,
+      "shape": "square",
+      "sourcePage": "https://www.aspgulf.com/",
+      "sourceAsset": "https://www.aspgulf.com/wp-content/themes/twentytwenty/assets/img/fav/apple-touch-icon.png",
+      "checked": "2026-12-10",
+      "sha256": "474706106f7ddcea6a4bc080e7c5529cc5530a815622b5eddbd94443db94ee1a"
+    },
+    "ehdf": {
+      "file": "/logo/official/ehdf.svg",
+      "width": 472.9,
+      "height": 111.3,
+      "shape": "wide",
+      "sourcePage": "https://www.midisgroup.com/affiliates/ehosting-datafort-fz-llc/",
+      "sourceAsset": "https://www.midisgroup.com/wp-content/uploads/2021/03/ehdf-logo.svg",
+      "checked": "2026-12-10",
+      "sha256": "00b0be29ba142be5e9411df2819cd5db21f5f6ae44dc6fb56bfc0086b9d83618"
+    },
+    "tasjeel": {
+      "file": "/logo/official/tasjeel.png",
+      "width": 600,
+      "height": 160,
+      "shape": "wide",
+      "sourcePage": "https://tasjeel.ae/",
+      "sourceAsset": "https://cdn-ildnglc.nitrocdn.com/yLUfWpMTFOhTdgsQDnNViqovBQkjmUok/assets/images/optimized/rev-3e876fb/tasjeel.ae/wp-content/uploads/2026/12/tasjeel-ae-logo-on-dark.png",
+      "checked": "2026-12-10",
+      "sha256": "b4bd749ec22e334c145ae82f30d23328fccb3c1be483da142e019889e22136f0"
     }
   }
 }

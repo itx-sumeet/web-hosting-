@@ -10,7 +10,8 @@ function createPageLoader(
   let cachedVersion;
 
   return function getPages() {
-    const assets = ['authority.css', 'professional.css', 'hero-design.css', 'authority.js', 'premium-fonts.css', 'premium.css', 'premium-content.css', 'section-layout.css', 'price-format.js', 'premium.js', 'usa-hosting.css', 'usa-hosting.js', 'top-ten-hosting.css'].map(name => path.join(__dirname, 'public', name)).filter(file => fs.existsSync(file));
+    const assets = ['authority.css', 'professional.css', 'hero-design.css', 'authority.js', 'premium-fonts.css', 'premium.css', 'premium-content.css', 'section-layout.css', 'apple.css', 'price-format.js', 'premium.js', 'dubai.js', 'usa-hosting.css', 'usa-hosting.js', 'top-ten-hosting.css'].map(name => path.join(__dirname, 'public', name)).filter(file => fs.existsSync(file));
+    assets.push(path.join(__dirname, 'public', 'uae-hosting.css'));
     const version = [documentPath, integrationsPath, ...assets].map(file => {
       const stat = fs.statSync(file, {bigint: true});
       return `${stat.mtimeNs}:${stat.ctimeNs}:${stat.size}`;

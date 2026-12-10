@@ -29,6 +29,12 @@ app.use('/premium-preview', (_req, res, next) => {
 app.use('/images', express.static(path.join(__dirname, 'public', 'images'), {maxAge: '1y', immutable: true}));
 app.use(express.static(path.join(__dirname, 'public'), {maxAge: '7d'}));
 
+// A reviewable design preview stays out of public search/discovery endpoints.
+app.get('/dubai-preview/', (_req, res) => {
+  res.set({'X-Robots-Tag':'noindex, nofollow','Cache-Control':'no-store'}).type('html')
+    .send(getPages().get('/').replace(/(<meta name="robots" content=")[^"]*(")/, '$1noindex, nofollow$2'));
+});
+
 app.get('/robots.txt', (req, res) => {
   res.set('Cache-Control', 'no-cache').type('text').send(robotsText(settings.origin,isPreview(req)));
 });

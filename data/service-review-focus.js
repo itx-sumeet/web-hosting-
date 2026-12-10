@@ -166,3 +166,7 @@ module.exports = {
     [['Match the release and extensions', 'List the store’s dependencies and check them against the supported environment. Ask about versions or resources the provider has not listed.'], ['Read the support and backup details', 'Find out who maintains the store and search service. Check how images and order data are saved and recovered.'], ['Price the working store', 'Include required resources, licences and maintenance for the full term. Weigh staging and recovery tools alongside the storefront features.']],
     {heading:'Finding hosting for your Magento store', prioritiesTitle:'Does the plan cover your whole store?', prioritiesIntro:'Magento relies on several connected services. Hosting and support need to cover the setup you use.', howTitle:'Checking a Magento hosting plan'})
 };
+
+for (const [id, copy] of Object.entries(require('./plain-language-copy').guides)) {
+  Object.assign(module.exports[id], copy);
+}

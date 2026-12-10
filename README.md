@@ -1,8 +1,118 @@
 # Top Web Hosting Reviews 101
 
-An Express website with 22 company reviews, 23 hosting and service guides, USA and India shortlists, hosting-plan comparisons, a compression guide and public research/author pages.
+An Express website with 29 company reviews, 23 hosting and service guides, UAE, USA and India shortlists, hosting-plan comparisons, a compression guide and public research/author pages.
 
 Canonical domain: https://www.topwebhostingreviews101.com/
+
+## Apple-inspired design
+
+`public/apple.css` is the active shared theme on all 63 editorial routes. It uses
+Apple-first system typography, white and soft-gray surfaces, blue actions, a translucent
+navigation bar and spacious rounded cards. The homepage has a centered headline,
+panoramic Dubai illustration and a floating hosting checklist. Company reviews,
+guides, comparisons, regional shortlists, research pages and the 404 screen use
+the same visual direction. Phone layouts stack content and retain the existing
+search, menu, filtering, comparison and native FAQ controls. Reduced-motion
+preferences disable decorative transitions.
+
+Typography uses San Francisco on Apple systems, then Helvetica Neue, Helvetica
+or Arial where available. The final theme overrides older Instrument and serif
+families across headings, body copy, tables and controls; code keeps a monospace
+font. Black review and guide heroes, charcoal featured plans and sidebars,
+and the full-width black homepage research section alternate with light FAQ,
+reading and comparison sections. Shared dark text, link and border roles keep
+their contrast consistent, including the regional collections and 404 page.
+
+The homepage follows the buying steps: hosting type, company reviews, full cost,
+regional options, guides, review method, and questions. `data/plain-language-copy.js`
+maintains short company introductions and guide openings. It supplies all 29
+review introductions, directory summaries and regional provider descriptions,
+plus the headings and opening explanations for all 23 hosting guides. Factual
+plan records, source dates, customer ratings and FAQ answers remain separate.
+
+Section layout is controlled by the `--layout-*` properties in `public/apple.css`:
+one 1,320px maximum container, shared viewport gutters and content insets,
+64px vertical section padding (56px on tablets and 48px on phones), and 24px
+card-grid gaps. Compact review chapters use 48px padding, reducing to 40px on
+tablets and 32px on phones. Expanded supporting sections do not add a second
+layer of section padding. FAQ captions, questions and answers share the same
+text inset. FAQ sections use a centred introduction and a single accordion
+column, with a 980px reading width and a light background. Redundant caption
+labels are hidden. The black research section is full-width with straight edges,
+so it meets the light FAQ without an inset rounded-panel seam. The homepage
+UAE shortlist uses four equal soft-gray cards, two on tablets and one on phones,
+with BigCloudy second.
+Full-width backgrounds keep their content on this same grid. Interior heroes,
+review chapters and regional shortlists use it too; nested content does not add
+another page gutter.
+
+The stylesheet is fingerprinted in `seo-site.js` and watched by the page cache
+in `editorial-site.js`. Edit `scripts/dubai-design.js` for the homepage composition
+and run `npm run content:refresh` to regenerate it. Research dates, prices and
+provider evidence remain in their existing data files. `public/dubai.css` is the
+previous theme, retained for reference and no longer loaded by the website.
+
+## Dubai content and research
+
+All existing editorial routes remain in place. The homepage pairs a daylight Dubai
+skyline illustration with a hosting checklist.
+The homepage leads to 29 company reviews and 23 service guides,
+explains a sourced billing example and identifies the local research limits.
+
+- `scripts/dubai-design.js` maintains the homepage chapters and company buyer notes.
+- `public/dubai.js` enhances chapter navigation; the links and content work
+  without it. It is fingerprinted and included in page-loader cache invalidation.
+- The `--dx-*` color roles in `public/apple.css` maintain the active palette.
+  `research/cloud-dancer-palette-2026-12-05.json` records the previous palette.
+  Provider logos and official screenshots retain their original colors.
+- `public/design/dubai-daylight-hero-v2.jpg` is locally stored generated skyline
+  artwork, optimized to 235 KB. It supplies illustrative Dubai context, not a
+  provider facility photograph. The prompt and original are retained in
+  `artifacts/homepage-daylight-2026-12-05/`; provenance is recorded in
+  `public/design/image-details.json`.
+- `data/dubai-provider-context.js` separates UAE availability, product location,
+  AED billing and local performance from existing global and regional offers.
+  Existing global offers retain unverified local fields. The new UAE records
+  distinguish published Dubai/AED evidence from unchecked orders and unmeasured
+  performance. Research dates advance only after the relevant source check.
+- `/dubai-preview/` displays the new homepage with noindex HTTP and HTML controls,
+  no-store caching and no entry in the public sitemap. The same design is applied
+  to the main pages; this is a review URL, not a separate content library.
+
+Run `npm run content:refresh` after changing renderers or shared content, then
+`npm test` and `npm run seo:check`. The active theme is maintained directly and
+survives refreshes of the older generated premium layout assets. Use `npm start`
+to inspect the result at http://localhost:3000/.
+
+## UAE provider additions
+
+The `/web-hosting-providers-in-uae` collection and seven company reviews were
+added on 10 December 2026: AEserver, Buzinessware, Tasjeel, BIGBANG ITS,
+GCC Web Hosting, ASPGulf and eHosting DataFort. BigCloudy's UAE storefront was
+then added to the collection, citing its Ajman headquarters and Dubai operations.
+The collection now includes eight providers: six business hosts and two
+enterprise specialists. BigCloudy reuses its existing global review, with the
+separate UAE offer and AED pricing clearly labelled on the collection. All seven new reviews also
+appear in the shared homepage/review directory, header search, comparisons,
+structured metadata, sitemap and text discovery index.
+
+- `data/uae-hosting.js` holds each offer, company base, location evidence,
+  published currency, scope, sources and research date. Unknown prices and
+  refund eligibility are explicit; no new customer score or benchmark is assigned.
+- `scripts/uae-hosting-page.js` and `scripts/uae-company-review.js` render the
+  collection and compact company reviews using the existing shared components.
+- `public/uae-hosting.css` adds theme-aware collection and offer layouts without
+  changing the active shared palette. `public/price-format.js` supports AED
+  alongside the retained US-dollar and rupee source formats.
+- `research/uae-hosting-sources-2026-12-10.json` records the dated evidence and
+  limits. Official logo files and their provenance are included in the existing
+  company-logo manifest. `scripts/verify-uae-hosting.js` checks discovery,
+  pricing, company/server locations and the business/enterprise split.
+
+Company location and selected hosting location remain separate. AEserver and
+Tasjeel publish Dubai options and AED prices; a new checkout, renewal quote or
+measured performance claim requires its own check. Earlier offers and research
+dates retain their existing source records.
 
 ## Local development
 

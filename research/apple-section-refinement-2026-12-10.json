@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-10",
+  "scope": "Homepage UAE shortlist, research-to-FAQ transition, and shared FAQ presentation",
+  "changes": {
+    "uaeShortlist": "Centered introduction above four equal soft-gray cards; two columns on tablets and one on phones",
+    "providerOrder": ["AEserver", "BigCloudy", "Buzinessware", "Tasjeel"],
+    "researchSection": "Full-width black section with straight edges",
+    "faqSection": "Light background, centered introduction, single 980px accordion column, and hidden redundant caption labels"
+  },
+  "browserValidation": {
+    "preview": "http://localhost:3001/",
+    "desktopRouteChecks": 63,
+    "mobileRouteChecks": 63,
+    "additionalTabletAndNarrowChecks": 10,
+    "additionalWidths": [768, 320],
+    "overflowClippingOrContainerAlignmentIssues": 0,
+    "desktopUaeCardWidthPx": 296,
+    "desktopUaeCardHeightPx": 307.484375,
+    "equalCardDimensions": true,
+    "bigCloudySecond": true,
+    "researchToFaqGapPx": 0,
+    "faqBackground": "rgb(255, 255, 255)",
+    "faqTextColor": "rgb(29, 29, 31)",
+    "faqKeyboardToggleVerified": true,
+    "exclusiveOpenFaqCount": 1,
+    "temporaryViewportReset": true
+  },
+  "existingChecks": {
+    "npmTest": "passed",
+    "httpRoutes": 63,
+    "companyReviews": 29,
+    "faqAnswers": 302,
+    "faqGroups": 50,
+    "protectedPriceStrings": 295,
+    "providerFactsPreserved": true,
+    "diffWhitespaceCheck": "passed"
+  }
+}

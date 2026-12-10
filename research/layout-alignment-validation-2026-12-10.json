@@ -1,0 +1,52 @@
+{
+  "checked": "2026-12-10",
+  "scope": "Shared FAQ layout, section spacing, expanded review content, price cards and contact links",
+  "before": {
+    "desktopRoutes": 63,
+    "mobileRoutes": 63,
+    "faqPanelsWithCaptionClippingRisk": 50,
+    "mobilePriceOverflowRoutes": ["/siteground", "/inmotion-hosting", "/wp-engine", "/greengeeks", "/scalahosting", "/hostwinds", "/namehero"],
+    "narrowPhoneContactOverflowRoute": "/about",
+    "narrowPhoneContactOverflowParagraphs": 2
+  },
+  "changes": [
+    "Removed inherited rounded clipping from FAQ panels",
+    "Aligned caption, question, answer and help text insets",
+    "Kept FAQ indicators separate from wrapping question labels",
+    "Stacked FAQ columns below 1000px",
+    "Set primary section padding to 64px desktop, 56px tablet and 48px phone",
+    "Set compact review chapter padding to 48px desktop, 40px tablet and 32px phone",
+    "Removed duplicate section padding inside expanded review disclosures",
+    "Aligned the homepage cost copy and example card at the top",
+    "Centred the directory note below the show-all control",
+    "Reduced phone plan-price type and card insets to fit the available width",
+    "Allowed long email links to wrap within their text containers"
+  ],
+  "browserChecks": {
+    "routesPerViewport": 63,
+    "viewportWidths": [1280, 768, 360, 320],
+    "routeViewportChecks": 252,
+    "faqGroups": 50,
+    "remainingDocumentOverflow": 0,
+    "remainingDetectedTextClipping": 0,
+    "remainingShellAlignmentIssues": 0,
+    "remainingFaqCaptionClippingRisk": 0,
+    "expandedContentRoutesAt320px": ["/", "/wp-engine", "/hosting/shared", "/web-hosting-providers-in-uae"],
+    "faqKeyboardActivation": "passed",
+    "exclusiveOpenAnswers": "passed",
+    "expandedReviewInnerSectionPadding": "0px",
+    "notFoundAt320px": "no detected text clipping or horizontal overflow",
+    "homepageCostCopyAndCardTopDifference": 0,
+    "viewportOverrideReset": true
+  },
+  "automatedChecks": {
+    "npmTest": "passed",
+    "httpRoutes": 63,
+    "seoMetadata": "passed",
+    "faqAnswers": 302,
+    "protectedExistingFacts": "unchanged",
+    "priceSourceStringsPreserved": 295,
+    "currentReadingCopyAssertions": "updated to match maintained directory introductions and nonempty USA discovery link"
+  },
+  "limits": "DOM measurements and representative visual checks cover the listed desktop, tablet and phone widths. They do not constitute testing every device, browser or possible content state."
+}
