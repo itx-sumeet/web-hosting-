@@ -112,9 +112,9 @@ function home() {
   ${authority.hero()}
   ${dubai.navigation()}
   ${dubai.fit()}
+  ${dubai.uaeCollection()}
   ${authority.directorySection({showFeatures:false})}
   ${dubai.costs()}
-  ${dubai.uaeCollection()}
   ${authority.premium.learning()}
   ${authority.premium.research()}
 

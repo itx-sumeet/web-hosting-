@@ -30,10 +30,10 @@ module.exports = pages => {
     assert.ok(home.includes('href="#' + id + '"'));
     assert.ok(home.includes('id="' + id + '"'));
   }
-  const readingOrder = ['dubai-fit','providers','costs','dx-uae-title','guides','method','pg-faq-title']
+  const readingOrder = ['dubai-fit','dx-uae-title','providers','costs','guides','method','pg-faq-title']
     .map(id => home.indexOf('id="' + id + '"'));
   assert.ok(readingOrder.every((position, index) => position >= 0 && (!index || position > readingOrder[index - 1])),
-    'The homepage must lead from hosting type and companies to costs, regional options, guides and review information');
+    'The homepage must show hosting types, UAE providers, company reviews, costs, guides and review information in order');
   const plan = catalogue.hostinger.plans[0];
   assert.ok(home.includes(format(plan.firstPayment)), 'The cost illustration must retain its recorded total and calculation qualifier');
   assert.ok(home.includes(plan.billing));
