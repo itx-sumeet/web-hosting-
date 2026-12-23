@@ -1,8 +1,16 @@
 # Top Web Hosting Reviews 101
 
-An Express website with 29 company reviews, 23 hosting and service guides, UAE, USA and India shortlists, hosting-plan comparisons, a compression guide and public research/author pages.
+An Express website with 63 editorial pages: 29 company reviews, 23 hosting and service guides, UAE, USA and India shortlists, hosting-plan comparisons, a compression guide and public research/author pages.
 
 Canonical domain: https://www.topwebhostingreviews101.com/
+
+## Editorial direction
+
+Dubai and UAE buyers are the primary audience. The homepage and regional navigation should lead readers to UAE providers first, then to global, USA and India options where those offers fit. Global reviews must keep their own currency, server-location evidence and source dates, and must not imply UAE availability, UAE servers or AED billing unless that exact offer has been checked.
+
+Commercial relationships must be disclosed where they appear. Any affiliate, referral, sponsorship or paid-placement arrangement must be labelled and kept separate from source-based findings, limitations, list order and corrections. Inclusion in a shortlist is not a paid ranking.
+
+Refresh priority prices, renewal terms, refund terms and ratings at least monthly. A wording edit does not refresh a research date; update the date only after checking the relevant source again.
 
 ## Apple-inspired design
 
@@ -114,21 +122,39 @@ Tasjeel publish Dubai options and AED prices; a new checkout, renewal quote or
 measured performance claim requires its own check. Earlier offers and research
 dates retain their existing source records.
 
-### Regional storefront separation
+### About BigCloudy
 
-Regional collections keep country-specific offers, currencies and source URLs
-separate from global company reviews rather than merging them into one record.
-BigCloudy illustrates how the project tracks each official storefront by
-region:
+BigCloudy is a web hosting brand for people who want to get a website online
+without making the setup feel complicated. Someone starting a small business
+website can begin with a simple shared or WordPress plan. As the website
+grows, BigCloudy also offers options for online stores, resellers and VPS
+users who need more control over their server.
 
-- **Global:** [www.bigcloudy.com](https://www.bigcloudy.com) — referenced for the
-  global company review (`/bigcloudy`), US-dollar plans, the USA comparison
-  and specialist VPS guides.
-- **India:** [www.bigcloudy.in](https://www.bigcloudy.in) — referenced for the
-  India shortlist and INR pricing records in `data/india-hosting-providers.json`.
-- **UAE:** [www.bigcloudy.ae](https://www.bigcloudy.ae) — referenced for the
-  UAE provider collection (`/web-hosting-providers-in-uae`) and AED pricing
-  records in `data/uae-hosting.js`.
+What makes BigCloudy interesting is that it speaks to customers in different
+markets through separate regional websites. Each website is shaped around the
+people it serves, so the currency, offers and buying experience feel more
+familiar to local customers.
+
+- **Global:** [BigCloudy](https://www.bigcloudy.com) is the international
+  home of the brand. It presents the wider hosting range in US dollars and is
+  the source used for the main BigCloudy review and specialist VPS guides on
+  this website.
+- **India:** [BigCloudy](https://www.bigcloudy.in) is made for Indian
+  website owners. Plans are shown in rupees, and the Essential plan gives a
+  new website a simple starting point with 20 GB NVMe storage and an email
+  account. Support and migration assistance are also part of the India
+  offer, which can make moving an existing website feel less stressful.
+- **UAE:** [BigCloudy](https://www.bigcloudy.ae) brings the brand closer to
+  customers in the Emirates, with pricing in AED. The company is
+  headquartered in Ajman and has operations in Dubai. For a small business
+  in Dubai or another emirate, the Essential plan offers a straightforward
+  way to launch one website with 20 GB NVMe storage and email.
+
+Behind these regional websites is one brand, but the experience is adapted
+for each market. That is why this project reviews the global, India and UAE
+offers separately. It helps readers compare what BigCloudy actually offers
+in their region, including the price they will pay, the server location they
+can choose and the support available to them.
 
 ## Local development
 
@@ -146,18 +172,17 @@ Open http://localhost:3000/. `PORT` overrides the local port.
 - `data/provider-research.js`: dated source findings and billing examples.
 - `data/provider-catalogue.js`: company services, features and verified plan families.
 - `data/provider-editorial.js`: provider-specific editorial assessments, strengths, considerations and plan analysis.
-- `data/directory-products.js`: all 20 companies share the homepage and Reviews directory cards, search and comparison selection. The 11 additional reviews reuse their named offers from `data/usa-hosting-providers.json`; the separate extra-company grid has been removed. WordPress, VPS and WooCommerce tabs include documented products only. Offers retain their own prices, billing terms and source dates; missing prices require a quote. Category selections carry into the two-company comparison.
-- `data/company-logo-assets.json`, `data/company-logos.js` and `scripts/company-logo.js`: official artwork replaces all 11 letter placeholders and the blurry BigRock copy. Files are stored under `public/logo/official/` with original sources and checksums. Cards, review heroes, comparisons and the USA shortlist resolve the same local files. Wide logos keep a wider frame; colors and proportions are preserved. Normal builds use the saved assets without downloading them again. `scripts/verify-company-logos.js` checks provenance and placement.
-- `data/company-logo-assets.json`, `data/company-logos.js` and `scripts/company-logo.js`: the shared official-logo catalogue and renderer for company cards and reviews. Official artwork replaces the 11 initials placeholders and the blurry BigRock copy. Source URLs and checksums are retained; `public/logo/official/` avoids the former placeholder URLs. Initial download evidence is retained in `research/provider-logo-downloads-2026-12-03.json` and `artifacts/provider-logos-2026-12-03/`.
+- `data/directory-products.js`: all 29 companies share the homepage and Reviews directory cards, search and comparison selection. The original nine use the provider catalogue; the 20 additional USA, India and UAE reviews reuse their named regional offers. WordPress, VPS and WooCommerce tabs include documented products only. Offers retain their own prices, billing terms and source dates; missing prices require a quote. Category selections carry into the two-company comparison.
+- `data/company-logo-assets.json`, `data/company-logos.js` and `scripts/company-logo.js`: the shared official-logo catalogue and renderer for company cards, review heroes, comparisons and regional shortlists. Official artwork replaces the former letter placeholders and the blurry BigRock copy. Files are stored under `public/logo/official/` with source URLs and checksums; wide logos keep a wider frame and original colors and proportions are preserved. Normal builds use the saved assets without downloading them again. `scripts/verify-company-logos.js` checks provenance and placement. Initial download evidence is retained in `research/provider-logo-downloads-2026-12-03.json` and `artifacts/provider-logos-2026-12-03/`.
 - `scripts/premium-design.js`: renders the approved homepage, company introductions, provider directory, plan cards and shared dark header/footer from the checked research.
 - `scripts/compact-bigcloudy-review.js`: the approved reference for the company-review layout. BigCloudy's review body and provider-specific backup/specialist content are retained. Actual website screenshots sit beside billing and feature summaries on desktop and stack below 1021px; supporting information remains expandable.
-- `scripts/compact-company-review.js`: applies the same verdict-first reading order, compact strengths/considerations, paired features, expandable supporting sections and small alternatives navigation to the other 19 reviews. All 20 pages share 32px section padding on desktop and 24px on mobile. The seven other existing sets of official screenshots are paired with the matching pricing and features; pages without captures use their own plan/location context. Source records, plan counts, prices and existing FAQs retain their dates and scope. See `research/company-review-layout-2026-12-04.json`.
+- `scripts/compact-company-review.js`: applies the verdict-first reading order, compact strengths/considerations, paired features, expandable supporting sections and small alternatives navigation to company reviews other than the BigCloudy reference layout. Review pages share 32px section padding on desktop and 24px on mobile. Official screenshots are paired with the matching pricing and features where available; pages without captures use their own plan/location context. Source records, plan counts, prices and existing FAQs retain their dates and scope. See `research/company-review-layout-2026-12-04.json`.
 - `data/bigcloudy-images.json` and `scripts/provider-screenshot.js`: real screenshots of the global BigCloudy.com homepage, shared-hosting plans and website feature cards, captured on 3 December 2026. Remote capture avoids the local browser's India redirect; the plan image shows USA selected, US-dollar prices and a 36-month term. All images stay visible with plain dated captions and no clickable wrapper, zoom or full-size link. Feature cards are one continuous crop of the captured website, including their text and images. Original captures, source responses and checksums are retained in `artifacts/bigcloudy-section-screenshots-2026-12-03/`. Separately checked pricing facts retain their own research dates.
 - `scripts/build-premium-assets.js`: carries the approved preview styles, local fonts and image assets into the main website. It runs with `content:refresh`.
 - `npm run icons:build`: exports the existing `public/brand-mark-premium.svg` as a 192px PNG favicon, a 180px touch icon and a multi-size ICO. Commit the exported files after a brand change. The development-only SVG renderer is not needed by the running website.
 - `public/premium.css`, `public/premium-content.css` and `public/premium-fonts.css`: the violet and plum design, editorial typography, glass details and styling for the full research content. `public/design/` holds the local fonts and photography. Original editorial styles retain the base layouts for long guides.
-- `public/premium.js`: responsive header navigation, instant site-search suggestions, progressive directory search/filtering, and a two-company selection carried to the comparison page. Header search uses a generated index of all 52 public pages and supports arrow keys, Enter and Escape. The original nine-company directory remains on the homepage; Reviews also links to the eleven additional company profiles.
-- `scripts/top-ten-hosting.js` and `public/top-ten-hosting.css`: the separate `/top-10-hosting` collection page, with an editorial introduction, illustrated full-width USA feature card, sourced provider counts and buying guidance. The card links to `/top-10-web-hosting-providers-in-usa`; the full USA comparison remains on its own route. The page-specific stylesheet loads only on this route.
+- `public/premium.js`: responsive header navigation, instant site-search suggestions, progressive directory search/filtering, and a two-company selection carried to the comparison page. Header search uses a generated index of all 63 public pages and supports arrow keys, Enter and Escape. The homepage directory covers all 29 companies, with UAE providers promoted before the full directory.
+- `scripts/top-ten-hosting.js` and `public/top-ten-hosting.css`: the `/top-10-hosting` regional collection hub. It leads with the UAE collection, then links to the separate USA and India comparisons. Buying guidance covers audience location, full cost, hosting type and the Dubai checks for origin-server location, AED invoice total, VAT, support, migration and backup recovery. The page-specific stylesheet loads only on this route.
 - `scripts/usa-hosting-page.js`: the independent `/top-10-web-hosting-providers-in-usa` comparison, its 11 featured providers and 8 additional providers in the owner's supplied order, and the 11 newly added company review pages. The main selection contains eleven names, all retained. `/reviews` links to the USA comparison and the new profiles. USA content and list metadata are kept off `/top-10-hosting`.
 - `scripts/additional-company-review.js`: adapts the 11 additional companies' dated offers to the common compact company-review template, using the shared hero and plan cards. Their named offers remain sourced from `data/usa-hosting-providers.json`; unknown prices and unassigned customer scores stay explicit. Historical section anchors remain available. The separate USA stylesheet is loaded only by the USA comparison page.
 - `data/usa-hosting-providers.json` and `data/usa-hosting.js`: dated official-source U.S. plan observations and list membership. Prices, terms, uncertain invoices and U.S. location scope remain specific to each product. These records are separate from the older nine-company snapshots. The source research is retained in `research/usa-hosting-*-2026-12-03.json`.
@@ -198,8 +223,8 @@ Plan prices and features for all nine retained brands were rechecked on 30 Novem
 ## Crawl and delivery behavior
 
 - `/robots.txt` allows all public search and AI crawlers, including explicit OpenAI, Claude, Perplexity and Google-Extended rules for retrieval and model training. `crawler-policy.js` keeps this separate from preview restrictions.
-- `/llms.txt` provides a plain-text index of all 52 canonical editorial pages, using the maintained page metadata. It is an optional discovery aid; crawl permission does not guarantee indexing, AI citations or model training.
-- `/sitemap.xml` lists the 52 public editorial routes without tracking parameters or fragments.
+- `/llms.txt` provides a plain-text index of all 63 canonical editorial pages, using the maintained page metadata. It is an optional discovery aid; crawl permission does not guarantee indexing, AI citations or model training.
+- `/sitemap.xml` lists the 63 public editorial routes without tracking parameters or fragments.
 - Localhost and Vercel preview responses carry `noindex`; public HTML and HTTP headers permit indexing and unrestricted snippet/image/video previews.
 - Known uppercase or trailing-slash page variants redirect permanently to their canonical path.
 - HTML supports Brotli, Gzip and identity content negotiation. Hashed images have immutable caching.
@@ -217,10 +242,12 @@ npm run seo:audit
 
 `seo:live` only reads the configured public domain and updates `data/seo-live-audit.json`. It does not deploy, submit a sitemap or request search indexing. `seo:audit` uses the stored live snapshot and current local pages.
 
-The historical 19 November live snapshot showed older content and HTTP 500 responses for robots/sitemap. A fresh 3 December check confirmed HTTP 200 for the public homepage, robots and sitemap, an allow-all crawler policy, and successful requests with OpenAI, Claude and Perplexity user-agent names. See `research/crawl-live-check-2026-12-03.json` and `research/crawl-bot-header-check-2026-12-03.json`. New explicit AI rules and `/llms.txt` still require deployment to the existing Vercel project. `vercel.json` bundles the generated HTML, data, integrations and public assets. After deployment, rerun the public audit and check representative URLs in Search Console.
+The historical 19 November live snapshot showed older content and HTTP 500 responses for robots/sitemap. A fresh 3 December check confirmed HTTP 200 for the public homepage, robots and sitemap, an allow-all crawler policy, and successful requests with OpenAI, Claude and Perplexity user-agent names. See `research/crawl-live-check-2026-12-03.json` and `research/crawl-bot-header-check-2026-12-03.json`.
+
+**Local/live divergence found on 23 December 2026:** the live sitemap included `/top-wordpress-hosting-providers`, `/top-nodejs-hosting-providers`, Kamatera, HostArmada, InterServer, OVHcloud and Heroku, while the local 63-page build instead contains the UAE collection and seven UAE company reviews. Do not deploy over the live site until those routes are reconciled into one source version. After deployment, rerun the public audit and check representative URLs in Search Console. `vercel.json` bundles the generated HTML, data, integrations and public assets.
 
 Google verification and analytics tags are preserved in `views/site-integrations.html`. Account ownership, Tag Manager contents, commercial relationships and field Core Web Vitals were not independently verified.
-- `data/review-assessments.json` and `scripts/review-evidence.js`: third-person verdicts, explained product alternatives, visible source scope and plain-English terms across all 22 company reviews.
+- `data/review-assessments.json` and `scripts/review-evidence.js`: third-person verdicts, explained product alternatives, visible source scope and plain-English terms across the 22 global, USA and India company reviews. The seven UAE reviews use the separate records in `data/uae-hosting.js` and include a Dubai/UAE buyer checklist for final AED bill, VAT, server and backup location, support, migration, exit and recovery.
 - `data/review-purchase-policies.json`: separately dated policy checks with source links and explicit unconfirmed eligibility. These checks do not redate the older price records.
 - `data/guide-provider-comparisons.json` and `scripts/guide-provider-comparisons.js`: focused provider comparisons in all 23 guides, including five separately sourced specialist alternatives.
 - `scripts/editorial-policies.js`: the publisher, source standards, review limits and correction policy, without invented qualifications or testing experience.
