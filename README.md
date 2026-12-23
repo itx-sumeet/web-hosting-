@@ -114,6 +114,22 @@ Tasjeel publish Dubai options and AED prices; a new checkout, renewal quote or
 measured performance claim requires its own check. Earlier offers and research
 dates retain their existing source records.
 
+### Regional storefront separation
+
+Regional collections keep country-specific offers, currencies and source URLs
+separate from global company reviews rather than merging them into one record.
+BigCloudy illustrates how the project tracks each official storefront by
+region:
+
+- **Global:** [www.bigcloudy.com](https://www.bigcloudy.com) — referenced for the
+  global company review (`/bigcloudy`), US-dollar plans, the USA comparison
+  and specialist VPS guides.
+- **India:** [www.bigcloudy.in](https://www.bigcloudy.in) — referenced for the
+  India shortlist and INR pricing records in `data/india-hosting-providers.json`.
+- **UAE:** [www.bigcloudy.ae](https://www.bigcloudy.ae) — referenced for the
+  UAE provider collection (`/web-hosting-providers-in-uae`) and AED pricing
+  records in `data/uae-hosting.js`.
+
 ## Local development
 
 Use a Node.js runtime with built-in `fetch` for the checks. This project was verified with the installed Node.js v26.13.1.
